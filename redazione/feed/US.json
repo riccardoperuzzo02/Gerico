@@ -1,7 +1,35 @@
 {
  "code": "US",
- "asOf": "2026-11-28T17:17:34+00:00",
+ "asOf": "2026-11-28T19:17:33+00:00",
  "items": [
+  {
+   "source": "New York Times",
+   "title": "Earthquake of 5.0 Magnitude Strikes Offshore Near Los Angeles",
+   "desc": "The quake struck about six miles off the coast of Manhattan Beach, Calif., according to the U.S. Geological Survey.",
+   "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
+   "at": "2026-11-28T19:03:27+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "This week on \"Sunday Morning\" (Nov. 29)",
+   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-nov-29-2026/",
+   "at": "2026-11-28T18:41:04+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Thousands without power after Thanksgiving storms",
+   "desc": "The fallout in East Coast communities began easing Friday, and power was slowly restored to hundreds of thousands of customers.",
+   "url": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
+   "at": "2026-11-28T17:43:25+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+   "desc": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+   "at": "2026-11-28T17:32:26+00:00"
+  },
   {
    "source": "CBS News",
    "title": "How to save money and shop local on Small Business Saturday",
@@ -52,13 +80,6 @@
    "at": "2026-11-28T14:34:51+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "This week on \"Sunday Morning\" (Nov. 29)",
-   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-nov-29-2026/",
-   "at": "2026-11-28T14:33:50+00:00"
-  },
-  {
    "source": "NPR",
    "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
    "desc": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
@@ -71,6 +92,13 @@
    "desc": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
    "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
    "at": "2026-11-28T14:00:01+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "11/28: CBS Saturday Morning",
+   "desc": "Macy's Thanksgiving Day Parade finally gets underway after a weather delay, plus shopping tips for the holiday weekend. All this and more.",
+   "url": "https://www.cbsnews.com/video/112826-cbs-saturday-morning/",
+   "at": "2026-11-28T14:00:00+00:00"
   },
   {
    "source": "CNBC",
@@ -92,13 +120,6 @@
    "desc": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins.",
    "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
    "at": "2026-11-28T13:00:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Power being slowly restored as heavy Thanksgiving storm eases",
-   "desc": "Heavy rain over flooded East Coast communities began easing Friday, and power was slowly restored to hundreds of thousands of customers.",
-   "url": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
-   "at": "2026-11-28T12:38:51+00:00"
   },
   {
    "source": "NPR",
@@ -154,7 +175,7 @@
    "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
    "desc": "Warnings from hard-liners have grown more urgent amid what some call a winner-take-all race for A.I. dominance.",
    "url": "https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html",
-   "at": "2026-11-28T05:19:36+00:00"
+   "at": "2026-11-28T05:19:37+00:00"
   },
   {
    "source": "New York Times",
@@ -175,7 +196,7 @@
    "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them",
    "desc": "Decisions on voting rights, immigration and corruption generated a backlash that helped spur turnout that drove the Democratic sweep of Congress.",
    "url": "https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html",
-   "at": "2026-11-28T02:46:33+00:00"
+   "at": "2026-11-28T02:46:34+00:00"
   },
   {
    "source": "CBS News",
@@ -259,7 +280,7 @@
    "title": "Five Big Questions for the 2028 Presidential Race",
    "desc": "Will JD Vance and Marco Rubio run? What about Kamala Harris and Alexandria Ocasio-Cortez? And, of course, what role will President Trump play?",
    "url": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html",
-   "at": "2026-11-27T23:51:52+00:00"
+   "at": "2026-11-27T23:51:53+00:00"
   },
   {
    "source": "CBS News",
@@ -295,48 +316,6 @@
    "desc": "The storm hammered sections of the East Coast with torrential rain, high winds and flooding, knocking out power to hundreds of thousands of customers.",
    "url": "https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/",
    "at": "2026-11-27T19:57:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Pregnant inmate escapes in prison SUV after stop at Whataburger",
-   "desc": "Rebecca Taylor, who was not restrained because of her pregnancy, slid into the front seat of the transport vehicle and drove away.",
-   "url": "https://www.cbsnews.com/news/pregnant-prisoner-escapes-corrections-vehicle-new-mexico/",
-   "at": "2026-11-27T19:13:23+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-   "desc": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
-   "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-   "at": "2026-11-27T18:46:20+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-   "desc": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
-   "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-   "at": "2026-11-27T18:24:06+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
-   "desc": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
-   "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-   "at": "2026-11-27T18:20:32+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Sen. Deb Fischer's husband died by suicide, her office says",
-   "desc": "\"His kindness, integrity, and quiet strength left a lasting impression on all who knew him,\" Sen. Deb Fischer said of her late husband, Bruce.",
-   "url": "https://www.cbsnews.com/news/sen-deb-fischer-husband-bruce-suicide/",
-   "at": "2026-11-27T17:29:38+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "After the Iowa Detonation, a Family Gathered for an Unusual Thanksgiving",
-   "desc": "A family came together at a farmhouse in southeast Iowa the day after the explosion at an ammunition plant. It felt as if a storm had passed.",
-   "url": "https://www.nytimes.com/2026/11/26/us/iowa-detonation-family-thanksgiving.html",
-   "at": "2026-11-27T17:26:37+00:00"
   }
  ]
 }

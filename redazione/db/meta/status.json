@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: le ricerche su inflazione core di Tokyo e dati della Francia non hanno dato il dato di oggi. Il calendario non aveva altri eventi da aggiungere."
   },
   "lastPublish": {
-    "at": "2026-11-29T09:50:26+01:00",
-    "esito": "Giro paesi su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (252 parole); titoli.py: nessun titolo nel database; cancellate 6 storie archiviate da più di 7 giorni; controlla: 4 cose da sistemare."
+    "at": "2026-11-29T13:21:07+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (252 parole); titoli.py: nessun titolo nel database; cancellate 1 storie archiviate da più di 7 giorni; controlla: 6 cose da sistemare."
   },
-  "lastRun": "2026-11-29T07:22:00+01:00",
+  "lastRun": "2026-11-29T13:20:47+01:00",
   "marketsRun": {
     "at": "2026-11-27T19:31:50+01:00",
     "esito": "Aggiornati Ftse Mib, Dax, Cac 40, Ftse 100 e spread Btp-Bund (chiusura del 27 novembre, Teleborsa). Aex, Smi, euro/dollaro, Brent e gas TTF non trovati; agenda senza numeri ufficiali nuovi."
@@ -31,12 +31,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 11,
-    "at": "2026-11-29T07:22:00+01:00",
+    "articlesRead": 14,
+    "at": "2026-11-29T13:20:47+01:00",
     "factsChecked": 4,
     "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 4,
+    "storiesArchived": 2,
+    "storiesNew": 3,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -44,5 +44,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 19
+  "storiesLive": 20
 }

@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-29-gb-dwp-attacco-confermato",
+  "title": "Regno Unito: il ministero del Lavoro conferma l'attacco informatico",
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "prev": "2026-11-28-gb-dwp-attacco-informatico",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.13},
+  "rank": 201,
+  "summary": "Dopo 24 ore molti servizi per pensioni e sussidi sono ancora fermi. Il ministero lavora con i centri nazionali per la sicurezza informatica.",
+  "article": "Sabato 28 novembre il ministero del Lavoro e delle Pensioni britannico (Dwp) ha confermato di aver subito un attacco informatico. Il giorno prima aveva spento diversi sistemi per pensioni e sussidi, e a distanza di 24 ore molti risultavano ancora fuori uso.\n\nUn portavoce del ministero ha detto che, insieme al Centro nazionale per la sicurezza informatica e al Centro di coordinamento governativo per gli attacchi informatici, si lavora per capire la causa di un «tentativo di accesso non autorizzato» ai sistemi. Quasi tutti i servizi online sono fermi: tra questi pensioni, universal credit, il sostegno al reddito, e le domande per il sussidio di invalidità Pip.\n\nIl ministero non ha detto chi sia l'autore, se siano stati sottratti dati né quando i servizi torneranno disponibili. Le fonti consultate non riportano un calendario del ripristino.",
+  "facts": [
+    {"text": "Il ministero ha confermato un tentativo di accesso non autorizzato ai suoi sistemi.", "who": ["Portavoce del ministero del Lavoro e delle Pensioni"]},
+    {"text": "Con il ministero lavorano il Centro nazionale per la sicurezza informatica e il Centro di coordinamento governativo.", "who": ["Portavoce del ministero del Lavoro e delle Pensioni"]},
+    {"text": "Quasi tutti i servizi online, tra cui pensioni, universal credit e Pip, sono fuori uso.", "who": ["Ministero del Lavoro e delle Pensioni"]}
+  ],
+  "view": "È certo che l'attacco c'è stato e che i servizi sono fermi da più di un giorno. Non si sa chi lo abbia compiuto, quali dati siano stati toccati e quando si torna alla normalità.\n\nPer chi dipende da pensioni e sussidi ogni giorno di blocco pesa. Nei prossimi giorni conviene guardare se il governo chiarisce il destino dei dati e fissa una data per il ripristino.",
+  "open": [
+    "Chi ha compiuto l'attacco?",
+    "Sono stati sottratti dati personali?",
+    "Quando tornano disponibili i servizi online?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services", "angle": "La conferma del ministero e il lavoro con i due centri di sicurezza informatica.", "at": "2026-11-28T20:00:47+00:00"},
+    {"name": "BBC", "kind": "tv", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/ck1l0e946dqmo", "angle": "Quasi tutti i sistemi online fermi, compresi pensioni, universal credit e Pip.", "at": "2026-11-28T21:21:03+00:00"}
+  ],
+  "firstSeen": "2026-11-29T09:49:00+01:00",
+  "updated": "2026-11-29T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-11-29T09:49:00+01:00", "text": "Prima notizia: il ministero conferma l'attacco informatico."}
+  ],
+  "tags": ["Regno Unito", "Sicurezza informatica", "Welfare"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-29-fr-konig-processo-parigi",
+  "title": "Francia: a Parigi il processo a Emilie König, ex propagandista dell'Isis",
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.35},
+  "rank": 304,
+  "summary": "La donna, 41 anni, è accusata di associazione a delinquere di stampo terroristico e rischia 30 anni. La corte ha chiuso l'interrogatorio sabato dopo più di cinque ore.",
+  "article": "Emilie König, 41 anni, è sotto processo davanti alla corte d'assise speciale di Parigi, aperto giovedì 26 novembre. È accusata di associazione a delinquere di stampo terroristico e rischia 30 anni di reclusione. Secondo l'accusa è stata una propagandista dello Stato islamico. È stata rimpatriata in Francia nel 2022 ed è detenuta da allora. Vale la presunzione di innocenza fino a una sentenza definitiva.\n\nSabato 28 novembre il presidente della corte l'ha interrogata per oltre cinque ore sul suo percorso. Ha raccontato di essersi convertita all'islam da minorenne e di essersi radicalizzata poco a poco, anche sui social. Ha detto di essere stata, in quegli anni, «un po'» antisemita, di essere andata in Siria nel 2013 e di aver avuto lì dei figli. In aula, visibilmente emozionata, ha detto: «La vergogna mi resta in gola».\n\nLe sue risposte sono state descritte come frammentarie. Davanti ai giudici sono stati ricordati i messaggi con cui, sui social, minacciava politici francesi. Ora dice di voler «costruire un nido familiare» per i figli, affidati a famiglie.\n\nIl processo si chiude lunedì 30 novembre. Il verdetto è atteso in serata.",
+  "facts": [
+    {"text": "König è accusata di associazione a delinquere di stampo terroristico e rischia 30 anni.", "who": ["Corte d'assise speciale di Parigi"]},
+    {"text": "Sabato è stata interrogata per oltre cinque ore dal presidente della corte.", "who": ["Corte d'assise speciale di Parigi"]},
+    {"text": "È detenuta in Francia dal 2022, dopo il rimpatrio.", "who": ["Autorità giudiziarie francesi"]},
+    {"text": "Il verdetto è atteso lunedì 30 novembre in serata.", "who": ["Corte d'assise speciale di Parigi"]}
+  ],
+  "view": "Si può dire con certezza quali sono le accuse e che il verdetto arriva lunedì. Resta aperto quanto peseranno sulla pena le sue dichiarazioni in aula e gli anni di detenzione dopo il rimpatrio.\n\nNei prossimi giorni conviene guardare la richiesta dell'accusa e la decisione della corte, che fisserà la pena.",
+  "open": [
+    "Quale pena deciderà la corte?",
+    "Quanto peseranno le sue dichiarazioni in aula?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "tv", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/faits-divers/terrorisme/la-honte-me-reste-dans-la-gorge-a-son-proces-la-revenante-emilie-konig-confrontee-a-ses-annees-de-radicalisation-islamiste-jusqu-au-jihad-en-syrie_8305146.html", "angle": "Accuse, pena massima, interrogatorio di sabato e verdetto atteso lunedì.", "at": "2026-11-29T07:00:28+00:00"},
+    {"name": "France 24", "kind": "tv", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie", "angle": "Il percorso dal 2012 alla Siria e i messaggi sui social.", "at": "2026-11-29T07:14:36+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/societe/article/2026/11/29/au-proces-d-emilie-konig-la-prison-m-a-beaucoup-aidee-je-me-sens-enfin-libre-interieurement_6816222_3224.html", "angle": "Terza udienza: i traumi e la radicalizzazione.", "at": "2026-11-29T04:00:15+00:00"}
+  ],
+  "firstSeen": "2026-11-29T09:49:00+01:00",
+  "updated": "2026-11-29T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-11-29T09:49:00+01:00", "text": "Prima notizia: processo a Emilie König a Parigi."}
+  ],
+  "tags": ["Francia", "Giustizia", "Terrorismo"],
+  "themes": [],
+  "places": ["FR", "SY"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-29-es-voto-elezioni-generali",
+  "title": "Spagna: si vota per il nuovo parlamento, seggi aperti fino alle 20",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "prev": "2026-11-28-es-chiusura-campagna-voto-domenica",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "rank": 501,
+  "summary": "Quasi 39 milioni di elettori possono votare per rinnovare le due camere. Il nuovo Congresso si riunirà il 23 dicembre.",
+  "article": "Domenica 29 novembre la Spagna vota per le elezioni generali. I seggi sono aperti dalle 9 alle 20 in 22.493 sedi e gli elettori sono quasi 39 milioni. Si rinnovano il Congresso dei deputati e il Senato.\n\nIl voto è letto come un referendum su Pedro Sánchez, il socialista che guida il governo da otto anni. Il suo governo è indebolito dalla crisi degli alloggi e da due incidenti ferroviari. Secondo i sondaggi, Partito popolare e Vox, l'estrema destra, sono in posizione migliore. Se Vox entrasse nel governo, sarebbe la prima volta dalla fine della dittatura di Franco.\n\nIl governo ha garantito «normalità, sicurezza e piene garanzie» e ha rafforzato la sicurezza informatica: nella giornata lavorano 100.727 agenti delle forze di sicurezza dello Stato. Gli elettori devono mostrare un documento originale o l'app ufficiale MiDNI. Chi è nato all'estero ed è stato naturalizzato con la «legge dei nipoti» può consegnare il voto, ma le schede non saranno aperte e resteranno agli atti.\n\nI risultati arriveranno in serata, dopo la chiusura dei seggi. Il nuovo Congresso si costituirà il 23 dicembre e dovrà tra l'altro rinnovare il Difensore del popolo e coprire quattro posti vacanti al Tribunale costituzionale.",
+  "facts": [
+    {"text": "I seggi sono aperti dalle 9 alle 20 in 22.493 sedi, per quasi 39 milioni di elettori.", "who": ["Autorità elettorali"]},
+    {"text": "Nella giornata di voto lavorano 100.727 agenti delle forze di sicurezza dello Stato.", "who": ["Governo spagnolo"]},
+    {"text": "Il nuovo Congresso si costituirà il 23 dicembre.", "who": ["Congresso dei deputati"]},
+    {"text": "I sondaggi danno in vantaggio Partito popolare e Vox.", "who": ["Sondaggi pubblicati prima del silenzio elettorale"]}
+  ],
+  "view": "Si può dire con certezza solo come si vota e quando si riunisce il nuovo Congresso. Il risultato dipende dai seggi delle province piccole e da come si muovono i partiti regionali, e i sondaggi possono sbagliare.\n\nDopo le 20 conviene guardare se un blocco arriva a 176 deputati e quali accordi servono per formare il governo. Le trattative potrebbero durare settimane.",
+  "open": [
+    "Quale blocco otterrà la maggioranza?",
+    "Vox entrerà nel governo?",
+    "Quanto sarà alta l'affluenza?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/horario-colegios-electorales-hasta-que-hora-se-puede-votar-elecciones-generales-hoy_5149235_0.html", "angle": "Orari dei seggi, numero di sedi e di elettori.", "at": "2026-11-29T05:30:00+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Europa", "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html", "angle": "Il voto come referendum su Sánchez e il rischio di Vox al governo.", "at": "2026-11-29T04:00:20+00:00"},
+    {"name": "franceinfo", "kind": "tv", "country": "Francia", "area": "Europa", "url": "https://www.franceinfo.fr/monde/espagne/un-coup-de-poker-apres-huit-annees-au-pouvoir-en-espagne-le-socialiste-pedro-sanchez-defend-son-bilan-lors-d-elections-legislatives-cruciales_8299050.html", "angle": "Otto anni di governo, crisi degli alloggi, due disastri ferroviari, sondaggi.", "at": "2026-11-29T05:55:55+00:00"},
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-dirime-las-elecciones-mas-trascendentales-en-decadas.html", "angle": "Campagna molto seguita e attesa di alta partecipazione.", "at": "2026-11-29T04:30:01+00:00"}
+  ],
+  "firstSeen": "2026-11-29T09:49:00+01:00",
+  "updated": "2026-11-29T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-11-29T09:49:00+01:00", "text": "Prima notizia: si vota per il nuovo parlamento."}
+  ],
+  "tags": ["Spagna", "Elezioni", "Partiti"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

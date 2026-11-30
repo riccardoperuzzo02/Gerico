@@ -1,7 +1,49 @@
 {
  "code": "DE",
- "asOf": "2026-11-30T17:17:33+00:00",
+ "asOf": "2026-11-30T19:17:35+00:00",
  "items": [
+  {
+   "source": "Tagesschau",
+   "title": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
+   "desc": "Die Gefahr in der Trierer Innenstadt ist vorüber: Nachdem über mehrere Stunden vor einer Bedrohung gewarnt wurde, hat die Polizei den Gesuchten nun festgenommen. Es handelt sich um einen 22-jährigen Studenten aus Jordanien.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html",
+   "at": "2026-11-30T18:57:56+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Türkei: Ekrem İmamoğlu erhält Hochschulabschluss in Belgien",
+   "desc": "Die belgische Universität VUB hat dem inhaftierten Istanbuler Bürgermeister einen Abschluss verliehen. Ein solcher ist Voraussetzung für eine Präsidentschaftskandidatur.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/ekrem-imamoglu-diplom-vrije-universiteit-brussel-tuerkei",
+   "at": "2026-11-30T18:31:53+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Rente: Koalition verhandelt am Abend weiter über Rentenreform",
+   "desc": "Die Koalition will ihren Streit über die Reform der Rente möglichst schnell beilegen. Noch am Abend sollen Vertreter der Regierungsparteien einen Kompromiss verhandeln.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-11/rentenreform-koalition-kompromiss-kapitalrente-abschlagsfreie-fruehrente",
+   "at": "2026-11-30T18:29:53+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Erneuerbare-Energien-Gesetz: Union und SPD einigen sich auf EEG-Reform und Netzpaket",
+   "desc": "Die Koalition hat eine Einigung bei der EEG-Novelle und dem Netzpaket erzielt. Die Einspeisevergütungen bei kleinen Solaranlagen sollen für fünf Jahre erhalten bleiben.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-11/koalition-einigt-sich-bei-eeg-novelle",
+   "at": "2026-11-30T18:12:24+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Polen: Polens Präsident legt Veto gegen Recht auf Schwangerschaftsabbruch ein",
+   "desc": "Das polnische Parlament hat einen Entwurf zur Liberalisierung des Rechts auf Schwangerschaftsabbruch verabschiedet. Präsident Karol Nawrocki stoppt nun das Gesetz.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/abtreibungsrecht-polen-karol-nawrocki-donald-tusk",
+   "at": "2026-11-30T17:28:04+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Warum der Bund für Corona-Impfschäden haftet",
+   "desc": "Vor rund einem Jahr entschied der Bundesgerichtshof: Wenn Ärzte während der Pandemie Fehler bei der Corona-Impfung gemacht haben, haftet der Staat. Doch wer genau? Der Bund oder die Länder? Darüber hat der BGH heute entschieden. Von Anne Stein.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
+   "at": "2026-11-30T17:23:05+00:00"
+  },
   {
    "source": "Der Spiegel",
    "title": "News des Tages: Friedrich Merz beim Papst, Wahl in Spanien, Start-up Isar Aerospace",
@@ -11,8 +53,8 @@
   },
   {
    "source": "Tagesschau",
-   "title": "Die Rente wird zur Vertrauensfrage",
-   "desc": "Im Rentenstreit trauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Die Ersten in der Union fordern, das Kanzleramt solle den Entwurf von Arbeitsminister Schweitzer einfach zurückweisen. Von Jan-Peter Bartels.",
+   "title": "Die Rente wird zu einer Frage des Vertrauens",
+   "desc": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Am Abend berät Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt. Von Jan-Peter Bartels.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
    "at": "2026-11-30T17:00:15+00:00"
   },
@@ -95,13 +137,6 @@
   },
   {
    "source": "Die Zeit",
-   "title": "Erneuerbare-Energien-Gesetz: Union und SPD einigen sich auf EEG-Reform und Netzpaket",
-   "desc": "Die Koalition hat eine Einigung bei der EEG-Novelle und dem Netzpaket erzielt. Die Einspeisevergütungen bei kleinen Solaranlagen sollen für fünf Jahre erhalten bleiben.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-11/koalition-einigt-sich-bei-eeg-novelle",
-   "at": "2026-11-30T14:48:28+00:00"
-  },
-  {
-   "source": "Die Zeit",
    "title": "Bundesgerichtshof: Bund haftet für Behandlungsfehler bei Impfungen gegen Coronavirus",
    "desc": "Für Schäden nach fehlerhaften Impfungen gegen das Coronavirus muss nicht das Bundesland, sondern der Bund haften. Das geht aus einem Urteil des BGH hervor.",
    "url": "https://www.zeit.de/politik/deutschland/2026-11/bgh-impfschaeden-corona-pandemie-haftung-bund-arzt",
@@ -129,13 +164,6 @@
    "at": "2026-11-30T13:50:51+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Kreta: Küstenwache rettet binnen 48 Stunden mehr als 1.000 Migranten",
-   "desc": "Rettungseinsatz rund um die Uhr vor der Küste Kretas: Rund 1.200 Menschen konnten bislang gerettet werden, es wird befürchtet, dass sich weitere im Wasser befinden.",
-   "url": "https://www.zeit.de/politik/ausland/2026-11/griechische-kuestenwache-frontex-kreta-migranten-rettung",
-   "at": "2026-11-30T13:42:28+00:00"
-  },
-  {
    "source": "Tagesschau",
    "title": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet",
    "desc": "Lehrkräfte, die ihre Schülerinnen und Schüler stärken, Schulleitungen, die ihr Kollegium mit Weitblick motivieren. Mit dem Deutschen Lehrkräftepreis sind heute Lehrerinnen und Lehrer ausgezeichnet worden, die Schule voranbringen.",
@@ -143,25 +171,11 @@
    "at": "2026-11-30T13:26:40+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Holocaustgedenkstätte in Jerusalem: Gedenkstätte Yad Vashem ehrt Frauen für Rettung jüdischer Kinder",
-   "desc": "Annemarie Wolff und ihre Tochter Ursula Heuss haben während der NS-Diktatur jüdische Kinder gerettet. Die Gedenkstätte Yad Vashem hat die beiden Frauen nun ausgezeichnet.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-11/gerechte-unter-den-voelkern-annemarie-wolff-ursula-heuss-yad-vashem-gxe",
-   "at": "2026-11-30T13:20:17+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Friedrich Merz lädt Papst Leo XIV. nach Deutschland ein",
    "desc": "Bei einer Privataudienz im Apostolischen Palast hat Bundeskanzler Friedrich Merz Papst Leo XIV. einen »großartigen Empfang« von vielen Millionen Menschen zugesichert. Zudem tauschten sich die beiden über KI und die Ukraine aus.",
    "url": "https://www.spiegel.de/politik/deutschland/papst-leo-xiv-friedrich-merz-laedt-pontifex-nach-deutschland-ein-a-943b9036-e93c-4d4a-aa89-47bb7e619bd0",
    "at": "2026-11-30T12:46:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Neupositionierung zur AfD: FDP verteidigt aufgegebenen Beschluss zur Brandmauer gegen die AfD",
-   "desc": "Die FDP will auch mit Stimmen der AfD Politik machen. Die AfD sei aber kein Partner, sagte Vorstandsmitglied Strack-Zimmermann. Absprachen mit ihr werde es nicht geben.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-11/fdp-afd-brandmauer-beschluss-kritik-gxe",
-   "at": "2026-11-30T12:42:21+00:00"
   },
   {
    "source": "Der Spiegel",
@@ -225,13 +239,6 @@
    "desc": "Die mögliche Wahl eines AfD-Politikers zum Ministerpräsidenten wird wohl von Protesten mehrerer Bundestagsfraktionen begleitet. SPD, Grüne und Linke fahren einem Bericht zufolge am 8. Dezember nach Magdeburg.",
    "url": "https://www.spiegel.de/politik/deutschland/wahl-in-sachsen-anhalt-spd-linke-und-gruene-planen-offenbar-protest-gegen-siegmund-wahl-in-magdeburg-a-ce292371-8e9e-440c-a98e-d882c78c0056",
    "at": "2026-11-29T20:41:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Zentralrat der Juden: Josef Schuster bleibt Präsident",
-   "desc": "Seit zwölf Jahren steht Josef Schuster an der Spitze des Dachverbands der jüdischen Gemeinden. Nun hat der Zentralrat den 72-Jährigen für weitere vier Jahre im Amt bestätigt. Die beiden großen Kirchen gratulieren.",
-   "url": "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-schuster-bleibt-praesident-a-c4c8154c-2043-4d95-9f1f-78c1dc37f41e",
-   "at": "2026-11-29T17:23:00+00:00"
   }
  ]
 }

@@ -1,13 +1,104 @@
 {
  "code": "US",
- "asOf": "2026-11-30T15:17:36+00:00",
+ "asOf": "2026-11-30T17:17:33+00:00",
  "items": [
   {
    "source": "CNBC",
-   "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-   "desc": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-   "at": "2026-11-30T15:00:21+00:00"
+   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+   "desc": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+   "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+   "at": "2026-11-30T17:16:12+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
+   "desc": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "url": "https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html",
+   "at": "2026-11-30T17:15:29+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+   "desc": "Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation.",
+   "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+   "at": "2026-11-30T17:10:57+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+   "desc": "Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.",
+   "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+   "at": "2026-11-30T17:06:27+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "What does a Senate majority leader actually do anyway?",
+   "desc": "As Senate Democrats continue to debate who's best to lead them when they take control of the chamber in January, here's a look at what that job actually entails.",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
+   "at": "2026-11-30T17:00:38+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Their Mother Was Deported to Sierra Leone. She’d Never Been There.",
+   "desc": "After Fatou Traore was deported to Sierra Leone, her 19-year-old son dropped out of college to care for his three brothers. The New York Times visited the family in Iowa City as they grappled with their mother’s absence.",
+   "url": "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html",
+   "at": "2026-11-30T17:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+   "desc": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+   "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+   "at": "2026-11-30T16:50:21+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
+   "desc": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
+   "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
+   "at": "2026-11-30T16:12:00+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Man was dragged \"like a dog\" during ICE arrest, witness says",
+   "desc": "A chaotic scene erupted as a federal immigration agent was captured on video dragging a man outside a grocery store near Bakersfield, California.",
+   "url": "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
+   "at": "2026-11-30T16:09:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+   "desc": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+   "at": "2026-11-30T16:01:13+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+   "desc": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
+   "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+   "at": "2026-11-30T16:00:22+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Youth sports costs are soaring. California is probing why.",
+   "desc": "The former head of the Consumer Financial Protection Bureau wants to determine whether private equity firms are fueling the soaring cost of youth sports.",
+   "url": "https://www.cbsnews.com/news/youth-sports-costs-private-equity-california-investigation/",
+   "at": "2026-11-30T16:00:18+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+   "desc": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+   "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+   "at": "2026-11-30T15:52:50+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "desc": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+   "at": "2026-11-30T15:26:52+00:00"
   },
   {
    "source": "CNBC",
@@ -28,7 +119,7 @@
    "title": "Pregnant inmate captured 4 days after escaping in prison SUV",
    "desc": "A pregnant inmate was captured in New Mexico on Sunday night, four days after escaping custody while outside of the prison for a prenatal appointment.",
    "url": "https://www.cbsnews.com/news/pregnant-inmate-captured-escape-corrections-suv-whataburger-stop/",
-   "at": "2026-11-30T14:46:57+00:00"
+   "at": "2026-11-30T14:46:00+00:00"
   },
   {
    "source": "CNBC",
@@ -64,13 +155,6 @@
    "desc": "A yearslong study that 60 Minutes' Erin Moriarty's late husband Jim participated in before and after his death has led to a potential life-changing breakthrough in CTE diagnoses.",
    "url": "https://www.cbsnews.com/video/new-potential-breakthrough-in-cte-diagnoses-after-yearslong-study/",
    "at": "2026-11-30T14:06:59+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "We're making a second buy in our other chip stock",
-   "desc": "We made the move now that we're no longer restricted from trading the stock.",
-   "url": "https://www.cnbc.com/investingclub/2026/11/30/were-making-a-second-buy-in-our-other-chip-stock.html",
-   "at": "2026-11-30T13:52:45+00:00"
   },
   {
    "source": "CBS News",
@@ -136,13 +220,6 @@
    "at": "2026-11-30T13:15:01+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "desc": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
-   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-   "at": "2026-11-30T13:10:12+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
    "desc": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
@@ -193,13 +270,6 @@
   },
   {
    "source": "New York Times",
-   "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
-   "desc": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
-   "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
-   "at": "2026-11-30T10:04:20+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
    "desc": "The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.",
    "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
@@ -246,27 +316,6 @@
    "desc": "Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending expected to break records.",
    "url": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
    "at": "2026-11-30T09:39:27+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "School buses, hazmats, would no longer have to stop at many railroad crossings, under DOT proposal",
-   "desc": "The requirement for school buses and other vehicles to stop at railroad crossings has been in effect since the 1930s",
-   "url": "https://www.npr.org/2026/11/24/nx-s1-6051020/school-bus-hazmat-railroad-crossing-dot",
-   "at": "2026-11-30T09:37:22+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-   "desc": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
-   "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-   "at": "2026-11-30T08:40:34+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-   "desc": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
-   "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-   "at": "2026-11-30T08:01:01+00:00"
   },
   {
    "source": "CNBC",
@@ -389,13 +438,6 @@
   },
   {
    "source": "CBS News",
-   "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Nov. 29, 2026",
-   "desc": "On this \"Face the Nation with Margaret Brennan\" broadcast, Sen. Chris Van Hollen and former CDC director Mandy Cohen join Nancy Cordes.",
-   "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-11-29-2026/",
-   "at": "2026-11-29T19:41:31+00:00"
-  },
-  {
-   "source": "CBS News",
    "title": "Van Hollen: No \"big disagreement on the first 100 days\" with Schumer",
    "desc": "Sen. Chris Van Hollen, who is challenging Sen. Chuck Schumer to lead Senate Democrats, said the big differences between them will be in \"the next 631 days.\"",
    "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/",
@@ -407,27 +449,6 @@
    "desc": "Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.",
    "url": "https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html",
    "at": "2026-11-29T17:30:20+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
-   "desc": "A fight is escalating over the direction of the political movement that President Trump started.",
-   "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
-   "at": "2026-11-29T17:09:20+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "11/29: Face The Nation",
-   "desc": "This week on \"Face the Nation with Margaret Brennan,\" Sen. Chris Van Hollen discusses his challenge to Democratic leader Sen. Chuck Schumer, as well as Jensen Huang's upcoming testimony before a Senate panel. Plus, Rep. Brian Fitzpatrick discusses the counterintelligence investigation into Huang's affair with an alleged Chinese spy.",
-   "url": "https://www.cbsnews.com/video/112926-face-the-nation/",
-   "at": "2026-11-29T15:30:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Dozens of Aftershocks Strike After Earthquake Offshore Near Los Angeles",
-   "desc": "The 5.0-magnitude quake struck about six miles off the coast of Manhattan Beach, Calif., on Saturday, according to the U.S. Geological Survey. No major damage was reported.",
-   "url": "https://www.nytimes.com/2026/11/28/us/los-angeles-earthquake-california.html",
-   "at": "2026-11-29T15:29:16+00:00"
   }
  ]
 }

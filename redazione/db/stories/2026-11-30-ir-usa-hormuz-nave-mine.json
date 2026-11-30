@@ -1,0 +1,37 @@
+{
+ "title": "Hormuz: gli Usa dicono di aver distrutto una nave iraniana che posava mine",
+ "section": "mondo",
+ "rank": 4,
+ "status": "live",
+ "summary": "Il Comando Centrale americano dice di aver colpito un'imbarcazione senza equipaggio dei Pasdaran prima che posasse esplosivo. Teheran non ha ancora commentato.",
+ "article": "Gli Stati Uniti dicono di aver distrutto un'imbarcazione senza equipaggio iraniana che stava per posare mine nello stretto di Hormuz. La notizia è stata data nella notte tra domenica 29 e lunedì 30 novembre dal Comando Centrale americano, il Centcom, in un messaggio su X con un video dell'operazione.\n\nSecondo il Centcom, le forze americane hanno visto i Pasdaran, il corpo delle Guardie della rivoluzione iraniane, lanciare un drone navale. Un aereo militare ha poi sganciato un ordigno di precisione e ha distrutto il mezzo prima che posasse l'esplosivo. Il comunicato non dà il numero di mine né dice se ci siano state vittime.\n\nL'Iran non ha commentato, e per ora la ricostruzione viene solo dal Centcom. Sabato 28 novembre il Centcom aveva detto di aver messo fuori uso il mercantile Pacific Archer, partito dal porto iraniano di Bandar Abbas, mentre le guardie della rivoluzione avevano parlato di due petroliere incendiate dopo aver urtato mine navali vicino a Khasab e nella parte orientale dello Stretto.\n\nL'ultima notte arriva anche una smentita su un altro fronte. SpaceX ha definito «palesemente falso» un articolo del Washington Post, secondo cui l'Iran avrebbe usato Starlink in attacchi contro le forze americane. Il Pentagono ha detto di non conoscere il rapporto citato dal giornale.",
+ "facts": [
+  {"text": "Il Centcom dice di aver distrutto un drone navale dei Pasdaran che stava per posare mine nello stretto di Hormuz.", "who": ["Comando Centrale americano"]},
+  {"text": "Il mezzo è stato colpito da un ordigno di precisione sganciato da un aereo militare.", "who": ["Comando Centrale americano"]},
+  {"text": "Sabato il Centcom aveva detto di aver messo fuori uso il mercantile Pacific Archer nel Golfo di Oman.", "who": ["Comando Centrale americano"]},
+  {"text": "SpaceX definisce «palesemente falso» un articolo secondo cui l'Iran avrebbe usato Starlink contro le forze Usa.", "who": ["SpaceX"]}
+ ],
+ "view": "Si sa solo quello che dice il Centcom: non ci sono conferme indipendenti né una versione iraniana. Non è chiaro se il mezzo avesse davvero mine a bordo.\n\nLo scontro nello Stretto continua accanto al blocco navale sui porti iraniani. Da guardare: la risposta di Teheran e l'effetto sul traffico delle petroliere.",
+ "open": [
+  "Quante mine trasportava l'imbarcazione, se ne trasportava?",
+  "Come risponderà l'Iran?",
+  "Ci sono state vittime tra i Pasdaran?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/usa-distrutta-nave-iraniana-che-stava-posando-mine-nello-stretto_e443544c-c99b-416e-b203-6c4b93835581.html", "angle": "Il messaggio del Centcom con il video dell'operazione.", "date": "2026-11-30"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports", "angle": "La smentita di SpaceX e la risposta del Pentagono sul presunto uso di Starlink.", "date": "2026-11-30"}
+ ],
+ "firstSeen": "2026-11-30T07:20:05+01:00",
+ "updated": "2026-11-30T07:20:05+01:00",
+ "change": "",
+ "tags": ["Iran", "Stati Uniti", "Medio Oriente"],
+ "themes": ["iran-usa"],
+ "places": ["IR", "OM", "US"],
+ "city": {"name": "Bandar Abbas", "lat": 27.19, "lon": 56.27},
+ "divergences": [],
+ "notCovered": [],
+ "prev": "2026-11-28-ir-usa-nave-pacific-archer-blocco",
+ "history": [
+  {"at": "2026-11-30T07:20:05+01:00", "text": "Prima notizia: gli Usa dicono di aver distrutto un drone navale iraniano che posava mine."}
+ ]
+}

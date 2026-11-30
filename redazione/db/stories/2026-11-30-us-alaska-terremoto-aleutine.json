@@ -1,0 +1,34 @@
+{
+ "title": "Alaska: forte terremoto nelle Aleutine, allerta tsunami poi revocata",
+ "section": "mondo",
+ "rank": 8,
+ "status": "live",
+ "summary": "Il sisma, di magnitudo tra 7 e 7,5 secondo le fonti, è avvenuto in mare vicino alle isole Rat e Kiska. Nessun danno noto.",
+ "article": "Un terremoto di magnitudo elevata ha colpito nella notte tra domenica 29 e lunedì 30 novembre l'arcipelago delle Aleutine, in Alaska. Il sistema di allerta tsunami degli Stati Uniti ha emesso un'allerta per parti delle isole, tra cui le Pribilof, poi ridimensionata e revocata.\n\nLe stime sono diverse. Una indica magnitudo 7,5 con epicentro in mare, appena a ovest dell'isola di Kiska. Un'altra, riferita dai media americani, parla di magnitudo 7 a 18 chilometri di profondità, vicino alle isole Rat. Dopo la scossa principale il Centro tedesco di ricerca per le geoscienze, il Gfz, ha registrato repliche di magnitudo 7,2 e 6,2.\n\nNon risultano danni né vittime. Le isole Rat sono vulcaniche e disabitate. Secondo il sistema di allerta americano il sisma non ha creato rischi di tsunami per le altre coste del Pacifico di Stati Uniti e Canada.",
+ "facts": [
+  {"text": "Un terremoto ha colpito le Aleutine occidentali nella notte tra il 29 e il 30 novembre.", "who": ["Sistema di allerta tsunami degli Stati Uniti"]},
+  {"text": "La magnitudo è 7,5 secondo una stima e 7 secondo i media americani.", "who": ["Sistema di allerta tsunami degli Stati Uniti", "Media americani"]},
+  {"text": "L'allerta tsunami è stata revocata e non sono noti danni.", "who": ["Sistema di allerta tsunami degli Stati Uniti"]},
+  {"text": "Il Gfz ha registrato repliche di magnitudo 7,2 e 6,2.", "who": ["Gfz, Centro tedesco di ricerca per le geoscienze"]}
+ ],
+ "view": "Si sa che l'allerta è rientrata e che non ci sono danni noti. Non è ancora chiara la magnitudo definitiva, perché le fonti danno valori diversi.\n\nLa zona è disabitata e sismica. Da guardare: la revisione dei dati sulla magnitudo e le eventuali altre repliche.",
+ "open": [
+  "Qual è la magnitudo definitiva e la profondità del sisma?",
+  "Ci sono state altre repliche forti?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/earthquake-of-magnitude-7-5-strikes-near-alaska-tsunami-warning-issued", "angle": "Allerta tsunami revocata e repliche registrate dal Gfz.", "date": "2026-11-30"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/terremoto-di-magnitudo-7-nellarcipelago-delle-aleutine_79edff7d-b23f-4da6-8552-bd9e14408c00.html", "angle": "Profondità di 18 chilometri e posizione vicino alle isole Rat.", "date": "2026-11-30"}
+ ],
+ "firstSeen": "2026-11-30T07:20:05+01:00",
+ "updated": "2026-11-30T07:20:05+01:00",
+ "change": "",
+ "tags": ["Alaska", "Terremoto", "Stati Uniti"],
+ "themes": [],
+ "places": ["US"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-11-30T07:20:05+01:00", "text": "Prima notizia: terremoto nelle Aleutine, allerta tsunami poi revocata."}
+ ]
+}

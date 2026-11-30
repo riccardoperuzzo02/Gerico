@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: le ricerche su inflazione tedesca e italiana di novembre non hanno dato il dato di oggi. Aggiunti prezzi all'importazione e vendite al dettaglio tedeschi."
   },
   "lastPublish": {
-    "at": "2026-11-30T12:11:14+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 14 brevi copiate; riepilogo.py: riepilogo copiato (231 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-11-30T13:21:42+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (231 parole); titoli.py: nessun titolo nel database; cancellate 3 storie archiviate da più di 7 giorni; controlla: 7 cose da sistemare."
   },
-  "lastRun": "2026-11-30T07:22:10+01:00",
+  "lastRun": "2026-11-30T13:21:19+01:00",
   "marketsRun": {
     "at": "2026-11-27T19:31:50+01:00",
     "esito": "Aggiornati Ftse Mib, Dax, Cac 40, Ftse 100 e spread Btp-Bund (chiusura del 27 novembre, Teleborsa). Aex, Smi, euro/dollaro, Brent e gas TTF non trovati; agenda senza numeri ufficiali nuovi."
@@ -31,18 +31,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 10,
-    "at": "2026-11-30T07:22:10+01:00",
+    "articlesRead": 14,
+    "at": "2026-11-30T13:21:19+01:00",
     "factsChecked": 4,
-    "factsCorrected": 1,
-    "storiesArchived": 7,
-    "storiesNew": 4,
-    "storiesUpdated": 0
+    "factsCorrected": 0,
+    "storiesArchived": 0,
+    "storiesNew": 3,
+    "storiesUpdated": 1
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 25
+  "storiesLive": 31
 }

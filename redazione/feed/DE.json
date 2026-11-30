@@ -1,27 +1,125 @@
 {
  "code": "DE",
- "asOf": "2026-11-30T13:17:36+00:00",
+ "asOf": "2026-11-30T15:17:36+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Rohstoffe: DR Kongo verbietet Kobaltexporte",
+   "desc": "Kobalt steckt in Smartphones, Laptops und E-Autos. Die DR Kongo ist weltweit der größte Produzent. Das Verbot könnte Versorgung und Preise weltweit beeinflussen.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/kobalt-ausfuhrverbot-dr-kongo-bergbau-preis-batterien",
+   "at": "2026-11-30T15:01:28+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Europäische Union: Merz und Meloni hoffen auf Einigung im EU-Etat bis zum Jahresende",
+   "desc": "Im EU-Haushaltsstreit herrscht noch Uneinigkeit zwischen Deutschland und Italien. Beide Staatschefs halten einen Kompromiss in den kommenden Wochen dennoch für möglich.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/eu-haushalt-friedrich-merz-giorgia-meloni-italien-agrarfoerderung",
+   "at": "2026-11-30T14:58:04+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Rente: Alexander Schweitzers Vorstoß verschärft Konflikt in der Koalition",
+   "desc": "Der Vorstoß von Arbeitsminister Alexander Schweitzer zur Rente vergiftet das Klima in der Koalition. Die Union fürchtet, über den Tisch gezogen zu werden. Gleich mehrere Vorhaben der Regierung sind jetzt bedroht.",
+   "url": "https://www.spiegel.de/politik/deutschland/rente-alexander-schweitzers-vorstoss-verschaerft-konflikt-in-der-koalition-a-409c13f5-8ecd-4e8f-96c2-34aa611bb9ff",
+   "at": "2026-11-30T14:57:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Frankreich: EU-Abgeordnete Rima Hassan wegen Terrorismus-Verherrlichung verurteilt",
+   "desc": "Die französische Politikerin Rima Hassan ist zu sechs Monaten Freiheitstrafe auf Bewährung verurteilt worden. Ihr wird Verherrlichung von Terrorismus vorgeworfen.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/rima-hassan-terrorismus-verherrlichung-urteil-kozo-okamoto",
+   "at": "2026-11-30T14:55:48+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Mit Motivation zu guten Leistungen",
+   "desc": "Angela Schneider begeistert als Bio- und Chemie-Lehrerin am Heinrich-Heine-Gymnasium ihre Schüler für Naturwissenschaften. Sie wurde von ihnen nun für den deutschen Lehrkräftepreis nominiert. Von Teresa Peters.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html",
+   "at": "2026-11-30T14:55:31+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Erneuerbare-Energien-Gesetz: Union und SPD einigen sich auf EEG-Reform und Netzpaket",
+   "desc": "Die Koalition hat eine Einigung bei der EEG-Novelle und dem Netzpaket erzielt. Laut der SPD sollen die Einspeisevergütungen bei kleinen Solaranlagen erhalten bleiben.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-11/koalition-einigt-sich-bei-eeg-novelle",
+   "at": "2026-11-30T14:48:28+00:00"
+  },
   {
    "source": "Tagesschau",
    "title": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier",
-   "desc": "Der Weihnachtsmarkt in Trier ist geräumt worden. Die Polizei empfiehlt, die Innenstadt und größere Menschenansammlungen vorerst zu meiden. Hintergrund sind Hinweise auf eine Gefährdungslage.",
+   "desc": "Der Weihnachtsmarkt in Trier ist geräumt worden. Die Polizei empfiehlt, die Innenstadt und größere Menschenansammlungen vorerst zu meiden. Es gebe Hinweise auf eine Gefährdungslage.",
    "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html",
-   "at": "2026-11-30T12:59:14+00:00"
+   "at": "2026-11-30T14:34:08+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Libyen-Affäre: Französischer Ex-Präsident Sarkozy zu fünf Jahren Haft verurteilt",
+   "desc": "Ein ​Berufungsgericht hat Nicolas Sarkozy in der Affäre um Wahlkampfgelder aus Libyen erneut zu fünf Jahren Haft verurteilt. Er muss aber vorerst nicht ins Gefängnis.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/nicolas-sarkozy-libyen-urteil-kriminelle-vereinigung",
+   "at": "2026-11-30T14:28:38+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Bundesgerichtshof: Bund haftet für Behandlungsfehler bei Impfungen gegen Coronavirus",
+   "desc": "Für Schäden nach fehlerhaften Impfungen gegen das Coronavirus muss nicht das Bundesland, sondern der Bund haften. Das geht aus einem Urteil des BGH hervor.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-11/bgh-impfschaeden-corona-pandemie-haftung-bund-arzt",
+   "at": "2026-11-30T14:27:47+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Wahl in Spanien: Sechs Grafiken zeigen, was hinter Spaniens Rechtsruck steckt",
+   "desc": "In Spanien sind die Rechtspopulisten so stark wie nie. Wir beschreiben, was die Wähler umtreibt und warum rechte Parteien besonders bei jungen Menschen verfangen.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/parlamentswahl-spanien-rechtsbuendnis-wohnungsnot-migration",
+   "at": "2026-11-30T14:05:44+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Starlink: Iran räumt ein, Starlink-Geräte beschlagnahmt zu haben",
+   "desc": "Der Iran hat eigenen Angaben zufolge Starlink-Terminals beschlagnahmt. Laut einem Medienbericht soll die Technik bei Angriffen auf US-Militär eingesetzt worden sein.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/starlink-iran-spacex-us-ausruestung-drohnenangriffe-gxe",
+   "at": "2026-11-30T13:57:56+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Regierung in Schweden: Konservativer Ulf Kristersson bleibt Schwedens Regierungschef",
+   "desc": "Zwei Monate lang standen die Koalitionsverhandlungen still, bis die Zentrumspartei die Seite wechselte. Mit ihren Stimmen gewann Kristersson gegen das Mitte-Links-Lager.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/schweden-regierung-ulf-kristersson-minderheit-schwedendemokraten",
+   "at": "2026-11-30T13:50:51+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Kreta: Küstenwache rettet binnen 48 Stunden mehr als 1.000 Migranten",
+   "desc": "Rettungseinsatz rund um die Uhr vor der Küste Kretas: Rund 1.200 Menschen konnten bislang gerettet werden, es wird befürchtet, dass sich weitere im Wasser befinden.",
+   "url": "https://www.zeit.de/politik/ausland/2026-11/griechische-kuestenwache-frontex-kreta-migranten-rettung",
+   "at": "2026-11-30T13:42:28+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet",
+   "desc": "Lehrkräfte, die ihre Schülerinnen und Schüler stärken, Schulleitungen, die ihr Kollegium mit Weitblick motivieren. Mit dem Deutschen Lehrkräftepreis sind heute Lehrerinnen und Lehrer ausgezeichnet worden, die Schule voranbringen.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/lehrkraeftepreis-ehrung-100.html",
+   "at": "2026-11-30T13:26:40+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Holocaustgedenkstätte in Jerusalem: Gedenkstätte Yad Vashem ehrt Frauen für Rettung jüdischer Kinder",
+   "desc": "Annemarie Wolff und ihre Tochter Ursula Heuss haben während der NS-Diktatur jüdische Kinder gerettet. Die Gedenkstätte Yad Vashem hat die beiden Frauen nun ausgezeichnet.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-11/gerechte-unter-den-voelkern-annemarie-wolff-ursula-heuss-yad-vashem-gxe",
+   "at": "2026-11-30T13:20:17+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Friedrich Merz lädt Papst Leo XIV. nach Deutschland ein",
+   "desc": "Bei einer Privataudienz im Apostolischen Palast hat Bundeskanzler Friedrich Merz Papst Leo XIV. einen »großartigen Empfang« von vielen Millionen Menschen zugesichert. Zudem tauschten sich die beiden über KI und die Ukraine aus.",
+   "url": "https://www.spiegel.de/politik/deutschland/papst-leo-xiv-friedrich-merz-laedt-pontifex-nach-deutschland-ein-a-943b9036-e93c-4d4a-aa89-47bb7e619bd0",
+   "at": "2026-11-30T12:46:00+00:00"
   },
   {
    "source": "Die Zeit",
    "title": "Neupositionierung zur AfD: FDP verteidigt aufgegebenen Beschluss zur Brandmauer gegen die AfD",
-   "desc": "Die FDP will auch mit Stimmen der AfD Politik machen. Man müsse für ihre Anträge stimmen können, sagte Vorstandsmitglied Strack-Zimmermann. Die AfD sei aber kein Partner.",
+   "desc": "Die FDP will auch mit Stimmen der AfD Politik machen. Die AfD sei aber kein Partner, sagte Vorstandsmitglied Strack-Zimmermann. Absprachen mit ihr werde es nicht geben.",
    "url": "https://www.zeit.de/politik/deutschland/2026-11/fdp-afd-brandmauer-beschluss-kritik-gxe",
    "at": "2026-11-30T12:42:21+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Holocaust-Gedenkstätte in Jerusalem: Gedenkstätte Yad Vashem ehrt Frauen für das Retten jüdischer Kinder",
-   "desc": "Annemarie Wolff und ihre Tochter Ursula Heuss haben während der NS-Diktatur jüdische Kinder gerettet. Die Gedenkstätte Yad Vashem hat die beiden Frauen nun ausgezeichnet.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-11/gerechte-unter-den-voelkern-annemarie-wolff-ursula-heuss-yad-vashem-gxe",
-   "at": "2026-11-30T12:24:14+00:00"
   },
   {
    "source": "Die Zeit",
@@ -38,46 +136,18 @@
    "at": "2026-11-30T11:32:51+00:00"
   },
   {
+   "source": "Der Spiegel",
+   "title": "Klimaschutz: Umweltverband klagt gegen fossile Vorhaben der Bundesregierung",
+   "desc": "Die Subventionierung neuer Gaskraftwerke, die Verlängerung fossilen Heizens, die Speicherung von CO₂ – diese Vorhaben der Bundesregierung hält der Bund für Umwelt und Naturschutz Deutschland für verfassungswidrig. Er reicht eine Verfassungsklage ein.",
+   "url": "https://www.spiegel.de/politik/deutschland/klimaschutz-umweltverband-klagt-gegen-fossile-vorhaben-der-bundesregierung-a-a8219faa-9932-43ac-af16-d849e4d0036d",
+   "at": "2026-11-30T11:10:00+00:00"
+  },
+  {
    "source": "Die Zeit",
    "title": "Alberto Núñez Feijóo: Er gilt als Pragmatiker. Doch er kann auch radikal",
    "desc": "Alberto Núñez Feijóo dürfte Spaniens neuer Ministerpräsident werden. Die rechtsextreme Vox konnte er in seiner Heimatregion immer kleinhalten. Jetzt braucht er sie.",
    "url": "https://www.zeit.de/politik/ausland/2026-11/alberto-nunez-feijoo-spanien-parlamentswahl-vox-rechtspopulismus",
    "at": "2026-11-30T11:08:55+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Privataudienz im Vatikan: Bundeskanzler Merz lädt Papst Leo XIV. nach Deutschland ein",
-   "desc": "Sollte der Papst Deutschland besuchen, geht Friedrich Merz von einem »großartigen Empfang« für ihn aus. Mit Leo sprach der Kanzler zudem über den Ukrainekrieg und KI.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-11/friedrich-merz-papst-leo-xiv-einladung-deutschland-gxe",
-   "at": "2026-11-30T11:01:26+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Presseschau zur Parlamentswahl in Spanien: »Der Triumph der Rechten wird Schockwellen nach Europa senden«",
-   "desc": "Kommentatoren sehen im Sieg des rechten Lagers bei den Wahlen in Spanien einen europaweiten Trend. Der Wahlausgang könne sich auf EU-Politik auswirken. Die Presseschau",
-   "url": "https://www.zeit.de/politik/ausland/2026-11/parlamentswahl-spanien-pp-vox-rechte-regierung-pedro-sanchez-gxe",
-   "at": "2026-11-30T10:51:45+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Sachsen-Anhalt: BSW-Fraktionschef sieht Partei durch AfD-Beschluss gestärkt",
-   "desc": "Laut Parteitagsbeschluss darf das BSW in Sachsen-Anhalt mit der AfD zusammenarbeiten. Der Fraktionschef in Magdeburg, Thomas Schulze, freut sich – trotz vieler Austritte.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-11/thomas-schulze-bsw-sachsen-anhalt-afd-zusammenarbeit-gxe",
-   "at": "2026-11-30T10:35:47+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Gaza: Polizei ermittelt nach Angriffen auf Journalisten im Westjordanland",
-   "desc": "Im Westjordanland wurden Journalisten deutscher Medien offenbar von Siedlern angegriffen. Die Autonomiebehörde nennt Bedingungen für frühere Wahlen. Das Liveblog",
-   "url": "https://www.zeit.de/politik/ausland/2025-10/krieg-gaza-israel-hamas-liveblog",
-   "at": "2026-11-30T10:01:59+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Rodrigo Duterte: Philippinischer Ex-Präsident plädiert vor Gericht auf nicht schuldig",
-   "desc": "Wegen des Vorwurfs außergerichtlicher Tötungen muss sich Rodrigo Duterte, philippinischer Ex-Präsident, vor dem Strafgerichtshof verantworten. Ihm droht lebenslange Haft.",
-   "url": "https://www.zeit.de/politik/ausland/2026-11/rodrigo-duterte-internationaler-strafgerichtshof-den-haag-philippinen-gxe",
-   "at": "2026-11-30T10:01:41+00:00"
   },
   {
    "source": "Tagesschau",
@@ -87,39 +157,18 @@
    "at": "2026-11-30T09:45:51+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Reaktionen auf Wahl in Spanien: Trump feiert Niederlage von Sánchez als »großartige Nachricht«",
-   "desc": "Spaniens abgewählter Regierungschef hat seine Wahlniederlage Trump zufolge verdient. Bundeskanzler Merz freut sich auf eine Zusammenarbeit mit Wahlsieger Feijóo.",
-   "url": "https://www.zeit.de/politik/ausland/2026-11/pedro-sanchez-wahlniederlage-spanien-donald-trump-pp-vox",
-   "at": "2026-11-30T09:42:02+00:00"
+   "source": "Der Spiegel",
+   "title": "SPD: Manuela Schwesig oder Boris Pistorius. Einer von beiden muss die kopflose Partei retten. – Meinung",
+   "desc": "Die Sozialdemokraten brauchen dringend eine neue Führung. Doch die besten Leute ducken sich weg. Dabei wären sie die einzige Chance für ein Comeback der Partei.",
+   "url": "https://www.spiegel.de/politik/deutschland/spd-manuela-schwesig-oder-boris-pistorius-einer-von-beiden-muss-die-kopflose-partei-retten-meinung-a-ce58b1ca-17a2-438d-a073-815e32b24b6b",
+   "at": "2026-11-30T08:39:00+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "SPD-Generalsekretär: »Es braucht unbedingt Rückverteilung«",
-   "desc": "Mieten, Benzin: Marktfehler dürfen nicht länger mit Sozialtransfers kompensiert werden, sagt Tim Klüssendorf. Ein Gespräch zum neuen SPD-Grundsatzprogramm mit 111 Thesen",
-   "url": "https://www.zeit.de/politik/deutschland/2026-11/tim-kluessendorf-spd-111-thesen-klassenkampf",
-   "at": "2026-11-30T09:10:54+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Ukrainekarte aktuell: Ukrainische Soldaten verteidigen weiter Kostjantyniwka",
-   "desc": "Seit Monaten rücken russische Truppen in Kostjantyniwka vor, ukrainische Kräfte haben sie im Nordwesten aber zurückgedrängt. Auch bei Dobropillja stießen sie vor.",
-   "url": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell",
-   "at": "2026-11-30T08:09:22+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Kim Jong-un: Nordkoreas Machthaber Kim Jong-un kündigt Staatsbesuch in China an",
-   "desc": "Kim Jong-un wird China besuchen und sich dort mit Xi Jinping treffen. Im Mittelpunkt des Besuchs soll die wirtschaftliche Zusammenarbeit beider Länder stehen.",
-   "url": "https://www.zeit.de/politik/ausland/2026-11/kim-jong-un-china-staatsbesuch-xi-jinping-dandong-gxe",
-   "at": "2026-11-30T07:56:46+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Kevin Rudd: »Xi vertraut weder Putin noch Trump«",
-   "desc": "Kevin Rudd ist einer der weltweit wichtigsten China-Experten. Er erklärt, wie Xi Jinping die Welt sieht – und welchen entscheidenden Hebel die EU hat.",
-   "url": "https://www.zeit.de/politik/ausland/2026-11/kevin-rudd-china-xi-jinping-marxismus-leninismus",
-   "at": "2026-11-30T07:35:10+00:00"
+   "source": "Der Spiegel",
+   "title": "FDP und die Brandmauer zur AfD: Marie-Agnes Strack-Zimmermann verteidigt neuen Kurs",
+   "desc": "Bisher durfte die FDP ihre Vorhaben nicht mit Stimmen der AfD durchsetzen. Nun hat der Vorstand die Linie geändert. Die bekannteste FDP-Europaabgeordnete betont aber: Die AfD ist nicht unser Partner.",
+   "url": "https://www.spiegel.de/politik/deutschland/fdp-und-die-brandmauer-zur-afd-strack-zimmermann-verteidigt-neuen-kurs-a-5f5be902-30dc-40c1-ae04-7e9f055b99da",
+   "at": "2026-11-30T07:53:00+00:00"
   },
   {
    "source": "Tagesschau",

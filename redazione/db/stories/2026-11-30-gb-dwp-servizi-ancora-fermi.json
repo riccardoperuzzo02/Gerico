@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-30-gb-dwp-servizi-ancora-fermi",
+  "title": "Regno Unito: restano fermi i servizi del ministero del Lavoro",
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "prev": "2026-11-29-gb-dwp-attacco-confermato",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.13},
+  "photo": {"wiki": "en", "title": "Caxton House"},
+  "rank": 201,
+  "summary": "Il ministero schiera personale in più sulle linee telefoniche. Una ministra avverte che altri attacchi ai ministeri potrebbero arrivare.",
+  "article": "Il ministero del Lavoro e delle Pensioni britannico (Dwp) ha mandato personale aggiuntivo a gestire le linee telefoniche, mentre i servizi online restano fermi dopo l'attacco informatico che ha confermato sabato 28 novembre. Il ministero dice di lavorare per riportare i servizi online «in modo sicuro» e chiede a chi ha pagamenti in ritardo o dubbi di chiamare la linea del governo.\n\nMilioni di persone non riescono ad accedere ai servizi online per pensioni e sussidi. Lucy Powell, la ministra dell'Istruzione del governo guidato da Andy Burnham, ha detto che i pagamenti continuano come al solito. Non ha saputo dire quando il sistema tornerà in funzione.\n\nPowell ha detto che attacchi informatici ai ministeri potrebbero diventare più frequenti. Non ha voluto dire se dietro l'attacco ci sia la Russia.\n\nSabato il ministero aveva parlato di un «tentativo di accesso non autorizzato» ai suoi sistemi, e aveva detto di lavorare con il Centro nazionale per la sicurezza informatica e con il Centro di coordinamento governativo per gli attacchi informatici. Tra i servizi fermi ci sono pensioni, universal credit e le domande per il sussidio di invalidità Pip. Le fonti consultate non dicono chi sia l'autore né se siano stati sottratti dati.",
+  "facts": [
+    {"text": "Il ministero ha mandato personale in più sulle linee telefoniche e chiede a chi ha ritardi di chiamare il governo.", "who": ["Ministero del Lavoro e delle Pensioni"]},
+    {"text": "I pagamenti continuano come al solito.", "who": ["Lucy Powell, ministra dell'Istruzione"]},
+    {"text": "Attacchi informatici ai ministeri potrebbero diventare più frequenti.", "who": ["Lucy Powell, ministra dell'Istruzione"]},
+    {"text": "Sabato il ministero ha confermato un tentativo di accesso non autorizzato ai suoi sistemi.", "who": ["Portavoce del ministero del Lavoro e delle Pensioni"]}
+  ],
+  "view": "È certo che l'attacco c'è stato e che i servizi online sono fermi da più di due giorni. Non si sa chi lo abbia compiuto, quali dati siano stati toccati e quando si torna alla normalità.\n\nPer chi dipende da pensioni e sussidi ogni giorno di blocco pesa. Conviene guardare se il governo fissa una data per il ripristino e chiarisce il destino dei dati.",
+  "open": [
+    "Chi ha compiuto l'attacco?",
+    "Sono stati sottratti dati personali?",
+    "Quando tornano disponibili i servizi online?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack", "angle": "Dal testo del feed: le parole di Powell su nuovi attacchi, nessun calendario del ripristino.", "at": "2026-11-29T15:47:03+00:00"},
+    {"name": "BBC", "kind": "tv", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o", "angle": "Dal testo del feed: personale in più, servizi ancora offline, invito a chiamare la linea del governo.", "at": "2026-11-29T22:13:56+00:00"},
+    {"name": "Sky News", "kind": "tv", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122", "angle": "Dal testo del feed: il ministero lavora per riportare i servizi online in modo sicuro; milioni di persone senza accesso.", "at": "2026-11-29T18:31:00+00:00"}
+  ],
+  "firstSeen": "2026-11-30T09:55:00+01:00",
+  "updated": "2026-11-30T09:55:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-11-30T09:55:00+01:00", "text": "Prima notizia: personale in più sulle linee telefoniche, servizi ancora fermi, Powell avverte di altri attacchi."}
+  ],
+  "tags": ["Regno Unito", "Sicurezza informatica", "Welfare"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

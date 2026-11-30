@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-30-es-senato-maggioranza-pp-vox",
+  "title": "Spagna: Partito popolare e Vox hanno la maggioranza assoluta al Senato",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "photo": {"wiki": "es", "title": "Palacio del Senado (España)"},
+  "rank": 502,
+  "summary": "Le sinistre si fermano a 79 senatori. La destra si avvicina ai tre quinti necessari per eleggere i giudici del Tribunale costituzionale senza accordi con altri.",
+  "article": "Il Partito popolare, che ha vinto le elezioni di domenica, amplia la maggioranza assoluta al Senato. Insieme a Vox, l'estrema destra, ha una maggioranza ampia nella camera alta del parlamento spagnolo.\n\nLe sinistre non riescono a conquistare il controllo della camera e si fermano a 79 senatori: 70 delle liste comuni del Partito socialista con altri partiti e nove di Esquerra Republicana de Catalunya (Erc) e di Bildu. L'unione delle sinistre non ha migliorato il risultato precedente.\n\nLa destra è vicina ai tre quinti dei seggi necessari per eleggere i magistrati del Tribunale costituzionale senza il consenso di altri gruppi. Il nuovo Congresso dei deputati, la camera bassa, si costituirà il 23 dicembre e dovrà tra l'altro coprire quattro posti vacanti al Tribunale costituzionale.\n\nLe fonti consultate non indicano il numero esatto dei seggi di Partito popolare e Vox al Senato.",
+  "facts": [
+    {"text": "Le sinistre hanno 79 senatori: 70 delle liste comuni del Psoe con altri partiti e nove di Erc e Bildu.", "who": ["Risultati ufficiali delle elezioni"]},
+    {"text": "Il Partito popolare e Vox hanno la maggioranza assoluta al Senato.", "who": ["Risultati ufficiali delle elezioni"]},
+    {"text": "La destra è vicina ai tre quinti necessari per eleggere i magistrati del Costituzionale senza consenso.", "who": ["Risultati ufficiali delle elezioni"]}
+  ],
+  "view": "Si può dire con certezza che la sinistra non controlla il Senato e che la destra ha una maggioranza ampia. Il numero preciso dei seggi non è nelle fonti lette.\n\nIl peso sta nella nomina dei magistrati del Tribunale costituzionale. Conviene guardare se PP e Vox raggiungono i tre quinti e quando si apre la scelta dei quattro posti vacanti.",
+  "open": [
+    "Quanti seggi hanno esattamente PP e Vox?",
+    "Quando si decide sui posti vacanti al Costituzionale?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-pp-y-vox-mantienen-el-control-del-senado.html", "angle": "Dal testo del feed: maggioranza assoluta ampia e destra vicina ai tre quinti per il Costituzionale.", "at": "2026-11-30T00:53:33+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/pp-amplia-su-mayoria-absoluta-senado-ante-una-union-izquierdas-que-no-logra-mejorar-su-resultado_7067368_0.html", "angle": "Dal testo del feed: le sinistre a 79 senatori, 70 delle liste comuni e nove di Erc e Bildu.", "at": "2026-11-29T23:31:15+00:00"}
+  ],
+  "firstSeen": "2026-11-30T09:53:00+01:00",
+  "updated": "2026-11-30T09:53:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-11-30T09:53:00+01:00", "text": "Prima notizia: PP e Vox con la maggioranza assoluta al Senato."}
+  ],
+  "tags": ["Spagna", "Parlamento", "Elezioni"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

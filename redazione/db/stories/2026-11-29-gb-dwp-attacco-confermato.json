@@ -2,14 +2,14 @@
   "id": "2026-11-29-gb-dwp-attacco-confermato",
   "title": "Regno Unito: il ministero del Lavoro conferma l'attacco informatico",
   "section": "mondo",
-  "status": "live",
+  "status": "archived",
   "country": "GB",
   "scope": "paese",
   "prev": "2026-11-28-gb-dwp-attacco-informatico",
   "city": {"name": "Londra", "lat": 51.5, "lon": -0.13},
   "rank": 201,
-  "summary": "Dopo 24 ore molti servizi per pensioni e sussidi sono ancora fermi. Il ministero lavora con i centri nazionali per la sicurezza informatica.",
-  "article": "Sabato 28 novembre il ministero del Lavoro e delle Pensioni britannico (Dwp) ha confermato di aver subito un attacco informatico. Il giorno prima aveva spento diversi sistemi per pensioni e sussidi, e a distanza di 24 ore molti risultavano ancora fuori uso.\n\nUn portavoce del ministero ha detto che, insieme al Centro nazionale per la sicurezza informatica e al Centro di coordinamento governativo per gli attacchi informatici, si lavora per capire la causa di un «tentativo di accesso non autorizzato» ai sistemi. Quasi tutti i servizi online sono fermi: tra questi pensioni, universal credit, il sostegno al reddito, e le domande per il sussidio di invalidità Pip.\n\nIl ministero non ha detto chi sia l'autore, se siano stati sottratti dati né quando i servizi torneranno disponibili. Le fonti consultate non riportano un calendario del ripristino.",
+  "summary": "Il ministero schiera personale in più sulle linee telefoniche, mentre i servizi online restano fermi. Una ministra avverte che altri attacchi ai ministeri potrebbero arrivare.",
+  "article": "Il ministero del Lavoro e delle Pensioni britannico (Dwp) ha mandato personale aggiuntivo a gestire le linee telefoniche, mentre i servizi online restano fermi dopo l'attacco informatico che ha confermato sabato 28 novembre. Il ministero dice di lavorare per riportare i servizi online «in modo sicuro» e chiede a chi ha pagamenti in ritardo o dubbi di chiamare la linea del governo.\n\nMilioni di persone non riescono ad accedere ai servizi online per pensioni e sussidi. Lucy Powell, la ministra dell'Istruzione del governo guidato da Andy Burnham, ha detto che i pagamenti continuano come al solito. Non ha saputo dire quando il sistema tornerà in funzione.\n\nPowell ha detto che attacchi informatici ai ministeri potrebbero diventare più frequenti. Non ha voluto dire se dietro l'attacco ci sia la Russia.\n\nSabato il ministero aveva parlato di un «tentativo di accesso non autorizzato» ai suoi sistemi, e aveva detto di lavorare con il Centro nazionale per la sicurezza informatica e con il Centro di coordinamento governativo per gli attacchi informatici. Tra i servizi fermi ci sono pensioni, universal credit e le domande per il sussidio di invalidità Pip. Le fonti consultate non dicono chi sia l'autore né se siano stati sottratti dati.",
   "facts": [
     {"text": "Il ministero ha confermato un tentativo di accesso non autorizzato ai suoi sistemi.", "who": ["Portavoce del ministero del Lavoro e delle Pensioni"]},
     {"text": "Con il ministero lavorano il Centro nazionale per la sicurezza informatica e il Centro di coordinamento governativo.", "who": ["Portavoce del ministero del Lavoro e delle Pensioni"]},
@@ -22,13 +22,15 @@
     "Quando tornano disponibili i servizi online?"
   ],
   "sources": [
-    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services", "angle": "La conferma del ministero e il lavoro con i due centri di sicurezza informatica.", "at": "2026-11-28T20:00:47+00:00"},
-    {"name": "BBC", "kind": "tv", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/ck1l0e946dqmo", "angle": "Quasi tutti i sistemi online fermi, compresi pensioni, universal credit e Pip.", "at": "2026-11-28T21:21:03+00:00"}
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack", "angle": "Dal testo del feed: le parole di Powell su nuovi attacchi, nessun calendario del ripristino; il 28 novembre la conferma del ministero.", "at": "2026-11-29T15:47:03+00:00"},
+    {"name": "BBC", "kind": "tv", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o", "angle": "Dal testo del feed: personale in più, servizi ancora offline, invito a chiamare la linea del governo.", "at": "2026-11-29T22:13:56+00:00"},
+    {"name": "Sky News", "kind": "tv", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122", "angle": "Dal testo del feed: il ministero lavora per riportare i servizi online in modo sicuro; milioni di persone senza accesso.", "at": "2026-11-29T18:31:00+00:00"}
   ],
   "firstSeen": "2026-11-29T09:49:00+01:00",
-  "updated": "2026-11-29T09:49:00+01:00",
-  "change": "",
+  "updated": "2026-11-30T09:54:00+01:00",
+  "change": "Personale in più sulle linee telefoniche; Powell avverte di possibili altri attacchi e non dice quando tornano i servizi.",
   "history": [
+    {"at": "2026-11-30T09:54:00+01:00", "text": "Personale in più sulle linee telefoniche, servizi ancora fermi; Powell avverte di possibili altri attacchi."},
     {"at": "2026-11-29T09:49:00+01:00", "text": "Prima notizia: il ministero conferma l'attacco informatico."}
   ],
   "tags": ["Regno Unito", "Sicurezza informatica", "Welfare"],

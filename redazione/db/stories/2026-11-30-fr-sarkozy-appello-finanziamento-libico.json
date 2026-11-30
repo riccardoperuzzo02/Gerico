@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-30-fr-sarkozy-appello-finanziamento-libico",
+  "title": "Francia: oggi la sentenza d'appello su Sarkozy e i fondi libici",  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.35},
+  "rank": 301,
+  "summary": "La sentenza arriva nel pomeriggio, dieci imputati. In appello la procura generale chiede sette anni di carcere per l'ex presidente.",
+  "article": "La corte d'appello di Parigi pronuncia nel pomeriggio di lunedì 30 novembre la sentenza nel processo sui sospetti di finanziamento libico della campagna presidenziale del 2007 di Nicolas Sarkozy. Gli imputati sono dieci. L'ex presidente della Repubblica è imputato, tra l'altro, di associazione a delinquere.\n\nÈ una decisione che può riportare Sarkozy in carcere. In primo grado era stato condannato a cinque anni di reclusione con esecuzione provvisoria, cioè da scontare anche in attesa dell'appello. È stato il primo ex capo di Stato francese incarcerato: è rimasto circa tre settimane nella prigione della Santé, dal 21 ottobre 2025, ed è stato rimesso in libertà il 10 novembre con un controllo giudiziario.\n\nNel secondo processo, in primavera, la procura generale ha chiesto sette anni di carcere, 300.000 euro di multa e cinque anni di ineleggibilità. Tra gli altri imputati c'è Brice Hortefeux, condannato in primo grado a due anni con esecuzione provvisoria, da scontare con il braccialetto elettronico.\n\nLa corte può confermare, ridurre o annullare la condanna. Le parti possono poi ricorrere in Cassazione. Sarkozy non è colpevole finché la sentenza non è definitiva.",
+  "facts": [
+    {"text": "La corte d'appello di Parigi pronuncia la sentenza lunedì 30 novembre nel pomeriggio.", "who": ["Corte d'appello di Parigi"]},
+    {"text": "In primo grado Sarkozy è stato condannato a cinque anni di carcere con esecuzione provvisoria.", "who": ["Tribunale di Parigi"]},
+    {"text": "In appello la procura generale chiede sette anni, 300.000 euro di multa e cinque anni di ineleggibilità.", "who": ["Procura generale"]},
+    {"text": "Sarkozy ha passato circa tre settimane in carcere, dal 21 ottobre 2025.", "who": ["Ministero della Giustizia"]}
+  ],
+  "view": "Si può dire con certezza solo che la sentenza arriva oggi e che le richieste della procura sono più alte della condanna di primo grado. Il contenuto della decisione, e quindi un eventuale ritorno in carcere, non è noto.\n\nConviene guardare se la corte ordina l'incarcerazione subito o se resta il ricorso in Cassazione, e come reagiscono le forze politiche in vista della presidenziale del 2027.",
+  "open": [
+    "Quale pena decide la corte?",
+    "La corte ordina l'incarcerazione immediata?",
+    "Ci sarà un ricorso in Cassazione?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "tv", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/soupcons-de-financement-libyen-tout-comprendre-a-l-affaire/retour-en-prison-peine-amenageable-relaxe-pour-nicolas-sarkozy-quatre-scenarios-avant-la-decision-de-la-cour-d-appel-sur-les-soupcons-de-financement-libyen_8301498.html", "angle": "Richieste della procura generale, carcere di Sarkozy, scenari possibili, coimputato Hortefeux."},
+    {"name": "France 24", "kind": "tv", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi", "angle": "Dal testo del feed: sentenza nel pomeriggio, dieci imputati, condanna di primo grado a cinque anni.", "at": "2026-11-30T00:09:04+00:00"}
+  ],
+  "firstSeen": "2026-11-30T09:52:00+01:00",
+  "updated": "2026-11-30T09:52:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-11-30T09:52:00+01:00", "text": "Prima notizia: sentenza d'appello nel pomeriggio sul caso Sarkozy e i fondi libici."}
+  ],
+  "tags": ["Francia", "Giustizia", "Sarkozy"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

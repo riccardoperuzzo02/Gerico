@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-30-de-fdp-brandmauer-afd",
+  "title": "Germania: la Fdp cancella il divieto di votare insieme all'AfD",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "photo": {"wiki": "de", "title": "Thomas-Dehler-Haus"},
+  "rank": 403,
+  "summary": "Il direttivo liberale revoca la decisione del 2020: gli eletti potranno votare anche con i voti dell'AfD. Una collaborazione diretta resta esclusa.",
+  "article": "Il direttivo della Fdp, il partito liberale tedesco, ha cancellato la decisione che escludeva ogni collaborazione con l'AfD, il partito di estrema destra. D'ora in poi gli eletti liberali possono votare anche con i voti dell'AfD. Una cooperazione diretta resta esclusa.\n\nLa decisione risale al 2020 e vietava ai liberali di lavorare con l'AfD. Il presidente della Fdp, Wolfgang Kubicki, dice che si tratta di «adeguare la linea alla realtà». Il partito, secondo la sua dichiarazione, si orienterà «alla sostanza» delle singole proposte. Il direttivo ha deciso che i liberali possono portare avanti le loro proposte anche con i voti dell'AfD.\n\nIl cambio arriva mentre in Sassonia-Anhalt si prepara il voto sul presidente del governo regionale: l'8 dicembre il parlamento di Magdeburgo potrebbe eleggere Ulrich Siegmund, dell'AfD, il primo premier regionale del partito. Spd, Verdi e Linke prevedono di protestare a Magdeburgo.\n\nLe fonti consultate non riportano le reazioni degli altri partiti alla decisione della Fdp né il voto del direttivo.",
+  "facts": [
+    {"text": "Il direttivo della Fdp ha revocato la decisione del 2020 che escludeva la collaborazione con l'AfD.", "who": ["Direttivo della Fdp"]},
+    {"text": "Gli eletti liberali possono ora votare anche con i voti dell'AfD; una cooperazione diretta resta esclusa.", "who": ["Direttivo della Fdp"]},
+    {"text": "L'8 dicembre il parlamento della Sassonia-Anhalt potrebbe eleggere un presidente del governo regionale dell'AfD.", "who": ["Parlamento regionale della Sassonia-Anhalt"]}
+  ],
+  "view": "Si può dire con certezza che il direttivo ha cambiato la regola sui voti. Non si sa come verrà applicata né con quali effetti nei parlamenti regionali.\n\nLa mossa arriva a pochi giorni dal voto in Sassonia-Anhalt. Conviene guardare se la Fdp la userà in un voto concreto e come reagiranno gli altri partiti.",
+  "open": [
+    "Quali voti concreti sono in vista in cui la Fdp potrebbe usare la nuova regola?",
+    "Come reagiscono gli altri partiti?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "tv", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html", "angle": "Dal testo del feed: Kubicki parla di adeguare la decisione alla realtà; gli eletti possono votare anche con l'AfD.", "at": "2026-11-30T03:05:42+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/afd-fdp-gibt-brandmauer-bei-abstimmungen-auf-a-edb734c1-17e0-4bb3-af14-b553584306ab", "angle": "Dal testo del feed: la Fdp potrà far passare le sue proposte anche con i voti dell'AfD; resta esclusa la cooperazione diretta.", "at": "2026-11-29T21:14:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-11/fdp-afd-brandmauer-beschluss-wolfgang-kubicki-martin-hagen", "angle": "Dal testo del feed: la decisione del 2020 è abbandonata, la Fdp si orienterà «alla sostanza».", "at": "2026-11-30T03:55:59+00:00"}
+  ],
+  "firstSeen": "2026-11-30T09:52:00+01:00",
+  "updated": "2026-11-30T09:52:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-11-30T09:52:00+01:00", "text": "Prima notizia: la Fdp cancella il divieto di votare con l'AfD."}
+  ],
+  "tags": ["Germania", "Partiti", "AfD"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

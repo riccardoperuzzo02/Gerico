@@ -1,13 +1,62 @@
 {
  "code": "US",
- "asOf": "2026-11-30T11:17:34+00:00",
+ "asOf": "2026-11-30T13:17:36+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
+   "desc": "Medicare open enrollment, which lasts through Dec. 7, allows beneficiaries to shop for new coverage for 2027.",
+   "url": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
+   "at": "2026-11-30T13:15:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "desc": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+   "at": "2026-11-30T13:10:12+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "desc": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "at": "2026-11-30T12:36:13+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Congress' major permitting reform bill is bipartisan. Why is it so divisive?",
+   "desc": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+   "at": "2026-11-30T12:29:59+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+   "desc": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+   "at": "2026-11-30T12:28:47+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
    "desc": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
    "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-   "at": "2026-11-30T11:08:28+00:00"
+   "at": "2026-11-30T12:22:25+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+   "desc": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+   "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+   "at": "2026-11-30T12:20:11+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.",
+   "desc": "The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.",
+   "url": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
+   "at": "2026-11-30T12:18:54+00:00"
   },
   {
    "source": "CNBC",
@@ -25,17 +74,17 @@
   },
   {
    "source": "CNBC",
+   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+   "desc": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+   "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+   "at": "2026-11-30T10:58:32+00:00"
+  },
+  {
+   "source": "CNBC",
    "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
    "desc": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
    "at": "2026-11-30T10:30:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-   "desc": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-   "at": "2026-11-30T10:12:49+00:00"
   },
   {
    "source": "New York Times",
@@ -56,7 +105,7 @@
    "title": "‘Trash Geyser’ Is Latest Trouble at a Closed California Landfill",
    "desc": "A powerful eruption of gas and waste at the Chiquita Canyon Landfill on Nov. 16 prompted many residents to temporarily relocate. Complaints about the site have persisted for years.",
    "url": "https://www.nytimes.com/2026/11/30/us/la-trash-geyser-landfill-explosion.html",
-   "at": "2026-11-30T10:04:13+00:00"
+   "at": "2026-11-30T10:04:14+00:00"
   },
   {
    "source": "New York Times",
@@ -66,24 +115,10 @@
    "at": "2026-11-30T10:02:23+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.",
-   "desc": "The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.",
-   "url": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
-   "at": "2026-11-30T10:00:18+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
    "desc": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
    "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
-   "at": "2026-11-30T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
-   "desc": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
    "at": "2026-11-30T10:00:00+00:00"
   },
   {
@@ -101,11 +136,11 @@
    "at": "2026-11-30T10:00:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-   "desc": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-   "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-   "at": "2026-11-30T09:51:29+00:00"
+   "source": "NPR",
+   "title": "Who will clean up when AI data centers become obsolete?",
+   "desc": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+   "at": "2026-11-30T10:00:00+00:00"
   },
   {
    "source": "NPR",
@@ -134,13 +169,6 @@
    "desc": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
    "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
    "at": "2026-11-30T08:01:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "desc": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
-   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-   "at": "2026-11-30T07:27:33+00:00"
   },
   {
    "source": "CNBC",
@@ -255,25 +283,11 @@
    "at": "2026-11-30T00:00:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "desc": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-   "at": "2026-11-29T23:43:42+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "11/29: CBS Weekend News",
    "desc": "Dangerous weather disrupts holiday travel; Southern California is rattled by earthquake aftershocks.",
    "url": "https://www.cbsnews.com/video/112926-cbs-weekend-news/",
    "at": "2026-11-29T23:30:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Spain's conservative party wins, but will need far-right to govern",
-   "desc": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
-   "at": "2026-11-29T22:23:49+00:00"
   },
   {
    "source": "CNBC",
@@ -309,13 +323,6 @@
    "desc": "Sen. Chris Van Hollen, who is challenging Sen. Chuck Schumer to lead Senate Democrats, said the big differences between them will be in \"the next 631 days.\"",
    "url": "https://www.cbsnews.com/news/chris-van-hollen-chuck-schumer-senate-leadership-challenge/",
    "at": "2026-11-29T19:13:18+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-   "desc": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-   "at": "2026-11-29T18:18:29+00:00"
   },
   {
    "source": "CBS News",
@@ -407,20 +414,6 @@
    "desc": "Hosted by Jane Pauley, Featured: President Trump's renaming of landmarks; actor Pedro Pascal; honey traps and espionage; a potential test to diagnose CTE in former football players; the inspiring story of \"Mr. Irrelevant\"; a retrospective of pop artist Roy Lichtenstein; and master basket weaver Jeremy Frey.",
    "url": "https://www.cbsnews.com/video/112926-sunday-morning/",
    "at": "2026-11-29T14:00:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-   "desc": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
-   "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-   "at": "2026-11-29T13:00:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
-   "desc": "Parents may stress over what age to give their kids a smartphone. How much screen time they get should be just as concerning, says an Ivy League psychiatrist.",
-   "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
-   "at": "2026-11-29T13:00:01+00:00"
   }
  ]
 }

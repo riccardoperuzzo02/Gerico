@@ -1,19 +1,112 @@
 {
  "date": "2026-11-30",
- "asOf": "2026-11-30T12:12:00+01:00",
+ "asOf": "2026-11-30T15:40:58+01:00",
  "items": [
-  {"time": "02:05", "country": "Giappone", "currency": "JPY", "event": "Intervento del governatore della Boj Ueda", "expected": "", "previous": "", "actual": "", "impact": "alto"},
-  {"time": "08:00", "country": "Germania", "currency": "EUR", "event": "Prezzi all'importazione tedeschi (mensile)", "expected": "1,3%", "previous": "2,1%", "actual": "", "impact": "basso"},
-  {"time": "08:00", "country": "Germania", "currency": "EUR", "event": "Vendite al dettaglio tedesche (mensili)", "expected": "1,5%", "previous": "-2,0%", "actual": "", "impact": "basso"},
-  {"time": "08:29", "country": "Germania", "currency": "EUR", "event": "Inflazione tedesca, stima preliminare (mensile)", "expected": "-0,3%", "previous": "-0,2%", "actual": "", "impact": "medio"},
-  {"time": "09:00", "country": "Svizzera", "currency": "CHF", "event": "Pil del terzo trimestre", "expected": "0,2%", "previous": "1,9%", "actual": "", "impact": "basso"},
-  {"time": "11:00", "country": "Italia", "currency": "EUR", "event": "Inflazione italiana, stima preliminare (mensile)", "expected": "-0,2%", "previous": "0,9%", "actual": "", "impact": "basso"},
-  {"time": "14:30", "country": "Canada", "currency": "CAD", "event": "Pil (mensile)", "expected": "-0,1%", "previous": "0,0%", "actual": "", "impact": "alto"},
-  {"time": "15:30", "country": "Area euro", "currency": "EUR", "event": "Intervento della presidente della Bce Lagarde", "expected": "", "previous": "", "actual": "", "impact": "medio"},
-  {"time": "15:45", "country": "Stati Uniti", "currency": "USD", "event": "Indice Pmi di Chicago", "expected": "54,2", "previous": "55,3", "actual": "", "impact": "basso"},
-  {"time": "17:30", "country": "Area euro", "currency": "EUR", "event": "Secondo intervento della presidente della Bce Lagarde", "expected": "", "previous": "", "actual": "", "impact": "medio"}
+  {
+   "time": "02:05",
+   "country": "Giappone",
+   "currency": "JPY",
+   "event": "Intervento del governatore della Boj Ueda",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "08:00",
+   "country": "Germania",
+   "currency": "EUR",
+   "event": "Prezzi all'importazione tedeschi (mensile)",
+   "expected": "1,3%",
+   "previous": "2,1%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "08:00",
+   "country": "Germania",
+   "currency": "EUR",
+   "event": "Vendite al dettaglio tedesche (mensili)",
+   "expected": "1,5%",
+   "previous": "-2,0%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "08:29",
+   "country": "Germania",
+   "currency": "EUR",
+   "event": "Inflazione tedesca, stima preliminare (mensile)",
+   "expected": "-0,3%",
+   "previous": "-0,2%",
+   "actual": "",
+   "impact": "medio"
+  },
+  {
+   "time": "09:00",
+   "country": "Svizzera",
+   "currency": "CHF",
+   "event": "Pil del terzo trimestre",
+   "expected": "0,2%",
+   "previous": "1,9%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "11:00",
+   "country": "Italia",
+   "currency": "EUR",
+   "event": "Inflazione italiana, stima preliminare (mensile)",
+   "expected": "-0,2%",
+   "previous": "0,9%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "14:30",
+   "country": "Canada",
+   "currency": "CAD",
+   "event": "Pil (mensile)",
+   "expected": "-0,1%",
+   "previous": "0,0%",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "15:30",
+   "country": "Area euro",
+   "currency": "EUR",
+   "event": "Intervento della presidente della Bce Lagarde",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "medio"
+  },
+  {
+   "time": "15:45",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Indice Pmi di Chicago",
+   "expected": "54,2",
+   "previous": "55,3",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "17:30",
+   "country": "Area euro",
+   "currency": "EUR",
+   "event": "Secondo intervento della presidente della Bce Lagarde",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "medio"
+  }
  ],
  "sources": [
-  {"name": "Forex Factory, calendario della settimana", "url": "https://www.forexfactory.com/calendar"}
+  {
+   "name": "Forex Factory, calendario della settimana",
+   "url": "https://www.forexfactory.com/calendar"
+  }
  ]
 }

@@ -1,27 +1,153 @@
 {
  "code": "US",
- "asOf": "2026-12-01T17:17:35+00:00",
+ "asOf": "2026-12-01T19:17:42+00:00",
  "items": [
   {
-   "source": "CNBC",
-   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
-   "desc": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
-   "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
-   "at": "2026-12-01T17:09:44+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
-   "desc": "Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.",
-   "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
-   "at": "2026-12-01T17:09:16+00:00"
+   "source": "CBS News",
+   "title": "Questions swirl after 2 U.S. women killed execution-style in Panama",
+   "desc": "The murders of two American nationals at a chocolate farm in Panama could be part of a murder-for-hire plot, according to local media reports.",
+   "url": "https://www.cbsnews.com/news/panama-murders-american-entrepreneur-friend-execution-style/",
+   "at": "2026-12-01T19:12:24+00:00"
   },
   {
    "source": "CNBC",
    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
    "desc": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
    "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "at": "2026-12-01T17:04:11+00:00"
+   "at": "2026-12-01T19:11:13+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Immigration Judge Says She Was Fired Over Photograph With Joan Baez",
+   "desc": "Federal officials say the judge, Victoria Levin, allowed celebrity to cloud her judgment. She has filed a lawsuit claiming that her First Amendment rights were violated.",
+   "url": "https://www.nytimes.com/2026/12/01/us/politics/immigration-judge-joan-baez-retaliation.html",
+   "at": "2026-12-01T19:11:11+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Skeletal Remains Found in Car of New Hampshire Man Arrested in Road Rage Crash",
+   "desc": "Remains were also found in a storage unit of the driver, who had crashed into a vehicle while “aggressively pursuing” another driver, police said.",
+   "url": "https://www.nytimes.com/2026/12/01/us/road-rage-arrest-new-hampshire-human-remains.html",
+   "at": "2026-12-01T19:03:09+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "UPS worker accused of stealing $46,000 in Pokémon cards",
+   "desc": "Matthew Mazur, a 40-year-old Florida resident, allegedly swiped the cards at the UPS facility where he worked and then sold them to a card dealer, authorities said.",
+   "url": "https://www.cbsnews.com/news/pokemon-cards-florida-ups-worker-theft/",
+   "at": "2026-12-01T18:53:01+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Banks See Red Flags in U.S. Requests on Venezuela Money Transfers",
+   "desc": "Some U.S. financial institutions have expressed concern that transactions they have been asked to process from a fund filled with oil revenues could violate anti-money-laundering regulations.",
+   "url": "https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html",
+   "at": "2026-12-01T18:51:26+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Michael Caine, 2-time Oscar-winning actor, dies at age 93",
+   "desc": "Michael Caine rose to fame in the 1960s, appeared in dozens of movies and played Batman's butler Alfred in the \"Dark Knight\" trilogy.",
+   "url": "https://www.cbsnews.com/news/michael-caine-dies-age-93-oscar-actor/",
+   "at": "2026-12-01T18:51:13+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+   "desc": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+   "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+   "at": "2026-12-01T18:50:33+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Christa Pike's isolation causing \"psychological harm,\" attorneys say",
+   "desc": "Attorneys for Christa Pike, who survived Tennessee's failed attempt to execute her, plan to contest her current isolation in court Tuesday.",
+   "url": "https://www.cbsnews.com/news/christa-pike-isolation-botched-execution-tennessee/",
+   "at": "2026-12-01T18:42:53+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+   "desc": "SpaceX and CoreWeave are turning to special purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
+   "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+   "at": "2026-12-01T18:37:32+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+   "desc": "Trump Accounts hit $9 billion in assets one year after the Dells' $6.25 billion pledge, but millions of families still haven’t claimed their accounts.",
+   "url": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
+   "at": "2026-12-01T18:35:54+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+   "desc": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+   "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+   "at": "2026-12-01T18:16:10+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Sandy Hook Families React to Supreme Court’s Review of AR-15 Ban",
+   "desc": "The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.",
+   "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html",
+   "at": "2026-12-01T18:10:57+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+   "desc": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+   "at": "2026-12-01T18:10:24+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Legal group rates Trump judicial nominee as \"not qualified\"",
+   "desc": "The American Bar Association said it had \"specific and credible information\" that a judicial nominee engaged in a \"disturbing physical altercation with a staff member in а professional setting.\"",
+   "url": "https://www.cbsnews.com/news/american-bar-association-james-sullivan-not-qualified-trump-nominee/",
+   "at": "2026-12-01T18:00:42+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Senate Republicans Advance Trump Ally for Federal Watchdog Role at G.A.O.",
+   "desc": "A key committee vote on Tuesday opened the door for the Senate to confirm Eric Ueland, a senior White House aide, for a key role overseeing the Trump administration.",
+   "url": "https://www.nytimes.com/2026/12/01/us/politics/senate-republicans-trump-ally-gao.html",
+   "at": "2026-12-01T17:45:36+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+   "desc": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
+   "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+   "at": "2026-12-01T17:45:01+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen",
+   "desc": "Senator Chuck Schumer, the longtime party leader, beat Senator Chris Van Hollen, who was backed by progressives, in a contest that exposed Democratic divides.",
+   "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+   "at": "2026-12-01T17:34:02+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "MLB heads toward lockout at midnight as owners push salary cap",
+   "desc": "The MLB Players Association is resisting calls from owners to institute a salary cap with the current labor deal expiring at 11:59 p.m. on Tuesday.",
+   "url": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/",
+   "at": "2026-12-01T17:26:30+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Schumer elected Senate majority leader, beating Van Hollen",
+   "desc": "Sen. Chuck Schumer was elected Senate majority leader for the next Congress, defeating a challenge from Sen. Chris Van Hollen of Maryland and the Democratic Party's left flank.",
+   "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
+   "at": "2026-12-01T17:24:38+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "desc": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
+   "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "at": "2026-12-01T17:09:44+00:00"
   },
   {
    "source": "CNBC",
@@ -39,45 +165,10 @@
   },
   {
    "source": "CNBC",
-   "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-   "desc": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
-   "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-   "at": "2026-12-01T16:57:54+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-   "desc": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
-   "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-   "at": "2026-12-01T16:51:39+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-   "desc": "SpaceX and CoreWeave are turning to special-purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
-   "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-   "at": "2026-12-01T16:51:28+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Cramer says stick with this industrial AI stock. Plus, his thoughts on Jensen Huang's testimony",
    "desc": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "url": "https://www.cnbc.com/investingclub/2026/12/01/cramer-on-this-industrial-ai-stock-plus-his-thoughts-on-jensen-huang.html",
    "at": "2026-12-01T16:45:23+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Schumer elected Senate majority leader, beating Van Hollen",
-   "desc": "Sen. Chuck Schumer was elected Senate majority leader for the next Congress, defeating a challenge from Sen. Chris Van Hollen of Maryland and the Democratic Party's left flank.",
-   "url": "https://www.cbsnews.com/news/chuck-schumer-senate-majority-leader-democrats-chris-van-hollen/",
-   "at": "2026-12-01T16:44:06+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "MLB heads toward lockout at midnight as owners push salary cap",
-   "desc": "The MLB Players Association is resisting calls from owners to institute a salary cap with the current labor deal expiring at 11:59 p.m. on Tuesday.",
-   "url": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/",
-   "at": "2026-12-01T16:40:18+00:00"
   },
   {
    "source": "CNBC",
@@ -115,13 +206,6 @@
    "at": "2026-12-01T16:14:32+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Questions swirl after 2 U.S. women killed \"execution\"-style in Panama",
-   "desc": "The murders of two American nationals at a chocolate farm in Panama could be part of a murder-for-hire plot, according to local media reports.",
-   "url": "https://www.cbsnews.com/news/panama-murders-american-entrepreneur-friend-execution-style/",
-   "at": "2026-12-01T15:57:02+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "How President Trump Became a Crypto Billionaire",
    "desc": "President Trump made more than a billion dollars from crypto in just one year. In this special report, Natalie Kitroeff speaks with the New York Times investigative reporter Eric Lipton and the technology reporter David Yaffe-Bellany, who spent more than a year following the money.",
@@ -137,7 +221,7 @@
   },
   {
    "source": "New York Times",
-   "title": "Jensen Huang Tells Lawmakers Nvidia Broke No Laws",
+   "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
    "desc": "The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.",
    "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
    "at": "2026-12-01T15:49:08+00:00"
@@ -155,13 +239,6 @@
    "desc": "California Attorney General Rob Bonta told CBS News that he is demanding documents from Nvidia over claims the chip giant violated a ban on certain U.S. chip sales to China.",
    "url": "https://www.cbsnews.com/news/california-attorney-general-rob-bonta-jensen-huang-nvidia-probe/",
    "at": "2026-12-01T15:32:12+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "A Gun Ban Born After the Sandy Hook Massacre Faces a Crucial Test",
-   "desc": "The Supreme Court review of Connecticut’s ban on AR-15-style weapons threatens to undo a signal achievement for Sandy Hook families who backed it.",
-   "url": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-connecticut-gun-legislation.html",
-   "at": "2026-12-01T15:30:08+00:00"
   },
   {
    "source": "CBS News",
@@ -403,13 +480,6 @@
   },
   {
    "source": "NPR",
-   "title": "Senate Democrats pick Chuck Schumer to serve as majority leader",
-   "desc": "The New York Democrat beat back a challenge from Maryland Sen. Chris Van Hollen. The victory keeps Schumer in the top Democratic post in the Senate, a job he has held since 2017.",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
-   "at": "2026-12-01T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
    "title": "How the White House is targeting the left using a post-9/11 playbook",
    "desc": "Twenty-five years after the Sept. 11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
    "url": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
@@ -424,17 +494,17 @@
   },
   {
    "source": "NPR",
+   "title": "Senate Democrats pick Chuck Schumer to serve as majority leader",
+   "desc": "The New York Democrat beat back a challenge from Maryland Sen. Chris Van Hollen. The victory keeps Schumer in the top Democratic post in the Senate, a job he has held since 2017.",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+   "at": "2026-12-01T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
    "title": "Schumer wins leadership vote. Does he 'see the writing on the wall'? Sanders aide asks",
    "desc": "As Chuck Schumer secures another term as Senate Democratic leader, progressive strategist Faiz Shakir questions whether he will embrace an agenda that reflects voters' demands for change.",
    "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
    "at": "2026-12-01T09:44:15+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "FAA head to testify before Congress for first time since nationwide ground stop",
-   "desc": "The FAA administrator and the Transportation Secretary will testify before lawmakers this week about the state of the nation's air traffic control system following last month's ground stop.",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6058051/faa-head-to-testify-before-congress-for-first-time-since-nationwide-ground-stop",
-   "at": "2026-12-01T09:42:56+00:00"
   },
   {
    "source": "CNBC",
@@ -449,13 +519,6 @@
    "desc": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
    "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
    "at": "2026-12-01T08:33:20+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "South Korea exports more than double in November as chip shipments surge 265%",
-   "desc": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
-   "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-   "at": "2026-12-01T08:27:32+00:00"
   },
   {
    "source": "CNBC",
@@ -515,27 +578,6 @@
   },
   {
    "source": "CBS News",
-   "title": "Persons of interest identified in shooting of teen at Florida campsite",
-   "desc": "Carey Washington \"Wash\" Vinson, 19, was shot and killed while on an annual camping trip with friends in the Florida Panhandle earlier this month.",
-   "url": "https://www.cbsnews.com/news/carey-wash-vinson-florida-campsite-shooting-persons-of-interest/",
-   "at": "2026-12-01T01:31:23+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Video Shows Man Dragged From California Market During Immigration Raid",
-   "desc": "An agent used a spray to deter people who were trying to prevent the man’s detention on Sunday at the Fiesta Market in Lamont, Calif., southeast of Bakersfield.",
-   "url": "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html",
-   "at": "2026-12-01T01:28:25+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Seconds after he proposed, the ocean swept the ring away. Now, it's time for take 2.",
-   "desc": "Seconds after a man proposed to his fiancée on a beach in Southern California, a huge wave rolled in, sweeping the engagement ring away. After a large search, it's still missing, but a designer has gifted them a new ring. Tony Dokoupil has the story.",
-   "url": "https://www.cbsnews.com/video/seconds-proposed-ocean-swept-ring-away-time-take-2/",
-   "at": "2026-12-01T01:19:25+00:00"
-  },
-  {
-   "source": "CBS News",
    "title": "Hunter attacked by bear has \"significant injuries,\" authorities say",
    "desc": "Montana Fish, Wildlife & Parks said a hunter was injured over the weekend in a bear encounter near Cinnabar Basin in Park County, Montana.",
    "url": "https://www.cbsnews.com/news/montana-bear-attack-hunter-dawson-hoaglin/",
@@ -584,53 +626,11 @@
    "at": "2026-11-30T23:30:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
-   "desc": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
-   "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
-   "at": "2026-11-30T23:27:29+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "A White House Ally Could Soon Assume Watchdog Role",
    "desc": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
    "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
    "at": "2026-11-30T23:25:30+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Alabama Reaches Deal With Justice Department to Fix Violent Prisons",
-   "desc": "For years, the state has faced accusations that it did little to prevent rampant violence and sexual abuse in its prisons. A proposed federal court order would allow the state to phase in reforms.",
-   "url": "https://www.nytimes.com/2026/11/30/us/alabama-justice-department-prisons-court-order.html",
-   "at": "2026-11-30T23:21:42+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "What the Senate Rumble Between Schumer and Van Hollen Means for Democrats",
-   "desc": "Senator Chris Van Hollen of Maryland, left, and Senator Chuck Schumer of New York",
-   "url": "https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html",
-   "at": "2026-11-30T23:19:24+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-   "desc": "The nonprofit that administers the SAT and Advanced Placement tests said the breach involved a system that students use to register for tests and seek financial aid.",
-   "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-   "at": "2026-11-30T22:12:39+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-   "desc": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-   "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-   "at": "2026-11-30T22:00:35+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "11/30: The Takeout with Major Garrett",
-   "desc": "Trump says it's \"possible\" Iran had Starlink access; Jensen Huang set to testify before lawmakers this week.",
-   "url": "https://www.cbsnews.com/video/113026-the-takeout-with-major-garrett/",
-   "at": "2026-11-30T22:00:00+00:00"
   }
  ]
 }

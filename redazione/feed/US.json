@@ -1,7 +1,35 @@
 {
  "code": "US",
- "asOf": "2026-12-01T07:17:35+00:00",
+ "asOf": "2026-12-01T09:17:34+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "Treasury yields inch higher as investors await jobs data",
+   "desc": "Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session.",
+   "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+   "at": "2026-12-01T08:56:44+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+   "desc": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+   "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+   "at": "2026-12-01T08:33:20+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+   "desc": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+   "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+   "at": "2026-12-01T08:30:14+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "South Korea exports more than double in November as chip shipments surge 265%",
+   "desc": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+   "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+   "at": "2026-12-01T08:27:32+00:00"
+  },
   {
    "source": "NPR",
    "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
@@ -88,8 +116,8 @@
   },
   {
    "source": "NPR",
-   "title": "North Korea's Kim Jong Un heads to China for first state visit",
-   "desc": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+   "desc": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
    "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
    "at": "2026-12-01T01:47:24+00:00"
   },
@@ -564,13 +592,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
-   "desc": "Medicare open enrollment, which lasts through Dec. 7, allows beneficiaries to shop for new coverage for 2027.",
-   "url": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
-   "at": "2026-11-30T13:15:01+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
    "desc": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
    "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
@@ -582,20 +603,6 @@
    "desc": "A $38.7 billion hemp industry faces extinction as marijuana and alcohol giants battle hemp businesses for influence in Trump's Washington.",
    "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
    "at": "2026-11-30T11:00:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-   "desc": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-   "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-   "at": "2026-11-30T10:58:32+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-   "desc": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
-   "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-   "at": "2026-11-30T07:20:26+00:00"
   }
  ]
 }

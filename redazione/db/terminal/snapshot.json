@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-28T07:24:10+01:00",
- "label": "Chiusure di venerdì 27 novembre",
+ "asOf": "2026-12-02T18:46:51+01:00",
+ "label": "Chiusura delle Borse europee",
  "indices": [
   {
    "chg": 1.6,
@@ -11,46 +11,46 @@
    "time": "19:00"
   },
   {
-   "chg": 1.89,
+   "chg": 0.98,
    "code": "ITA",
    "index": "FTSE MIB",
-   "note": "Chiusura di venerdì 27 novembre",
+   "note": "Chiusura di mercoledì 2 dicembre",
    "story": "",
    "time": "17:35"
   },
   {
-   "chg": 0.9,
+   "chg": 0.95,
    "code": "DEU",
    "index": "DAX",
-   "note": "Chiusura di venerdì 27 novembre",
+   "note": "Chiusura di mercoledì 2 dicembre",
    "story": "",
    "time": "17:35"
   },
   {
-   "chg": 0.58,
+   "chg": 1.72,
    "code": "FRA",
    "index": "CAC 40",
-   "note": "Chiusura di venerdì 27 novembre",
+   "note": "Chiusura di mercoledì 2 dicembre",
    "story": "",
    "time": "17:35"
   },
   {
-   "chg": 0.84,
+   "chg": 1.29,
    "code": "GBR",
    "index": "FTSE 100",
-   "note": "Chiusura di venerdì 27 novembre",
+   "note": "Chiusura di mercoledì 2 dicembre",
    "story": "",
    "time": "17:35"
   }
  ],
  "sources": [
   {
-   "name": "CNBC, Dow rallies nearly 600 points to close out best week since 2022 (27 novembre)",
-   "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+   "name": "ANSA, Borsa: l'Europa chiude positiva, slancio di Parigi a +1,72% (2 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/borsa-leuropa-chiude-positiva-slancio-di-parigi-a-172_95ad38a1-eeb0-4d78-abd1-6fb0e80641b9.html"
   },
   {
-   "name": "Teleborsa, Piazza Affari maglia rosa d'Europa grazie a Banche e Difesa (27 novembre)",
-   "url": "https://www.teleborsa.it/News/2026/11/27/piazza-affari-maglia-rosa-d-europa-grazie-a-banche-e-difesa-197.html"
+   "name": "ANSA, Borsa: Milano chiude in rialzo dello 0,98% con Campari e Unicredit in luce (2 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/borsa-milano-chiude-in-rialzo-dello-098-con-campari-e-unicredit-in-luce_35f9dd5e-04a5-491b-9a10-fddf9dc8534e.html"
   }
  ]
 }

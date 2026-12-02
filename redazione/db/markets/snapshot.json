@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-02T13:22:37+01:00",
- "label": "Dati di metà giornata",
- "summary": "A mezzogiorno Piazza Affari sale dello 0,35% e torna sopra i 50.000 punti, con Stellantis in calo del 3,6%. Lo spread Btp-Bund è a 100 punti. Gli indici di Wall Street restano quelli di venerdì 27 novembre: per le sedute successive non ci sono dati verificati.",
+ "asOf": "2026-12-02T18:46:51+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Le Borse europee chiudono in rialzo: Parigi guadagna l'1,72%, Londra l'1,29%, Francoforte lo 0,95% e Milano lo 0,98%, a 50.428 punti. Lo spread Btp-Bund chiude a 98 punti. Gli indici di Wall Street restano quelli di venerdì 27 novembre.",
  "classes": [
   {
    "key": "indici",
@@ -33,33 +33,33 @@
     },
     {
      "name": "Ftse Mib",
-     "chg": 0.35,
-     "value": "50.113",
-     "note": "Alle 13:01 di mercoledì 2 dicembre, non è una chiusura",
-     "why": "Torna sopra i 50.000 punti dopo un avvio in lieve ribasso; bene Buzzi e Campari, pesa Stellantis.",
+     "chg": 0.98,
+     "value": "50.428",
+     "note": "Chiusura di mercoledì 2 dicembre",
+     "why": "Bene Campari, Unicredit e Unipol; vendite sui titoli tecnologici, con StMicroelectronics in calo dell'1,5%.",
      "story": ""
     },
     {
      "name": "Dax",
-     "chg": 0.9,
-     "value": "25.441",
-     "note": "Chiusura di venerdì 27 novembre",
+     "chg": 0.95,
+     "value": "25.801",
+     "note": "Chiusura di mercoledì 2 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Cac 40",
-     "chg": 0.58,
-     "value": "n.d.",
-     "note": "Chiusura di venerdì 27 novembre",
-     "why": "",
+     "chg": 1.72,
+     "value": "8.359",
+     "note": "Chiusura di mercoledì 2 dicembre",
+     "why": "La migliore Borsa europea della seduta.",
      "story": ""
     },
     {
      "name": "Ftse 100",
-     "chg": 0.84,
-     "value": "10.699",
-     "note": "Chiusura di venerdì 27 novembre",
+     "chg": 1.29,
+     "value": "10.924",
+     "note": "Chiusura di mercoledì 2 dicembre",
      "why": "",
      "story": ""
     }
@@ -72,9 +72,9 @@
    "items": [
     {
      "name": "Stellantis",
-     "chg": -3.55,
+     "chg": -0.96,
      "value": "n.d.",
-     "note": "Alle 13:01 di mercoledì 2 dicembre",
+     "note": "Chiusura di mercoledì 2 dicembre",
      "why": "Uno studio di Ubs sul settore auto ha raffreddato l'entusiasmo della settimana scorsa.",
      "story": ""
     },
@@ -88,9 +88,9 @@
     },
     {
      "name": "Campari",
-     "chg": 1.7,
+     "chg": 2.86,
      "value": "n.d.",
-     "note": "Alle 13:01 di mercoledì 2 dicembre",
+     "note": "Chiusura di mercoledì 2 dicembre",
      "why": "",
      "story": ""
     },
@@ -111,9 +111,9 @@
    "items": [
     {
      "name": "Spread Btp-Bund",
-     "value": "100,2 punti",
-     "note": "Alle 13:01 di mercoledì 2 dicembre",
-     "why": "Il Btp a 10 anni rende il 4,33%, in calo di 2,5 punti base.",
+     "value": "98 punti",
+     "note": "Chiusura di mercoledì 2 dicembre",
+     "why": "Lo spread chiude in calo.",
      "story": ""
     },
     {
@@ -153,8 +153,8 @@
     },
     {
      "name": "Gas TTF",
-     "value": "86 euro/MWh",
-     "note": "Amsterdam, mercoledì 25 novembre, in calo da 92,3 di martedì",
+     "value": "oltre 86 euro/MWh",
+     "note": "Amsterdam, alle 18:35 di mercoledì 2 dicembre, in rialzo",
      "why": "",
      "story": ""
     }
@@ -180,6 +180,14 @@
   {
    "name": "ANSA, Borsa: Milano rimbalza (+0,35%), bene Buzzi e Campari, pesa Stellantis (2 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/borsa-milano-rimbalza-035-bene-buzzi-e-campari-pesa-stellantis_206dc8de-ef24-4675-b356-9377f94923c5.html"
+  },
+  {
+   "name": "ANSA, Borsa: l'Europa chiude positiva, slancio di Parigi a +1,72% (2 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/borsa-leuropa-chiude-positiva-slancio-di-parigi-a-172_95ad38a1-eeb0-4d78-abd1-6fb0e80641b9.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude in rialzo dello 0,98% con Campari e Unicredit in luce (2 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/02/borsa-milano-chiude-in-rialzo-dello-098-con-campari-e-unicredit-in-luce_35f9dd5e-04a5-491b-9a10-fddf9dc8534e.html"
   },
   {
    "name": "ANSA, Il prezzo del gas è in discesa a 86 euro ad Amsterdam (25 novembre)",

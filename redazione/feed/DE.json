@@ -1,10 +1,31 @@
 {
  "code": "DE",
- "asOf": "2026-12-02T09:17:41+00:00",
+ "asOf": "2026-12-02T11:17:34+00:00",
  "items": [
   {
    "source": "Die Zeit",
-   "title": "Vereinigte Nationen: Ecuadors ehemalige Außenministerin Espinosa zieht UN-Kandidatur zurück",
+   "title": "China: China soll laut USA Waffen im Weltraum getestet haben",
+   "desc": "Nach Angaben des US-Verteidigungsministeriums soll China Ende Oktober in der Erdumlaufbahn Waffen getestet haben. Die chinesische Regierung äußerte sich zunächst nicht.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/china-waffentest-weltraum-pentagon-usa-gxe",
+   "at": "2026-12-02T11:09:11+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Benzinkrise: Bundeskabinett beschließt verschärften Spritpreisdeckel ab Januar",
+   "desc": "Im neuen Jahr sollen die Preise für Benzin und Diesel erneut gedeckelt werden. Der Beschluss der Regierung betrifft auch Autobahntankstellen.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-bundesregierung-autobahntankstellen-margen-bundesrat",
+   "at": "2026-12-02T10:58:27+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Innenministerkonferenz: Innenminister wollen Abschiebung obdachloser EU-Bürger erleichtern",
+   "desc": "Auf Initiative Hamburgs will die Innenministerkonferenz über Abschiebungen obdachloser EU-Bürger beraten. Ihnen soll einfacher die Freizügigkeit entzogen werden können.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/abschiebung-obdachlose-eu-buerger-innenministerkonferenz-hamburg-gxe",
+   "at": "2026-12-02T10:49:04+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Vereinte Nationen: Ecuadors ehemalige Außenministerin Espinosa zieht UN-Kandidatur zurück",
    "desc": "María Fernanda Espinosa steht nicht mehr für das Amt der UN-Generalsekretärin zur Verfügung. Sie wolle so eine Einigung auf einen »zeitnahen Führungswechsel« erleichtern.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/maria-fernanda-espinosa-un-generalsekretaerin-rueckzug-antonio-guterres-gxe",
    "at": "2026-12-02T09:13:41+00:00"
@@ -53,7 +74,7 @@
   },
   {
    "source": "Der Spiegel",
-   "title": "Innenministerkonferenz: Obdachlose aus EU-Staaten sollen einfacher abgeschoben werden können",
+   "title": "Bundesländer wollen Obdachlose aus EU-Staaten einfacher abschieben",
    "desc": "Die Innenminister der Bundesländer dringen nach SPIEGEL-Informationen auf eine Einschränkung der EU-Freizügigkeitsregel: Wohnungslose ohne Jobaussicht sollen in ihre Herkunftsländer zurückkehren.",
    "url": "https://www.spiegel.de/politik/deutschland/innenministerkonferenz-obdachlose-aus-eu-staaten-sollen-einfacher-abgeschoben-werden-koennen-a-abfb4957-fd02-4489-8e17-09216eb80e24",
    "at": "2026-12-02T05:23:00+00:00"
@@ -74,7 +95,7 @@
   },
   {
    "source": "Der Spiegel",
-   "title": "News: Trumps Bauprojekte stocken, Verfassungsgericht urteilt über Alois Rainers Entscheidung, Dengue-Fieber auf dem Vormarsch",
+   "title": "News: Donald Trumps Bauprojekte stocken, Alois Rainer, Dengue-Fieber",
    "desc": "In Washington will sich der US-Präsident monumental verewigen. In Deutschland entscheidet das Verfassungsgericht über die Willkür des Agrarministers. Und in den USA ist Warren Buffett gestorben. Das ist die Lage am Mittwochmorgen.",
    "url": "https://www.spiegel.de/politik/deutschland/news-trumps-bauprojekte-stocken-verfassungsgericht-urteilt-ueber-alois-rainers-entscheidung-dengue-fieber-auf-dem-vormarsch-a-555c01f6-e55a-440a-bfff-a844070725f1",
    "at": "2026-12-02T04:38:00+00:00"
@@ -92,6 +113,20 @@
    "desc": "In der Schweiz wurde ein Böllerverbot beschlossen, auch in Deutschland wird das seit Jahren gefordert. Bundesinnenminister Dobrindt sieht ein Verbot jedoch kritisch.",
    "url": "https://www.zeit.de/politik/deutschland/2026-12/boellerverbot-alexander-dobrindt-sprengstoffgesetz-silvester",
    "at": "2026-12-02T02:43:56+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Silvester: Dobrindt erwartet kein Böllerverbot in Deutschland",
+   "desc": "In der Schweiz wurde ein Böllerverbot beschlossen, auch in Deutschland wird das seit Jahren gefordert. Bundesinnenminister Dobrindt sieht ein Verbot jedoch kritisch.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/boellerverbot-alexander-dobrindt-sprengstoffgesetz-silvester",
+   "at": "2026-12-02T02:43:56+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Alexander Dobrindt rechnet nicht mit generellem Böllerverbot",
+   "desc": "Verbotene Kugelbomben und Angriffe auf Beamte an Silvester in Berlin – für Bundesinnenminister Alexander Dobrindt eine untragbare Situation. Von einem generellen Böllerverbot hält der CSU-Politiker trotzdem nichts.",
+   "url": "https://www.spiegel.de/politik/deutschland/alexander-dobrindt-rechnet-nicht-mit-generellem-boellerverbot-a-3c4a6dc4-a803-4337-b655-e3ee6926d462",
+   "at": "2026-12-02T02:04:00+00:00"
   },
   {
    "source": "Die Zeit",
@@ -127,34 +162,6 @@
    "desc": "Verbrenner-Aus, Migration, Russland: Wenn in Spanien Konservative und Rechtsradikale eine Regierung bilden, wird das Auswirkungen auf die Politik der EU haben.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/spanien-eu-rechtsruck-konservative-migrationspolitik-klimaschutz-integration",
    "at": "2026-12-01T19:32:24+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "CDU in Sachsen-Anhalt: Die Nervosität steigt",
-   "desc": "Die AfD bereitet sich auf die Regierungsübernahme vor, die CDU findet keine Linie. Fast alle Parteien fürchten Neuwahlen, genau das könnte Siegmund ins Amt bringen.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/du-fraktion-sachsen-anhalt-magdeburg-ministerpraesident",
-   "at": "2026-12-01T19:27:49+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Jensen Huang: Wir erzählen uns die falsche Geschichte über diesen Mann",
-   "desc": "Jensen Huang scheint unkaputtbar. Aber seine Rückkehr ist keine Heldenstory. Es ist eine Geschichte über versäumte Wettbewerbskontrolle und politische Verantwortung.",
-   "url": "https://www.zeit.de/politik/2026-12/jensen-huang-nvidia-rueckkehr-politische-verantwortung-usa",
-   "at": "2026-12-01T19:21:57+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Russischer Angriff auf die Ukraine: Russland beschädigt wichtige Dnipro-Brücke bei Tscherkassy",
-   "desc": "Russland hat die Ukraine mit Raketen und Marschflugkörpern angegriffen. Viele Brücken wurden gesperrt, der Verkehr zwischen dem West- und Ostteil Kyjiws war gestört.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/russland-angriff-ukraine-raketen-drohnen-bruecke-dnipro-kyjiw",
-   "at": "2026-12-01T18:51:32+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "US-Luftfahrtbehörde FAA: Routerprobleme führten laut US-Luftfahrtbehörde zu Flugstopps",
-   "desc": "Eine Routerinstallation legte Mitte November den Flugverkehr in den USA lahm. Ein Problem in der Glasfaserleitung führte zu einer »Überflutung« des Netzwerkes.",
-   "url": "https://www.zeit.de/politik/2026-12/flugstopp-usa-faa-router-bryan-bedford",
-   "at": "2026-12-01T18:45:54+00:00"
   },
   {
    "source": "Der Spiegel",
@@ -211,20 +218,6 @@
    "desc": "Nachdem ein 22-jähriger Jordanier einen Anschlag angekündigt hatte, befand sich Trier bis zu dessen Ergreifung im Ausnahmezustand. Der Befund am Tag danach: Es bestand offenbar keine reale Gefahr. Von M. Götschenberg und H. Schmidt.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html",
    "at": "2026-12-01T12:29:46+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-   "desc": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
-   "at": "2026-12-01T11:09:47+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
-   "desc": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
-   "at": "2026-12-01T10:52:18+00:00"
   }
  ]
 }

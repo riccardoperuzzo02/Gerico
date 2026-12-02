@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "asOf": "2026-12-02T13:22:37+01:00",
+ "asOf": "2026-12-02T15:41:05+01:00",
  "items": [
   {
    "time": "01:30",
@@ -21,6 +21,26 @@
    "previous": "0,2%",
    "actual": "",
    "impact": "alto"
+  },
+  {
+   "time": "08:45",
+   "country": "Francia",
+   "currency": "EUR",
+   "event": "Saldo del bilancio dello Stato francese",
+   "expected": "",
+   "previous": "-159,2 mld",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "09:00",
+   "country": "Spagna",
+   "currency": "EUR",
+   "event": "Variazione dei disoccupati in Spagna",
+   "expected": "14,2 mila",
+   "previous": "43,1 mila",
+   "actual": "",
+   "impact": "basso"
   },
   {
    "time": "09:40",

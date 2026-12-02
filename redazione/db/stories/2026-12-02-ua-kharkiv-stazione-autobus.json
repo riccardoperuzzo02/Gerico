@@ -1,0 +1,101 @@
+{
+ "title": "Ucraina: attacco russo alla stazione degli autobus di Kharkiv, sei morti",
+ "figure": {
+  "value": "6 morti",
+  "label": "il bilancio dell'attacco a Kharkiv secondo il sindaco"
+ },
+ "section": "mondo",
+ "rank": 4,
+ "status": "live",
+ "summary": "Il sindaco di Kharkiv dice che i morti sono sei e i feriti almeno 12. Mosca dice di aver abbattuto 852 droni ucraini nella notte.",
+ "article": "Un attacco missilistico russo contro la stazione centrale degli autobus di Kharkiv, nell'est dell'Ucraina, ha ucciso sei persone e ne ha ferite almeno 12. Lo ha scritto su Telegram il sindaco Ihor Terekhov, che ha detto che il colpo ha raggiunto il distretto di Osnovianskyi.\n\nNella notte l'aeronautica ucraina ha detto che la Russia ha lanciato 77 droni: 57 sono stati abbattuti e ci sono stati impatti in 12 località. Il viceministro dell'Energia Artem Nekrasov ha detto che gli attacchi alle infrastrutture energetiche hanno lasciato senza corrente otto regioni, e che Kiev e Dnipro hanno restrizioni alla rete per i danni alle apparecchiature. Le autorità ucraine dicono che gli attacchi diurni su Kiev di lunedì hanno ucciso almeno cinque persone e ne hanno ferite 58.\n\nIl ministero della Difesa russo sostiene di aver abbattuto 852 droni ucraini nella notte, su diverse regioni russe, sulla Crimea e sul mar Nero e sul mar d'Azov. La cifra non è verificata in modo indipendente. Il governatore di Bryansk, Yegor Kovalchuk, dice che tre persone sono morte quando un drone ucraino ha colpito un'auto civile; il governatore Yury Slyusar dice che detriti hanno danneggiato due navi commerciali nel mar d'Azov, senza sversamenti di petrolio. Mosca dice anche di aver colpito una nave con carico militare nel mar Nero, un centro di distribuzione del gas a Poltava, centri logistici a Odessa e Chernihiv e un centro dati a Dnipro. Queste affermazioni non sono verificate.\n\nIl segretario di Stato americano Marco Rubio ha avvertito che il rischio di allargamento della guerra ad altri paesi è aumentato. Il segretario generale della Nato Mark Rutte ha detto a Bruxelles, alla riunione dei ministri degli Esteri, che «la Russia deve porre fine a questa guerra».",
+ "facts": [
+  {
+   "text": "Il sindaco Terekhov dice che l'attacco alla stazione degli autobus di Kharkiv ha ucciso sei persone.",
+   "who": [
+    "Ihor Terekhov"
+   ]
+  },
+  {
+   "text": "Il ministero della Difesa russo dice di aver abbattuto 852 droni ucraini nella notte.",
+   "who": [
+    "ministero della Difesa russo"
+   ]
+  },
+  {
+   "text": "L'aeronautica ucraina dice che la Russia ha lanciato 77 droni nella notte, 57 abbattuti.",
+   "who": [
+    "aeronautica ucraina"
+   ]
+  },
+  {
+   "text": "Gli attacchi russi all'energia hanno lasciato senza corrente otto regioni ucraine, secondo il viceministro Nekrasov.",
+   "who": [
+    "Artem Nekrasov"
+   ]
+  }
+ ],
+ "view": "Il bilancio di Kharkiv viene solo dal sindaco; altre fonti indicano cifre diverse per la notte, e non si può dire se riguardino lo stesso attacco. I numeri dei droni li danno le parti e non sono verificati.\n\nDa guardare: lo stato della rete elettrica ucraina in inverno e le reazioni della Nato dopo l'avvertimento di Rubio.",
+ "open": [
+  "Il bilancio di Kharkiv sale oltre i sei morti?",
+  "I droni ucraini abbattuti sono davvero 852?",
+  "Quando sarà ripristinata la corrente nelle otto regioni?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/russian-attack-on-ukraine-s-kharkiv-bus-station-kills-six-wounds-at-least-12-mayor-says",
+   "angle": "La dichiarazione del sindaco di Kharkiv sul bilancio.",
+   "date": "2026-12-02"
+  },
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+   "angle": "I dati di Kiev e di Mosca sulla notte di droni, i danni all'energia, le parole di Rubio e Rutte.",
+   "date": "2026-12-02"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/02/kharkiv-attacco-russo-stazione-autobus/",
+   "angle": "L'attacco di Kharkiv raccontato per il pubblico italiano.",
+   "date": "2026-12-02"
+  }
+ ],
+ "firstSeen": "2026-12-02T13:22:37+01:00",
+ "updated": "2026-12-02T13:22:37+01:00",
+ "change": "",
+ "tags": [
+  "Ucraina",
+  "Russia",
+  "Energia"
+ ],
+ "themes": [
+  "ucraina"
+ ],
+ "places": [
+  "UA",
+  "RU"
+ ],
+ "city": {
+  "name": "Kharkiv",
+  "lat": 49.99,
+  "lon": 36.23
+ },
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {
+   "at": "2026-12-02T13:22:37+01:00",
+   "text": "Prima notizia: attacco russo alla stazione degli autobus di Kharkiv, sei morti."
+  }
+ ]
+}

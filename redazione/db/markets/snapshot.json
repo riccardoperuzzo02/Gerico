@@ -1,7 +1,7 @@
 {
- "asOf": "2026-11-30T07:21:00+01:00",
- "label": "Chiusure di venerdì, in attesa dell'apertura",
- "summary": "Venerdì Wall Street ha chiuso in forte rialzo nella seduta ridotta, con il Nasdaq a +2,31%. In Europa Piazza Affari ha guadagnato l'1,89% e lo spread Btp-Bund è sceso a 104 punti. Sabato i mercati sono chiusi.",
+ "asOf": "2026-12-02T13:22:37+01:00",
+ "label": "Dati di metà giornata",
+ "summary": "A mezzogiorno Piazza Affari sale dello 0,35% e torna sopra i 50.000 punti, con Stellantis in calo del 3,6%. Lo spread Btp-Bund è a 100 punti. Gli indici di Wall Street restano quelli di venerdì 27 novembre: per le sedute successive non ci sono dati verificati.",
  "classes": [
   {
    "key": "indici",
@@ -33,10 +33,10 @@
     },
     {
      "name": "Ftse Mib",
-     "chg": 1.89,
-     "value": "49.276",
-     "note": "Chiusura di venerdì 27 novembre",
-     "why": "Guidano le banche e la difesa; UniCredit +4,27%, Fincantieri +5,72%.",
+     "chg": 0.35,
+     "value": "50.113",
+     "note": "Alle 13:01 di mercoledì 2 dicembre, non è una chiusura",
+     "why": "Torna sopra i 50.000 punti dopo un avvio in lieve ribasso; bene Buzzi e Campari, pesa Stellantis.",
      "story": ""
     },
     {
@@ -71,28 +71,36 @@
    "label": "Azioni",
    "items": [
     {
-     "name": "Fincantieri",
-     "chg": 5.72,
+     "name": "Stellantis",
+     "chg": -3.55,
      "value": "n.d.",
-     "note": "Chiusura di venerdì 27 novembre",
-     "why": "Il comparto difesa guida Piazza Affari.",
+     "note": "Alle 13:01 di mercoledì 2 dicembre",
+     "why": "Uno studio di Ubs sul settore auto ha raffreddato l'entusiasmo della settimana scorsa.",
      "story": ""
     },
     {
-     "name": "UniCredit",
-     "chg": 4.27,
+     "name": "Buzzi",
+     "chg": 2,
      "value": "n.d.",
-     "note": "Chiusura di venerdì 27 novembre",
-     "why": "Le banche guidano il rialzo.",
+     "note": "Alle 13:01 di mercoledì 2 dicembre",
+     "why": "",
      "story": ""
     },
     {
-     "name": "Anthropic",
-     "chg": 11,
-     "value": "91,88 $",
-     "note": "Chiusura di venerdì 27 novembre, rispetto a mercoledì",
-     "why": "Torna sopra gli 83 dollari della quotazione.",
-     "story": "2026-11-28-us-anthropic-sopra-prezzo-quotazione"
+     "name": "Campari",
+     "chg": 1.7,
+     "value": "n.d.",
+     "note": "Alle 13:01 di mercoledì 2 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Amplifon",
+     "chg": -2.13,
+     "value": "n.d.",
+     "note": "Alle 13:01 di mercoledì 2 dicembre",
+     "why": "Pesano i dubbi sulle prospettive dell'intelligenza artificiale.",
+     "story": ""
     }
    ],
    "note": ""
@@ -103,9 +111,17 @@
    "items": [
     {
      "name": "Spread Btp-Bund",
-     "value": "104 punti",
-     "note": "Chiusura di venerdì 27 novembre",
-     "why": "Giovedì aveva chiuso a 107 punti. Il Btp a 10 anni rende il 4,30%.",
+     "value": "100,2 punti",
+     "note": "Alle 13:01 di mercoledì 2 dicembre",
+     "why": "Il Btp a 10 anni rende il 4,33%, in calo di 2,5 punti base.",
+     "story": ""
+    },
+    {
+     "name": "Oat 10 anni",
+     "value": "4,64%",
+     "bp": -6.2,
+     "note": "Alle 13:01 di mercoledì 2 dicembre",
+     "why": "",
      "story": ""
     }
    ],
@@ -162,8 +178,8 @@
    "url": "https://www.teleborsa.it/News/2026/11/27/piazza-affari-maglia-rosa-d-europa-grazie-a-banche-e-difesa-197.html"
   },
   {
-   "name": "Il Post, Azioni Anthropic sopra il prezzo di quotazione (27 novembre)",
-   "url": "https://www.ilpost.it/2026/11/27/azioni-anthropic-chiusura-27-novembre/"
+   "name": "ANSA, Borsa: Milano rimbalza (+0,35%), bene Buzzi e Campari, pesa Stellantis (2 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/02/borsa-milano-rimbalza-035-bene-buzzi-e-campari-pesa-stellantis_206dc8de-ef24-4675-b356-9377f94923c5.html"
   },
   {
    "name": "ANSA, Il prezzo del gas è in discesa a 86 euro ad Amsterdam (25 novembre)",

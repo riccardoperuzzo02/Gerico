@@ -1,13 +1,132 @@
 {
  "code": "FR",
- "asOf": "2026-12-02T11:17:34+00:00",
+ "asOf": "2026-12-02T13:17:36+00:00",
  "items": [
   {
+   "source": "Le Monde",
+   "title": "Accusé de violences sur son ex-compagne, le streameur Fugu a été placé en garde à vue",
+   "desc": "Suivi par 1,3 million d’internautes sur Twitch, Maxime M. est accusé par une autre créatrice de contenu sur Twitch, Helydia, de violences physiques et psychologiques.",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/02/accuse-de-violences-sur-son-ex-compagne-le-streameur-fugu-a-ete-place-en-garde-a-vue_6817543_4408996.html",
+   "at": "2026-12-02T12:49:34+00:00"
+  },
+  {
    "source": "franceinfo",
-   "title": "\"Deux candidats bloqués dans les années 70\" : Jean-Noël Barrot dénonce la volonté de Jean-Luc Mélenchon et de Marine Le Pen de \"faire sortir\" la France de l'Otan",
-   "desc": "Jean-Luc Mélenchon est favorable à ce que la France quitte purement et simplement l'Alliance atlantique quand Marine Le Pen est favorable à une sortie du commandement militaire intégré de l'Otan.",
-   "url": "https://www.franceinfo.fr/monde/otan/deux-candidats-bloques-dans-les-annees-70-jean-noel-barrot-barrot-denonce-la-volonte-de-jean-luc-melenchon-et-de-marine-le-pen-de-faire-sortir-la-france-de-l-otan_8310789.html",
-   "at": "2026-12-02T11:13:00+00:00"
+   "title": "La France doit fortement accélérer son électrification pour atteindre la neutralité carbone à l'horizon 2050, estime RTE",
+   "desc": "Ce constat intervient peu avant un conseil de politique nucléaire, le 8 décembre, qui doit approuver la construction de six nouveaux EPR2 et l'annonce de huit supplémentaires, avant un conseil d'administration d'EDF.",
+   "url": "https://www.franceinfo.fr/environnement/energie/la-france-doit-fortement-accelerer-son-electrification-pour-atteindre-la-neutralite-carbone-a-l-horizon-2050-estime-rte_8311041.html",
+   "at": "2026-12-02T12:47:41+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Surpopulation carcérale : le syndicat national des directeurs pénitentiaires évoque un \"système complètement saturé\" et dénonce des \"injonctions contradictoires\"",
+   "desc": "\"On ne peut pas se poser la question de l'efficacité des prisons et de la surpopulation carcérale sans parler de probation, de l'ensemble des peines alternatives à l'incarcération\", explique Flavie Rault, secrétaire générale du SNDP-CFDT, mercredi sur franceinfo.",
+   "url": "https://www.franceinfo.fr/societe/prisons/surpopulation-carcerale-le-syndicat-national-des-directeurs-penitentiaires-evoque-un-systeme-completement-sature-et-denonce-des-injonctions-contradictoires_8311047.html",
+   "at": "2026-12-02T12:46:27+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Un nouveau texte européen interdit les outils d'intelligence artificielle permettant de générer des deepfakes sexuels",
+   "desc": "C'est une étape supplémentaire de l'AI Act, adopté en 2025. La réglementation européenne interdit désormais les intelligences artificielles qui permettent de générer des images et vidéos présentant des personnes identifiables sur des corps dénudés.",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-nouveau-texte-europeen-contre-les-contenus-pornographiques-generes-par-intelligence-artificielle_8310879.html",
+   "at": "2026-12-02T12:26:17+00:00"
+  },
+  {
+   "source": "France 24",
+   "title": "Data centers en France : le prix de la souveraineté numérique",
+   "desc": "La France a fait du développement de l'économie numérique une priorité, pour que l'Europe rattrape une partie de son retard en la matière, notamment par rapport aux superpuissances américaine et chinoise. Pour cela, des data centers s'installent de plus en plus dans l'Hexagone. Ces installations regroupent les serveurs nécessaires au stockage des données numériques qui servent en partie au développement de l'IA.",
+   "url": "https://www.france24.com/fr/%C3%A9missions/c-est-en-france/20261202-data-centers-en-france-le-prix-de-la-souverainet%C3%A9-num%C3%A9rique",
+   "at": "2026-12-02T12:26:05+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Présidentielle 2027 : Sébastien Chenu annonce avoir saisi la justice à la suite du dîner des candidats de la droite et du centre organisé par Gérard Larcher lundi",
+   "desc": "Le président du groupe Rassemblement national à l'Assemblée nationale accuse Gérard Larcher d'avoir utilisé les moyens du Sénat pour une réunion partisane. L'intéressé affirme avoir payé le dîner de sa poche.",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+   "at": "2026-12-02T12:22:15+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Les tablettes des élèves et des enseignants de la Région Sud Provence-Alpes-Côte d'Azur visées par une cyberattaque",
+   "desc": "\"Cette fuite présumée est particulièrement préoccupante en raison de la présence potentielle de données personnelles concernant de nombreux élèves mineurs\", prévient le site FrenchBreaches, qui a révélé cette attaque.",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-tablettes-des-eleves-et-des-enseignants-de-la-region-sud-provence-alpes-cote-d-azur-visees-par-une-cyberattaque_8311017.html",
+   "at": "2026-12-02T12:20:20+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Ecrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN",
+   "desc": "Cette enquête est ouverte après le dépôt d'une plainte contre X le 10 novembre. Depuis, l'avocat de Jordan Bardella a déclaré envisager un complément de plainte visant directement Mediapart et \"Le Monde\", après la publication de nouveaux éléments par ces deux médias.",
+   "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html",
+   "at": "2026-12-02T12:18:04+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Le secrétaire d'Etat américain Marco Rubio met en garde contre un risque d'extension de la guerre en Ukraine à d'autres pays",
+   "desc": "Un haut responsable du Pentagone avait déjà critiqué les frappes en profondeur ukrainiennes contre la Russie, jugeant qu'elles étaient source d'\"escalade\" du conflit actuel.",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-secretaire-d-etat-americain-marco-rubio-met-en-garde-contre-un-risque-d-extension-de-la-guerre-en-ukraine-a-d-autres-pays_8310972.html",
+   "at": "2026-12-02T12:12:14+00:00"
+  },
+  {
+   "source": "France 24",
+   "title": "Élection présidentielle 2027 : la primaire dans l'impasse, David Lisnard perce dans les sondages",
+   "desc": "Pour la première fois, David Lisnard s'impose comme le seul candidat de droite capable de se hisser au second tour de l'élection présidentielle, selon le dernier sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio. Le maire de Cannes bouscule les ambitions d'Édouard Philippe, qui décroche. Un constat qui intervient alors que la primaire de la droite et du centre semble dans l'impasse.",
+   "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261202-%C3%A9lection-pr%C3%A9sidentielle-2027-la-primaire-dans-l-impasse-david-lisnard-perce-dans-les-sondages",
+   "at": "2026-12-02T12:04:25+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Le télescope Gaia livre la cartographie la plus complète de la Voie lactée",
+   "desc": "Le télescope a notamment permis ⁠l’identification de ‌23 trous noirs dormants liés gravitationnellement à une étoile compagne dans ce que les astronomes appellent un système binaire.",
+   "url": "https://www.lemonde.fr/sciences/article/2026/12/02/le-telescope-gaia-livre-la-cartographie-la-plus-complete-de-la-voie-lactee_6817541_1650684.html",
+   "at": "2026-12-02T12:03:45+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Blocage de l'autoroute A20 : \"Des petites surprises au programme\", les agriculteurs de la CR menacent d'étendre le mouvement aux routes secondaires",
+   "desc": "Les agriculteurs de la Coordination rurale du Lot bloquent l'autoroute A20, à hauteur de Montfaucon, depuis mardi 1er décembre 2026. Hausse des charges, manque de fourrage, baisse des revenus, Clément Desport, coprésident du syndicat, nous a expliqué les raisons de cette mobilisation et les revendications des exploitants.",
+   "url": "https://france3-regions.franceinfo.fr/occitanie/lot/cahors/blocage-de-l-autoroute-a20-des-petites-surprises-au-programme-les-agriculteurs-de-la-cr-menacent-d-etendre-le-mouvement-aux-routes-secondaires-3459383.html",
+   "at": "2026-12-02T12:01:17+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Le petit Grégory américain\" : on vous raconte l'histoire du meurtre non élucidé de JonBenét Ramsey, 6 ans, au cœur d'une nouvelle série Netflix",
+   "desc": "La mini-miss, célébrité locale, a été retrouvée morte le 26 décembre 1996 à Boulder dans le Colorado, dans la cave du domicile familial. Un crime resté sans réponse, qui fascine toujours les Etats-Unis.",
+   "url": "https://www.franceinfo.fr/culture/series/netflix/le-petit-gregory-americain-on-vous-raconte-l-histoire-du-meurtre-non-elucide-de-jonbenet-ramsey-6-ans-au-c-ur-d-une-nouvelle-serie-netflix_8301855.html",
+   "at": "2026-12-02T11:44:41+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Les ex-dirigeants de Frichti poursuivis pour travail dissimulé et emploi illégal d’étrangers ont été relaxés",
+   "desc": "L’ancienne présidente et l’ex-directeur général de la plateforme de livraison liquidée en 2023 avaient été jugés en septembre. A rebours des décisions rendues dans les dossiers Deliveroo, Foodora ou Take Eat Easy, le tribunal a estimé que les coursiers étaient bien des indépendants.",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/les-ex-dirigeants-de-frichti-poursuivis-pour-travail-dissimule-et-emploi-illegal-d-etrangers-ont-ete-relaxes_6817538_3234.html",
+   "at": "2026-12-02T11:43:20+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "La cuisine chinoise entre au patrimoine immatériel de l’Unesco",
+   "desc": "Elle rejoint ainsi le repas gastronomique français, les traditions culinaires des Japonais, la cuisine traditionnelle mexicaine, ou encore la cuisine italienne, déjà classés. Parmi les autres traditions et coutumes inscrites cette semaine figure aussi une fête française.",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/02/la-cuisine-chinoise-entre-au-patrimoine-immateriel-de-l-unesco_6817537_3246.html",
+   "at": "2026-12-02T11:34:09+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Trois élèves déclarés \"inaptes à la fonction\" après des signalements de messages racistes dans une école de police de Seine-et-Marne",
+   "desc": "Deux élèves étaient soupçonnés d'avoir publié dans une discussion WhatsApp la photo d'un mannequin représentant un policier allemand faisant un salut nazi. Un troisième était soupçonné d'avoir écrit \"ne pas vouloir donner son sang à des immigrés\".",
+   "url": "https://www.franceinfo.fr/faits-divers/police/trois-eleves-declares-inaptes-a-la-fonction-apres-des-signalements-de-messages-racistes-dans-une-ecole-de-police-de-seine-et-marne_8310747.html",
+   "at": "2026-12-02T11:32:04+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "André Dussollier, en père envahissant pour ses enfants dans \"Claude\" : \"C'est l'inverse de Tanguy\"",
+   "desc": "Tous les jours, une personnalité s'invite dans le monde d'Élodie Suigo. Mercredi 2 décembre 2026, le comédien André Dussollier. Il est à l'affiche du film, \"Claude\", de Clément Michel.",
+   "url": "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/andre-dussollier-en-pere-envahissant-pour-ses-enfants-dans-claude-c-est-l-inverse-de-tanguy_8287415.html",
+   "at": "2026-12-02T11:29:21+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Le Biou d’Arbois, fête du vin dans le Jura, inscrite au patrimoine de l'humanité de l'Unesco",
+   "desc": "Organisé le premier week-end de septembre, le Biou \"est à la fois une fête, une cérémonie et un objet\", selon le ministère de la Culture.",
+   "url": "https://www.franceinfo.fr/culture/patrimoine/le-biou-d-arbois-fete-du-vin-dans-le-jura-inscrite-au-patrimoine-de-l-humanite-de-l-unesco_8310810.html",
+   "at": "2026-12-02T11:20:56+00:00"
   },
   {
    "source": "franceinfo",
@@ -18,38 +137,24 @@
   },
   {
    "source": "Le Monde",
-   "title": "Cisjordanie occupée : le pape, Léon XIV, dénonce des attaques « à caractère raciste et antichrétien » de lieux de culte par des colons israéliens",
-   "desc": "Mardi, des assaillants ont incendié une église et le véhicule d’un prêtre, tenté de mettre le feu à un autre lieu de culte catholique et vandalisé un monastère dans le territoire palestinien occupé illégalement par plus de 500 000 Israéliens.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/02/cisjordanie-occupee-le-pape-leon-xiv-denonce-des-attaques-a-caractere-raciste-et-antichretien-de-lieux-de-culte-par-des-colons-israeliens_6817534_3210.html",
-   "at": "2026-12-02T11:05:44+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce la « terreur russe pour la terreur » après un bombardement meurtrier à Kharkiv",
-   "desc": "La frappe a été menée « délibérément le matin, alors que de nombreuses personnes attendaient le départ de leur bus », a dénoncé le chef de l’Etat, annonçant que six personnes avaient été tuées et treize autres blessées dans une frappe russe contre une gare routière.",
+   "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce la « terreur pour la terreur » de la part de la Russie, après un bombardement meurtrier à Kharkiv",
+   "desc": "La frappe a été menée « délibérément le matin, alors que de nombreuses personnes attendaient le départ de leur bus », a dénoncé le chef de l’Etat, annonçant que six personnes avaient été tuées, et 13 autres, blessées, dans une frappe russe contre une gare routière.",
    "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-terreur-russe-pour-la-terreur-apres-un-bombardement-meurtrier-a-kharkiv_6816226_3210.html",
    "at": "2026-12-02T10:59:30+00:00"
   },
   {
    "source": "franceinfo",
-   "title": "\"C'est très humiliant d'en être arrivé là\" : à Kiev, la précarité touche de plus en plus de personnes",
-   "desc": "Les frappes russes, qui s'intensifient sur la capitale ukrainienne, provoquent des coupures d'électricité qui aggravent la précarité des habitants.",
-   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/c-est-tres-humiliant-d-en-etre-arrive-la-a-kiev-la-precarite-touche-de-plus-en-plus-de-personnes_8310603.html",
-   "at": "2026-12-02T10:38:43+00:00"
+   "title": "Budget : \"La censure n'est ni acquise, mais pas non plus exclue\", affirme le député RN Thomas Ménagé",
+   "desc": "Invité du \"7.40\" mercredi 2 décembre, Thomas Ménagé, porte-parole du Rassemblement national, est revenu sur les négociations budgétaires avec Sébastien Lecornu. Le député du Loiret a également évoqué le déplacement de Marine Le Pen en Italie dimanche, à l'occasion du festival du parti de Giorgia Meloni.",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mercredi-02-decembre-2026_8291222.html",
+   "at": "2026-12-02T10:58:05+00:00"
   },
   {
    "source": "Le Monde",
-   "title": "Au siège de l’OTAN, Jean-Noël Barrot dénonce l’intention de Jean-Luc Mélenchon et de Marine Le Pen de quitter l’Alliance",
-   "desc": "Pour le chef de la diplomatie française, les candidats de La France insoumise et du Rassemblement national formulent des propositions « totalement anachroniques », dont la mise en œuvre serait perçue comme une « lâche trahison ».",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/02/au-siege-de-l-otan-jean-noel-barrot-denonce-l-intention-de-jean-luc-melenchon-et-de-marine-le-pen-de-quitter-l-alliance_6817529_823448.html",
-   "at": "2026-12-02T10:26:18+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "PMA : l’autorisation du diagnostic préimplantatoire des aneuploïdies, un test génétique sur les embryons, en débat à l’Assemblée nationale",
-   "desc": "Cette technique permettant de savoir si un embryon est porteur d’anomalies chromosomiques, utile principalement dans le cadre des procréations médicalement assistées, demeure proscrite en France sauf exceptions. Un projet de loi propose d’en élargir la pratique.",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/02/pma-l-autorisation-du-diagnostic-preimplantatoire-des-aneuploidies-un-test-genetique-sur-les-embryons-en-debat-a-l-assemblee-nationale_6817528_3224.html",
-   "at": "2026-12-02T10:21:24+00:00"
+   "title": "La raffinerie nigériane de Dangote entre en Bourse, les actionnaires reçoivent 1,5 milliard de dollars de dividendes dès le premier jour",
+   "desc": "Le titre de la mégaraffinerie de Lagos a grimpé de 24 % au premier jour de sa cotation, mardi, au Nigéria. Environ 4 millions de souscripteurs se sont manifestés dans 123 pays.",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/la-raffinerie-nigeriane-de-dangote-entre-en-bourse-les-actionnaires-recoivent-1-5-milliard-de-dollars-de-dividendes-des-le-premier-jour_6817530_3234.html",
+   "at": "2026-12-02T10:30:04+00:00"
   },
   {
    "source": "franceinfo",
@@ -57,13 +162,6 @@
    "desc": "Le président du Sénat, Gérard Larcher, demande notamment un changement de la loi pour interdire le mariage lorsqu'un des futurs époux est en situation irrégulière.",
    "url": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html",
    "at": "2026-12-02T10:20:20+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Trois élèves déclarés \"inaptes à la fonction\" après des signalements de messages racistes dans une école de police de Seine-et-Marne",
-   "desc": "Deux élèves étaient soupçonnés d'avoir publié dans une discussion WhatsApp la photo d'un mannequin représentant un policier allemand faisant un salut nazi. Un troisième était soupçonné d'avoir écrit \"ne pas vouloir donner son sang à des immigrés\".",
-   "url": "https://www.franceinfo.fr/faits-divers/police/trois-eleves-declares-inaptes-a-la-fonction-apres-des-signalements-de-messages-racistes-dans-une-ecole-de-police-de-seine-et-marne_8310747.html",
-   "at": "2026-12-02T10:18:36+00:00"
   },
   {
    "source": "franceinfo",
@@ -88,17 +186,17 @@
   },
   {
    "source": "franceinfo",
-   "title": "Le chanteur ougandais Jose Chameleone, très populaire en Afrique de l'Est, est mort à 47 ans",
-   "desc": "Joseph Mayanja, de son vrai nom, devait célébrer cette semaine ses vingt-cinq ans de carrière, couronnée de nombreux prix régionaux.",
-   "url": "https://www.franceinfo.fr/culture/musique/le-chanteur-ougandais-jose-chameleone-tres-populaire-en-afrique-de-l-est-est-mort-a-47-ans_8310777.html",
-   "at": "2026-12-02T10:07:23+00:00"
-  },
-  {
-   "source": "franceinfo",
    "title": "En Californie, les pluies torrentielles sèment la panique, un homme est porté disparu",
    "desc": "Aux Etats-Unis, le sud de la Californie est en proie à d'importantes inondations depuis lundi. Des pluies d'une rare intensité ont causé de nombreux dégâts matériels et un homme de 72 ans est porté disparu. La maire de Los Angeles a appelé les habitants à la plus grande prudence.",
    "url": "https://www.franceinfo.fr/monde/usa/etats-unis-des-pluies-torrentielles-provoquent-d-importantes-inondations-dans-le-sud-de-la-californie_8310783.html",
    "at": "2026-12-02T10:04:01+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Le Maroc veut produire du matériel militaire à grande échelle avec l’appui d’Israël",
+   "desc": "Premier importateur d’armes en Afrique entre 2021 et 2025, le royaume s’est lancé dans l’industrie de défense. Il ambitionne de générer près de 4,5 milliards d’euros de revenus avec la production locale d’armement d’ici à 2035. Israel Aerospace Industries et Elbit Systems, deux géants israéliens de l’armement, ont annoncé soutenir cette stratégie.",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/02/le-maroc-veut-produire-du-materiel-militaire-a-grande-echelle-avec-l-appui-d-israel_6817523_3212.html",
+   "at": "2026-12-02T10:00:22+00:00"
   },
   {
    "source": "Le Monde",
@@ -122,32 +220,11 @@
    "at": "2026-12-02T09:55:12+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "La scandaleuse déshumanisation des Palestiniens",
-   "desc": "En représailles à l’attaque terroriste du Hamas le 7 octobre 2023, les autorités israéliennes ont transformé leurs prisons en enfer pour les Palestiniens. Mais les rapports des organisations de défense des droits humains ou les enquêtes de la presse n’ébranlent pas l’impunité qu’accordent à Israël de nombreux pays occidentaux.",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/02/la-scandaleuse-deshumanisation-des-palestiniens_6817519_3232.html",
-   "at": "2026-12-02T09:45:04+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "\"Il y a un besoin très urgent d'aides dans l'élevage\" : la Coordination rurale du Lot bloque l'A20 et menace d'étendre le mouvement aux routes secondaires",
-   "desc": "Les agriculteurs de la Coordination rurale du Lot bloquent l'autoroute A20, à hauteur de Montfaucon, depuis mardi 1er décembre 2026. Hausse des charges, manque de fourrage, baisse des revenus, Clément Desport, coprésident du syndicat, nous a expliqué les raisons de cette mobilisation et les revendications des exploitants.",
-   "url": "https://france3-regions.franceinfo.fr/occitanie/lot/cahors/blocage-de-l-autoroute-a20-des-petites-surprises-au-programme-les-agriculteurs-de-la-cr-menacent-d-etendre-le-mouvement-aux-routes-secondaires-3459383.html",
-   "at": "2026-12-02T09:38:17+00:00"
-  },
-  {
    "source": "franceinfo",
    "title": "\"Une révolution silencieuse dans l'astronomie\" : grâce à la sonde Gaïa, la plus belle carte de la Voie lactée vient d'être publiée",
    "desc": "Cette carte, mise à disposition du grand public, permet d'observer les mouvements des étoiles, d'après les données envoyées par le télescope spatial européen.",
    "url": "https://www.franceinfo.fr/sciences/espace/une-revolution-silencieuse-dans-l-astronomie-grace-au-satellite-gaia-la-plus-belle-carte-de-la-voie-lactee-vient-d-etre-publiee_8310750.html",
    "at": "2026-12-02T09:25:09+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Mort de Michael Caine : de \"Zulu\" à \"Batman Begins\", le géant du cinéma britannique en huit films",
-   "desc": "Sa voix et sa prestance ont fait de ses incarnations des expériences singulières pour tous ceux qui l'ont découvert sur grand écran au cours de plus de sept décennies consacrées à la comédie et désormais saluées avec émotion.",
-   "url": "https://www.franceinfo.fr/culture/cinema/mort-de-michael-caine-de-zulu-a-batman-begins-le-geant-du-cinema-britannique-en-huit-films_8310462.html",
-   "at": "2026-12-02T09:16:16+00:00"
   },
   {
    "source": "franceinfo",
@@ -165,52 +242,17 @@
   },
   {
    "source": "franceinfo",
-   "title": "En Guadeloupe, dix personnes placées en détention provisoire, soupçonnées de vols à main armée et de tirs sur des militaires du GIGN",
-   "desc": "Une organisation criminelle soupçonnée d'avoir commis plusieurs vols à main armée sur l'ensemble du territoire guadeloupéen a été démantelée par les gendarmes de la section de recherches de Pointe-à-Pitre. Dix personnes ont été mises en examen et placées en détention provisoire. Plusieurs d'entre elles sont suspectées d'être impliquées dans les tirs qui ont blessé deux militaires de l'antenne du GIGN, le 10 octobre dernier.",
-   "url": "https://la1ere.franceinfo.fr/guadeloupe/vols-a-main-armee-et-tirs-sur-le-gign-en-guadeloupe-dix-suspects-places-en-detention-provisoire-1763456.html",
-   "at": "2026-12-02T08:42:53+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts",
-   "desc": "Mardi, Moscou avait tiré 40 missiles et lancé une centaine de drones sur l'Ukraine, au cours d'une rare attaque en plein jour qui a fait au moins cinq morts à Kiev",
-   "url": "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html",
-   "at": "2026-12-02T08:42:47+00:00"
+   "title": "\"Sur l'Otan, sur l'Ukraine et sur l'Europe, je souscris à chaque mot de l'accord\" avec LFI pour la présidentielle, affirme Marine Tondelier",
+   "desc": "La secrétaire nationale des Écologistes a annoncé lundi un accord avec La France insoumise. Invitée mercredi sur franceinfo, elle dit souhaiter \"faire campagne pour que Jean-Luc Mélenchon gagne\" la présidentielle.",
+   "url": "https://www.franceinfo.fr/elections/sur-l-otan-sur-l-ukraine-et-sur-l-europe-je-souscris-a-chaque-mot-de-l-accord-avec-lfi-pour-la-presidentielle-affirme-marine-tondelier_8310681.html",
+   "at": "2026-12-02T08:27:29+00:00"
   },
   {
    "source": "Le Monde",
-   "title": "Présidentielle 2027 : des candidats sans vision pour le tourisme, secteur-clé de l’économie française",
-   "desc": "Fiscalité, emploi, climat… Sept prétendants à l’Elysée ont déroulé des propositions rarement spécifiques au secteur lors d’un grand oral organisé mardi à Paris.",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/02/presidentielle-2027-des-candidats-sans-vision-pour-le-tourisme-secteur-cle-de-l-economie-francaise_6817510_3234.html",
-   "at": "2026-12-02T08:30:09+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "En déplacement en Martinique, Jordan Bardella rappelle le programme du RN concernant les prisons",
-   "desc": "Pas de bain de foule ni de meeting, mais une visite de prison pour le président du RN, qui termine un déplacement de 48 heures en Martinique. Le département, en 2022, avait majoritairement voté Marine Le Pen au second tour, mais Jean-Luc Mélenchon était arrivé en tête au premier tour.",
-   "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-en-deplacement-aux-antilles-a-visite-la-prison-de-la-martinique_8310657.html",
-   "at": "2026-12-02T08:25:02+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
-   "desc": "Le projet d'accord entre les Écologistes et La France doit encore être validé par les militants écologistes mi-décembre.",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
-   "at": "2026-12-02T08:16:39+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "TotalEnergies se renforce dans les énergies renouvelables en Allemagne en achetant la firme solaire Enerparc",
-   "desc": "L’acquisition de la firme allemande devrait permettre au groupe français de doubler ses capacités renouvelables installées en Europe.",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/02/totalenergies-se-renforce-dans-les-energies-renouvelables-en-allemagne-en-achetant-la-firme-solaire-enerparc_6817507_3234.html",
-   "at": "2026-12-02T08:00:53+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "La Papouasie-Nouvelle-Guinée rejette l’indépendance de l’île de Bougainville",
-   "desc": "Malgré cette décision, les autorités locales de l’île du Pacifique prévoient une déclaration d’autonomie pour septembre 2027.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/02/la-papouasie-nouvelle-guinee-rejette-l-independance-de-l-ile-de-bougainville_6817503_3210.html",
-   "at": "2026-12-02T07:55:51+00:00"
+   "title": "World Liberty Financial, la société de cryptomonnaies soutenue par la famille Trump, dans la tourmente",
+   "desc": "La panique s’est emparée des investisseurs lorsque la valeur du jeton émis par la structure de « finance décentralisée », portée par le clan du président américain, a été divisée par deux en l’espace d’un week-end.",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/la-societe-de-cryptomonnaies-soutenue-par-la-famille-trump-dans-la-tourmente_6817506_3234.html",
+   "at": "2026-12-02T08:00:06+00:00"
   },
   {
    "source": "France 24",
@@ -218,13 +260,6 @@
    "desc": "Le chirurgien français Alain Carpentier, pionnier de la chirurgie cardiaque et concepteur du cœur artificiel Carmat, est décédé mardi à l'âge de 93 ans, a indiqué sa famille à l'AFP. À partir de la fin des années 1960, le Professeur Carpentier a révolutionné la chirurgie des valves cardiaques avant de se consacrer à la conception d'un cœur artificiel pour pallier la pénurie de greffons.",
    "url": "https://www.france24.com/fr/france/20261202-le-chirurgien-alain-carpentier-pionnier-du-c%C5%93ur-artificiel-est-mort-%C3%A0-l-%C3%A2ge-de-93-ans",
    "at": "2026-12-02T07:22:25+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Emmanuel Macron ne ferme pas la porte à une nouvelle candidature à la présidentielle en 2032, sans savoir s'il sera \"la bonne personne au bon moment\"",
-   "desc": "\"Il est trop tôt pour savoir\" s'il se représentera, a insisté le chef de l'Etat, auquel la Constitution interdit de briguer un troisième mandat consécutif.",
-   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310618.html",
-   "at": "2026-12-02T06:57:10+00:00"
   },
   {
    "source": "franceinfo",
@@ -242,31 +277,17 @@
   },
   {
    "source": "franceinfo",
-   "title": "Le chirurgien français Alain Carpentier, concepteur du cœur artificiel Carmat, est mort à l'âge de 93 ans",
-   "desc": "Marquée par des revers techniques et financiers, l'entreprise de prothèse cardiaque qu'il avait créée a été placée en liquidation judiciaire début 2026.",
-   "url": "https://www.franceinfo.fr/sante/le-chirurgien-francais-alain-carpentier-concepteur-du-c-ur-artificiel-carmat-est-mort-a-l-age-de-93-ans_8310594.html",
-   "at": "2026-12-02T06:12:13+00:00"
+   "title": "Plus diplômés, mieux payés, mais plombés par l'immobilier… Découvrez comment la vie des trentenaires a changé en trente ans",
+   "desc": "Les trentenaires bénéficient aujourd’hui d’une situation professionnelle plus favorable qu'au milieu des années 1990. Mais la flambée des prix de l’immobilier a profondément bouleversé les perspectives d'ascension sociale. Franceinfo a comparé une vingtaine d'indicateurs pour mesurer ce qui a changé en l'espace d’une génération.",
+   "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/travail-et-handicap/infographie-plus-diplomes-mieux-payes-mais-plombes-par-l-immobilier-decouvrez-comment-la-vie-des-trentenaires-a-change-en-30-ans_8288429.html",
+   "at": "2026-12-02T05:51:33+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "\"Il y a un aveuglement très volontaire\" : le patron de Nvidia Jensen Huang jugé \"très naïf\" face à la Chine après une audition devant le Congrès américain",
-   "desc": "Le PDG de ce concepteur de puces clés pour le développement de l'intelligence artificielle a assuré n'avoir jamais communiqué à sa maîtresse, soupçonné d'espionnage pour le compte de la Chine, des informations \"sensibles ou confidentielles\" sur son entreprise \"ou quoi que ce soit d'autre\".",
-   "url": "https://www.franceinfo.fr/internet/nvidia/il-y-a-un-aveuglement-tres-volontaire-le-patron-de-nvidia-jensen-huang-juge-tres-naif-face-a-la-chine-apres-son-audition-devant-le-congres-americain_8310504.html",
-   "at": "2026-12-02T05:47:45+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Emmanuel Macron va annoncer \"dans quelques jours\" la construction de huit nouveaux réacteurs nucléaires en France",
-   "desc": "En 2022, le chef de l'Etat avait déjà lancé un projet de construction de six réacteurs de nouvelle génération EPR2, dont le coût est estimé à plus de 70 milliards d'euros et dont les deux premiers doivent entrer en service en 2038.",
-   "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-va-annoncer-dans-quelques-jours-la-construction-de-huit-nouveaux-reacteurs-nucleaires-en-france_8310525.html",
-   "at": "2026-12-02T05:25:34+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "\"On peut tout imaginer\" : les progrès de l'intelligence artificielle menacent-ils le chiffrement, essentiel à la confidentialité de nos échanges sur internet ?",
-   "desc": "Les spécialistes sont engagés dans une course contre la montre pour renforcer les techniques de chiffrement, indispensables pour sécuriser nos communications. Les évolutions de l'IA ne représentent pas encore une menace, mais elles incitent à accélérer.",
-   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/on-peut-tout-imaginer-les-progres-de-l-intelligence-artificielle-menacent-ils-le-chiffrement-essentiel-a-la-confidentialite-de-nos-echanges-sur-internet_8299857.html",
-   "at": "2026-12-02T05:04:30+00:00"
+   "source": "Le Monde",
+   "title": "Ford ferme son usine historique de Cologne, en Allemagne",
+   "desc": "Le constructeur américain cessera de produire des véhicules à Cologne en juin 2028. Il juge que l’Allemagne est devenu le pays « le plus cher du monde » pour la production automobile.",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/ford-ferme-son-usine-historique-de-cologne-en-allemagne_6817494_3234.html",
+   "at": "2026-12-02T05:30:04+00:00"
   },
   {
    "source": "franceinfo",
@@ -277,20 +298,6 @@
   },
   {
    "source": "Le Monde",
-   "title": "« On nous a dit qu’il fallait doubler les postes d’insertion, et maintenant, qu’il faut tout stopper » : les structures d’insertion vers l’emploi déstabilisées par les baisses de financement de l’Etat",
-   "desc": "Les entreprises, les agences de travail temporaire et les associations d’insertion par l’activité économique se voient contraintes de redimensionner leurs activités ou d’embaucher des CDI classiques à la place de personnes en difficulté, au risque de mettre à mal leur raison d’être.",
-   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/02/on-nous-a-dit-qu-il-fallait-doubler-les-postes-d-insertion-et-maintenant-qu-il-faut-tout-stopper-les-structures-d-insertion-vers-l-emploi-destabilisees-par-les-baisses-de-financement-de-l-etat_6817492_6768900.html",
-   "at": "2026-12-02T05:00:22+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
-   "desc": "Ces derniers jours, le chef de l’Etat est intervenu à plusieurs reprises dans le débat politique. Les prémices d’une activité qui ne devrait pas faiblir d’ici à la fin de son mandat. Il n’écarte pas l’idée de se représenter à partir de 2032.",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
-   "at": "2026-12-02T05:00:12+00:00"
-  },
-  {
-   "source": "Le Monde",
    "title": "Après la défaite des socialistes en Espagne, jamais l’Union européenne n’a été aussi à droite",
    "desc": "Les sociaux-démocrates ne sont aujourd’hui plus au pouvoir que dans trois des vingt-sept Etats membres de l’Union. L’extrême droite est déjà présente dans sept gouvernements du Vieux Continent, et le cycle électoral en 2027 – comme en France, en Italie ou en Pologne – pourrait encore en renforcer l’influence.",
    "url": "https://www.lemonde.fr/international/article/2026/12/02/apres-la-defaite-de-pedro-sanchez-en-espagne-jamais-l-union-europeenne-n-a-ete-aussi-a-droite_6817491_3210.html",
@@ -298,24 +305,24 @@
   },
   {
    "source": "Le Monde",
-   "title": "Les contenus générés par IA et destinés aux clients de l’UE doivent désormais être marqués d’un filigrane",
-   "desc": "A partir de mercredi, l’AI Act oblige les éditeurs d’intelligence artificielle à inclure sur les photos, les vidéos et les textes générés un marquage invisible à l’œil nu, aussi difficile à effacer que possible.",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/02/les-contenus-generes-par-ia-doivent-desormais-etre-marques-d-un-filigrane-dans-l-union-europeenne_6817488_4408996.html",
-   "at": "2026-12-02T05:00:00+00:00"
+   "title": "Entre colère des salariés et fronde patronale, les négociations salariales se tiennent dans un climat social tendu",
+   "desc": "Avec des salariés et des syndicats dans la rue et la pression du gouvernement sur les entreprises, l’enjeu des augmentations de salaires est au cœur de multiples batailles ces dernières semaines.",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/entre-colere-des-salaries-et-fronde-patronale-les-negociations-salariales-se-tiennent-dans-un-climat-social-tendu_6817486_3234.html",
+   "at": "2026-12-02T04:55:04+00:00"
   },
   {
    "source": "Le Monde",
-   "title": "Les films à l’affiche : « Fatherland », « Un peu avant minuit », « Les Horizons disparus », « 27 ans et demi »…",
-   "desc": "Chaque mercredi dans La Matinale, les rédacteurs cinéma du « Monde » livrent leurs critiques des œuvres à voir en salle. Aujourd’hui, notamment, le retour ambigu et douloureux du Prix Nobel de littérature Thomas Mann et de sa fille dans l’Allemagne de l’après-guerre.",
-   "url": "https://www.lemonde.fr/cinema/article/2026/12/02/les-films-a-l-affiche-fatherland-un-peu-avant-minuit-les-horizons-disparus-27-ans-et-demi_6817474_3476.html",
-   "at": "2026-12-02T03:45:08+00:00"
+   "title": "Les écoles d’art en danger de disparition, d’Aix-en-Provence et Marseille à Dunkerque",
+   "desc": "La crise frappe à des degrés divers l’ensemble des 33 établissements territoriaux, dont les étudiants se mobilisent depuis deux mois au diapason du mouvement lycéen.",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/02/les-ecoles-d-art-en-danger-de-disparition-d-aix-en-provence-et-marseille-a-dunkerque_6817485_3246.html",
+   "at": "2026-12-02T04:45:04+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
-   "desc": "Le Premier ministre évoquera lors du Conseil des ministres, mercredi, \"la perspective d'engager la responsabilité du gouvernement\" pour adopter le budget 2027.",
-   "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html",
-   "at": "2026-12-01T22:46:36+00:00"
+   "source": "Le Monde",
+   "title": "Caroline Huppert à la recherche de son film perdu sur Alice Guy, la pionnière du cinéma",
+   "desc": "Le 4 décembre, une série consacrée au destin de la première femme cinéaste de l’histoire sera disponible sur HBO Max. Mais ce biopic n’est pas le tout premier. En 1983, un téléfilm de la réalisatrice française était diffusé à la télévision. Une fiction sur laquelle l’autrice ne peut plus faire valoir ses droits.",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/02/caroline-huppert-a-la-recherche-de-son-film-perdu-sur-alice-guy-la-pionniere-du-cinema_6817477_4500055.html",
+   "at": "2026-12-02T04:00:08+00:00"
   },
   {
    "source": "France 24",
@@ -344,20 +351,6 @@
    "desc": "L’accord annoncé lundi soir entre La France insoumise et Les Écologistes prévoit le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon pour l’élection présidentielle de 2027. Au terme de douze jours de négociations, LFI a accepté plusieurs inflexions sur l’international. Mais certains doutent que le candidat insoumis respecte totalement l’accord. Ce dernier a clarifié les choses mardi soir en affirmant être \"personnellement engagé par l'accord, au mot près\".",
    "url": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
    "at": "2026-12-01T20:02:58+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Disparition de Marion Wagon : ce que l'on sait de l'agriculteur qui possède la propriété sur laquelle des fouilles sont menées",
-   "desc": "Les enquêteurs ont repris mardi des fouilles censées durer \"plusieurs jours\", à une dizaine de kilomètres d'Agen, dans le cadre de l'enquête sur la disparition de Marion Wagon en 1996. Elle était âgée de 10 ans.",
-   "url": "https://www.franceinfo.fr/faits-divers/disparition-de-marion-wagon-ce-que-l-on-sait-de-l-agriculteur-qui-possede-la-propriete-sur-laquelle-des-fouilles-sont-menees_8309697.html",
-   "at": "2026-12-01T18:34:57+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Pourquoi Nicolas Sarkozy, Claude Guéant et Brice Hortefeux sont condamnés à verser 5 millions d'euros à l'Etat libyen et des dommages et intérêts aux autres parties civiles",
-   "desc": "La cour d'appel de Paris a considéré que le régime libyen qui a succédé à Mouammar Kadhafi \"était légitime à demander des comptes\". Elle a aussi condamné l'ex-chef de l'Etat et ses anciens collaborateurs à verser 7 000 euros à chaque proche de victime de l'attentat du DC-10.",
-   "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/pourquoi-nicolas-sarkozy-claude-gueant-et-brice-hortefeux-sont-condamnes-a-verser-5-millions-d-euros-a-l-etat-libyen-et-des-dommages-et-interets-aux-autres-parties-civiles_8308287.html",
-   "at": "2026-12-01T16:08:33+00:00"
   }
  ]
 }

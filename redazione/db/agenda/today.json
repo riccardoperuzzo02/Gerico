@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "asOf": "2026-12-03T12:11:08+01:00",
+ "asOf": "2026-12-03T15:41:34+01:00",
  "items": [
   {
    "time": "09:15",
@@ -98,8 +98,8 @@
    "currency": "USD",
    "event": "Richieste di sussidi di disoccupazione",
    "expected": "192 mila",
-   "previous": "189 mila",
-   "actual": "",
+   "previous": "191 mila",
+   "actual": "181 mila",
    "impact": "alto"
   },
   {
@@ -147,6 +147,10 @@
   {
    "name": "Forex Factory, calendario della settimana",
    "url": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "name": "Teleborsa, richieste sussidi disoccupazione Usa (3 dicembre)",
+   "url": "https://www.teleborsa.it/News/2026/12/03/usa-richieste-sussidi-disoccupazione-in-calo-a-181-mila-unita-161.html"
   },
   {
    "name": "CNBC, Jensen Huang e il Congresso (3 dicembre)",

@@ -1,20 +1,55 @@
 {
  "code": "US",
- "asOf": "2026-12-03T05:17:34+00:00",
+ "asOf": "2026-12-03T07:17:34+00:00",
  "items": [
+  {
+   "source": "NPR",
+   "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+   "desc": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+   "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+   "at": "2026-12-03T06:55:46+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+   "desc": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+   "at": "2026-12-03T06:42:51+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+   "desc": "An appeals court overturned a lower court’s ruling to delay the execution of former Maj. Nidal Malik Hasan. His lawyers appealed the latest decision to the Supreme Court.",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+   "at": "2026-12-03T06:11:57+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "desc": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+   "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+   "at": "2026-12-03T05:47:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+   "desc": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+   "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+   "at": "2026-12-03T05:43:28+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Supreme Court Seems Skeptical of Bans on AR-15-Style Rifles",
+   "desc": "A pair of major Second Amendment cases test the constitutionality of state and local laws, including a Connecticut law passed after the mass shooting at Sandy Hook Elementary School.",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+   "at": "2026-12-03T05:37:47+00:00"
+  },
   {
    "source": "CBS News",
    "title": "Fort Hood shooter to be executed Saturday, Army says",
    "desc": "The execution of Nidal Hasan is set to take place on Saturday, the U.S. Army announced hours after a three-judge appellate panel cleared the way, for now, for his execution by firing squad.",
    "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/",
    "at": "2026-12-03T05:13:52+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
-   "desc": "The new execution date for former Maj. Nidal Malik Hasan came after an appeals court on Wednesday overturned a lower court’s ruling to delay it.",
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
-   "at": "2026-12-03T04:42:09+00:00"
   },
   {
    "source": "NPR",
@@ -92,20 +127,6 @@
    "desc": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
    "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
    "at": "2026-12-03T02:44:30+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-   "desc": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
-   "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-   "at": "2026-12-03T02:09:52+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Supreme Court Seems Skeptical of Bans on AR-15-Style Rifles",
-   "desc": "A pair of major Second Amendment cases test the constitutionality of state and local laws, including a Connecticut law passed after the mass shooting at Sandy Hook Elementary School.",
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
-   "at": "2026-12-03T01:59:41+00:00"
   },
   {
    "source": "CBS News",
@@ -294,7 +315,7 @@
    "title": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
    "desc": "The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.",
    "url": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
-   "at": "2026-12-02T23:12:53+00:00"
+   "at": "2026-12-02T23:12:54+00:00"
   },
   {
    "source": "CNBC",
@@ -556,13 +577,6 @@
    "at": "2026-12-02T15:44:05+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
-   "desc": "Sarah Kapnick, JPMorgan’s global head of Climate Advisory, joins the Property Play Podcast to discuss how extreme weather is reshaping property values.",
-   "url": "https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html",
-   "at": "2026-12-02T15:40:20+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "What to know about e-bike and e-scooter accidents as ER visits soar",
    "desc": "Emergency room visits for injuries linked to electric bicycles and scooters have skyrocketed in recent years, according to new reports.",
@@ -617,20 +631,6 @@
    "desc": "Sean Duffy, the transportation secretary, addressing the news media after meeting with Republicans days after the Nov. 13 ground stop.",
    "url": "https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy/the-transportation-secretary-has-charged-ahead-with-upgrades-but-some-say-thats-risky",
    "at": "2026-12-02T14:50:51+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "If the Supreme Court Rejects Bans on AR-15s, What’s Next for Gun Control?",
-   "desc": "The Supreme Court in Washington.",
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-gun-control.html",
-   "at": "2026-12-02T14:48:35+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "desc": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-   "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-   "at": "2026-12-02T14:40:14+00:00"
   }
  ]
 }

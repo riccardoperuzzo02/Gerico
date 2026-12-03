@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: i Pmi dei servizi finali di Francia, Germania, area euro e Regno Unito non sono usciti nelle due ricerche fatte. Agenda già completa rispetto a Forex Factory."
   },
   "lastPublish": {
-    "at": "2026-12-03T12:11:19+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (237 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-03T13:20:41+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 1 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (237 parole); titoli.py: nessun titolo nel database; cancellate 2 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-03T07:26:00+01:00",
+  "lastRun": "2026-12-03T13:21:00+01:00",
   "marketsRun": {
     "at": "2026-12-02T18:46:51+01:00",
     "esito": "Aggiornati Ftse Mib, Dax, Cac 40, Ftse 100, spread Btp-Bund e gas TTF (chiusura del 2 dicembre, ANSA). Aex, Smi, euro/dollaro e Brent non trovati; agenda senza numeri ufficiali nuovi."
@@ -31,13 +31,13 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 24,
-    "at": "2026-12-03T07:26:00+01:00",
-    "factsChecked": 4,
-    "factsCorrected": 1,
-    "storiesArchived": 14,
-    "storiesNew": 9,
-    "storiesUpdated": 0
+    "articlesRead": 6,
+    "at": "2026-12-03T13:21:00+01:00",
+    "factsChecked": 2,
+    "factsCorrected": 0,
+    "storiesArchived": 0,
+    "storiesNew": 0,
+    "storiesUpdated": 1
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",

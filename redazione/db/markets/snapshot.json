@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-03T07:24:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
+ "asOf": "2026-12-03T13:20:00+01:00",
+ "label": "Dati di metà giornata",
  "summary": "Le Borse europee hanno chiuso mercoledì in rialzo: Parigi +1,72%, Londra +1,29%, Milano +0,98% a 50.428 punti, Francoforte +0,95%. A Wall Street il Dow Jones sale e il Nasdaq 100 scende, con Nvidia in calo. Il Treasury a 10 anni rende il 5,08%. Lo spread Btp-Bund chiude a 98 punti.",
  "classes": [
   {
@@ -142,8 +142,11 @@
   {
    "key": "cripto",
    "label": "Cripto",
-   "items": [],
-   "note": "Nessun dato verificato in questo aggiornamento"
+   "items": [
+    {"name": "Bitcoin", "value": "53.000 $", "chg": -10, "note": "Ai minimi da oltre due anni", "why": "Timori sulla sicurezza della crittografia dopo un allarme dell'Nsa sul passaggio ai sistemi post-quantistici."},
+    {"name": "Ether", "value": "1.527 $", "chg": -7.7, "note": "", "why": "Vendite diffuse sulle criptovalute."}
+   ],
+   "note": ""
   }
  ],
  "sources": [

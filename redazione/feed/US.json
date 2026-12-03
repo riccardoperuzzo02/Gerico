@@ -1,7 +1,35 @@
 {
  "code": "US",
- "asOf": "2026-12-03T07:17:34+00:00",
+ "asOf": "2026-12-03T09:17:35+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "desc": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "at": "2026-12-03T09:16:06+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+   "desc": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+   "at": "2026-12-03T09:00:07+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+   "desc": "Amazon and Flipkart are investing heavily to compete with the growing popularity of under-10-minute delivery startups in India and to remain relevant to customers",
+   "url": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html",
+   "at": "2026-12-03T08:37:38+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
+   "desc": "The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.",
+   "url": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
+   "at": "2026-12-03T08:15:42+00:00"
+  },
   {
    "source": "NPR",
    "title": "'Crazy' November record heat hit levels not expected until the 2030s",
@@ -311,20 +339,6 @@
    "at": "2026-12-02T23:16:08+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Omaha Remembers Warren Buffett’s Humble Life and Legacy",
-   "desc": "The billionaire was known in his hometown for frequenting a steakhouse, treating himself to Dairy Queen and even showing up at neighborhood birthday parties.",
-   "url": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
-   "at": "2026-12-02T23:12:54+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "desc": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
-   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "at": "2026-12-02T23:09:21+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Senate approves bill to compel release of more Epstein files",
    "desc": "The Senate approved a House-passed measure that would compel the Justice Department to release more files about late sex offender Jeffrey Epstein.",
@@ -332,18 +346,18 @@
    "at": "2026-12-02T23:08:25+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-   "desc": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
-   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-   "at": "2026-12-02T22:46:46+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "On Trump and Nvidia, Rubio Walks a Delicate Line",
    "desc": "Secretary of State Marco Rubio has been an outspoken critic of China’s government. But he has mostly sidestepped questions about the scandal involving the chipmaker.",
    "url": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
    "at": "2026-12-02T22:44:26+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+   "desc": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members.",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "at": "2026-12-02T22:41:51+00:00"
   },
   {
    "source": "CNBC",
@@ -372,13 +386,6 @@
    "desc": "Jensen Huang prepares for public Senate testimony; Supreme Court hears arguments over AR-15 bans.",
    "url": "https://www.cbsnews.com/video/120226-the-takeout-with-major-garrett/",
    "at": "2026-12-02T22:00:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
-   "desc": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.",
-   "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
-   "at": "2026-12-02T21:52:33+00:00"
   },
   {
    "source": "New York Times",
@@ -624,13 +631,6 @@
    "desc": "The justices will hear from three attorneys, including a Trump administration lawyer who will argue against semiautomatic weapons bans.",
    "url": "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/who-are-the-lawyers-arguing-the-case",
    "at": "2026-12-02T15:01:25+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "The transportation secretary has charged ahead with upgrades, but some say that’s risky.",
-   "desc": "Sean Duffy, the transportation secretary, addressing the news media after meeting with Republicans days after the Nov. 13 ground stop.",
-   "url": "https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy/the-transportation-secretary-has-charged-ahead-with-upgrades-but-some-say-thats-risky",
-   "at": "2026-12-02T14:50:51+00:00"
   }
  ]
 }

@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: Pil australiano, inflazione svizzera, disoccupazione Italia e area euro e Adp non sono usciti nelle ricerche di oggi. Aggiunte all'agenda due voci di Forex Factory (bilancio francese, disoccupati in Spagna)."
   },
   "lastPublish": {
-    "at": "2026-12-02T18:47:06+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (219 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
+    "at": "2026-12-03T07:27:21+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (237 parole); titoli.py: nessun titolo nel database; cancellate 10 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-11-30T13:21:19+01:00",
+  "lastRun": "2026-12-03T07:26:00+01:00",
   "marketsRun": {
     "at": "2026-12-02T18:46:51+01:00",
     "esito": "Aggiornati Ftse Mib, Dax, Cac 40, Ftse 100, spread Btp-Bund e gas TTF (chiusura del 2 dicembre, ANSA). Aex, Smi, euro/dollaro e Brent non trovati; agenda senza numeri ufficiali nuovi."
@@ -21,9 +21,9 @@
     "Open",
     "Euronews",
     "Teleborsa",
-    "Kyiv Independent",
-    "Al Jazeera",
-    "Open"
+    "CNBC",
+    "Avvenire",
+    "Il Sole 24 Ore"
   ],
   "paesiRun": {
     "at": "2026-11-30T09:53:33+01:00",
@@ -31,18 +31,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 14,
-    "at": "2026-11-30T13:21:19+01:00",
+    "articlesRead": 24,
+    "at": "2026-12-03T07:26:00+01:00",
     "factsChecked": 4,
-    "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 3,
-    "storiesUpdated": 1
+    "factsCorrected": 1,
+    "storiesArchived": 14,
+    "storiesNew": 9,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 31
+  "storiesLive": 23
 }

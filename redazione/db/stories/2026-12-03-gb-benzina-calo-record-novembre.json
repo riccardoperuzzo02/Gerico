@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-03-gb-benzina-calo-record-novembre",
+  "title": "Regno Unito: a novembre la benzina cala di 16 penny, il maggior calo mensile",
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.12},
+  "photo": {"wiki": "en", "title": "Fawley Refinery"},
+  "rank": 202,
+  "summary": "I prezzi restano molto sopra i livelli prima del conflitto con l'Iran. Il petrolio è risalito dopo due petroliere colpite da mine a Hormuz.",
+  "article": "A novembre il prezzo della benzina nel Regno Unito è sceso di 16 penny al litro, il maggior calo mensile mai registrato. Anche il gasolio è sceso. Lo dicono i dati diffusi dalla RAC, l'associazione degli automobilisti britannici.\n\nI prezzi restano però molto più alti di prima del conflitto tra Stati Uniti, Israele e Iran. La RAC parla di «magra consolazione» per chi guida.\n\nMartedì sera due petroliere hanno urtato mine nello stretto di Hormuz e il petrolio è salito: il Brent, il riferimento internazionale, è arrivato a 96 dollari al barile dopo settimane di calo. Non è chiaro quanto questo rialzo si trasferirà sui prezzi alla pompa nelle prossime settimane.",
+  "facts": [
+    {"text": "A novembre la benzina è scesa di 16 penny al litro, il calo mensile maggiore mai registrato.", "who": ["RAC, associazione degli automobilisti"]},
+    {"text": "I prezzi restano molto più alti di prima del conflitto con l'Iran.", "who": ["RAC, associazione degli automobilisti"]},
+    {"text": "Il Brent è salito a 96 dollari al barile dopo che due petroliere hanno urtato mine a Hormuz.", "who": ["Mercati petroliferi"]}
+  ],
+  "view": "Il calo di novembre è un dato certo. Il rialzo del petrolio di martedì sera mostra però che il quadro cambia con gli eventi nel Golfo, e non si sa se la discesa continuerà.\n\nPer chi guida il costo resta alto rispetto a prima della guerra. Da guardare: l'andamento del Brent nei prossimi giorni e i prezzi medi di dicembre.",
+  "open": [
+    "Il rialzo del Brent fermerà il calo dei prezzi alla pompa?",
+    "Di quanto sono ancora sopra i livelli prima del conflitto?"
+  ],
+  "sources": [
+    {"name": "BBC", "kind": "tv", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo", "angle": "Calo di 16 penny, il maggiore su base mensile; prezzi ancora alti.", "at": "2026-12-03T07:12:58+00:00"},
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/money/2026/dec/03/uk-petrol-prices-fall-by-record-16p-a-litre-in-november", "angle": "Parole della RAC e rialzo del petrolio a 96 dollari dopo le mine a Hormuz.", "at": "2026-12-03T06:00:42+00:00"}
+  ],
+  "firstSeen": "2026-12-03T09:48:13+01:00",
+  "updated": "2026-12-03T09:48:13+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-03T09:48:13+01:00", "text": "Prima notizia: la benzina cala di 16 penny a novembre."}
+  ],
+  "tags": ["Regno Unito", "Energia", "Consumi"],
+  "themes": [],
+  "places": ["GB", "IR"],
+  "divergences": [],
+  "notCovered": []
+}

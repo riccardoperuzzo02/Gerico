@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-03-es-pp-vox-negoziato-governo",
+  "title": "Spagna: Partito popolare e Vox preparano il negoziato per il governo Feijóo",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "photo": {"wiki": "es", "title": "Calle de Génova"},
+  "rank": 502,
+  "summary": "Abascal chiede visibilità e autonomia per entrare nell'esecutivo. Feijóo vuole una legge di bilancio per tutta la legislatura.",
+  "article": "Il Partito popolare di Alberto Núñez Feijóo e Vox, il partito di estrema destra di Santiago Abascal, preparano il negoziato per formare il nuovo governo spagnolo. Vox ha scelto come portavoce nelle trattative Ainhoa García, avvocata e responsabile nazionale per la famiglia.\n\nAbascal chiede visibilità e autonomia per i suoi ministri, con garanzie di non essere ridimensionato dal socio maggiore. Feijóo vuole invece approvare i bilanci per assicurare la tenuta della legislatura, mentre Vox insiste sul proprio programma.\n\nEntrambi i partiti indicano come modello gli accordi regionali già fatti in Estremadura, Aragona, Castiglia e León e Andalusia. In parallelo il governo uscente di Pedro Sánchez ha approvato una spesa di 477,7 milioni di euro per gli sconti sugli abbonamenti dei trasporti, da pagare con i bilanci degli anni futuri.",
+  "facts": [
+    {"text": "Vox ha scelto Ainhoa García come portavoce nelle trattative con il Partito popolare.", "who": ["Vox"]},
+    {"text": "Abascal chiede visibilità e autonomia per entrare nel governo.", "who": ["Santiago Abascal, leader di Vox"]},
+    {"text": "Il governo uscente ha approvato 477,7 milioni di euro per gli sconti sui trasporti, a carico degli esercizi futuri.", "who": ["Consiglio dei ministri"]}
+  ],
+  "view": "Si può dire con certezza che le trattative non sono ancora cominciate e che le posizioni di partenza sono distanti su ruoli e programma. Gli accordi regionali sono un precedente, non una garanzia.\n\nIl governo che nascerà dipende da quanto spazio avrà Vox nell'esecutivo. Da guardare: il calendario delle riunioni e il peso della spesa già decisa dal governo uscente sui prossimi bilanci.",
+  "open": [
+    "Quando comincia il negoziato?",
+    "Quanti ministeri chiede Vox?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-03/abascal-reclama-tener-visibilidad-y-autonomia-para-entrar-en-el-gobierno-de-feijoo.html", "angle": "Abascal chiede garanzie di visibilità e autonomia per entrare nel governo.", "at": "2026-12-03T04:30:01+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/pp-vox-preparan-terreno-para-negociar-feijoo-quiere-presupuestos-para-amarrar-legislatura-abascal-insiste-su-programa_7068856_0.html", "angle": "Feijóo vuole i bilanci, Abascal insiste sul programma; modello degli accordi regionali.", "at": "2026-12-03T04:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-03T09:48:13+01:00",
+  "updated": "2026-12-03T09:48:13+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-03T09:48:13+01:00", "text": "Prima notizia: Pp e Vox preparano il negoziato per il governo."}
+  ],
+  "tags": ["Spagna", "Governo", "Partiti"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

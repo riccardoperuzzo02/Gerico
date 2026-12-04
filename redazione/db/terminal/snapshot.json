@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-03T18:46:40+01:00",
- "label": "Chiusura delle Borse europee",
+ "asOf": "2026-12-04T07:22:00+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
  "indices": [
   {
    "code": "ITA",
    "index": "FTSE MIB",
    "chg": -0.66,
-   "time": "chiusura",
+   "time": "17:35",
    "note": "",
    "story": ""
   },
@@ -14,7 +14,7 @@
    "code": "FRA",
    "index": "CAC 40",
    "chg": 0.08,
-   "time": "chiusura",
+   "time": "17:35",
    "note": "",
    "story": ""
   },
@@ -22,7 +22,7 @@
    "code": "DEU",
    "index": "DAX",
    "chg": 0.04,
-   "time": "chiusura",
+   "time": "17:35",
    "note": "",
    "story": ""
   },
@@ -30,7 +30,7 @@
    "code": "GBR",
    "index": "FTSE 100",
    "chg": 0.02,
-   "time": "chiusura",
+   "time": "17:35",
    "note": "",
    "story": ""
   }

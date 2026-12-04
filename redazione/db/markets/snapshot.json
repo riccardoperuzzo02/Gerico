@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-03T18:46:40+01:00",
- "label": "Chiusura delle Borse europee",
+ "asOf": "2026-12-04T07:22:00+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
  "summary": "Le Borse europee hanno chiuso giovedì quasi ferme: Francoforte +0,04%, Parigi +0,08%, Londra +0,02%. Milano è stata la peggiore con -0,66%, appesantita da Stellantis (-6,04%) e dalle banche, mentre Stm ha guadagnato il 5,5%. Lo spread Btp-Bund sale a 102,5 punti e il gas ad Amsterdam scende a 81,5 euro.",
  "classes": [
   {
@@ -142,23 +142,8 @@
   {
    "key": "cripto",
    "label": "Cripto",
-   "items": [
-    {
-     "name": "Bitcoin",
-     "value": "53.000 $",
-     "chg": -10,
-     "note": "Ai minimi da oltre due anni",
-     "why": "Timori sulla sicurezza della crittografia dopo un allarme dell'Nsa sul passaggio ai sistemi post-quantistici."
-    },
-    {
-     "name": "Ether",
-     "value": "1.527 $",
-     "chg": -7.7,
-     "note": "",
-     "why": "Vendite diffuse sulle criptovalute."
-    }
-   ],
-   "note": ""
+   "items": [],
+   "note": "Nessun dato verificato in questo aggiornamento"
   }
  ],
  "sources": [

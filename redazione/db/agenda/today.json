@@ -1,114 +1,94 @@
 {
- "date": "2026-12-03",
- "asOf": "2026-12-03T15:41:34+01:00",
+ "date": "2026-12-04",
+ "asOf": "2026-12-04T07:22:00+01:00",
  "items": [
   {
-   "time": "09:15",
-   "country": "Spagna",
-   "currency": "EUR",
-   "event": "Pmi dei servizi della Spagna",
-   "expected": "56,1",
-   "previous": "57,2",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "09:45",
-   "country": "Italia",
-   "currency": "EUR",
-   "event": "Pmi dei servizi dell'Italia",
-   "expected": "51,8",
-   "previous": "52,0",
-   "actual": "",
-   "impact": "medio"
-  },
-  {
-   "time": "09:50",
+   "time": "08:45",
    "country": "Francia",
    "currency": "EUR",
-   "event": "Pmi dei servizi della Francia, finale",
-   "expected": "46,6",
-   "previous": "46,6",
+   "event": "Produzione industriale, variazione mensile",
+   "expected": "0,2%",
+   "previous": "-0,5%",
    "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "09:55",
-   "country": "Germania",
-   "currency": "EUR",
-   "event": "Pmi dei servizi della Germania, finale",
-   "expected": "54,0",
-   "previous": "54,0",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "10:00",
-   "country": "Area euro",
-   "currency": "EUR",
-   "event": "Pmi dei servizi dell'area euro, finale",
-   "expected": "51,2",
-   "previous": "51,2",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "10:00",
-   "country": "Area euro",
-   "currency": "EUR",
-   "event": "Intervento della presidente della Bce Lagarde",
-   "expected": "",
-   "previous": "",
-   "actual": "",
-   "impact": "medio"
-  },
-  {
-   "time": "10:30",
-   "country": "Regno Unito",
-   "currency": "GBP",
-   "event": "Pmi dei servizi del Regno Unito, finale",
-   "expected": "52,0",
-   "previous": "52,0",
-   "actual": "",
-   "impact": "alto"
+   "impact": "basso"
   },
   {
    "time": "11:00",
-   "country": "Area euro",
+   "country": "Italia",
    "currency": "EUR",
-   "event": "Prezzi alla produzione dell'area euro, mensile",
-   "expected": "1,5%",
-   "previous": "2,5%",
+   "event": "Vendite al dettaglio, variazione mensile",
+   "expected": "0,1%",
+   "previous": "0,1%",
    "actual": "",
    "impact": "basso"
   },
   {
-   "time": "11:30",
-   "country": "Stati Uniti",
-   "currency": "USD",
-   "event": "Tagli di posti di lavoro Challenger, annuale",
-   "expected": "",
-   "previous": "-71,3%",
+   "time": "11:00",
+   "country": "Eurozona",
+   "currency": "EUR",
+   "event": "Vendite al dettaglio, variazione mensile",
+   "expected": "0,3%",
+   "previous": "-0,7%",
    "actual": "",
-   "impact": "basso"
+   "impact": "medio"
   },
   {
    "time": "14:30",
    "country": "Stati Uniti",
    "currency": "USD",
-   "event": "Richieste di sussidi di disoccupazione",
-   "expected": "192 mila",
-   "previous": "191 mila",
-   "actual": "181 mila",
+   "event": "Nuovi occupati non agricoli",
+   "expected": "92 mila",
+   "previous": "165 mila",
+   "actual": "",
    "impact": "alto"
   },
   {
-   "time": "15:45",
+   "time": "14:30",
    "country": "Stati Uniti",
    "currency": "USD",
-   "event": "Pmi dei servizi degli Stati Uniti, finale",
-   "expected": "54,7",
-   "previous": "54,7",
+   "event": "Tasso di disoccupazione",
+   "expected": "4,1%",
+   "previous": "4,1%",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "14:30",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Retribuzioni orarie medie, variazione mensile",
+   "expected": "0,3%",
+   "previous": "0,4%",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "14:30",
+   "country": "Canada",
+   "currency": "CAD",
+   "event": "Variazione degli occupati",
+   "expected": "19,2 mila",
+   "previous": "-4,7 mila",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "14:30",
+   "country": "Canada",
+   "currency": "CAD",
+   "event": "Tasso di disoccupazione",
+   "expected": "6,7%",
+   "previous": "6,7%",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "16:00",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Fiducia dei consumatori, Michigan",
+   "expected": "53,4",
+   "previous": "51,0",
    "actual": "",
    "impact": "medio"
   },
@@ -116,29 +96,9 @@
    "time": "16:00",
    "country": "Stati Uniti",
    "currency": "USD",
-   "event": "Indice Ism dei servizi",
-   "expected": "54,6",
-   "previous": "54,5",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "16:00",
-   "country": "Stati Uniti",
-   "currency": "USD",
-   "event": "Ordini all'industria, mensile",
-   "expected": "0,4%",
-   "previous": "1,8%",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "",
-   "country": "Stati Uniti",
-   "currency": "USD",
-   "event": "Audizione di Huang (Nvidia), ora non nota",
+   "event": "Attese di inflazione, Michigan",
    "expected": "",
-   "previous": "",
+   "previous": "4,3%",
    "actual": "",
    "impact": "medio"
   }
@@ -147,14 +107,6 @@
   {
    "name": "Forex Factory, calendario della settimana",
    "url": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "name": "Teleborsa, richieste sussidi disoccupazione Usa (3 dicembre)",
-   "url": "https://www.teleborsa.it/News/2026/12/03/usa-richieste-sussidi-disoccupazione-in-calo-a-181-mila-unita-161.html"
-  },
-  {
-   "name": "CNBC, Jensen Huang e il Congresso (3 dicembre)",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
   }
  ]
 }

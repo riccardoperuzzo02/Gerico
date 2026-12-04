@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: produzione industriale francese e vendite al dettaglio di Italia ed Eurozona non ancora riportate dalle fonti nelle due ricerche fatte. Agenda già completa con il calendario."
   },
   "lastPublish": {
-    "at": "2026-12-04T12:11:18+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 2 correzioni; brevi.py: 14 brevi copiate; riepilogo.py: riepilogo copiato (247 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-04T13:20:35+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (247 parole); titoli.py: nessun titolo nel database; controlla: 6 cose da sistemare."
   },
-  "lastRun": "2026-12-04T07:24:00+01:00",
+  "lastRun": "2026-12-04T13:21:00+01:00",
   "marketsRun": {
     "at": "2026-12-03T18:46:40+01:00",
     "esito": "Aggiornati Ftse Mib, Dax, Cac 40, Ftse 100, spread Btp-Bund, gas TTF e Stellantis (chiusura del 3 dicembre, ANSA); livelli degli indici non trovati. Aex, Smi, euro/dollaro e Brent non trovati; agenda senza numeri ufficiali nuovi."
@@ -31,12 +31,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 14,
-    "at": "2026-12-04T07:24:00+01:00",
+    "articlesRead": 7,
+    "at": "2026-12-04T13:21:00+01:00",
     "factsChecked": 4,
     "factsCorrected": 0,
-    "storiesArchived": 2,
-    "storiesNew": 4,
+    "storiesArchived": 0,
+    "storiesNew": 2,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -44,5 +44,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 21
+  "storiesLive": 16
 }

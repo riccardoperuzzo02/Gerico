@@ -1,7 +1,35 @@
 {
  "code": "ES",
- "asOf": "2026-12-04T05:17:34+00:00",
+ "asOf": "2026-12-04T07:17:33+00:00",
  "items": [
+  {
+   "source": "El Mundo",
+   "title": "Accidente Marítimo",
+   "desc": "El buque turco que zozobró con 7.000 toneladas de gasóleo a bordo ha llegado de madrugada al puerto murciano Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html",
+   "at": "2026-12-04T06:35:03+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Coronita, mi reina",
+   "desc": "Yo intentaba memorizar cada conversación para poder recuperarla al día siguiente, cuando estuvieras en tu casa y me entraran ganas de darte los buenos días sin parecer que estaba deseando darte los buenos días, pero en mi cama.",
+   "url": "https://www.20minutos.es/nacional/blogs/1-de-cada10/coronita-mi-reina_7069148_0.html",
+   "at": "2026-12-04T06:30:00+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "Política",
+   "desc": "Se constatan disensiones internas en territorios clave para el partido como Andalucía, la Comunidad Valenciana y Madrid Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/03/6b11bd1a21efa08a2b8b4578.html",
+   "at": "2026-12-04T06:08:35+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Comienza la operación de entrada y amarre del buque Med Emre en el puerto de Cartagena",
+   "desc": "El operativo, que movilizará durante toda la jornada a más de 150 técnicos y 15 embarcaciones auxiliares, es dirigido por el Ministerio de Transportes.",
+   "url": "https://www.20minutos.es/nacional/cartagena-se-prepara-para-recibir-med-emre-buque-volcado-cerca-ibiza-con-7-000-toneladas-gasoleo_7069555_0.html",
+   "at": "2026-12-04T05:28:31+00:00"
+  },
   {
    "source": "El País",
    "title": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
@@ -39,7 +67,7 @@
   },
   {
    "source": "20minutos",
-   "title": "Cambio brusco de tiempo para el puente de diciembre, que empezará con una posible DANA y acabará con más frío y heladas",
+   "title": "Cambio brusco de tiempo para el puente de diciembre, que empezará con una posible DANA y acabará con más frío",
    "desc": "La Aemet prevé la llegada de \"una masa de aire frío\" a partir del lunes, mientras que desde Meteored prenostican hasta -12ºC en zonas montañosas.",
    "url": "https://www.20minutos.es/nacional/cambio-brusco-tiempo-para-puente-diciembre-que-empezara-con-una-posible-dana-acabara-con-mas-frio-heladas_7069244_0.html",
    "at": "2026-12-04T04:01:49+00:00"
@@ -53,31 +81,31 @@
   },
   {
    "source": "20minutos",
-   "title": "Arranca el recuento del voto de los españoles emigrados: los escaños de 10 provincias en vilo por el CERA más abultado de la historia",
+   "title": "Arranca el recuento del voto de los españoles emigrados: los escaños de 10 provincias están en vilo por el CERA más abultado de la historia",
    "desc": "El voto de los españoles en el extranjero se incorpora este viernes y puede modificar el resultado de las elecciones generales del 29N.",
    "url": "https://www.20minutos.es/nacional/arranca-recuento-voto-los-espanoles-emigrados-los-escanos-10-provincias-vilo-por-cera-mas-abultado-historia_7069031_0.html",
    "at": "2026-12-04T04:01:10+00:00"
   },
   {
    "source": "20minutos",
-   "title": "El PSOE se divide por la elección de líder: estos son los que quieren hacerlo antes de las urnas de mayo... y los que prefieren después",
+   "title": "Radiografía del periplo europeo de Sánchez: del enérgico \"me voy a tomar el aire un rato\"... a su soledad por Gaza y la inmigración",
+   "desc": "El fondo de recuperación, la reforma energética y la causa palestina han marcado durante ocho años el perfil comunitario del ya exlíder del PSOE.",
+   "url": "https://www.20minutos.es/internacional/radiografia-periplo-europeo-sanchez-energico-me-voy-tomar-aire-un-rato-su-soledad-por-gaza-inmigracion_7067967_0.html",
+   "at": "2026-12-04T04:00:43+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "El PSOE se divide por la elección de líder: los que quieren hacerlo antes de los comicios de mayo... y los que quieren después",
    "desc": "Algunos consideran que que las federaciones se mueven en función de su interés electoral, pero otros ven una clara disputa entre sanchistas y no sanchistas.",
    "url": "https://www.20minutos.es/nacional/psoe-se-divide-por-eleccion-lider-estos-son-los-que-quieren-hacerlo-antes-las-urnas-mayo-los-que-prefieren-despues_7069169_0.html",
    "at": "2026-12-04T04:00:31+00:00"
   },
   {
    "source": "20minutos",
-   "title": "Los equilibrios de las fiscales y el juez: el aforamiento les impide investigar a Sánchez e ir al Supremo exige \"indicios sólidos\"",
+   "title": "Los equilibrios de fiscales y juez: el aforamiento les impide investigar a Sánchez e ir al Supremo exige \"indicios sólidos\"",
    "desc": "El instructor tomará declaración a Santos Cerdán, Leire Díez y Javier Pérez Dolset en enero, antes de decidir si Sánchez debe ser imputado por el vínculo con las cloacas que le atribuye la UCO.",
    "url": "https://www.20minutos.es/nacional/los-equilibrios-las-fiscales-juez-aforamiento-les-impide-investigar-sanchez-ir-supremo-exige-indicios-solidos_7069413_0.html",
    "at": "2026-12-04T04:00:18+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "Accidente Marítimo",
-   "desc": "El buque turco que zozobró con 7.000 toneladas de gasóleo a bordo llega hoy remolcado al puerto de Cartagena Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html",
-   "at": "2026-12-04T00:19:15+00:00"
   },
   {
    "source": "El Mundo",
@@ -113,13 +141,6 @@
    "desc": "Las bases selladas por los dos líderes y los precedentes de los pactos autonómicos permiten entrever el rumbo que tomarán las conversaciones para el nuevo gobierno Leer",
    "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
    "at": "2026-12-03T21:42:28+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "PSOE",
-   "desc": "Surgen disensiones internas en territorios clave como Andalucía o la Comunidad Valenciana Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/03/6b11bd1a21efa08a2b8b4578.html",
-   "at": "2026-12-03T21:42:05+00:00"
   },
   {
    "source": "El Mundo",
@@ -235,13 +256,6 @@
   },
   {
    "source": "20minutos",
-   "title": "Los países de la UE pactan reubicar hasta 30.000 migrantes de España y otros países o compensar con hasta 600 millones en ayudas",
-   "desc": "Solo cinco socios proporcionan plazas de acogida, pero cubren 10.732 de las mismas, es decir, solamente un tercio.",
-   "url": "https://www.20minutos.es/internacional/los-paises-ue-pactan-reubicar-hasta-30-000-migrantes-espana-otros-paises-compensar-con-hasta-600-millones-ayudas_7069410_0.html",
-   "at": "2026-12-03T16:16:01+00:00"
-  },
-  {
-   "source": "20minutos",
    "title": "La jueza del caso Ceuta cita como investigada a la 'número dos' de Interior aunque no le atribuye \"responsabilidad penal alguna\"",
    "desc": "La instructora, que le da condición de imputada porque \"constituye una garantía\", la llama a declarar sobre la respuesta de Interior a los avisos de la Delegación del Gobierno de Ceuta ante la entrada masiva de migrantes a la ciudad autónoma.",
    "url": "https://www.20minutos.es/nacional/jueza-caso-ceuta-cita-como-investigada-numero-dos-interior-miercoles-pero-no-le-atribuye-responsabilidad-penal-alguna_7069384_0.html",
@@ -298,13 +312,6 @@
   },
   {
    "source": "20minutos",
-   "title": "Qué está pasando con el número 29116 de la Lotería de Navidad y dónde se puede comprar",
-   "desc": "El número aún puede encontrarse en trece administraciones de distintos puntos de España.",
-   "url": "https://www.20minutos.es/loterias/loteria-navidad/que-esta-pasando-numero-29116-loteria-navidad-donde-comprar_7068749_0.html",
-   "at": "2026-12-03T14:38:37+00:00"
-  },
-  {
-   "source": "20minutos",
    "title": "El Tribunal de Cuentas suspende a Vox por no reflejar el alcance real de sus cuentas",
    "desc": "El órgano deniega su opinión sobre las cuentas del partido al no poder verificar su situación financiera y patrimonial, y también rechaza las del PDeCAT por falta de documentación justificativa.",
    "url": "https://www.20minutos.es/nacional/tribunal-cuentas-suspende-vox-por-no-reflejar-alcance-real-sus-cuentas_7069338_0.html",
@@ -339,32 +346,11 @@
    "at": "2026-12-03T13:18:37+00:00"
   },
   {
-   "source": "20minutos",
-   "title": "Anticorrupción pide interrogar a Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre la imputación de Pedro Sánchez",
-   "desc": "La UCO apunta que Sánchez tuvo un papel \"relevante y de responsabilidad\" en las presuntas cloacas del PSOE y solicita que se le investigue, pero la Fiscalía quiere dar otros pasos antes de tomar esta decisión.",
-   "url": "https://www.20minutos.es/nacional/anticorrupcion-pide-interrogar-cerdan-leire-diez-perez-dolset-antes-decidir-sobre-imputacion-pedro-sanchez_7069267_0.html",
-   "at": "2026-12-03T12:41:07+00:00"
-  },
-  {
    "source": "El País",
    "title": "La Fiscalía pide al juez Pedraz que declaren Leire Díez, Cerdán y Dolset antes de decidir sobre la investigación a Pedro Sánchez",
    "desc": "Anticorrupción recuerda que para elevar una causa al Supremo es necesario agotar todas las diligencias y tener “base indiciaria suficiente, objetiva” y “motivada”",
    "url": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
    "at": "2026-12-03T12:39:10+00:00"
-  },
-  {
-   "source": "20minutos",
-   "title": "Felipe VI califica en Bruselas de \"gravísimo atentado a las fronteras\" la crisis en Ceuta y reivindica la actitud \"ejemplar\" de la ciudad",
-   "desc": "Felipe VI ha intervenido este jueves por primera vez en el pleno del Comité de las Regiones en la capital comunitaria.",
-   "url": "https://www.20minutos.es/nacional/felipe-vi-pide-proteger-las-fronteras-europeas-con-solidaridad-reivindica-papel-ceuta-melilla-son-un-ejemplo_7069063_0.html",
-   "at": "2026-12-03T12:12:43+00:00"
-  },
-  {
-   "source": "20minutos",
-   "title": "El Banco de España alerta de que en cuatro de cada 10 municipios el precio de la vivienda ya sube más del 10%",
-   "desc": "El organismo detecta que el ritmo de incremento del coste por metro cuadrado avanza a mayor velocidad que la renta por hogar, una tendencia que se ha acelerado tras la pandemia.",
-   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/bde-alerta-incremento-generalizado-precio-vivienda_7069242_0.html",
-   "at": "2026-12-03T12:06:16+00:00"
   },
   {
    "source": "El País",
@@ -381,25 +367,11 @@
    "at": "2026-12-03T11:48:01+00:00"
   },
   {
-   "source": "20minutos",
-   "title": "La llegada del Med Emre a Cartagena moviliza a 150 personas y 15 barcos pero no se prevé extraer el gasoil antes de Navidad",
-   "desc": "Salvamento Marítimo y el Puerto de Cartagena explican la operación en tres fases -inspección, transferencia y amarre- que se desplegará este viernes cuando llegue el buque naufragado, aunque el proceso no concluirá hasta el año que viene porque no se espera poder sacar combustible antes de Navidad.",
-   "url": "https://www.20minutos.es/nacional/operacion-entrada-150-personas-15-barcos-dos-barreras-anticontaminacion-para-recibir-este-viernes-med-emre-cartagena_7069236_0.html",
-   "at": "2026-12-03T11:47:14+00:00"
-  },
-  {
    "source": "El Mundo",
    "title": "España",
    "desc": "Vincula su continuidad al resultado de esa reflexión y desliza que su formación no acudirá a la cumbre de Otegi Leer",
    "url": "https://www.elmundo.es/espana/2026/12/03/6b114b07e85eceb9258b456e.html",
    "at": "2026-12-03T11:05:03+00:00"
-  },
-  {
-   "source": "20minutos",
-   "title": "Las víctimas de Adamuz piden a la Justicia la paralización del tráfico ferroviario en España hasta que se garantice la seguridad",
-   "desc": "La asociación reclama medidas cautelarísimas para interrumpir la circulación tras denunciar que la AESF ignoró sus advertencias antes de los accidentes ferroviarios.",
-   "url": "https://www.20minutos.es/nacional/victimas-adamuz-piden-justicia-paralizacion-trafico-ferroviario-espana-hasta-que-se-garantice-seguridad_7069173_0.html",
-   "at": "2026-12-03T10:45:47+00:00"
   },
   {
    "source": "El Mundo",
@@ -444,13 +416,6 @@
    "at": "2026-12-03T10:27:51+00:00"
   },
   {
-   "source": "20minutos",
-   "title": "Los constructores ven \"razonable\" levantar 300.000 viviendas al año y piden al nuevo Gobierno una ley del suelo y bajar impuestos",
-   "desc": "La patronal estima que el sector necesita incorporar 650.000 trabajadores y apuesta por la regularización \"controlada\" de personas extranjeras.",
-   "url": "https://www.20minutos.es/nacional/los-constructores-ven-razonable-levantar-300-000-viviendas-ano-piden-nuevo-gobierno-una-ley-suelo-bajar-impuestos_7069103_0.html",
-   "at": "2026-12-03T10:22:30+00:00"
-  },
-  {
    "source": "El Mundo",
    "title": "Viaje",
    "desc": "El hombre sufría un fuerte dolor abdominal y necesitaba atención médica especializada Leer",
@@ -472,25 +437,11 @@
    "at": "2026-12-03T10:19:06+00:00"
   },
   {
-   "source": "20minutos",
-   "title": "Feijóo y Abascal ya se han reunido para activar la negociación con un equipo reducido y bajo \"absoluta\" discreción",
-   "desc": "Han acordado que un equipo reducido de cada parte aborde las prioridades programáticas del nuevo Ejecutivo y que los acuerdos no se hagan públicos hasta que concluya el diálogo.",
-   "url": "https://www.20minutos.es/nacional/feijoo-abascal-se-reunieron-este-miercoles-para-activar-negociacion-con-un-equipo-reducido-bajo-absoluta-discrecion_7069144_0.html",
-   "at": "2026-12-03T10:13:57+00:00"
-  },
-  {
    "source": "El País",
    "title": "El único mensaje que la UCO incluye de Sánchez hace referencia a un informe de 17 páginas de carácter político",
    "desc": "El documento que el presidente del Gobierno compartió con Cerdán hace referencias a los presupuestos, a la Unión Europea o a la necesidad de que los ministros se dieran a conocer",
    "url": "https://elpais.com/espana/2026-12-03/el-unico-mensaje-que-la-uco-incluye-de-sanchez-hace-referencia-a-un-informe-de-17-paginas-de-caracter-politico.html",
    "at": "2026-12-03T09:47:06+00:00"
-  },
-  {
-   "source": "20minutos",
-   "title": "El PP apuesta por un acuerdo de legislatura con Vox y vería \"extraño\" que se quedase fuera del Gobierno",
-   "desc": "Llevará la \"prioridad nacional\" entendida como \"arraigo\" a la negociación con Vox, pero la supedita a la ley y la Constitución, y se reafirma en presentar sus primeros Presupuestos antes de que acabe el primer cuatrimestre.",
-   "url": "https://www.20minutos.es/nacional/pp-apuesta-por-un-acuerdo-legislatura-con-vox-veria-extrano-que-se-quedase-fuera-gobierno_7069096_0.html",
-   "at": "2026-12-03T09:39:55+00:00"
   },
   {
    "source": "El Mundo",
@@ -512,13 +463,6 @@
    "desc": "No consta si la ex ministra de Vivienda lo solicitó antes o después de la derrota del PSOE en las urnas: pudo pedirlo hasta el pasado martes, 1 de diciembre Leer",
    "url": "https://www.elmundo.es/espana/2026/12/03/6b1122fbfc6c839b0c8b45b7.html",
    "at": "2026-12-03T08:30:18+00:00"
-  },
-  {
-   "source": "20minutos",
-   "title": "Informe de la UCO sobre Pedro Sánchez, en directo | Los guardias civiles cargan contra Marlaska por \"sembrar dudas\" sobre la UCO: \"Se respeta escrupulosamente la ley\"",
-   "desc": "Última hora del informe de la UCO sobre Pedro Sánchez, las negociaciones de PP y Vox tras las elecciones generales del 29N y la gestora del PSOE.",
-   "url": "https://www.20minutos.es/nacional/directo-ultimas-noticias-politica-uco-sanchez-acuerdo-pp-vox-gobierno-gestora-psoe_7069023_6.html",
-   "at": "2026-12-03T06:44:07+00:00"
   }
  ]
 }

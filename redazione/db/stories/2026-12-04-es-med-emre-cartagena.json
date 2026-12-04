@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-04-es-med-emre-cartagena",
+  "title": "Spagna: la nave rovesciata con 7.000 tonnellate di gasolio arriva a Cartagena",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Cartagena", "lat": 37.6, "lon": -0.99},
+  "photo": {"wiki": "es", "title": "Puerto de Cartagena"},
+  "rank": 503,
+  "summary": "L'operazione di ormeggio impegna per tutta la giornata più di 150 tecnici e 15 imbarcazioni. La dirige il ministero dei Trasporti.",
+  "article": "La nave turca Med Emre, che si era rovesciata vicino a Ibiza con 7.000 tonnellate di gasolio a bordo, è arrivata nella notte al porto di Cartagena, nella regione di Murcia. L'operazione di ingresso e di ormeggio è cominciata venerdì mattina.\n\nSecondo il ministero dei Trasporti, che la dirige, il lavoro impegnerà per tutta la giornata più di 150 tecnici e 15 imbarcazioni di appoggio.\n\nLe fonti disponibili non dicono ancora come sarà scaricato il carburante né se ci sia stato uno sversamento in mare.",
+  "facts": [
+    {"text": "La Med Emre è arrivata nella notte al porto di Cartagena.", "who": ["Ministero dei Trasporti"]},
+    {"text": "La nave trasportava 7.000 tonnellate di gasolio ed era rovesciata vicino a Ibiza.", "who": ["Ministero dei Trasporti"]},
+    {"text": "L'operazione di ormeggio impegna più di 150 tecnici e 15 imbarcazioni ausiliarie.", "who": ["Ministero dei Trasporti"]}
+  ],
+  "view": "Si può dire con certezza che la nave è in porto e che l'operazione è guidata dal ministero. Restano da chiarire le cause dell'incidente e se ci siano stati danni all'ambiente.\n\nUna nave rovesciata con tanto carburante a bordo è un rischio per la costa finché non è scaricata. Da guardare: il piano per svuotare i serbatoi e le conclusioni sull'incidente.",
+  "open": [
+    "Come sarà scaricato il gasolio?",
+    "Ci sono stati sversamenti in mare?",
+    "Quali sono le cause del ribaltamento?"
+  ],
+  "sources": [
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html", "angle": "L'arrivo notturno della nave a Cartagena.", "at": "2026-12-04T06:35:03+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/cartagena-se-prepara-para-recibir-med-emre-buque-volcado-cerca-ibiza-con-7-000-toneladas-gasoleo_7069555_0.html", "angle": "Squadra, mezzi e direzione dell'operazione di ormeggio.", "at": "2026-12-04T05:28:31+00:00"}
+  ],
+  "firstSeen": "2026-12-04T09:48:53+01:00",
+  "updated": "2026-12-04T09:48:53+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-04T09:48:53+01:00", "text": "Prima notizia: la Med Emre arriva a Cartagena."}
+  ],
+  "tags": ["Spagna", "Ambiente", "Trasporti"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

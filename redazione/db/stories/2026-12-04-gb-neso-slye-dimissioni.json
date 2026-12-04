@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-04-gb-neso-slye-dimissioni",
+  "title": "Regno Unito: si dimette il capo del gestore della rete elettrica",
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Warwick", "lat": 52.28, "lon": -1.58},
+  "photo": {"wiki": "en", "title": "National Energy System Operator", "alt": "National Grid plc"},
+  "rank": 204,
+  "summary": "Il governo dice che in estate il paese potrebbe essere stato più vicino a un blackout di quanto detto all'inizio. Il governo sostiene la scelta di cambiare guida.",
+  "article": "Fintan Slye, l'amministratore delegato di Neso, il gestore della rete elettrica della Gran Bretagna, si è dimesso con effetto immediato dopo otto anni alla guida. Neso, il National Energy System Operator, ha detto di aver accettato le dimissioni e che una nuova guida è nell'interesse dell'organizzazione.\n\nLa decisione arriva poche settimane dopo un'indagine del governo, che ha trovato «problemi di cultura, governance e controllo» in Neso. Secondo il governo, in estate il paese potrebbe essere stato più vicino a un blackout di quanto Neso avesse detto in un primo momento.\n\nIl governo ha detto di sostenere la decisione del consiglio di amministrazione di Neso, secondo cui serve una leadership nuova. Non è stato indicato un successore né una data per la nomina.",
+  "facts": [
+    {"text": "Fintan Slye lascia la guida di Neso con effetto immediato dopo otto anni.", "who": ["Neso"]},
+    {"text": "Un'indagine del governo ha trovato problemi di cultura, governance e controllo in Neso.", "who": ["Governo britannico"]},
+    {"text": "Secondo il governo il paese potrebbe essere stato più vicino a un blackout estivo di quanto detto all'inizio.", "who": ["Governo britannico"]}
+  ],
+  "view": "Si può dire con certezza che il capo di Neso se ne va e che il governo appoggia il cambio. Non è chiaro quanto fosse vicino il blackout, perché il dato viene dalle valutazioni del governo.\n\nNeso gestisce l'equilibrio della rete in un sistema che cambia, con più energia rinnovabile. Da guardare: il nome del successore e le misure che il governo chiederà all'ente.",
+  "open": [
+    "Chi sostituirà Slye alla guida di Neso?",
+    "Quanto era vicino il blackout dell'estate?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts", "angle": "Le dimissioni dopo l'indagine del governo sui rischi di blackout.", "at": "2026-12-03T13:19:34+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o", "angle": "Il governo sostiene la scelta del consiglio di Neso.", "at": "2026-12-03T17:49:22+00:00"}
+  ],
+  "firstSeen": "2026-12-04T09:48:53+01:00",
+  "updated": "2026-12-04T09:48:53+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-04T09:48:53+01:00", "text": "Prima notizia: si dimette l'amministratore delegato di Neso."}
+  ],
+  "tags": ["Regno Unito", "Energia", "Governo"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

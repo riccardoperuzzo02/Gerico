@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-04-es-pp-vox-negoziato-riservato",
+  "prev": "2026-12-03-es-pp-vox-negoziato-governo",
+  "title": "Spagna: Pp e Vox negoziano a porte chiuse, investitura di Feijóo a gennaio",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "photo": {"wiki": "es", "title": "Palacio de la Zarzuela"},
+  "rank": 502,
+  "summary": "Dopo il primo incontro Feijóo e Abascal parlano di «sintonia». Il negoziato dovrebbe durare da quattro a sei settimane.",
+  "article": "Il Partito popolare di Alberto Núñez Feijóo e Vox, il partito di estrema destra di Santiago Abascal, hanno concordato un negoziato a porte chiuse per formare il nuovo governo spagnolo. Secondo quanto riferito, avrà una sola voce per la comunicazione, i nomi dei negoziatori non saranno resi noti e si informerà solo del contenuto degli accordi, non degli incontri. Il processo dovrebbe durare da quattro a sei settimane.\n\nDopo il primo incontro Feijóo e Abascal hanno parlato di «sintonia» e di «ottima interlocuzione». Abascal chiede visibilità e autonomia per i suoi ministri, mentre Feijóo vuole approvare i bilanci per assicurare la tenuta della legislatura. Entrambi indicano come modello gli accordi regionali già fatti.\n\nIl presidente del Senato, Pedro Rollán, spera che Feijóo sia investito tra il 15 e il 20 gennaio, nonostante le feste di Natale. Le Cortes, il parlamento spagnolo, si costituiscono il 23 dicembre. Dopo, il re Felipe VI incontrerà i partiti e indicherà a chi affidare l'incarico di formare il governo. Rollán ha definito il calendario «ambizioso».",
+  "facts": [
+    {"text": "Pp e Vox hanno concordato un negoziato riservato di quattro-sei settimane.", "who": ["Partito popolare", "Vox"]},
+    {"text": "Dopo il primo incontro Feijóo e Abascal parlano di sintonia e di ottima interlocuzione.", "who": ["Alberto Núñez Feijóo", "Santiago Abascal"]},
+    {"text": "Le Cortes si costituiscono il 23 dicembre.", "who": ["Pedro Rollán, presidente del Senato"]},
+    {"text": "Rollán spera che l'investitura di Feijóo sia tra il 15 e il 20 gennaio.", "who": ["Pedro Rollán, presidente del Senato"]}
+  ],
+  "view": "Si può dire con certezza che le trattative sono avviate e che saranno riservate. Il contenuto dell'accordo e i ministeri per Vox sono ancora ignoti.\n\nIl metodo riservato serve a stringere i tempi prima che emergano le divergenze. Da guardare: il calendario fino al 23 dicembre, l'incarico del re e l'eventuale investitura a metà gennaio.",
+  "open": [
+    "Quanti ministeri chiede Vox?",
+    "L'investitura riuscirà a rispettare il calendario di gennaio?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html", "angle": "Negoziato a porte chiuse, voce unica e durata di quattro-sei settimane.", "at": "2026-12-04T04:30:01+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html", "angle": "Dopo il primo incontro, Feijóo e Abascal parlano di sintonia.", "at": "2026-12-03T22:22:13+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/presidente-senado-espera-que-investidura-feijoo-sea-entre-15-20-enero-es-un-timing-ambicioso_7069496_0.html", "angle": "Il calendario di Rollán: Cortes il 23 dicembre, investitura a metà gennaio.", "at": "2026-12-03T18:39:41+00:00"}
+  ],
+  "firstSeen": "2026-12-04T09:48:53+01:00",
+  "updated": "2026-12-04T09:48:53+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-04T09:48:53+01:00", "text": "Prima notizia: Pp e Vox negoziano a porte chiuse; investitura prevista a gennaio."}
+  ],
+  "tags": ["Spagna", "Governo", "Partiti"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

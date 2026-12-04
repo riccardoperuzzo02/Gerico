@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-04-fr-senato-ame-taglio",
+  "title": "Francia: il Senato taglia di 400 milioni l'aiuto medico agli irregolari",
+  "photo": {"wiki": "fr", "title": "Palais du Luxembourg"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.34},
+  "rank": 302,
+  "summary": "Il governo e la sinistra si oppongono. La misura potrebbe non restare nella versione finale del bilancio.",
+  "article": "Giovedì il Senato francese ha ridotto di 400 milioni di euro i fondi dell'Aide médicale d'État, l'assistenza sanitaria per gli stranieri senza documenti. I crediti scendono a 800 milioni di euro. Gli emendamenti sono passati con 196 voti a favore e 130 contrari, durante l'esame del bilancio.\n\nTra i testi approvati c'è quello di Bruno Retailleau, presidente dei Repubblicani e candidato alla presidenziale, che da tempo vuole trasformare l'aiuto in una copertura d'urgenza e ridurre le cure incluse. Il Rassemblement national, che chiedeva un taglio più grande, ha sostenuto la proposta. I senatori vogliono anche estendere a tutti i beneficiari l'accordo preventivo della cassa malattia per alcune cure non urgenti, oggi richiesto solo a chi è in Francia da meno di nove mesi.\n\nIl relatore, il centrista Vincent Delahaye, sostiene che la spesa sia sottostimata: i crediti previsti sono di 1,2 miliardi, ma secondo la Sicurezza sociale supereranno 1,5 miliardi nel 2027. La ministra della Salute, Stéphanie Rist, si è opposta: dice che le cure rinviate costano di più. Per la sinistra, Thierry Cozic (Partito socialista) ha definito il taglio «un'assurdità economica».\n\nIl governo può non tenere le misure nella versione finale del bilancio.",
+  "facts": [
+    {"text": "Il Senato ha ridotto di 400 milioni di euro i crediti dell'Aide médicale d'État, portandoli a 800 milioni.", "who": ["Senato francese"]},
+    {"text": "Gli emendamenti sono passati con 196 voti a favore e 130 contrari.", "who": ["Senato francese"]},
+    {"text": "Il relatore dice che i crediti previsti sono 1,2 miliardi e che la spesa supererà 1,5 miliardi nel 2027.", "who": ["Vincent Delahaye, relatore del bilancio"]},
+    {"text": "La ministra della Salute Stéphanie Rist si è opposta al taglio.", "who": ["Stéphanie Rist, ministra della Salute"]}
+  ],
+  "view": "Si può dire con certezza che il Senato ha votato il taglio e che il governo lo contesta. Non è deciso che resti nel testo finale.\n\nIl voto mostra la distanza tra il Senato, a maggioranza di centrodestra, e il governo sul tema dell'immigrazione. Da guardare: il testo definitivo del bilancio e la scelta del governo sulle misure del Senato.",
+  "open": [
+    "Il governo terrà il taglio nella versione finale del bilancio?",
+    "Quali cure saranno escluse dal nuovo paniere?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/sante/les-senateurs-reduisent-a-nouveau-le-budget-de-l-aide-medicale-d-etat-pour-les-etrangers-sans-papiers_8313780.html", "angle": "Voti, posizioni di governo e sinistra, misure aggiuntive sul paniere di cure.", "at": "2026-12-04T06:32:17+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/article/2026/12/04/le-senat-reduit-de-400-millions-d-euros-l-aide-medicale-d-etat-pour-les-sans-papiers_6818068_823448.html", "angle": "Crediti ridotti a 800 milioni; opposizione di sinistra e governo.", "at": "2026-12-04T01:52:13+00:00"}
+  ],
+  "firstSeen": "2026-12-04T09:48:53+01:00",
+  "updated": "2026-12-04T09:48:53+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-04T09:48:53+01:00", "text": "Prima notizia: il Senato taglia di 400 milioni l'aiuto medico di Stato."}
+  ],
+  "tags": ["Francia", "Conti pubblici", "Immigrazione"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-04-es-uco-fiscalia-audizioni",
+  "prev": "2026-12-03-es-uco-informe-sanchez-imputacion",
+  "title": "Spagna: caso Sánchez, la Procura chiede di sentire prima tre persone",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "photo": {"wiki": "es", "title": "Tribunal Supremo de España"},
+  "rank": 501,
+  "summary": "Il giudice ascolterà Cerdán, Díez e Pérez Dolset a gennaio. Sánchez resta aforato e il Supremo chiede «indizi solidi».",
+  "article": "La Procura anticorruzione ha chiesto al giudice Pedraz di ascoltare Santos Cerdán, Leire Díez e Javier Pérez Dolset prima di decidere su Pedro Sánchez, presidente del governo in funzioni. Secondo quanto riferito, il giudice li sentirà a gennaio.\n\nLa richiesta segue il rapporto dell'unità investigativa della Guardia Civil, la Uco, con 22 indizi su una possibile partecipazione di Sánchez alla rete del caso di Leire Díez. Sánchez definisce le accuse «assolutamente false». Nel rapporto Cerdán, ex dirigente del Partito socialista, è indicato come il collegamento tra la rete e Sánchez.\n\nSánchez è aforato: il giudice non può indagarlo e, per rivolgersi al Tribunale supremo, servono «indizi solidi». Il percorso giudiziario si allunga e corre in parallelo con i tempi del passaggio al nuovo governo. Il Partito popolare dice che andrà «fino dove si potrà» e chiede a Sánchez di rinunciare all'aforamento.",
+  "facts": [
+    {"text": "La Procura anticorruzione chiede di sentire Cerdán, Díez e Pérez Dolset prima di decidere su Sánchez.", "who": ["Procura anticorruzione"]},
+    {"text": "Il giudice prenderà le loro dichiarazioni a gennaio.", "who": ["Audiencia Nacional"]},
+    {"text": "La Uco ha presentato 22 indizi su una possibile partecipazione di Sánchez alla rete del caso Leire Díez.", "who": ["Guardia Civil (Uco)"]},
+    {"text": "Sánchez definisce le accuse «assolutamente false».", "who": ["Pedro Sánchez, presidente in funzioni"]}
+  ],
+  "view": "Si può dire con certezza che nessun giudice ha ancora deciso su Sánchez e che la Procura ha scelto di non anticipare il parere. Gli indizi sono una tesi della polizia giudiziaria, non una prova, e Sánchez li respinge.\n\nI tempi delle audizioni di gennaio coincidono con la formazione del nuovo governo. Da guardare: le dichiarazioni dei tre ascoltati, il parere della Procura e la scelta di Sánchez sull'aforamento.",
+  "open": [
+    "Che parere darà la Procura anticorruzione dopo le audizioni?",
+    "Sánchez manterrà l'aforamento?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html", "angle": "La richiesta di Anticorruzione allunga i tempi giudiziari di Sánchez e del Psoe.", "at": "2026-12-04T04:30:01+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/los-equilibrios-las-fiscales-juez-aforamiento-les-impide-investigar-sanchez-ir-supremo-exige-indicios-solidos_7069413_0.html", "angle": "Le audizioni a gennaio, il limite dell'aforamento e gli indizi solidi richiesti dal Supremo.", "at": "2026-12-04T04:00:18+00:00"}
+  ],
+  "firstSeen": "2026-12-04T09:48:53+01:00",
+  "updated": "2026-12-04T09:48:53+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-04T09:48:53+01:00", "text": "Prima notizia: la Procura chiede di ascoltare prima tre persone; audizioni a gennaio."}
+  ],
+  "tags": ["Spagna", "Giustizia", "Governo"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

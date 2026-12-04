@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-04-de-verdi-statuto-congresso",
+  "title": "Germania: un tribunale invalida lo statuto dei Verdi prima del congresso",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "photo": {"wiki": "de", "title": "Neues Tor (Berlin)"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "rank": 402,
+  "summary": "Il congresso è in programma nel fine settimana. I presidenti del partito reagiscono con calma.",
+  "article": "Un tribunale ha dichiarato non valido lo statuto che i Verdi tedeschi si sono dati con un voto tra gli iscritti, pochi giorni prima del congresso del partito, previsto nel fine settimana. A fare ricorso sono stati alcuni iscritti, che hanno avuto ragione.\n\nIl partito aveva cambiato lo statuto con una consultazione di base e applicato subito le nuove regole. Secondo i ricorrenti, che si descrivono come oppositori interni, il provvedimento mette in dubbio l'intero ordine del giorno del congresso, che doveva discutere le mozioni della direzione.\n\nI presidenti dei Verdi hanno reagito con calma. Non è ancora chiaro se il congresso si terrà come previsto e con quali regole.",
+  "facts": [
+    {"text": "Un tribunale ha dichiarato non valida la nuova versione dello statuto dei Verdi.", "who": ["Tribunale"]},
+    {"text": "Lo statuto era stato modificato con un voto tra gli iscritti e applicato subito.", "who": ["Verdi"]},
+    {"text": "I presidenti del partito hanno reagito con calma alla sentenza.", "who": ["Presidenti dei Verdi"]}
+  ],
+  "view": "Si può dire con certezza che la sentenza c'è e che il congresso è fissato per il fine settimana. Non è chiaro quale tribunale abbia deciso né quali effetti pratici avrà sull'ordine del giorno.\n\nIl caso apre un problema di regole interne in un momento in cui il partito deve decidere la propria linea. Da guardare: le decisioni della direzione sul programma del congresso.",
+  "open": [
+    "Quale tribunale ha deciso e con quale provvedimento?",
+    "Il congresso si terrà con l'ordine del giorno previsto?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html", "angle": "Gli iscritti ricorrenti hanno avuto ragione; i presidenti reagiscono con calma.", "at": "2026-12-03T12:14:47+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/die-gruenen-kehren-zu-ihren-wurzeln-als-chaospartei-zurueck-a-f0df979c-d202-4ea2-be7a-196f86189692", "angle": "L'ingiunzione dei ribelli mette in dubbio tutto l'ordine del giorno.", "at": "2026-12-03T18:25:00+00:00"}
+  ],
+  "firstSeen": "2026-12-04T09:48:53+01:00",
+  "updated": "2026-12-04T09:48:53+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-04T09:48:53+01:00", "text": "Prima notizia: lo statuto dei Verdi è dichiarato non valido prima del congresso."}
+  ],
+  "tags": ["Germania", "Partiti", "Verdi"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

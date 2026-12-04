@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-04-us-democratici-260-seggi-camera",
+  "title": "Stati Uniti: i Democratici salgono a 260 seggi alla Camera",
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.9, "lon": -77.04},
+  "photo": {"wiki": "en", "title": "Cannon House Office Building"},
+  "rank": 104,
+  "summary": "Dopo il riconteggio in Minnesota il partito ha tolto ai Repubblicani 49 seggi. Trump ha telefonato a Jeffries, che dovrebbe diventare presidente della Camera a gennaio.",
+  "article": "I Democratici hanno raggiunto 260 seggi alla Camera dei rappresentanti degli Stati Uniti dopo la vittoria di Jake Johnson nel riconteggio in un distretto del sud del Minnesota. Johnson, ex insegnante di matematica delle superiori, ha battuto il deputato repubblicano uscente.\n\nIn totale il partito ha tolto ai Repubblicani 49 seggi alle elezioni di metà mandato. Tra i distretti conquistati ci sono zone in bilico da sempre e altre che erano considerate saldamente repubblicane.\n\nHakeem Jeffries, il capo dei Democratici alla Camera, dovrebbe diventare presidente della Camera a gennaio. Secondo quanto riferito dalla stampa americana, giovedì Trump gli ha telefonato per la prima volta dopo il voto: avrebbero parlato di sanità e immigrazione in un tono cordiale. La Casa Bianca non ha pubblicato un resoconto della chiamata.",
+  "facts": [
+    {"text": "Jake Johnson ha vinto il riconteggio in Minnesota e ha battuto il deputato repubblicano uscente.", "who": ["Risultati del riconteggio in Minnesota"]},
+    {"text": "I Democratici hanno ora 260 seggi alla Camera.", "who": ["Risultati elettorali"]},
+    {"text": "Il partito ha tolto ai Repubblicani 49 seggi.", "who": ["Risultati elettorali"]},
+    {"text": "La telefonata tra Trump e Jeffries, su sanità e immigrazione, non è confermata dalla Casa Bianca.", "who": ["Stampa americana"]}
+  ],
+  "view": "Si può dire con certezza che il margine democratico alla Camera è ampio e che il riconteggio ha aggiunto un seggio. Il contenuto della telefonata tra Trump e Jeffries ha una sola fonte.\n\nUna maggioranza di questa misura permette ai Democratici di far passare leggi e di avviare indagini senza dipendere da pochi voti. Da guardare: l'insediamento di gennaio e i primi scontri con la Casa Bianca su bilancio e immigrazione.",
+  "open": [
+    "Che cosa è stato concordato nella telefonata tra Trump e Jeffries?",
+    "Quali temi metterà per primi in agenda la nuova maggioranza?"
+  ],
+  "sources": [
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html", "angle": "Il riconteggio in Minnesota porta i Democratici a 260 seggi.", "at": "2026-12-04T05:02:09+00:00"},
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/", "angle": "I 49 seggi conquistati ai Repubblicani, distretto per distretto.", "at": "2026-12-04T02:02:28+00:00"}
+  ],
+  "firstSeen": "2026-12-04T09:48:53+01:00",
+  "updated": "2026-12-04T09:48:53+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-04T09:48:53+01:00", "text": "Prima notizia: i Democratici salgono a 260 seggi alla Camera."}
+  ],
+  "tags": ["Stati Uniti", "Congresso", "Elezioni"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,20 +1,139 @@
 {
  "code": "US",
- "asOf": "2026-12-04T13:17:39+00:00",
+ "asOf": "2026-12-04T15:17:33+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "desc": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "at": "2026-12-04T15:13:17+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "",
+   "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/heres-the-latest",
+   "at": "2026-12-04T15:11:57+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Floodwaters Hit ‘Like a Tsunami.’ Now Hundreds of Animals Are Dead.",
+   "desc": "A ranch in a suburb of Ventura County was inundated by floodwaters on Tuesday when a nearby levee breached, local officials said.",
+   "url": "https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html",
+   "at": "2026-12-04T15:11:09+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+   "desc": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "at": "2026-12-04T15:10:47+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+   "desc": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+   "at": "2026-12-04T15:02:30+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases",
+   "desc": "President Trump speaking to reporters outside of the White House in September.",
+   "url": "https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html",
+   "at": "2026-12-04T14:57:56+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
+   "desc": "Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+   "at": "2026-12-04T14:55:45+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+   "desc": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+   "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+   "at": "2026-12-04T14:55:02+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
+   "desc": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+   "at": "2026-12-04T14:51:45+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
+   "desc": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
+   "at": "2026-12-04T14:37:50+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+   "desc": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+   "at": "2026-12-04T14:25:02+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "U.S. labor market unexpectedly shed 6,000 jobs in November",
+   "desc": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
+   "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
+   "at": "2026-12-04T14:16:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+   "desc": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
+   "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+   "at": "2026-12-04T14:00:32+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
+   "desc": "The race among wealth advisers to become rich clients' one-stop shop is moving to the tarmac.",
+   "url": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
+   "at": "2026-12-04T14:00:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+   "desc": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "at": "2026-12-04T13:58:13+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "desc": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "at": "2026-12-04T13:57:27+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+   "desc": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+   "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+   "at": "2026-12-04T13:39:52+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
    "desc": "Trump said the pair discussed the economy and the labor market.",
    "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "at": "2026-12-04T13:11:14+00:00"
+   "at": "2026-12-04T13:25:44+00:00"
   },
   {
    "source": "CNBC",
    "title": "Why this venture capitalist is betting on a token for U.S. home prices",
    "desc": "MetaProp, a venture capital firm, is backing a startup called USHP which bills itself as \"the first tokenized liquid index product tracking U.S. home prices.\"",
    "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
-   "at": "2026-12-04T13:01:08+00:00"
+   "at": "2026-12-04T13:25:03+00:00"
   },
   {
    "source": "CNBC",
@@ -52,13 +171,6 @@
    "at": "2026-12-04T12:19:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-   "desc": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "at": "2026-12-04T12:04:29+00:00"
-  },
-  {
    "source": "NPR",
    "title": "How confidence hurts you (in sports betting)",
    "desc": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
@@ -73,18 +185,18 @@
    "at": "2026-12-04T11:57:37+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-   "desc": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-   "at": "2026-12-04T11:52:59+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
    "desc": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
    "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-   "at": "2026-12-04T11:43:05+00:00"
+   "at": "2026-12-04T11:43:06+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Sen. Chris Van Hollen on Jensen Huang's Senate testimony and the lingering questions",
+   "desc": "NPR's A Martinez asks Democratic Senator Chris Van Hollen of Maryland what questions remain after Nvidia CEO Jensen Huang appeared before lawmakers.",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/former-fbi-official-on-jensen-huangs-senate-testimony-and-the-lingering-questions",
+   "at": "2026-12-04T11:42:37+00:00"
   },
   {
    "source": "NPR",
@@ -123,17 +235,10 @@
   },
   {
    "source": "New York Times",
-   "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
-   "desc": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
-   "url": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
-   "at": "2026-12-04T10:04:00+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband",
    "desc": "A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.",
    "url": "https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html",
-   "at": "2026-12-04T10:02:29+00:00"
+   "at": "2026-12-04T10:02:30+00:00"
   },
   {
    "source": "New York Times",
@@ -178,13 +283,6 @@
    "at": "2026-12-04T09:42:53+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-   "desc": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
-   "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-   "at": "2026-12-04T09:07:43+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Judge extends block on arch, siding with veterans and Kennedy family",
    "desc": "A federal judge extended her block on a 250-foot triumphal arch backed by President Trump, siding with city and state governments, Vietnam War veterans and Kennedy family members.",
@@ -227,25 +325,11 @@
    "at": "2026-12-04T06:50:38+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-   "desc": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-   "at": "2026-12-04T06:32:22+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
    "desc": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
    "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
    "at": "2026-12-04T06:19:31+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "desc": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "at": "2026-12-04T06:03:37+00:00"
   },
   {
    "source": "New York Times",
@@ -260,13 +344,6 @@
    "desc": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.",
    "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
    "at": "2026-12-04T05:02:09+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-   "desc": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
-   "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-   "at": "2026-12-04T04:57:36+00:00"
   },
   {
    "source": "CNBC",
@@ -311,13 +388,6 @@
    "at": "2026-12-04T02:13:48+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Hundreds of Animals Found Dead at Flooded Southern California Ranch",
-   "desc": "The ranch, in a suburb of Ventura County, was inundated by floodwaters on Tuesday when a nearby levee breached, local officials said.",
-   "url": "https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html",
-   "at": "2026-12-04T02:12:26+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Democrats have flipped 49 House seats. Here's the breakdown.",
    "desc": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
@@ -326,24 +396,10 @@
   },
   {
    "source": "CNBC",
-   "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-   "desc": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
-   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-   "at": "2026-12-04T01:57:58+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
    "desc": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
    "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
    "at": "2026-12-04T01:49:17+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Justice Dept. Seeks to Revise Rule Shielding Reporters in Leak Cases",
-   "desc": "President Trump speaking to reporters outside of the White House in September.",
-   "url": "https://www.nytimes.com/2026/12/03/us/reporters-leaks-law-trump-doj.html",
-   "at": "2026-12-04T01:49:05+00:00"
   },
   {
    "source": "CBS News",
@@ -459,13 +515,6 @@
   },
   {
    "source": "CNBC",
-   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-   "desc": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
-   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-   "at": "2026-12-03T23:12:17+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
    "desc": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
    "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
@@ -514,13 +563,6 @@
    "at": "2026-12-03T22:00:00+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-   "desc": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-   "at": "2026-12-03T21:55:01+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Trump issues more than 60 pardons and commutations",
    "desc": "Trump \"pardon czar\" Alice Johnson was preparing to make phone calls to families for those expected to receive acts of clemency from the president, sources said.",
@@ -539,14 +581,7 @@
    "title": "A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession",
    "desc": "An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.",
    "url": "https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html",
-   "at": "2026-12-03T21:36:48+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
-   "desc": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "at": "2026-12-03T21:28:10+00:00"
+   "at": "2026-12-03T21:36:49+00:00"
   },
   {
    "source": "New York Times",
@@ -567,14 +602,7 @@
    "title": "NSA urges tech industry to prep for \"post-quantum\" security threats",
    "desc": "America's adversaries are already harvesting encrypted data to decrypt it once quantum computing becomes available, National Security Agency warns.",
    "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
-   "at": "2026-12-03T20:34:18+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-   "desc": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
-   "at": "2026-12-03T20:31:42+00:00"
+   "at": "2026-12-03T20:34:00+00:00"
   },
   {
    "source": "CBS News",
@@ -603,34 +631,6 @@
    "desc": "The message sent from Pearl Harbor to Washington, D.C., is just nine words long and marked \"URGENT.\"",
    "url": "https://www.cbsnews.com/news/pearl-harbor-telegram-alert-recovered-display-national-archives/",
    "at": "2026-12-03T19:45:08+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Judge Reawakens Possible Sanctions Inquiry in Abrego Garcia Case",
-   "desc": "The move to revisit the prospect of an investigation into the Justice Department’s actions came as the department has faced similar scrutiny on an array of other legal fronts.",
-   "url": "https://www.nytimes.com/2026/12/03/us/abrego-garcia-justice-department.html",
-   "at": "2026-12-03T18:53:27+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "GameStop auction of $14,000 gaming vault hits $100M",
-   "desc": "According to GameStop, the collection includes vintage video games, consoles, life-size character statues, memorabilia and more.",
-   "url": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
-   "at": "2026-12-03T18:23:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call",
-   "desc": "It was the first time that President Trump had called the top Democrat, who is on track to be speaker in January, since midterm elections that swept his party into power.",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html",
-   "at": "2026-12-03T18:08:40+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-   "desc": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-   "at": "2026-12-03T18:01:31+00:00"
   }
  ]
 }

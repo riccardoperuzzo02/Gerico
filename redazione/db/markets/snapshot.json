@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-04T07:22:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Le Borse europee hanno chiuso giovedì quasi ferme: Francoforte +0,04%, Parigi +0,08%, Londra +0,02%. Milano è stata la peggiore con -0,66%, appesantita da Stellantis (-6,04%) e dalle banche, mentre Stm ha guadagnato il 5,5%. Lo spread Btp-Bund sale a 102,5 punti e il gas ad Amsterdam scende a 81,5 euro.",
+ "asOf": "2026-12-04T18:46:32+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Le Borse europee hanno chiuso venerdì a due velocità: Francoforte +0,4% e Londra +0,46%, Parigi -0,22%. Milano ha perso lo 0,4% a 49.893 punti, con i titoli legati ai chip in calo, e lo spread Btp-Bund è sceso a 100,1 punti.",
  "classes": [
   {
    "key": "indici",
@@ -25,33 +25,33 @@
     },
     {
      "name": "Ftse Mib",
-     "chg": -0.66,
-     "value": "sopra 50.000",
-     "note": "Chiusura di giovedì 3 dicembre",
-     "why": "La peggiore Borsa europea: Stellantis -6,04% (Ubs la giudica «sell»), Unicredit -2,48%; bene Stm, Prysmian e Leonardo.",
+     "chg": -0.4,
+     "value": "49.893",
+     "note": "Chiusura di venerdì 4 dicembre",
+     "why": "Pesano Technoprobe (-3,95%), Prysmian (-3,91%) e Stm (-3,64%) per i dubbi sul settore dell'intelligenza artificiale; bene Fincantieri, Lottomatica e Ferrari.",
      "story": ""
     },
     {
      "name": "Dax",
-     "chg": 0.04,
-     "value": "n.d.",
-     "note": "Chiusura di giovedì 3 dicembre",
-     "why": "Seduta poco mossa, sulla scia di Wall Street.",
+     "chg": 0.4,
+     "value": "25.917",
+     "note": "Chiusura di venerdì 4 dicembre",
+     "why": "",
      "story": ""
     },
     {
      "name": "Cac 40",
-     "chg": 0.08,
-     "value": "n.d.",
-     "note": "Chiusura di giovedì 3 dicembre",
+     "chg": -0.22,
+     "value": "8.347",
+     "note": "Chiusura di venerdì 4 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Ftse 100",
-     "chg": 0.02,
-     "value": "n.d.",
-     "note": "Chiusura di giovedì 3 dicembre",
+     "chg": 0.46,
+     "value": "10.976",
+     "note": "Chiusura di venerdì 4 dicembre",
      "why": "",
      "story": ""
     }
@@ -111,9 +111,9 @@
     },
     {
      "name": "Spread Btp-Bund",
-     "value": "102,5 punti",
-     "note": "Chiusura di giovedì 3 dicembre",
-     "why": "Lo spread chiude in rialzo (mercoledì era a 98 punti).",
+     "value": "100,1 punti",
+     "note": "Chiusura di venerdì 4 dicembre",
+     "why": "Lo spread chiude in calo (giovedì era a 102,5 punti).",
      "story": ""
     }
    ],
@@ -131,8 +131,8 @@
    "items": [
     {
      "name": "Gas TTF",
-     "value": "81,5 euro/MWh",
-     "note": "Amsterdam, giovedì 3 dicembre, a fine seduta, in forte calo",
+     "value": "sopra 80 euro/MWh",
+     "note": "Amsterdam, venerdì 4 dicembre, alle 18:10, in risalita dopo il calo sotto i 79 euro",
      "why": "",
      "story": ""
     }
@@ -147,6 +147,22 @@
   }
  ],
  "sources": [
+  {
+   "name": "ANSA, Borsa: l'Europa chiude a 2 velocità, Parigi -0,22%, Londra +0,46% (4 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-leuropa-chiude-a-2-velocita-parigi-022-londra-046_0e065c4e-c832-4ad2-8cae-c6b3f984397b.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude debole (-0,4%), pesano Technoprobe e Prysmian (4 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-milano-chiude-debole-04-pesano-technoprobe-e-prysmian_4dde2718-a528-4c56-8465-1ac99d7238dc.html"
+  },
+  {
+   "name": "ANSA, Lo spread tra Btp e Bund tedeschi chiude a 100,1 punti (4 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/lo-spread-tra-btp-e-bund-tedeschi-chiude-a-1001-punti_544bc025-9f53-4030-9bc9-86faa38a9532.html"
+  },
+  {
+   "name": "ANSA, Il gas risale sopra quota 80 euro sulla piazza Ttf di Amsterdam (4 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/il-gas-risale-sopra-quota-80-euro-sulla-piazza-ttf-di-amsterdam_2d57da22-555a-4728-b872-30f1ee13532c.html"
+  },
   {
    "name": "ANSA, Borsa: l'Europa termina poco mossa, Francoforte +0,04% (3 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-leuropa-termina-poco-mossa-francoforte-004_5c09eca7-8f4e-4049-bd51-83b8ea95a790.html"

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-05-de-pflegereform-accordo-coalizione",
+  "title": "Germania: Cdu e Spd si accordano sulle modifiche alla riforma dell'assistenza",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "photo": {"wiki": "de", "title": "Bundesministerium für Gesundheit"},
+  "rank": 404,
+  "summary": "Dopo le proteste contro i primi tagli, il sussidio per la sostituzione dei familiari resta ma con un tetto. Per il grado di cura 1 c'è un rinvio.",
+  "article": "I gruppi parlamentari della coalizione tra Cdu e Spd in Germania hanno trovato un accordo sulle modifiche alla riforma dell'assicurazione per la non autosufficienza, in crisi finanziaria. Il testo dovrebbe essere votato a breve.\n\nLe correzioni arrivano dopo le proteste contro i primi piani di risparmio. Il sussidio per la sostituzione di chi assiste un familiare, la Verhinderungspflege, resta in vigore ma con limiti. Per il grado di cura 1, il più basso, è previsto un rinvio.\n\nIl nodo era se i familiari che assistono un parente potessero continuare a ricevere denaro per farsi sostituire quando hanno bisogno di una pausa. Le fonti disponibili non indicano l'importo del tetto né la data del voto in aula.",
+  "facts": [
+    {"text": "I gruppi di Cdu e Spd hanno raggiunto un accordo sulla riforma dell'assicurazione per la non autosufficienza.", "who": ["Coalizione Cdu-Spd"]},
+    {"text": "Il sussidio per la sostituzione dei familiari resta ma viene limitato.", "who": ["Coalizione Cdu-Spd"]},
+    {"text": "Per il grado di cura 1 è previsto un rinvio.", "who": ["Coalizione Cdu-Spd"]}
+  ],
+  "view": "Si può dire con certezza che l'accordo c'è e che i tagli iniziali sono stati ridotti. Restano ignoti il tetto del sussidio e il calendario del voto.\n\nLa riforma riguarda un sistema in difficoltà di bilancio e molte famiglie. Da guardare: il voto in parlamento e il testo finale.",
+  "open": [
+    "A quanto ammonta il tetto per la sostituzione dei familiari?",
+    "Quando voterà il Bundestag?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html", "angle": "Il sussidio resta ma limitato; rinvio per il grado di cura 1.", "at": "2026-12-05T06:00:00+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/pflegereform-union-und-spd-einigen-sich-bei-gesetz-a-9a12f197-3377-423e-b510-7fbdb8ce2e93", "angle": "L'intesa riguarda il sussidio per chi assiste un familiare.", "at": "2026-12-05T06:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-05T09:48:18+01:00",
+  "updated": "2026-12-05T09:48:18+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-05T09:48:18+01:00", "text": "Prima notizia: accordo di coalizione sulla riforma dell'assistenza."}
+  ],
+  "tags": ["Germania", "Sanità", "Welfare"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

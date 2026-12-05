@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-05-es-psoe-gestora-armengol",
+  "title": "Spagna: il comitato federale del Psoe ratifica la gestora guidata da Armengol",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "photo": {"wiki": "es", "title": "Palacio de las Cortes (Madrid)"},
+  "rank": 504,
+  "summary": "È la prima riunione decisiva del partito senza Sánchez. Resta aperto il tema della data del congresso che sceglierà il nuovo leader.",
+  "article": "Sabato il comitato federale del Psoe, il partito socialista spagnolo, ratifica la gestora, l'organo provvisorio che sarà presieduto da Francina Armengol, presidente del Congresso dei deputati. È la prima riunione decisiva del partito dopo l'uscita di scena di Pedro Sánchez.\n\nIl nodo è la successione. I più vicini a Sánchez chiedono un cambio rapido, che darebbe un segnale di continuità. I leader territoriali si sono impegnati a rimandare la discussione sulla data del congresso che eleggerà il nuovo leader, prima o dopo le elezioni di maggio.\n\nNegli ultimi cinque giorni il partito ha cercato di evitare le divisioni delle primarie precedenti. Le fonti disponibili non dicono quando si terrà il congresso né chi si candiderà alla guida del partito.",
+  "facts": [
+    {"text": "Il comitato federale del Psoe ratifica sabato la gestora presieduta da Francina Armengol.", "who": ["Psoe"]},
+    {"text": "I leader territoriali si sono impegnati a rinviare il dibattito sulla data del congresso.", "who": ["Leader territoriali del Psoe"]},
+    {"text": "Le elezioni sono previste a maggio.", "who": ["Psoe"]}
+  ],
+  "view": "Si può dire con certezza che la gestora viene ratificata sabato e che la data del congresso non è decisa. Non si sa chi guiderà il partito alle elezioni di maggio.\n\nIl Psoe tenta una fase di transizione senza fratture interne. Da guardare: gli esiti del comitato e le prime candidature alla guida.",
+  "open": [
+    "Quando si terrà il congresso del Psoe?",
+    "Chi si candiderà alla guida del partito?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html", "angle": "L'impegno dei leader territoriali a rinviare il dibattito sulla data.", "at": "2026-12-05T04:30:01+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/psoe-pone-marcha-proceso-que-busca-superar-hiperliderazgo-sanchez-entre-divisiones-internas-por-sucesion_7069939_0.html", "angle": "Chi è vicino a Sánchez chiede un cambio rapido.", "at": "2026-12-05T06:36:43+00:00"}
+  ],
+  "firstSeen": "2026-12-05T09:48:18+01:00",
+  "updated": "2026-12-05T09:48:18+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-05T09:48:18+01:00", "text": "Prima notizia: il Psoe ratifica la gestora di Armengol."}
+  ],
+  "tags": ["Spagna", "Partiti", "Psoe"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

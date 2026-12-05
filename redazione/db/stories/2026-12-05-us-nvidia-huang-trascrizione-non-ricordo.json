@@ -1,0 +1,39 @@
+{
+ "title": "Nvidia: nella trascrizione Huang dice «non ricordo» 138 volte",
+ "figure": {"value": "-8%", "label": "il calo di Nvidia a Wall Street venerdì, circa"},
+ "section": "tecnologia",
+ "rank": 3,
+ "status": "live",
+ "summary": "Il riassunto di oltre 250 pagine dell'audizione a porte chiuse alla Camera è stato diffuso venerdì. Nvidia ha detto che non rispetterà la scadenza del rapporto trimestrale alla Sec.",
+ "article": "Il capo di Nvidia, Jensen Huang, ha risposto «non ricordo» 138 volte e «non so» 122 volte durante l'audizione a porte chiuse davanti alle commissioni Esteri e Cina della Camera dei rappresentanti, secondo il riassunto di oltre 250 pagine diffuso venerdì 4 dicembre. Le domande, martedì, sono durate circa dodici ore.\n\nI presidenti repubblicani delle due commissioni, Brian Mast e John Moolenaar, parlano di «cecità volontaria» di Huang sul proprio ruolo nella sicurezza nazionale. Anche deputati dei due partiti si dicono insoddisfatti delle risposte. Giovedì Huang era stato sentito anche da una commissione del Senato per circa tre ore.\n\nAl centro delle domande ci sono Megaspeed, società con sede a Singapore sospettata di comprare chip Nvidia e dirottarli verso la Cina, e Alice Huang, che lavorava per Megaspeed e secondo l'intelligence americana sarebbe una spia cinese. Jensen Huang dice di averla conosciuta alla fine del 2023, di aver avuto con lei una relazione dalla seconda metà del 2024 all'inizio del 2026 e di non averla mai ritenuta una spia. Ha detto di aver incontrato Alice Huang a maggio, durante un viaggio a Pechino con Donald Trump. Ha ammesso per la prima volta che ci sia stato contrabbando di computer con chip Nvidia verso la Cina, negando un ruolo dell'azienda e dicendo di non conoscerne le dimensioni.\n\nHuang ha ammesso di non aver comunicato la relazione, perché secondo i suoi avvocati non era necessario, e di aver lasciato incustoditi computer e telefoni con informazioni sensibili. Nel documento depositato alla Sec, l'autorità di Borsa americana, Nvidia riconosce «debolezze rilevanti» nei controlli interni e dice che la dirigenza non ha rispettato la politica aziendale sulla segnalazione delle relazioni personali. L'azienda ha anche annunciato che non rispetterà la scadenza del rapporto trimestrale e userà la proroga di cinque giorni.\n\nA Wall Street il titolo ha perso circa l'8 per cento venerdì, dopo le indiscrezioni su un possibile ritardo del rapporto. Trump dice che Huang «ha fatto un errore» e vorrebbe la fine delle audizioni per farlo tornare al lavoro. Huang si era dimesso il 12 novembre ed è tornato alla guida dell'azienda undici giorni dopo, dopo le pressioni di Trump sul consiglio di amministrazione.",
+ "facts": [
+  {"text": "Huang ha detto «non ricordo» 138 volte e «non so» 122 volte nell'audizione a porte chiuse alla Camera.", "who": ["commissioni Esteri e Cina della Camera"]},
+  {"text": "Mast e Moolenaar parlano di cecità volontaria di Huang sul proprio ruolo nella sicurezza nazionale.", "who": ["Brian Mast", "John Moolenaar"]},
+  {"text": "Nvidia riconosce debolezze rilevanti nei controlli interni e userà la proroga di cinque giorni per il rapporto trimestrale.", "who": ["Nvidia"]},
+  {"text": "Il titolo Nvidia ha perso circa l'8% a Wall Street venerdì.", "who": ["dati di Borsa"]}
+ ],
+ "view": "Le versioni restano distanti: i presidenti delle commissioni parlano di cecità volontaria, Huang dice di aver rispettato le regole sull'export e di non aver mai creduto che Alice Huang fosse una spia. Le fonti non danno numeri sui chip finiti in Cina.\n\nDa guardare: il rapporto trimestrale entro la proroga, l'indagine su Megaspeed e l'eventuale seguito delle commissioni, dopo che Trump ha chiesto di chiudere le audizioni.",
+ "open": [
+  "Quanti chip Nvidia sono finiti in Cina?",
+  "Quando sarà depositato il rapporto trimestrale?",
+  "Le commissioni chiameranno di nuovo Huang?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released", "angle": "I numeri della trascrizione, le accuse di Mast e Moolenaar e il deposito di Nvidia alla Sec.", "date": "2026-12-05"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/04/huang-senato-interrogatorio-rivelazioni/", "angle": "Le ammissioni di Huang su Alice Huang, Megaspeed e il contrabbando di chip.", "date": "2026-12-04"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/huang-ha-detto-138-volte-non-ricordo-e-122-non-so-nellaudizione-a-porte_843f3264-aafc-4d6b-a6d5-0c3edbb5d47d.html", "angle": "Il conteggio dei «non ricordo» e «non so».", "date": "2026-12-05"},
+  {"name": "Teleborsa", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.teleborsa.it/News/2026/12/04/nvidia-affonda-a-wall-street-timori-per-il-ritardo-nella-comunicazione-alla-sec-133.html", "angle": "Il calo del titolo per il possibile ritardo del rapporto trimestrale.", "date": "2026-12-04"}
+ ],
+ "firstSeen": "2026-12-05T07:22:00+01:00",
+ "updated": "2026-12-05T07:22:00+01:00",
+ "change": "",
+ "tags": ["Nvidia", "Intelligenza artificiale", "Cina"],
+ "themes": ["borse-ia"],
+ "places": ["US", "CN", "SG"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-05T07:22:00+01:00", "text": "Prima notizia: la trascrizione dell'audizione di Huang e il calo di Nvidia."}
+ ],
+ "prev": "2026-12-03-us-nvidia-huang-audizione-senato"
+}

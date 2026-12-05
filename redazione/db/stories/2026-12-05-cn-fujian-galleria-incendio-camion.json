@@ -1,0 +1,35 @@
+{
+ "title": "Cina: incendio in una galleria del Fujian, 26 morti secondo i media di Stato",
+ "figure": {"value": "26 morti", "label": "il bilancio dell'incendio nella galleria, secondo i media statali"},
+ "section": "mondo",
+ "rank": 4,
+ "status": "live",
+ "summary": "Un camion ha preso fuoco nella galleria Jikeng, sull'autostrada Shenyang-Haikou, venerdì sera. La causa non è nota e le autorità hanno aperto un'indagine.",
+ "article": "Un camion pesante ha preso fuoco venerdì 4 dicembre poco prima di mezzanotte in una galleria dell'autostrada Shenyang-Haikou, nella provincia del Fujian, nella Cina sudorientale. Secondo la televisione di Stato Cctv, 26 persone sono morte.\n\nIl bilancio ha avuto due versioni nelle prime ore. Il primo dispaccio parlava di almeno 22 morti e di 26 persone rimaste intrappolate; il dato aggiornato, riportato dai media statali, dice che 22 persone sono morte sul posto e altre quattro in ospedale. L'incendio si è esteso ad altri veicoli bloccati nella galleria, vicino alla città di Ningde.\n\nLe autorità locali, citate dall'agenzia statale Xinhua, dicono che il fuoco è stato spento e che è in corso un'indagine. La causa dell'incendio non è stata resa nota. Nel tratto vicino alla galleria sono in vigore misure di controllo del traffico.\n\nLe informazioni vengono finora solo da fonti ufficiali cinesi: non ci sono testimonianze indipendenti né dati sui feriti.",
+ "facts": [
+  {"text": "Un camion ha preso fuoco nella galleria Jikeng, in Fujian, la sera del 4 dicembre.", "who": ["Cctv"]},
+  {"text": "Il bilancio è di 26 morti, 22 sul posto e quattro in ospedale.", "who": ["media statali cinesi"]},
+  {"text": "L'incendio è stato spento e le autorità hanno aperto un'indagine.", "who": ["Xinhua", "autorità locali"]}
+ ],
+ "view": "Il bilancio è salito da 22 a 26 morti nel giro di poche ore e viene solo da fonti ufficiali. La causa del rogo è ignota.\n\nDa guardare: l'esito dell'indagine, i dati sui feriti e le misure sulla sicurezza dei mezzi pesanti in galleria.",
+ "open": [
+  "Cosa ha causato l'incendio del camion?",
+  "Quanti feriti ci sono?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26", "angle": "Il bilancio di 26 morti e i dettagli su orario, luogo e indagine.", "date": "2026-12-05"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/camion-prende-fuoco-in-una-galleria-autostradale-almeno-22-morti-in-cina_201e5274-997a-431a-a407-38ab2aa3dd7e.html", "angle": "Il primo bilancio di almeno 22 morti.", "date": "2026-12-05"}
+ ],
+ "firstSeen": "2026-12-05T07:22:00+01:00",
+ "updated": "2026-12-05T07:22:00+01:00",
+ "change": "",
+ "tags": ["Cina", "Incidenti"],
+ "themes": [],
+ "places": ["CN"],
+ "city": {"name": "Ningde", "lat": 26.66, "lon": 119.55},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-05T07:22:00+01:00", "text": "Prima notizia: incendio in una galleria del Fujian, 26 morti."}
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "title": "Manovra: il condono edilizio con silenzio-assenso è ancora in bozza",
+ "figure": {"value": "19 mld €", "label": "il valore stimato nel 2019 delle pratiche di condono pendenti"},
+ "section": "italia",
+ "rank": 9,
+ "status": "live",
+ "summary": "L'emendamento alla legge di bilancio 2027 prevede il silenzio-assenso dei comuni. Secondo le bozze varrebbe anche per le domande incomplete.",
+ "article": "La maggioranza di governo lavora a un emendamento sul condono edilizio da inserire nella legge di bilancio 2027, che deve essere approvata entro fine dicembre. I dettagli non sono definitivi e l'emendamento è atteso a metà della prossima settimana.\n\nChi vuole aderire deve riattivare la vecchia domanda, ripresentare i documenti e pagare un contributo straordinario, il cui importo non è noto. Il governo non prevede personale in più per smaltire le pratiche e introduce il silenzio-assenso: se il comune non risponde nei termini, la domanda si considera accettata. Per i casi semplici il comune ha sei mesi, con scadenza a ottobre 2027; per gli immobili vincolati serve il parere della Soprintendenza e il comune decide entro aprile 2028.\n\nSono esclusi gli immobili in zone di inedificabilità assoluta, mentre non è chiaro cosa accada nelle aree a rischio idrogeologico o sismico. Secondo le bozze il silenzio-assenso varrebbe anche per le domande incomplete e l'oblazione potrebbe non essere pagata subito, lasciando ai comuni il compito di recuperarla. Fratelli d'Italia ha presentato altri emendamenti per allargare il condono, tra cui uno per chi ebbe un rifiuto nel 2003 e uno per piccoli abusi fino al 31 dicembre 2025: non è chiaro se saranno inseriti.\n\nLe stime sulle pratiche pendenti sono diverse: circa 3 milioni secondo una stima giornalistica, 4,2 milioni secondo il governo, ma con dati del 2019, e 4,3 milioni secondo il leader di Avs Angelo Bonelli, che parla di «voto di scambio». Le pratiche sono concentrate in Campania, Lazio e Sicilia. Il Quirinale potrebbe chiedere di togliere la norma dalla legge di bilancio per estraneità di materia.",
+ "facts": [
+  {"text": "La maggioranza lavora a un emendamento sul condono edilizio nella legge di bilancio 2027.", "who": ["maggioranza di governo"]},
+  {"text": "Il silenzio-assenso scatterebbe se il comune non risponde nei termini: ottobre 2027 per i casi semplici, aprile 2028 per quelli vincolati.", "who": ["bozze dell'emendamento"]},
+  {"text": "Le pratiche pendenti sono 4,2 milioni per il governo (dati 2019) e 4,3 milioni per Bonelli.", "who": ["governo", "Angelo Bonelli"]}
+ ],
+ "view": "Il testo cambia da una bozza all'altra: ieri la maggioranza aveva concordato l'emendamento, oggi i dettagli risultano ancora aperti. Le cifre sulle pratiche e sugli incassi sono stime vecchie o dell'opposizione.\n\nDa guardare: il testo dell'emendamento a metà settimana, l'esame alla Camera e l'eventuale rilievo del Quirinale.",
+ "open": [
+  "Quanto sarà il contributo straordinario?",
+  "Gli emendamenti di Fratelli d'Italia saranno inseriti?",
+  "Cosa accadrà nelle aree a rischio idrogeologico e sismico?"
+ ],
+ "sources": [
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/04/governo-accordo-condono-silenzio-assenso-legge-di-bilancio-2027/", "angle": "Come funziona il silenzio-assenso, le scadenze e i numeri delle pratiche.", "date": "2026-12-04"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/manovra-maggioranza-ancora-al-lavoro-sul-condono-emendamento-in-arrivo-a-meta-settimana_e8e2df79-6faf-47ba-a1dc-46dd737c8a00.html", "angle": "La maggioranza ancora al lavoro e l'emendamento atteso a metà settimana.", "date": "2026-12-04"},
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/03/condono-edilizio-2027-come-funziona/", "angle": "Le critiche di Bonelli e Gratteri.", "date": "2026-12-03"}
+ ],
+ "firstSeen": "2026-12-05T07:22:00+01:00",
+ "updated": "2026-12-05T07:22:00+01:00",
+ "change": "",
+ "tags": ["Manovra", "Conti pubblici", "Edilizia"],
+ "themes": [],
+ "places": ["IT"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-05T07:22:00+01:00", "text": "Prima notizia: il condono con silenzio-assenso è ancora in bozza."}
+ ],
+ "prev": "2026-12-03-it-condono-edilizio-manovra"
+}

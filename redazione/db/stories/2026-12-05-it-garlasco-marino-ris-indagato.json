@@ -1,0 +1,37 @@
+{
+ "title": "Garlasco: indagato un ufficiale del Ris di Parma per false dichiarazioni ai pm",
+ "figure": {"value": "10 settembre", "label": "il giorno in cui Marino fu sentito dai pm, prima dell'iscrizione"},
+ "section": "italia",
+ "rank": 8,
+ "status": "live",
+ "summary": "Il tenente colonnello Alberto Marino è indagato dalla procura di Pavia. Venerdì sono state fatte perquisizioni a casa sua e negli uffici del Ris di Parma.",
+ "article": "La procura di Pavia ha indagato per false dichiarazioni al pubblico ministero il tenente colonnello Alberto Marino, ufficiale del Ris dei carabinieri. Venerdì 4 dicembre sono state fatte perquisizioni nella sua abitazione e nelle sedi del Ris di Parma, e il decreto riguarda anche i suoi dispositivi elettronici.\n\nL'ufficiale partecipò alle analisi del 2007 sull'omicidio di Garlasco, quando era capitano al Ris di Parma. L'ipotesi di reato riguarda omissioni e irregolarità nelle analisi del Dna trovato sui pedali della bicicletta di Alberto Stasi, condannato in via definitiva per quel delitto. L'indagine è separata da quella su Andrea Sempio.\n\nSecondo le ricostruzioni riportate dalle fonti giudiziarie, Marino era stato sentito il 10 settembre e la sua spiegazione non avrebbe convinto gli inquirenti, che tre mesi dopo lo hanno iscritto nel registro degli indagati. Tra i punti contestati ci sarebbero un presunto scambio di campioni e tabelle diverse dagli originali. Il fascicolo è collegato alla richiesta di revisione della condanna di Stasi.\n\nL'indagato è tale e non è stato condannato: le fonti lette non riportano la sua versione né quella dei suoi legali. Si prevede che possa essere convocato presto dai pm.",
+ "facts": [
+  {"text": "La procura di Pavia ha indagato Marino per false dichiarazioni al pm.", "who": ["procura di Pavia"]},
+  {"text": "Il 4 dicembre sono state fatte perquisizioni a casa sua e al Ris di Parma.", "who": ["procura di Pavia"]},
+  {"text": "L'indagine riguarda le analisi del Dna sui pedali della bicicletta di Stasi.", "who": ["fonti giudiziarie"]}
+ ],
+ "view": "L'iscrizione è un atto d'indagine e non una conclusione: i fatti contestati dovranno essere valutati dalla procura. La difesa dell'ufficiale non si è ancora espressa nelle fonti lette.\n\nDa guardare: l'eventuale interrogatorio di Marino e gli effetti sulla richiesta di revisione della condanna di Stasi.",
+ "open": [
+  "Cosa dirà Marino ai pm?",
+  "Quali atti sono stati sequestrati nelle perquisizioni?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/garlasco-indagato-il-colonnello-del-ris-dei-carabinieri-marino-_a9bebcab-6e60-4165-9b7e-4955ef519541.html", "angle": "L'iscrizione nel registro degli indagati e le perquisizioni al Ris di Parma.", "date": "2026-12-04"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/04/omicidio-garlasco-alberto-marino-indagato-false-dichiarazioni/", "angle": "L'accusa, il Dna sui pedali e il decreto di perquisizione.", "date": "2026-12-04"},
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/04/garlasco-indagato-colonnello-ris-parma-alberto-marino/", "angle": "Le false dichiarazioni ai pm.", "date": "2026-12-04"},
+  {"name": "Il Sole 24 Ore", "kind": "quotidiano", "country": "Italia", "area": "Italia", "url": "https://www.ilsole24ore.com/art/garlasco-indagato-colonnello-ris-marino-AJTXGDcC", "angle": "L'indagine sul colonnello del Ris.", "date": "2026-12-04"}
+ ],
+ "firstSeen": "2026-12-05T07:22:00+01:00",
+ "updated": "2026-12-05T07:22:00+01:00",
+ "change": "",
+ "tags": ["Giustizia", "Garlasco"],
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "Pavia", "lat": 45.19, "lon": 9.16},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-05T07:22:00+01:00", "text": "Prima notizia: indagato l'ufficiale del Ris Marino per false dichiarazioni."}
+ ]
+}

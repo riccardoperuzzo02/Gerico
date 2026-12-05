@@ -1,34 +1,125 @@
 {
  "code": "FR",
- "asOf": "2026-12-05T05:17:34+00:00",
+ "asOf": "2026-12-05T07:17:41+00:00",
  "items": [
   {
-   "source": "Le Monde",
-   "title": "Deux meetings, deux dynamiques : le match à distance entre Jean-Luc Mélenchon et Raphaël Glucksmann",
-   "desc": "Entre Le Havre, Paris et Avion, Jean-Luc Mélenchon, Raphaël Glucksmann, et Fabien Roussel s’affrontent à distance. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de Place publique cherche à franchir un cap pour s’imposer comme le troisième homme de la campagne.",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
-   "at": "2026-12-05T05:00:51+00:00"
+   "source": "franceinfo",
+   "title": "Donald Trump annonce qu’un pilote américain de F-16 a été secouru aux abords du détroit d’Ormuz, près de l’Iran",
+   "desc": "\"Il est en excellente forme (...) Ils sont allés le chercher. Personne ne sait exactement ce qui est arrivé à l'avion, un F-16\", a précisé le président américain.",
+   "url": "https://www.franceinfo.fr/monde/iran/donald-trump-annonce-qu-un-pilote-americain-de-f-16-a-ete-secouru-pres-de-l-iran_8315841.html",
+   "at": "2026-12-05T07:04:26+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "Guerre en Ukraine : Moscou manie la propagande pour éjecter les Européens des pourparlers de paix",
-   "desc": "Après la publication d’un échange vraisemblablement faux entre le président français et le premier ministre britannique, des responsables russes ont copieusement accusé les Européens de haine anti-russe. Un message usurpant l’identité d’une journaliste du « Monde » a même été diffusé, jeudi, pour tenter de crédibiliser un complot.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
-   "at": "2026-12-05T05:00:30+00:00"
-  },
-  {
-   "source": "Le Monde",
+   "source": "franceinfo",
    "title": "Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
-   "desc": "L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de « Press Secretary » le 1er janvier, a annoncé le président américain, vendredi soir.",
+   "desc": "Ancien conseiller à la sécurité nationale du président, il avait été écarté de ce poste après seulement quatre mois en mai 2025.",
+   "url": "https://www.franceinfo.fr/monde/usa/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_8315850.html",
+   "at": "2026-12-05T06:42:06+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Présidentielle : suivez la journée du samedi 5 décembre marquée par le meeting de Jean-Luc Mélenchon au Havre",
+   "desc": "Le leader de LFI tient samedi un nouveau meeting au Havre, ville dirigée par un candidat, Édouard Philippe, en chute dans les sondages.",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html",
+   "at": "2026-12-05T06:35:37+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Comment ça va se passer plus tard pour entrer dans une école ?\" : au salon de l'Education à Paris, la réforme de Parcoursup préoccupe les futurs étudiants",
+   "desc": "Pour répondre aux revendications des lycéens, le gouvernement a promis de faire évoluer Parcoursup à partir de l'année scolaire 2027-2028.",
+   "url": "https://www.franceinfo.fr/societe/education/reportage-comment-ca-va-se-passer-plus-tard-pour-entrer-dans-une-ecole-au-salon-de-l-education-a-paris-la-reforme-de-parcoursup-preoccupe-les-futurs-etudiants_8315415.html",
+   "at": "2026-12-05T06:04:30+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Jean-Luc Mélenchon au Havre, Raphaël Glucksmann à Paris : un week-end de duel à distance pour la gauche",
+   "desc": "Les deux candidats de gauche les mieux placés dans les sondages en vue de l'élection présidentielle de 2027 sont en meeting, le premier samedi au Havre, le second dimanche à Paris.",
+   "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-au-havre-raphael-glucksmann-a-paris-un-week-end-de-duel-a-distance-pour-la-gauche_8313990.html",
+   "at": "2026-12-05T06:00:53+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Je reste déterminé\" : malgré la percée de David Lisnard et les mauvais sondages, Bruno Retailleau veut continuer de cravacher dans la campagne présidentielle",
+   "desc": "Le candidat LR continue de sillonner la France pour parler de son programme, alors que beaucoup d'élus de son parti espèrent un rapprochement avec le maire de Cannes.",
+   "url": "https://www.franceinfo.fr/elections/je-reste-determine-malgre-la-percee-de-david-lisnard-et-les-mauvais-sondages-bruno-retailleau-veut-continuer-de-cravacher-dans-la-campagne-presidentielle_8309649.html",
+   "at": "2026-12-05T06:00:22+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Après la fermeture des frontières de l'Estonie, il ne reste que six points de passages terrestres entre l'Union européenne et la Russie",
+   "desc": "Malgré les menaces de guerre hybride menée par Moscou, la Lettonie, la Lituanie et la Pologne autorisent encore les passages à six postes-frontières. Mais avec d'importantes restrictions.",
+   "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/apres-la-fermeture-des-frontieres-de-l-estonie-il-ne-reste-que-six-points-de-passages-terrestres-entre-l-union-europeenne-et-la-russie_8311152.html",
+   "at": "2026-12-05T05:59:32+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage",
+   "desc": "Notre série \"En toute sobriété\" met en avant des solutions locales pour réduire notre consommation et agir face à l'urgence climatique. Dans cet épisode, une agglomération a construit une nouvelle chaudière biomasse pour agrandir son réseau de chaleur et alimenter davantage de logements sociaux.",
+   "url": "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html",
+   "at": "2026-12-05T05:58:51+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Un réseau irako-kurde de passeurs de migrants par la Manche démantelé",
+   "desc": "Onze personnes ont été interpellées en France, au Royaume-Uni et aux Pays-Bas, après une enquête qui a révélé un trafic piloté en partie depuis une cellule de prison française.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/un-reseau-irako-kurde-de-passeurs-de-migrants-par-la-manche-demantele_6818519_3210.html",
+   "at": "2026-12-05T05:49:56+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Présidentielle 2027 : Jean-Luc Mélenchon et Raphaël Glucksmann, deux meetings, deux dynamiques, dans un match à distance",
+   "desc": "Entre Le Havre, Paris et Avion, les candidats de gauche, dont le communiste Fabien Roussel, s’affrontent. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de Place publique cherche à franchir un cap pour s’imposer comme le troisième homme de la campagne.",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+   "at": "2026-12-05T05:00:32+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Guerre en Ukraine : la Russie manie la propagande pour éjecter les Européens des pourparlers de paix",
+   "desc": "Après la publication d’un échange vraisemblablement faux entre le président de la République français, Emmanuel Macron, et le premier ministre britannique, Andy Burnham, des responsables russes ont copieusement accusé les Européens de haine anti-russe. Un message usurpant l’identité d’une journaliste du « Monde » a même été diffusé, jeudi, pour tenter de crédibiliser un complot.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
+   "at": "2026-12-05T05:00:21+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Plus d'un an après l'attaque à l'explosif d'un site Loomis dans l'Aveyron, six hommes ont été interpellés",
+   "desc": "Parmi les personnes interpellées, trois sont âgés de plus de 70 ans. Lors des perquisitions, les enquêteurs ont saisi un important arsenal comprenant des explosifs, des détonateurs et des kalachnikovs.",
+   "url": "https://www.franceinfo.fr/faits-divers/plus-d-un-an-apres-l-attaque-a-l-explosif-d-un-site-loomis-dans-l-aveyron-six-hommes-ont-ete-interpelles_8315412.html",
+   "at": "2026-12-05T05:00:07+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Les événements climatiques de l'été 2026 ont coûté près de 112 milliards d'euros à l'économie européenne",
+   "desc": "Ce sont les estimations publiées dans la revue \"Nature\". Ce coût pourrait s'élever à plus de 304 milliards d'euros par an d'ici 2030, en raison de la baisse de l'activité économique et de l'inflation sur les prix à la consommation.",
+   "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-evenements-climatiques-de-l-ete-2026-ont-coute-pres-de-112-milliards-d-euros-a-l-economie-europeenne_8315349.html",
+   "at": "2026-12-05T05:00:06+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Les gadgets de James Bond ne sont pas complètement fictifs\" : sept objets du monde secret des espions décryptés par l'historien du renseignement Bruno Fuligni",
+   "desc": "L'auteur sort un livre intrigant et riche qui retrace le parcours de rares pièces de collection du monde des agents.",
+   "url": "https://www.franceinfo.fr/culture/livres/beaux-livres/les-gadgets-de-james-bond-ne-sont-pas-completement-fictifs-sept-objets-du-monde-secret-des-espions-decryptes-par-l-historien-du-renseignement-bruno-fuligni_8305875.html",
+   "at": "2026-12-05T05:00:01+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
+   "desc": "L’actuel ambassadeur des Etats-Unis auprès des Nations unies prendra ses fonctions de porte-parole le 1ᵉʳ janvier, a annoncé le président américain, vendredi soir. Il avait quitté son poste de conseiller à la sécurité nationale en mai 2025 après avoir diffusé par inadvertance des informations classifiées dans une conversation sur Signal.",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche_6818504_3210.html",
    "at": "2026-12-05T04:48:21+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Techniques ancestrales et créateurs contemporains : près de Marrakech, la petite fabrique des tapis Beni Rugs",
+   "desc": "Fascinés par le tissage traditionnel berbère, les New-Yorkais Robert Wright et Tiberio Lobo-Navia ont fondé en 2018 la marque de tapis Beni Rugs. C’est dans une manufacture près de Marrakech qu’ils font fabriquer, selon des techniques ancestrales locales, des modèles dont ils confient le design à des créateurs contemporains. Une alliance réussie, qui fait le succès de leurs collections à l’international.",
+   "url": "https://www.lemonde.fr/m-styles/article/2026/12/05/techniques-ancestrales-et-createurs-contemporains-pres-de-marrakech-la-petite-fabrique-des-tapis-beni-rugs_6818503_4497319.html",
+   "at": "2026-12-05T04:30:12+00:00"
   },
   {
    "source": "Le Monde",
    "title": "Dans le détroit d’Ormuz, de plus en plus de navires attaqués, mais des mines introuvables",
    "desc": "Malgré d’importants moyens déployés, l’armée américaine peine à sécuriser complètement le passage de navires commerciaux dans le détroit d’Ormuz. Contrairement à ce qu’affirme Téhéran, ils ne sont pas victimes de mines, mais directement ciblés par des drones et des missiles des forces iraniennes.",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html",
-   "at": "2026-12-05T04:00:18+00:00"
+   "at": "2026-12-05T04:00:15+00:00"
   },
   {
    "source": "Le Monde",
@@ -40,7 +131,7 @@
   {
    "source": "Le Monde",
    "title": "Julie Martinez, élue d’opposition socialiste à Clichy-la-Garenne, hospitalisée après une agression devant son domicile",
-   "desc": "Cette agression de la candidate aux municipales de 2026 survient alors qu’une procédure judiciaire est en cours pour des soupçons de fraude électorale impliquant notamment un adjoint au maire Rémi Muzeau.",
+   "desc": "L’agression de cette candidate aux municipales de 2026 survient alors qu’une procédure judiciaire est en cours pour des soupçons de fraude électorale impliquant un adjoint au maire.",
    "url": "https://www.lemonde.fr/societe/article/2026/12/05/julie-martinez-elue-d-opposition-socialiste-a-clichy-la-garenne-hospitalisee-apres-une-agression-devant-son-domicile_6818464_3224.html",
    "at": "2026-12-05T03:26:48+00:00"
   },
@@ -60,24 +151,10 @@
   },
   {
    "source": "Le Monde",
-   "title": "Billie Holiday, légende du jazz condamnée pour drogue dans les années 1940, graciée à titre posthume par Donald Trump",
-   "desc": "Considérée comme l’une des plus grandes voix américaines du XXᵉ siècle, l’artiste, en proie à la toxicomanie, avait été condamnée en 1947 à une peine de prison d’un an et un jour en Pennsylvanie, pour détention de stupéfiants.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html",
-   "at": "2026-12-05T01:48:08+00:00"
-  },
-  {
-   "source": "Le Monde",
    "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
    "desc": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des représentants.",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
    "at": "2026-12-05T00:42:11+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Attentat raciste de Trappes et La Verrière : une marche citoyenne en mémoire de Pengo Bossio Wangi et des autres victimes a eu lieu à Paris",
-   "desc": "Cette marche citoyenne, qui s'est tenue entre la place de la République et celle de la Bastille, a été initiée par la mère et les deux sœurs du jeune homme de 26 ans, tué dans l'attaque.",
-   "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html",
-   "at": "2026-12-04T22:53:38+00:00"
   },
   {
    "source": "franceinfo",
@@ -105,7 +182,7 @@
    "title": "L’entreprise de livraison Trusk relaxée après l’accident d’un sous-traitant",
    "desc": "Le tribunal judiciaire de Bobigny a relaxé le commissionnaire de transports et son ancien dirigeant, qui étaient poursuivis pour travail dissimulé et blessures involontaires à la suite d’un accident dont a été victime un salarié d’une entreprise de sous-traitance, lors d’une livraison en 2022.",
    "url": "https://www.lemonde.fr/economie/article/2026/12/04/l-entreprise-de-livraison-trusk-relaxee-apres-l-accident-d-un-sous-traitant_6818304_3234.html",
-   "at": "2026-12-04T21:21:32+00:00"
+   "at": "2026-12-04T21:21:30+00:00"
   },
   {
    "source": "franceinfo",
@@ -143,13 +220,6 @@
    "at": "2026-12-04T20:02:04+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la défense nationale",
-   "desc": "La condamnation de John Bolton marque un tournant dans la lutte judiciaire menée par Donald Trump contre ses anciens collaborateurs devenus critiques de sa présidence.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html",
-   "at": "2026-12-04T19:58:21+00:00"
-  },
-  {
    "source": "franceinfo",
    "title": "John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison",
    "desc": "L'ancien conseiller de Donald Trump avait, en juin, plaidé coupable d'un chef d'accusation de rétention de documents relevant de la défense nationale, dans le cadre d'un accord avec l'accusation prévoyant une peine maximale de cinq ans de prison.",
@@ -164,53 +234,11 @@
    "at": "2026-12-04T19:46:57+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "Le groupe Lactalis revalorise une partie du prix du lait payé aux éleveurs français à partir du 1er mars 2027",
-   "desc": "Cela représente une augmentation de 14,30 euros par 1 000 litres de lait, représentant un gain estimé entre 300 et 400 euros par mois pour les éleveurs. Cette mesure vise à soutenir les exploitations face aux conséquences de la sécheresse et à l'évolution des charges.",
-   "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-groupe-lactalis-revalorise-une-partie-du-prix-du-lait-paye-aux-eleveurs-francais-a-partir-du-1er-mars-2027_8315334.html",
-   "at": "2026-12-04T19:37:28+00:00"
-  },
-  {
    "source": "France 24",
    "title": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
    "desc": "Le militant suédois anticapitaliste et propalestinien Andreas Malm, figure majeure de l'écologie radicale, a été expulsé de France vers la Suède vendredi, après son interpellation la veille à Paris, où il était invité à une rencontre organisée par l'université Paris 1 Panthéon-Sorbonne. Le ministre de l'Intérieur a justifié cette expulsion en invoquant les propos polémiques d'Andreas Malm sur le 7-Octobre, estimant qu'il représentait \"une atteinte aux intérêts de la France.\"",
    "url": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
    "at": "2026-12-04T18:48:45+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Fumer du cannabis est \"probablement cancérogène\", selon une étude de l'OMS",
-   "desc": "Le cannabis fumé n'avait jusqu'à présent jamais fait l'objet d'une évaluation de son éventuel danger par le Centre international de recherche sur le cancer.",
-   "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html",
-   "at": "2026-12-04T18:39:10+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
-   "desc": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html",
-   "at": "2026-12-04T18:30:17+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Corps retrouvé dans un camion-poubelle dans le Var : il s'agirait d'une mère de famille belge, la thèse accidentelle privilégiée",
-   "desc": "Ce sont des tatouages retrouvés sur le corps sans vie découvert mercredi 2 décembre 2026 à Sanary-sur-Mer (Var) qui ont permis de faire un premier rapprochement avec une citoyenne belge disparue en Belgique. La thèse accidentelle est privilégiée selon les premiers éléments de l'enquête.",
-   "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/corps-retrouve-dans-un-camion-poubelle-dans-le-var-il-s-agirait-d-une-mere-de-famille-belge-de-39-ans-portee-disparue-3460931.html",
-   "at": "2026-12-04T18:30:13+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Le Parlement adopte une loi favorisant les \"réparations résilientes\" après une catastrophe naturelle",
-   "desc": "\"Les indemnisations pourront financer des travaux plus résistants, au-delà du coût de la réparation à l'identique\", a détaillé le député PS Fabrice Barusseau, auteur du texte.",
-   "url": "https://www.franceinfo.fr/politique/parlement-francais/le-parlement-adopte-une-loi-favorisant-les-reparations-resilientes-apres-une-catastrophe-naturelle_8315241.html",
-   "at": "2026-12-04T18:28:25+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Trois hommes mis en examen dans l'enquête sur Brixhub, un moteur de recherche illicite qui revend des données personnelles volées",
-   "desc": "Quatre hommes de 15 à 21 ans ont été interpellés fin novembre. Le site prétend détenir des données personnelles de plusieurs millions de personnes, généralement issues de piratages, ce qui rend son utilisation illicite.",
-   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-franceinfo-trois-hommes-mis-en-examen-dans-l-enquete-sur-brixhub-un-moteur-de-recherche-illicite-qui-revend-des-donnees-personnelles-volees_8315079.html",
-   "at": "2026-12-04T18:06:02+00:00"
   },
   {
    "source": "France 24",
@@ -228,17 +256,17 @@
   },
   {
    "source": "Le Monde",
-   "title": "Christine Lagarde élue à la tête du Forum économique mondial de Davos",
-   "desc": "L’ancienne ministre des finances française avait annoncé le 29 octobre qu’elle quitterait la présidence de la Banque centrale européenne le 7 février 2027, à l’issue d’une réunion du conseil des gouverneurs de l’institution monétaire.",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
-   "at": "2026-12-04T17:42:04+00:00"
-  },
-  {
-   "source": "Le Monde",
    "title": "Ava DuVernay, réalisatrice de « 14th » : « L’administration Trump essaie d’installer une hiérarchie entre groupes à l’intérieur des Etats-Unis »",
    "desc": "Au lendemain des midterms, la réalisatrice américaine raconte la naissance de son documentaire, chronique des attaques du camp MAGA contre l’égalité instituée par le 14ᵉ amendement.",
    "url": "https://www.lemonde.fr/culture/article/2026/12/04/ava-duvernay-realisatrice-de-14th-l-administration-trump-essaie-d-installer-une-hierarchie-entre-groupes-a-l-interieur-des-etats-unis_6818286_3246.html",
    "at": "2026-12-04T17:40:02+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Le design de Pierre Paulin au diapason de la planète rap : « J’apprécie que le design rêvé par mon père pour la jeunesse de son époque rencontre celle d’aujourd’hui »",
+   "desc": "A Paris, dans une vaste maison blanche et moderniste, Benjamin Paulin et Alice Lemoine font perdurer l’œuvre du designer Pierre Paulin dont sera célébré le centenaire de la naissance en 2027. Ils y ont ouvert un studio d’enregistrement, meublé de son mobilier aux lignes souples et accueillantes, qui a séduit de grandes stars américaines comme Frank Ocean ou Travis Scott.",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/04/le-design-de-pierre-paulin-au-diapason-de-la-planete-rap-j-apprecie-que-le-design-reve-par-mon-pere-pour-la-jeunesse-de-son-epoque-rencontre-celle-d-aujourd-hui_6818283_4500055.html",
+   "at": "2026-12-04T17:30:04+00:00"
   },
   {
    "source": "franceinfo",
@@ -246,20 +274,6 @@
    "desc": "Les deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet.",
    "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html",
    "at": "2026-12-04T17:05:11+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Le militant écologiste et propalestinien Andreas Malm, arrêté à Paris, a été expulsé vers la Suède",
-   "desc": "L'universitaire de 49 ans, qui devait tenir vendredi une conférence à l'université Paris 1 Panthéon-Sorbonne, est \"interdit de séjour sur le territoire national\", a précisé le ministre de l'Intérieur.",
-   "url": "https://www.franceinfo.fr/environnement/militants-pour-l-environnement/le-militant-ecologiste-et-propalestinien-andreas-malm-arrete-a-paris-a-ete-expulse-vers-la-suede_8315082.html",
-   "at": "2026-12-04T16:54:08+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Après sa condamnation dans l'affaire libyenne, Nicolas Sarkozy assure de nouveau être \"innocent\"",
-   "desc": "\"Jamais on ne pourra m'obliger à reconnaître ce que je n'ai pas fait\", ajoute l'ex-chef d'Etat, dans sa première réaction depuis sa condamnation en appel à cinq ans de prison.",
-   "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/apres-sa-condamnation-dans-l-affaire-libyenne-nicolas-sarkozy-assure-de-nouveau-etre-innocent_8315031.html",
-   "at": "2026-12-04T16:36:10+00:00"
   },
   {
    "source": "franceinfo",
@@ -274,13 +288,6 @@
    "desc": "Ritsia Brou, soeur de Pengo Bossio Wangi, est avec nous.",
    "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-attentat-raciste-%C3%A0-trappes-la-soeur-de-pengo-bossio-wangi-t%C3%A9moigne",
    "at": "2026-12-04T16:32:14+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels",
-   "desc": "Le précédent bilan, à la fin août, faisait état de 195 suspensions, dont 74 pour violences sexuelles, a rappelé, lors d'une conférence de presse, le maire de la capitale.",
-   "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html",
-   "at": "2026-12-04T16:05:29+00:00"
   },
   {
    "source": "franceinfo",
@@ -372,6 +379,13 @@
    "desc": "Alors que plusieurs incidents violents se sont produits en marge du banquet du Canon français organisé à Biarritz le week-end dernier, les organisateurs ne souhaitent pas renoncer au banquet de Vannes, samedi 5 décembre. Près de 3 000 convives y sont attendus alors qu’une manifestation d’opposants est prévue dans la ville.",
    "url": "https://www.franceinfo.fr/societe/le-canon-francais/le-prochain-banquet-du-canon-francais-a-vannes-inquiete_8312565.html",
    "at": "2026-12-04T11:07:35+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"J'ai adhéré tout de suite à ses idées\" : comment David Lisnard séduit des électeurs de droite qui ne se sentaient \"pas vraiment représentés\"",
+   "desc": "Le candidat Nouvelle Énergie à la présidentielle continue sa progression à droite. Pour son vrai premier déplacement de campagne, il s'est rendu jeudi à Salon-de-Provence, dans les Bouches-du-Rhône, où il a rencontré des sympathisants à l'occasion d'une dédicace de son livre.",
+   "url": "https://www.franceinfo.fr/elections/j-ai-adhere-tout-de-suite-a-ses-idees-comment-david-lisnard-seduit-des-electeurs-de-droite-qui-ne-se-sentaient-pas-vraiment-representes_8313945.html",
+   "at": "2026-12-04T10:59:37+00:00"
   },
   {
    "source": "France 24",

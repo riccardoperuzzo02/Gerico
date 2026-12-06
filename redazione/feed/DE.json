@@ -1,7 +1,84 @@
 {
  "code": "DE",
- "asOf": "2026-12-05T21:17:35+00:00",
+ "asOf": "2026-12-06T05:17:35+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Sanierungsstau an Theatern und Opern: Hochkultur mit Wasserschaden",
+   "desc": "Eine ZEIT-Recherche zeigt, wie marode Deutschlands Theater und Opernhäuser sind – und was ihnen helfen kann. Und: Was erleben Seeleute in der Straße von Hormus?",
+   "url": "https://www.zeit.de/politik/2026-12/sanierungsstau-theater-opern-konzerthaeuser-nachrichtenpodcast",
+   "at": "2026-12-06T04:59:17+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Pflegeversicherung: Deutlich mehr neue Pflegeanträge vor geplanter Reform",
+   "desc": "Die Pflegereform der schwarz-roten Koalition soll zum 1. Januar 2027 greifen. Bei den Pflegekassen gehen mehrere Zehntausend Anträge mehr ein als im Vorjahreszeitraum.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/pflegeversicherung-koalition-pflegegrade-antraege-krankenkassen",
+   "at": "2026-12-06T04:58:45+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Hinrichtung in den USA: Die Todesschützen meldeten sich freiwillig",
+   "desc": "Auf der US-Militärbasis Fort Hood wird der islamistische Terrorist Nidal Hasan per Erschießungskommando hingerichtet. Die Menschen, die hier leben, sagen: Endlich.",
+   "url": "https://www.zeit.de/politik/2026-12/erschiessung-hegseth-trump-usa",
+   "at": "2026-12-06T04:41:37+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Hinrichtung von Nidal Hasan: Donald Trump nennt Fort-Hood-Hinrichtung »Akt der Gerechtigkeit«",
+   "desc": "Nach der Hinrichtung in Fort Hood sagte auch eine Polizistin, sie feiere Gerechtigkeit. Hasans Pflichtverteidiger warf Trump vor, den Rechtsstaat ausgehöhlt zu haben.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/nidal-hasan-hinrichtung-usa-erschliessungskommando-donald-trump",
+   "at": "2026-12-06T03:54:43+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Venezuela: Wagenkolonne von Venezuelas Oppositionsführerin Machado angegriffen",
+   "desc": "Mutmaßliche Maduro-Anhänger haben einen Konvoi der Oppositionsführerin mit Steinen beworfen. Das seien »die letzten Zuckungen« des Regimes, sagte Machado.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/venezuela-maria-corina-machado-angriff-opposition-edmundo-gonzalez-delcy-rodriguez",
+   "at": "2026-12-06T03:34:18+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+   "desc": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+   "at": "2026-12-06T03:03:40+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Abschlagsfreie Frührente: Junge Union nennt Rentenkompromiss »einen Witz«",
+   "desc": "Der Chef der Jungen Union hat den Koalitionskompromiss zur abschlagsfreien Frührente kritisiert. Winkel forderte langfristige Lösungen statt »kurzfristigen Murks«.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/abschlagsfreie-fruehrente-rente-mit-63-union-alexander-schweitzer",
+   "at": "2026-12-06T02:28:54+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Irankrieg: US-Militär prüft offenbar Eigenbeschuss nach Absturz von US-Kampfjet",
+   "desc": "Medienberichten zufolge prüft das US-Militär Eigenbeschuss beim F-16-Absturz nahe Hormus. Saudi-Arabien macht Huthis für Hafenangriff verantwortlich. Mehr im Liveblog",
+   "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+   "at": "2026-12-06T00:44:04+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "AfD in Sachsen-Anhalt: CDU-Generalsekretärin warnt Magdeburger Abgeordnete vor Wahl Siegmunds",
+   "desc": "Wer den AfD-Kandidaten zum Ministerpräsidenten wähle, habe in der CDU nichts mehr verloren, sagt Generalsekretärin Franziska Hoppermann. Auch Bundesministerinnen mahnen.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-ulrich-siegmund-ministerpraesident-karin-prien-cdu",
+   "at": "2026-12-06T00:40:34+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Parteitag der Grünen: Brantner und Banaszak als Grünenvorsitzende wiedergewählt",
+   "desc": "Franziska Brantner und Felix Banaszak führen die Grünen für zwei weitere Jahre. Das entschied die Partei mit eindeutiger Mehrheit auf ihrem Parteitag.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe",
+   "at": "2026-12-05T23:13:36+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Sachsen-Anhalt: CDU-Generalsekretärin Franziska Hoppermann droht Siegmund-Unterstützern",
+   "desc": "Helfen Christdemokraten einem AfD-Politiker an die Macht? Vor der Ministerpräsidentenwahl in Sachsen-Anhalt wendet sich CDU-Generalsekretärin Franziska Hoppermann an ihre Parteikollegen – mit einer deutlichen Warnung.",
+   "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-generalsekretaerin-franziska-hoppermann-droht-siegmund-unterstuetzern-a-bf0912c7-aa1f-4f0c-81de-e26bcb3f17ee",
+   "at": "2026-12-05T23:08:00+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "Die Grünen: Sie wollen wieder. Aber können sie auch?",
@@ -19,16 +96,9 @@
   {
    "source": "Die Zeit",
    "title": "Fort Hood: Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-   "desc": "Der Attentäter Nidal Hasan wurde in Texas durch ein Erschießungskommando der US-Army hingerichtet. Er hatte 2009 auf dem Militärstützpunkt Fort Hood 13 Menschen getötet.",
+   "desc": "Der Attentäter Nidal Hasan wurde in Texas durch ein Erschießungskommando der U.S. Army hingerichtet. Er hatte 2009 auf der Militärbasis Fort Hood 13 Menschen getötet.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollstreckt",
    "at": "2026-12-05T19:56:51+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Parteitag der Grünen: Brantner und Banaszak als Grünenvorsitzende wiedergewählt",
-   "desc": "Franziska Brantner und Felix Banaszak führen die Grünen für zwei weitere Jahre. Das entschied die Partei mit eindeutiger Mehrheit auf ihrem Parteitag.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/franziska-brantner-gruene-parteivorsitzende-bundesparteitag-berlin-gxe",
-   "at": "2026-12-05T19:26:34+00:00"
   },
   {
    "source": "Die Zeit",
@@ -94,20 +164,6 @@
    "at": "2026-12-05T15:37:42+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Britischer Geheimdienst: MI6 warnt wegen KI vor »katastrophalen« Sicherheitsrisiken",
-   "desc": "Die Chefin des britischen Auslandsgeheimdiensts erwartet eine verschärfte Sicherheitslage wegen KI-Fortschritten. Chemische oder Biowaffen könnten sich etwa verbreiten.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/blaise-metreweli-mi6-geheimdienst-kuenstliche-intelligenz-gxe",
-   "at": "2026-12-05T14:29:44+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Krieg in der Ukraine: Russlands jüngste Angriffe könnten laut EU Kriegsverbrechen sein",
-   "desc": "Die Attacken auf Wohngebiete und zivile Ziele könnten Kriegsverbrechen darstellen, sagt EU-Außenbeauftragte Kallas. Einige EU-Staaten fordern Gespräche mit Russland.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/russland-angriffe-ukraine-zivile-ziele-kriegsverbrechen-eu-gxe",
-   "at": "2026-12-05T14:29:11+00:00"
-  },
-  {
    "source": "Tagesschau",
    "title": "Union will Nachbesserungen: Energiepaket der Koalition verzögert sich",
    "desc": "Das Energiepaket von Union und SPD wird voraussichtlich nicht wie geplant in der kommenden Woche im Bundestag verabschiedet. Grund ist weiterer Abstimmungsbedarf innerhalb der Union. Auch Fraktionsvize Müller kündigte Widerstand an.",
@@ -122,20 +178,6 @@
    "at": "2026-12-05T14:08:03+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Sachsen-Anhalt: Sepp Müller ist neuer CDU-Landeschef in Sachsen-Anhalt",
-   "desc": "Beim Landesparteitag der CDU in Sachsen-Anhalt ist Sepp Müller zum neuen Landesvorsitzenden der Partei gewählt worden. Er löst damit Sven Schulze ab.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/sepp-mueller-ist-neuer-cdu-landeschef-in-sachsen-anhalt",
-   "at": "2026-12-05T13:50:38+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Ulrich Siegmund: Showdown in Magdeburg: »Es herrscht totale Verunsicherung«",
-   "desc": "Die Wahl des ersten AfD-Ministerpräsidenten steht bevor. Wie Ulrich Siegmund das Land verändern würde. Und ob die SPD mit 111 Thesen aus der Krise kommt. Unser Roundtable",
-   "url": "https://www.zeit.de/politik/2026-12/ulrich-siegmund-afd-sachsen-anhalt-politikpodcast",
-   "at": "2026-12-05T12:52:16+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Sachsen-Anhalt: Sepp Müller zum CDU-Landesvorsitzenden gewählt",
    "desc": "Die CDU hat nach der Wahlniederlage in Sachsen-Anhalt einen Nachfolger für den Noch-Ministerpräsidenten Sven Schulze gewählt. Sepp Müller ist nach dem Wunsch der Delegierten der neue Landeschef.",
@@ -143,39 +185,11 @@
    "at": "2026-12-05T12:51:00+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Explosion in Russlands Atomwaffenzentrum: Warum Putin diesmal nichts verschweigen will",
-   "desc": "In Russlands abgeschotteter Stadt Sarow starben bei einer Detonation fünf Menschen. Nichts deutet auf einen Atomunfall hin. Brisant ist der Vorfall dennoch.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/russland-atomwaffen-explosion-sarow-radioaktivitaet",
-   "at": "2026-12-05T12:39:08+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Internationaler Karlspreis 2027: Kanadischer Premier Mark Carney erhält Karlspreis",
-   "desc": "Mark Carney soll 2027 mit dem Karlspreis ausgezeichnet werden. Der Preis soll seine Bemühungen um eine gleichberechtigte Partnerschaft zwischen Kanada und Europa ehren.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/internationaler-karlspreis-2027-mark-carney-kanada-europa-aachen-gxe",
-   "at": "2026-12-05T11:49:43+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Gender-Verbot: »Der Rat für deutsche Rechtschreibung hat Genderzeichen nicht verboten«",
    "desc": "Unionsgeführte Bundesministerien verbieten Gendersonderzeichen und berufen sich dabei auf den Rat für deutsche Rechtschreibung. Die Germanistin Kathrin Kunkel-Razum gehörte dem Rat lange an und sagt, das sei ein großes Missverständnis.",
    "url": "https://www.spiegel.de/politik/deutschland/gender-verbot-der-rat-fuer-deutsche-rechtschreibung-hat-genderzeichen-nicht-verboten-a-f7e08f2d-b9bf-426e-ab2e-fd66b54e3811",
    "at": "2026-12-05T11:41:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Boomer-Generation: Warum wir den Boomern dankbar sein sollten",
-   "desc": "Bei den Gen-Z-regelt-Protesten wird auch ein Generationenkonflikt ausgefochten. Wie führt der Weg zurück zum Gemeinwohl, das für alle da ist?",
-   "url": "https://www.zeit.de/politik/2026-12/baby-boomer-gen-z-proteste-live-jetzt-nachrichtenpodcast",
-   "at": "2026-12-05T11:18:32+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Nidal Hasan: US-Militär bereitet Militärhinrichtung von Fort-Hood-Attentäter vor",
-   "desc": "2009 hatte ein Psychiater der US-Armee auf einem Militärstützpunkt in Texas 13 Menschen erschossen. Heute soll er von einem Erschießungskommando hingerichtet werden.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/nidal-hasan-fort-hood-hinrichtung-erschliessungskommando-todesstrafe-gxe",
-   "at": "2026-12-05T10:49:45+00:00"
   },
   {
    "source": "Tagesschau",
@@ -232,13 +246,6 @@
    "desc": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
    "at": "2026-12-05T05:31:23+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Lars Klingbeil warnt Union vor Blockade der Einkommensteuerreform",
-   "desc": "Noch ist die geplante Einkommensteuerreform nicht in trockenen Tüchern. SPD-Finanzminister Lars Klingbeil richtet eindringliche Worte an den Koalitionspartner CDU/CSU: Die Zeit zur Umsetzung der Reform werde knapp.",
-   "url": "https://www.spiegel.de/politik/deutschland/lars-klingbeil-warnt-union-vor-blockade-der-einkommensteuerreform-a-4ae8fc72-e15e-40da-8654-20da3b6c9097",
-   "at": "2026-12-05T00:35:00+00:00"
   }
  ]
 }

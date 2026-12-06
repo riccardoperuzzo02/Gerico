@@ -4,10 +4,10 @@
     "esito": "Aggiunti dal comunicato BLS: occupati non agricoli Usa (-6 mila, precedente rivisto a 144 mila), disoccupazione Usa 4,0%, retribuzioni orarie 0,2%. Dati del Canada, vendite al dettaglio e produzione francese non cercati in questo giro."
   },
   "lastPublish": {
-    "at": "2026-12-06T09:53:36+01:00",
-    "esito": "Giro paesi su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (257 parole); titoli.py: nessun titolo nel database; cancellate 3 storie archiviate da più di 7 giorni."
+    "at": "2026-12-06T13:20:34+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (257 parole); titoli.py: nessun titolo nel database; cancellate 3 storie archiviate da più di 7 giorni; controlla: 3 cose da sistemare."
   },
-  "lastRun": "2026-12-06T07:24:13+01:00",
+  "lastRun": "2026-12-06T13:21:00+01:00",
   "marketsRun": {
     "at": "2026-12-04T18:46:32+01:00",
     "esito": "Aggiornati Ftse Mib, Dax, Cac 40, Ftse 100, spread Btp-Bund e gas TTF (chiusura del 4 dicembre, ANSA). Aex, Smi, euro/dollaro, Brent e rendimenti non trovati; agenda non toccata."
@@ -31,12 +31,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 22,
-    "at": "2026-12-06T07:24:13+01:00",
-    "factsChecked": 6,
+    "articlesRead": 6,
+    "at": "2026-12-06T13:21:00+01:00",
+    "factsChecked": 3,
     "factsCorrected": 0,
-    "storiesArchived": 7,
-    "storiesNew": 10,
+    "storiesArchived": 0,
+    "storiesNew": 1,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -44,5 +44,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 19
+  "storiesLive": 20
 }

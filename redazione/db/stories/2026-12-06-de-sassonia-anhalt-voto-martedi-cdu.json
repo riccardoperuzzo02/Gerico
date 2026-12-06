@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-06-de-sassonia-anhalt-voto-martedi-cdu",
+  "prev": "2026-12-04-de-sassonia-anhalt-grimm-benne",
+  "title": "Germania: Cdu e governo federale avvertono i deputati prima del voto su Siegmund",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Magdeburgo", "lat": 52.12, "lon": 11.63},
+  "photo": {"wiki": "de", "title": "Konrad-Adenauer-Haus"},
+  "rank": 402,
+  "summary": "Il voto per il presidente del governo regionale è martedì. Sepp Müller è il nuovo capo della Cdu locale.",
+  "article": "Martedì il parlamento della Sassonia-Anhalt vota per il presidente del governo regionale, con Ulrich Siegmund, dell'AfD, il partito di estrema destra, tra i candidati. Franziska Hoppermann, segretaria generale della Cdu, il partito cristianodemocratico, ha avvertito i deputati: chi vota per Siegmund «non ha più niente da fare» nel partito.\n\nAnche ministre federali hanno lanciato appelli. Stefanie Hubig, ministra federale della Giustizia, ha chiesto di esaminare «in modo sistematico» un divieto dell'AfD e ha invitato tutti i deputati a votare no.\n\nSabato la Cdu regionale ha eletto Sepp Müller presidente, tre mesi dopo la sconfitta alle elezioni. Müller, secondo le fonti, ha ottenuto il posto con fatica, in un congresso segnato da frustrazione e divisioni. Succede al presidente uscente del governo, Sven Schulze, che resta in carica fino al voto. Per Müller, secondo il suo discorso, serve chiarezza nel rapporto con l'AfD, ma non prima del voto di martedì.\n\nUn esponente dell'AfD si trova già alla guida della commissione di controllo dei servizi di sicurezza interna del Land.",
+  "facts": [
+    {"text": "Il voto per il presidente del governo regionale è fissato per martedì.", "who": ["Parlamento della Sassonia-Anhalt"]},
+    {"text": "La segretaria generale della Cdu dice che chi vota per Siegmund non ha più posto nel partito.", "who": ["Franziska Hoppermann, segretaria generale della Cdu"]},
+    {"text": "La ministra della Giustizia chiede di esaminare un divieto dell'AfD e invita a votare no.", "who": ["Stefanie Hubig, ministra federale della Giustizia"]},
+    {"text": "Sepp Müller è il nuovo presidente della Cdu della Sassonia-Anhalt.", "who": ["Cdu della Sassonia-Anhalt"]}
+  ],
+  "view": "Si può dire con certezza che il voto è fissato per martedì e che la Cdu federale ha già dichiarato la sua linea. Non si sa come voterà il gruppo regionale e il voto è segreto.\n\nL'esito mette alla prova il rifiuto di aiutare l'AfD sostenuto a livello federale. Da guardare: il numero dei voti e le conseguenze per la Cdu e per il governo di Berlino.",
+  "open": [
+    "Come voterà il gruppo della Cdu regionale?",
+    "Quale sarà l'esito del voto di martedì?"
+  ],
+  "sources": [
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-sachsen-anhalt-ulrich-siegmund-ministerpraesident-karin-prien-cdu", "angle": "L'avvertimento della segretaria generale della Cdu ai deputati di Magdeburgo.", "at": "2026-12-06T00:40:34+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/sepp-mueller-neuer-cdu-chef-in-sachsen-anhalt-kann-er-seine-partei-retten-a-b9b42a01-248f-4ddc-b59c-088657d468d4", "angle": "Il congresso della Cdu regionale e l'elezione di Müller.", "at": "2026-12-05T17:15:00+00:00"},
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html", "angle": "Müller eletto capo della Cdu e il voto di martedì.", "at": "2026-12-05T14:08:03+00:00"}
+  ],
+  "firstSeen": "2026-12-06T09:48:47+01:00",
+  "updated": "2026-12-06T09:48:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-06T09:48:47+01:00", "text": "Prima notizia: voto fissato per martedì, avvertimenti della Cdu e della ministra Hubig."}
+  ],
+  "tags": ["Germania", "Politica", "AfD"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

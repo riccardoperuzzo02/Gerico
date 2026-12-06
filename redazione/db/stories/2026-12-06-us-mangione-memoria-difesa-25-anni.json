@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-06-us-mangione-memoria-difesa-25-anni",
+  "title": "Stati Uniti: la difesa di Mangione chiede una pena inferiore a 25 anni",
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "New York", "lat": 40.71, "lon": -74.01},
+  "photo": {"wiki": "en", "title": "Daniel Patrick Moynihan United States Courthouse"},
+  "rank": 105,
+  "summary": "Mangione scrive in una lettera che l'ammirazione per lui è «immeritata». La data della sentenza non risulta dalle fonti.",
+  "article": "Sabato i difensori di Luigi Mangione hanno depositato in tribunale un documento di 81 pagine in cui chiedono una pena inferiore a 25 anni di carcere per l'omicidio di Brian Thompson, dirigente del settore sanitario, ucciso a New York.\n\nSecondo la difesa, un dolore cronico alla schiena, dovuto a un incidente di surf alle Hawaii nel gennaio 2022, avrebbe portato Mangione a una grave depressione e a un'ossessione per il sistema sanitario. Gli avvocati scrivono che questo non giustifica l'omicidio e cercano una «soluzione giusta» per il tribunale.\n\nNel documento c'è anche una lettera di scuse di Mangione. Scrive di essere «certamente non un eroe» e che l'ammirazione verso di lui è «immeritata e fuori luogo». Dice di essere pienamente responsabile e di accettare qualsiasi sentenza decida la corte. Secondo i media statunitensi si è dichiarato colpevole ad agosto nel procedimento federale.\n\nNel processo statale, invece, aveva negato le accuse e la difesa chiede di archiviare per doppio giudizio. La procura di Manhattan ha annunciato che si opporrà. La pena richiesta dall'accusa non è riportata.",
+  "facts": [
+    {"text": "La difesa ha depositato un documento di 81 pagine e chiede meno di 25 anni di carcere.", "who": ["Difensori di Luigi Mangione"]},
+    {"text": "Secondo la difesa il dolore cronico alla schiena ha causato una grave depressione, senza giustificare l'omicidio.", "who": ["Difensori di Luigi Mangione"]},
+    {"text": "Mangione scrive che l'ammirazione verso di lui è immeritata e si dice pienamente responsabile.", "who": ["Luigi Mangione"]},
+    {"text": "La procura di Manhattan si opporrà alla richiesta di archiviazione nel processo statale.", "who": ["Procura di Manhattan"]}
+  ],
+  "view": "Si può dire con certezza che la difesa ha depositato la richiesta e che Mangione si assume la responsabilità per iscritto. Resta aperta la pena che sceglierà il giudice e la sorte del processo statale.\n\nLa richiesta mostra una strategia centrata sulla pena e non sull'innocenza. Da guardare: la risposta dell'accusa, la data della sentenza e la decisione sul doppio giudizio.",
+  "open": [
+    "Quando è fissata la sentenza?",
+    "Quale pena chiede l'accusa?",
+    "Il tribunale statale accoglierà la richiesta di archiviazione per doppio giudizio?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/luigi-mangione-lawyers-seek-25-year-sentence-memo/", "angle": "L'argomento del dolore cronico, la richiesta di archiviazione e la posizione della procura.", "at": "2026-12-05T17:58:33+00:00"},
+    {"name": "NPR", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter", "angle": "La lettera di scuse depositata sabato.", "at": "2026-12-05T19:27:13+00:00"}
+  ],
+  "firstSeen": "2026-12-06T09:48:47+01:00",
+  "updated": "2026-12-06T09:48:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-06T09:48:47+01:00", "text": "Prima notizia: la difesa di Mangione chiede meno di 25 anni e deposita una lettera di scuse."}
+  ],
+  "tags": ["Stati Uniti", "Giustizia", "Cronaca"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

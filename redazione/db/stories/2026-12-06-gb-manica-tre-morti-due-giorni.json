@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-06-gb-manica-tre-morti-due-giorni",
+  "title": "Regno Unito: tre migranti morti in due giorni nella traversata della Manica",
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Dover", "lat": 51.13, "lon": 1.31},
+  "photo": {"wiki": "en", "title": "Port of Dover"},
+  "rank": 205,
+  "summary": "Tra le vittime c'è una bambina di 11 anni. La polizia del Kent ha aperto un'indagine.",
+  "article": "Tre persone sono morte in due giorni durante la traversata della Manica su piccole imbarcazioni: una bambina di 11 anni venerdì e due uomini sabato. Lo dice la polizia del Kent.\n\nLa bambina, di nazionalità turca, è morta venerdì dopo un «incidente» su un'imbarcazione. Gli agenti hanno aperto un'indagine. Sabato alle 12.55 la polizia del Kent ha ricevuto una segnalazione per «preoccupazione per due uomini» durante una traversata: i due sono stati dichiarati morti a Dover.\n\nLe fonti non indicano le cause dei decessi né le nazionalità dei due uomini. Non è chiaro se i fatti siano collegati. Le traversate in piccole barche, spesso sovraccariche, sono il modo con cui molti migranti cercano di raggiungere il Regno Unito dalla costa francese.",
+  "facts": [
+    {"text": "Una bambina turca di 11 anni è morta venerdì durante una traversata.", "who": ["Polizia del Kent"]},
+    {"text": "Due uomini sono stati dichiarati morti a Dover sabato dopo una traversata.", "who": ["Polizia del Kent"]},
+    {"text": "La polizia ha aperto un'indagine sulla morte della bambina.", "who": ["Polizia del Kent"]}
+  ],
+  "view": "Si può dire con certezza che tre persone sono morte in due giorni e che la polizia indaga. Non si conoscono le cause né se gli episodi siano collegati.\n\nI decessi riaprono il dibattito sulle traversate irregolari e sulle rotte sicure. Da guardare: l'esito delle indagini e i dati ufficiali sulle morti nella Manica.",
+  "open": [
+    "Qual è la causa dei tre decessi?",
+    "Chi erano i due uomini morti sabato?",
+    "I tre casi sono collegati?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11", "angle": "Il bilancio dei tre morti e l'orario della segnalazione di sabato.", "at": "2026-12-05T22:01:49+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo", "angle": "I due uomini morti sabato dopo la morte della bambina.", "at": "2026-12-05T18:59:11+00:00"},
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261205-royaume-uni-trois-migrants-sont-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9es-de-la-manche", "angle": "Il bilancio visto dalla Francia.", "at": "2026-12-05T20:17:25+00:00"}
+  ],
+  "firstSeen": "2026-12-06T09:48:47+01:00",
+  "updated": "2026-12-06T09:48:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-06T09:48:47+01:00", "text": "Prima notizia: tre morti in due giorni nella traversata della Manica."}
+  ],
+  "tags": ["Regno Unito", "Immigrazione", "Cronaca"],
+  "themes": [],
+  "places": ["GB", "FR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-06-fr-canon-francais-vannes",
+  "title": "Francia: a Vannes il banchetto Canon français si svolge senza incidenti gravi",
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Vannes", "lat": 47.66, "lon": -2.76},
+  "photo": {"wiki": "fr", "title": "Cathédrale Saint-Pierre de Vannes"},
+  "rank": 303,
+  "summary": "Circa mille persone hanno protestato contro l'evento, sostenuto dal miliardario Pierre-Édouard Stérin. Una settimana prima a Biarritz c'erano stati scontri.",
+  "article": "Sabato a Vannes, nel Morbihan, circa 3.000 persone hanno partecipato al banchetto «Canon français», mentre poco più di mille manifestanti protestavano contro l'evento. Secondo la prefettura la giornata si è chiusa senza scontri tra i due gruppi.\n\nLe sinistre, i sindacati e le associazioni che hanno organizzato la «festa delle solidarietà» considerano il banchetto un «cavallo di Troia» dell'estrema destra. Ne è azionista Pierre-Édouard Stérin, miliardario ultraconservatore. Gli organizzatori speravano in 2.000-3.000 manifestanti.\n\nLa prefettura ha schierato 650 tra poliziotti e gendarmi, con droni e mezzi blindati. Oltre mille persone sono state controllate, 32 hanno ricevuto una multa e tre sono state fermate. Nel pomeriggio ci sono state tensioni e almeno due manifestanti sono rimasti feriti durante una carica delle forze dell'ordine, secondo quanto osservato sul posto. Poi il corteo si è concluso con musica tradizionale bretone.\n\nUna settimana prima, a Biarritz, circa 2.000 persone avevano cercato di bloccare lo stesso banchetto: negli scontri erano rimasti feriti sette poliziotti e cinque partecipanti.",
+  "facts": [
+    {"text": "Circa 3.000 persone hanno partecipato al banchetto a Vannes.", "who": ["Prefettura del Morbihan"]},
+    {"text": "I manifestanti erano poco più di mille, contro i 2.000-3.000 sperati dagli organizzatori.", "who": ["Prefettura del Morbihan", "Organizzatori della protesta"]},
+    {"text": "La polizia ha schierato 650 agenti, controllato oltre mille persone e fermato tre manifestanti.", "who": ["Prefettura del Morbihan"]},
+    {"text": "A Biarritz una settimana prima gli scontri avevano ferito sette poliziotti e cinque partecipanti.", "who": ["Autorità locali"]}
+  ],
+  "view": "Si può dire con certezza che a Vannes non ci sono stati scontri gravi, a differenza di Biarritz, e che la presenza dei manifestanti è stata inferiore alle attese. Resta aperto il giudizio sul tipo di evento, che gli organizzatori della protesta e i suoi sostenitori leggono in modo opposto.\n\nIl banchetto e la sua opposizione entrano nel clima della campagna per le presidenziali del 2027. Da guardare: le prossime date dell'evento e la risposta del governo sull'ordine pubblico.",
+  "open": [
+    "Dove si terrà la prossima tappa del Canon français?",
+    "Quali sono le accuse per i tre fermati di Vannes?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html", "angle": "I numeri della prefettura, il dispositivo di polizia e la protesta svolta con calma.", "at": "2026-12-05T18:16:54+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/article/2026/12/06/canon-francais-a-vannes-une-journee-sous-tension-mais-sans-incident-grave-pour-3-000-convives-un-millier-de-manifestants-et-650-policiers_6818770_823448.html", "angle": "Una giornata tesa ma senza incidenti gravi, dopo Biarritz.", "at": "2026-12-06T04:31:43+00:00"}
+  ],
+  "firstSeen": "2026-12-06T09:48:47+01:00",
+  "updated": "2026-12-06T09:48:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-06T09:48:47+01:00", "text": "Prima notizia: il Canon français a Vannes con mille manifestanti e 650 agenti."}
+  ],
+  "tags": ["Francia", "Ordine pubblico", "Politica"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

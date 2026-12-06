@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-06-fr-sinistra-meeting-glucksmann-melenchon",
+  "title": "Francia: Glucksmann tiene a Parigi il primo comizio, Mélenchon a Le Havre",
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.88, "lon": 2.39},
+  "photo": {"wiki": "fr", "title": "Grande halle de la Villette"},
+  "rank": 304,
+  "summary": "Mélenchon è davanti nei sondaggi e ha un'intesa con gli Ecologisti. Il candidato socialista parte in ritardo e Hollande rinvia a febbraio la sua decisione.",
+  "article": "Domenica Raphaël Glucksmann, europarlamentare di Place publique e candidato del campo socialdemocratico alle presidenziali del 2027, tiene a Parigi il suo primo comizio dopo la vittoria alle primarie. Sabato Jean-Luc Mélenchon, leader della France insoumise, ha aperto un fine settimana di incontri a sinistra con un comizio a Le Havre.\n\nMélenchon supera largamente Glucksmann nei sondaggi, secondo le fonti, che non danno cifre precise. Dopo il sostegno dei deputati comunisti e di Génération.s, la sua formazione ha concluso un protocollo d'intesa con gli Ecologisti. I suoi sostenitori sperano in altri ingressi prima del primo turno.\n\nIl Partito socialista sostiene ufficialmente Glucksmann, ma la campagna è partita in ritardo, secondo fonti interne. Alla Villette sono attesi più di 10.000 iscritti e circa 500 tra sindaci e parlamentari. L'ex presidente François Hollande ha rinviato a febbraio la decisione su una sua eventuale candidatura. Yannick Jadot, sostenitore di Glucksmann, dice che Hollande «semina un po' di confusione a sinistra».\n\nIl secondo turno delle presidenziali è fra circa cinque mesi.",
+  "facts": [
+    {"text": "Glucksmann tiene domenica a Parigi il primo comizio dopo la primaria e sono attesi più di 10.000 iscritti.", "who": ["Campagna di Raphaël Glucksmann"]},
+    {"text": "Mélenchon ha tenuto sabato un comizio a Le Havre.", "who": ["France insoumise"]},
+    {"text": "La France insoumise ha concluso un protocollo d'intesa con gli Ecologisti.", "who": ["France insoumise", "Les Ecologistes"]},
+    {"text": "Hollande ha rinviato a febbraio la decisione su una possibile candidatura.", "who": ["François Hollande"]}
+  ],
+  "view": "Si può dire con certezza che a sinistra ci sono due candidati con due strategie diverse e che Hollande non ha chiuso la porta a una candidatura. Le cifre dei sondaggi non sono nelle fonti.\n\nLa divisione fra i due campi pesa sulla corsa verso il secondo turno. Da guardare: gli altri ingressi nell'alleanza di Mélenchon e la decisione di Hollande a febbraio.",
+  "open": [
+    "Quali sono i numeri dei sondaggi di Mélenchon e Glucksmann?",
+    "Hollande si candiderà a febbraio?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html", "angle": "Il ritardo della campagna di Glucksmann, le divisioni nel Ps e Hollande.", "at": "2026-12-06T05:58:26+00:00"},
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261205-m%C3%A9lenchon-au-havre-glucksmann-%C3%A0-paris-un-duel-%C3%A0-distance-entre-les-deux-figures-de-la-gauche", "angle": "Il duello a distanza dei due comizi e il vantaggio di Mélenchon nei sondaggi.", "at": "2026-12-05T09:31:33+00:00"}
+  ],
+  "firstSeen": "2026-12-06T09:48:47+01:00",
+  "updated": "2026-12-06T09:48:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-06T09:48:47+01:00", "text": "Prima notizia: comizi di Mélenchon a Le Havre e di Glucksmann a Parigi."}
+  ],
+  "tags": ["Francia", "Elezioni", "Sinistra"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

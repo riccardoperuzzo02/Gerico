@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-06-gb-nhs-chirurgo-booth-licenziata",
+  "title": "Regno Unito: licenziata la cardiochirurga legata alla morte di sette pazienti",
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Newcastle upon Tyne", "lat": 54.98, "lon": -1.61},
+  "photo": {"wiki": "en", "title": "Freeman Hospital"},
+  "rank": 206,
+  "summary": "Il trust sanitario di Newcastle ha concluso che Karen Booth ha fatto errori clinici gravi. Le fonti non dicono cosa sia stato accertato sulle singole morti.",
+  "article": "Il trust del servizio sanitario nazionale di Newcastle upon Tyne ha licenziato Karen Booth, cardiochirurga collegata alla morte di sette pazienti.\n\nL'indagine interna del trust, il Newcastle upon Tyne hospitals NHS foundation trust, ha concluso che Booth ha commesso gravi errori clinici, ha eseguito operazioni oltre il suo livello di competenza e di esperienza e non ha chiesto aiuto quando serviva.\n\nLe fonti non riportano la replica di Booth né gli esiti di altri procedimenti, come le valutazioni del collegio dei medici o eventuali indagini della polizia. Non spiegano nemmeno in che misura gli errori abbiano causato i sette decessi.",
+  "facts": [
+    {"text": "Il trust ha licenziato la cardiochirurga Karen Booth.", "who": ["Newcastle upon Tyne hospitals NHS foundation trust"]},
+    {"text": "L'indagine ha rilevato errori clinici gravi e operazioni oltre le sue capacità.", "who": ["Newcastle upon Tyne hospitals NHS foundation trust"]},
+    {"text": "Sette pazienti sono morti in casi collegati alla chirurga.", "who": ["Newcastle upon Tyne hospitals NHS foundation trust"]}
+  ],
+  "view": "Si può dire con certezza che il trust ha licenziato Booth dopo un'indagine interna. Non risulta una sentenza né un'accusa formale in sede penale: la replica dell'interessata non è nelle fonti.\n\nIl caso pone la questione dei controlli sulle operazioni complesse. Da guardare: eventuali altri procedimenti e le misure annunciate dal servizio sanitario.",
+  "open": [
+    "Cosa risponde Karen Booth?",
+    "Ci sono altri procedimenti, anche penali, in corso?",
+    "Quali misure ha annunciato il servizio sanitario per evitare casi simili?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths", "angle": "Le conclusioni dell'indagine del trust: errori gravi e operazioni oltre le sue capacità.", "at": "2026-12-05T15:37:33+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo", "angle": "Il licenziamento e le operazioni eseguite senza competenza sufficiente.", "at": "2026-12-05T08:53:14+00:00"}
+  ],
+  "firstSeen": "2026-12-06T09:48:47+01:00",
+  "updated": "2026-12-06T09:48:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-06T09:48:47+01:00", "text": "Prima notizia: il trust di Newcastle licenzia la cardiochirurga Karen Booth."}
+  ],
+  "tags": ["Regno Unito", "Sanità", "Cronaca"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

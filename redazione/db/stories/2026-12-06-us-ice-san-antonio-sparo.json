@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-06-us-ice-san-antonio-sparo",
+  "title": "Stati Uniti: un agente dell'immigrazione spara a un uomo a San Antonio",
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "San Antonio", "lat": 29.42, "lon": -98.49},
+  "photo": {"wiki": "it", "title": "Forte Alamo", "alt": "Alamo Mission in San Antonio"},
+  "rank": 102,
+  "summary": "L'uomo ferito è in condizioni critiche secondo la polizia. La sindaca chiede di fermare questi episodi, mentre ICE e una testimone danno versioni opposte.",
+  "article": "Venerdì a San Antonio, in Texas, un agente dell'ICE, il servizio federale per l'immigrazione e le dogane, ha sparato a un uomo durante un inseguimento. Secondo la polizia cittadina il ferito, operato, è in condizioni critiche. L'ICE dice che è stato colpito a una spalla e che è stabile.\n\nÈ l'ultimo di una serie di episodi in cui agenti federali dell'immigrazione hanno usato armi da fuoco durante il secondo mandato di Donald Trump. Un'analisi giornalistica dei dati conta almeno 31 persone colpite da spari di agenti federali in questo periodo.\n\nLe versioni dei fatti sono diverse. Per l'ICE l'uomo, un immigrato rientrato nel paese dopo un'espulsione, è fuggito a piedi dopo un fermo stradale e ha avuto una colluttazione con un agente, mentre un secondo agente ha sparato. Christina McHatton, proprietaria di una palestra vicina, sostiene invece che l'uomo è stato colpito alla schiena mentre scappava, a mani vuote. LULAC, un'associazione per i diritti dei latinoamericani, lo identifica come Jose Marcos Izaguirre, 48 anni.\n\nLa sindaca Gina Ortiz Jones ha detto: «Questo deve finire» e ha promesso un'indagine locale. L'inchiesta federale sarà condotta dall'HSI, il servizio investigativo del dipartimento della Sicurezza interna, e la polizia di San Antonio ne aprirà una propria. Sabato ci sono state manifestazioni di protesta in città.",
+  "facts": [
+    {"text": "Venerdì un agente dell'ICE ha sparato a un uomo dopo un inseguimento a San Antonio.", "who": ["Polizia di San Antonio", "ICE"]},
+    {"text": "La polizia descrive il ferito in condizioni critiche, l'ICE dice che è stabile.", "who": ["Polizia di San Antonio", "ICE"]},
+    {"text": "Una testimone afferma che l'uomo è stato colpito alla schiena mentre fuggiva senza armi.", "who": ["Christina McHatton, testimone"]},
+    {"text": "L'inchiesta federale spetta all'HSI, quella locale alla polizia di San Antonio.", "who": ["HSI", "Polizia di San Antonio"]}
+  ],
+  "view": "Si può dire con certezza che un agente federale ha sparato e che l'uomo è ferito. Non è chiaro se fosse armato o se stesse aggredendo gli agenti: le due versioni non coincidono e finora non c'è un filmato citato dalle fonti.\n\nDue inchieste parallele, una federale e una cittadina, dicono che il caso resta aperto sul piano politico. Da guardare: gli esiti delle indagini, le condizioni del ferito e se il Texas e le città chiederanno regole diverse per gli agenti.",
+  "open": [
+    "L'uomo era armato o aggrediva gli agenti, come dice l'ICE?",
+    "Esistono filmati dell'episodio?",
+    "Come stanno le condizioni del ferito?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/", "angle": "Le due versioni dei fatti, la testimone, la sindaca e le due inchieste.", "at": "2026-12-05T21:03:52+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/05/us/texas-ice-shooting-protest-san-antonio.html", "angle": "L'inseguimento, la promessa di un'indagine locale e le proteste in città.", "at": "2026-12-06T01:11:09+00:00"}
+  ],
+  "firstSeen": "2026-12-06T09:48:47+01:00",
+  "updated": "2026-12-06T09:48:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-06T09:48:47+01:00", "text": "Prima notizia: un agente dell'ICE spara a un uomo a San Antonio, due versioni dei fatti."}
+  ],
+  "tags": ["Stati Uniti", "Immigrazione", "Giustizia"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

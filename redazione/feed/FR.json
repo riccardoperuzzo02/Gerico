@@ -1,20 +1,97 @@
 {
  "code": "FR",
- "asOf": "2026-12-06T09:17:34+00:00",
+ "asOf": "2026-12-06T11:17:40+00:00",
  "items": [
   {
+   "source": "France 24",
+   "title": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
+   "desc": "La Ville de Paris a annoncé dimanche que l'avenue Lamoricière allait être débaptisée et qu'elle prendrait le nom de Malik Oussekine. L'étudiant français d'origine algérienne avait été tué par des policiers il y a 40 ans, jour pour jour, en marge de manifestations.",
+   "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
+   "at": "2026-12-06T10:55:31+00:00"
+  },
+  {
    "source": "franceinfo",
-   "title": "\"Chacun pourra y dire ce qu'il propose\" : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre",
-   "desc": "\"Le temps d'une soirée, des parlementaires de chacun de nos groupes poseront leurs questions aux candidats, selon des règles identiques pour tous, sur les grands sujets qui engagent l'avenir du pays\", écrivent ces élus de l'Assemblée nationale et du Sénat.",
+   "title": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
+   "desc": "Le réseau était actif depuis plusieurs années, et a engrangé plus de six millions d'euros entre 2021 et 2025.",
+   "url": "https://www.franceinfo.fr/faits-divers/un-reseau-d-escroqueries-a-l-assurance-demantele-sept-personnes-interpellees-dans-le-sud-de-la-france-et-en-region-parisienne_8224597.html",
+   "at": "2026-12-06T10:45:31+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
+   "desc": "\"Si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola Bundibugyo\", a averti le patron de l'OMS.",
+   "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html",
+   "at": "2026-12-06T10:42:03+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "L'acteur John Leguizamo, métamorphosé dans \"L'Odyssée\", rêve d'une première nomination aux Oscars",
+   "desc": "Avec plus de 100 films à son actif, l'acteur américano-colombien de 66 ans est une star confirmée d'Hollywood.",
+   "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-john-leguizamo-metamorphose-dans-l-odyssee-reve-d-une-premiere-nomination-aux-oscars_8316975.html",
+   "at": "2026-12-06T10:34:02+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "A Paris, l'avenue Lamoricière, figure de la colonisation de l'Algérie, sera rebaptisée Malik Oussekine, annonce la mairie",
+   "desc": "Ce jeune étudiant français d'origine algérienne avait été tué par la police en marge de manifestations il y a 40 ans.",
+   "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html",
+   "at": "2026-12-06T10:11:23+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Présidentielle 2027 : \"Je suis favorable à une primaire\" de la droite et du centre, annonce Marlène Schiappa",
+   "desc": "Invitée politique de \"La Matinale\" du dimanche 6 décembre sur franceinfo, Marlène Schiappa, conseillère de Paris, est revenue sur une éventuelle primaire entre les candidats de la droite et du centre. Elle entend même élargir le spectre jusqu'à Raphaël Glucksmann.",
+   "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-dimanche-06-decembre-2026_8285768.html",
+   "at": "2026-12-06T09:50:39+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "EN DIRECT, guerre en Ukraine : « Les succès russes n’existent que dans les rapports qui se trouvent sur le bureau de Poutine », déclare Volodymyr Zelensky",
+   "desc": "« Dans la réalité, l’Ukraine tient fermement ses positions sur le front et riposte », a affirmé le président ukrainien, Volodymyr Zelensky, lors de la journée consacrée aux forces armées ukrainiennes, commémorées tous les 6 décembre. « Notre force, c’est de détruire les avions russes », a-t-il affirmé.",
+   "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-les-succes-russes-n-existent-que-dans-les-rapports-qui-se-trouvent-sur-le-bureau-de-poutine-declare-volodymyr-zelensky_6818765_3210.html",
+   "at": "2026-12-06T09:42:46+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "En Slovénie, un référendum décisif sur une réforme fiscale et une libéralisation du secteur de la santé",
+   "desc": "Les électeurs slovènes sont appelés à voter dimanche sur une loi controversée qui prévoit des allégements fiscaux pour les hauts revenus et une libéralisation partielle de la santé. Une réforme présentée par le premier ministre nationaliste comme un moyen de renforcer la compétitivité du pays.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/06/en-slovenie-un-referendum-decisif-sur-une-reforme-fiscale-et-une-liberalisation-du-secteur-de-la-sante_6818796_3210.html",
+   "at": "2026-12-06T09:41:32+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Le préfet du Rhône va saisir la justice pour xénophobie au sujet d'une banderole déployée par le collectif d'extrême droite Némésis à Lyon",
+   "desc": "Cette bannière ciblant les \"violeurs étrangers\" a été suspendue quelques secondes, samedi, sur la façade d'un immeuble du centre-ville de Lyon, en face de la mairie, en pleine Fête des Lumières.",
+   "url": "https://www.franceinfo.fr/societe/racisme/a-lyon-le-prefet-saisit-la-justice-pour-une-banderole-xenophobe-deployee-par-le-collectif-d-extreme-droite-nemesis_8316921.html",
+   "at": "2026-12-06T09:40:21+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
+   "desc": "L'ancien ministre Guillaume Kasbarian et le député néo-calédonien David Metzdorf annoncent, dans deux interviews, qu'ils vont soutenir le candidat de Nouvelle Energie plutôt que celui de leur famille politique.",
+   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html",
+   "at": "2026-12-06T09:34:07+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Ours polaires, gazelles dorcas, girafes… Les zoos peuvent-ils vraiment sauver les espèces menacées ?",
+   "desc": "Dans un zoo au Danemark, une ourse polaire a donné naissance à trois petits, une portée exceptionnelle pour l'espèce menacée. Partout en Europe, les parcs animaliers défendent leurs programmes de reproduction pour préserver la biodiversité, mais les associations dénoncent une captivité qui ne s'attaque pas aux causes de leur disparition.",
+   "url": "https://www.franceinfo.fr/environnement/biodiversite/ours-polaires-gazelles-dorcas-girafes-les-zoos-peuvent-ils-vraiment-sauver-les-especes-menacees_8316543.html",
+   "at": "2026-12-06T09:23:54+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Chacun pourra y dire ce qu'il propose\" : 187 parlementaires appellent les candidats de la droite et du centre à débattre devant eux",
+   "desc": "\"Le temps d'une soirée, des parlementaires de chacun de nos groupes poseront leurs questions aux candidats, selon des règles identiques pour tous, sur les grands sujets qui engagent l'avenir du pays\", proposent ces élus de l'Assemblée nationale et du Sénat.",
    "url": "https://www.franceinfo.fr/elections/chacun-pourra-y-dire-ce-qu-il-propose-187-parlementaires-appellent-a-un-debat-entre-les-candidats-de-la-droite-et-du-centre_8316834.html",
    "at": "2026-12-06T09:01:45+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "Présidentielle 2027 : deux députés macronistes annoncent soutenir David Lisnard plutôt que Gabriel Attal, le président de leur groupe",
-   "desc": "Le député néo-calédonien David Metzdorf ainsi que l'ancien ministre Guillaume Kasbarian annoncent dans deux interviews qu'ils vont soutenir le candidat de Nouvelle Energie plutôt que le candidat naturel de leur famille politique, Gabriel Attal.",
-   "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html",
-   "at": "2026-12-06T08:52:33+00:00"
+   "source": "Le Monde",
+   "title": "Est-ce bien raisonnable de… nouer sa chemise à la taille ?",
+   "desc": "Dans la mode comme dans la vie, il convient de connaître les limites à ne pas franchir. Ou alors, en connaissance de cause.",
+   "url": "https://www.lemonde.fr/m-styles/article/2026/12/06/est-ce-bien-raisonnable-de-nouer-sa-chemise-a-la-taille_6818792_4497319.html",
+   "at": "2026-12-06T09:00:09+00:00"
   },
   {
    "source": "franceinfo",
@@ -39,15 +116,15 @@
   },
   {
    "source": "franceinfo",
-   "title": "Le gouvernement propose de retirer du projet de loi sur le logement social le droit de veto des maires",
-   "desc": "Le ministre du Logement, Vincent Jeanbrun, souhaite que le texte aboutisse \"avant fin janvier\" et a donc proposé cette suppression dans un \"esprit de compromis\".",
+   "title": "Le gouvernement propose de retirer sa mesure donnant un droit de veto aux maires sur l'attribution des logements sociaux pour faire adopter un projet de loi",
+   "desc": "Le ministre du Logement, Vincent Jeanbrun, souhaite que son texte, dans une impasse, soit adopté \"avant fin janvier\", et dit avoir proposé cette suppression dans un \"esprit de compromis\".",
    "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html",
    "at": "2026-12-06T07:23:03+00:00"
   },
   {
    "source": "franceinfo",
    "title": "Présidentielle 2027 : suivez un dimanche marqué par les meetings de Raphaël Glucksmann à Paris et de Fabien Roussel à Avion",
-   "desc": "Le leader de Place publique, soutenu par les socialistes, va tenter de lancer une dynamique autour de sa campagne à l'occasion de ce meeting dans la capitale.",
+   "desc": "Le leader de Place publique, désormais candidat des socialistes, va tenter de lancer une dynamique autour de sa campagne à l'occasion de ce meeting dans la capitale.",
    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
    "at": "2026-12-06T07:14:31+00:00"
   },
@@ -57,13 +134,6 @@
    "desc": "Les deux candidats à la présidentielle réagissent à une enquête du « Figaro » selon laquelle Raphaël Arnault aurait été rapidement informé du lynchage du militant d’extrême droite radicale à Lyon en février, contrairement à ses affirmations.",
    "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-bruno-retailleau-et-david-lisnard-reclament-la-demission-du-depute-lfi-raphael-arnault_6818788_823448.html",
    "at": "2026-12-06T07:03:07+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Aux Hospices civils de Lyon, un guide de la laïcité provoque une vive polémique sur le port du calot",
-   "desc": "Les recommandations élaborées par la structure hospitalière laissent la possibilité aux chefs de service de juger du motif religieux des professionnels qui gardent leurs calots dans les couloirs. Syndicats et étudiants dénoncent un risque de discrimination, sous prétexte de préserver la neutralité du service public.",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/06/aux-hospices-civils-de-lyon-un-guide-de-la-laicite-provoque-une-vive-polemique-sur-le-port-du-calot_6818786_3224.html",
-   "at": "2026-12-06T07:00:04+00:00"
   },
   {
    "source": "franceinfo",
@@ -102,7 +172,7 @@
   },
   {
    "source": "franceinfo",
-   "title": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS dans sa course à l'Elysée ?",
+   "title": "\"La campagne ne prend pas, ça rame\" : Raphaël Glucksmann peut-il vraiment compter sur ses alliés du PS ?",
    "desc": "Vainqueur de la primaire en octobre, l'eurodéputé de Place publique, en meeting à Paris dimanche, est officiellement soutenu par les socialistes dans son aventure présidentielle. Un retard à l'allumage est venu perturber cet attelage, alors que François Hollande reste en embuscade.",
    "url": "https://www.franceinfo.fr/elections/la-campagne-ne-prend-pas-ca-rame-raphael-glucksmann-peut-il-vraiment-compter-sur-ses-allies-du-ps-dans-sa-course-a-l-elysee_8313099.html",
    "at": "2026-12-06T05:58:26+00:00"
@@ -116,10 +186,10 @@
   },
   {
    "source": "Le Monde",
-   "title": "Qu’est-il arrivé à Malik Oussekine, cet étudiant tué par la police en 1986 ? Comprendre en trois minutes",
-   "desc": "Il y a quarante ans, ce jeune homme de 22 ans mourrait après avoir été tabassé par la police. Son histoire est devenue emblématique des violences policières.",
-   "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/06/qu-est-il-arrive-a-malik-oussekine-cet-etudiant-tue-par-la-police-en-1986-comprendre-en-trois-minutes_6818776_6176282.html",
-   "at": "2026-12-06T05:00:25+00:00"
+   "title": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
+   "desc": "Plébiscitées par un nombre croissant d’épargnants, les offres de gestion déléguée proposées dans le cadre de l’assurance-vie se déclinent sous de multiples formes, dont la pertinence reste souvent à prouver.",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/06/assurance-vie-les-questions-a-se-poser-avant-de-deleguer-la-gestion-de-son-contrat_6818777_3234.html",
+   "at": "2026-12-06T05:00:29+00:00"
   },
   {
    "source": "Le Monde",
@@ -136,13 +206,6 @@
    "at": "2026-12-06T05:00:10+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "Pretty Yende, chanteuse lyrique : « Sans ma voix, je n’aurais jamais pu avoir une vie aussi riche »",
-   "desc": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. La soprano sud-africaine revient sur sa découverte fortuite de l’opéra grâce à une publicité télévisée.",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/06/pretty-yende-chanteuse-lyrique-sans-ma-voix-je-n-aurais-jamais-pu-avoir-une-vie-aussi-riche_6818772_3246.html",
-   "at": "2026-12-06T05:00:06+00:00"
-  },
-  {
    "source": "franceinfo",
    "title": "Les quatorze romans étrangers 2026 à mettre sous le sapin",
    "desc": "De \"Rue des Camélias\" de Mercè Rodoreda à \"Diables blancs\" de James Robert Baker, en passant par \"Baignade surveillée\" de Laura Kasischke ou encore \"Quand ils devinrent des hommes\" de Kan Yao-Ming, voici les coups de cœur 2026 de la rédaction.",
@@ -150,23 +213,9 @@
    "at": "2026-12-06T05:00:01+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "Présidentielle 2027 : « La question climatique a disparu du débat politique, beaucoup de candidats préfèrent regarder ailleurs »",
-   "desc": "Alors que le réchauffement et l’effondrement de la biodiversité s’accélèrent, les prétendants à l’Elysée devraient marteler leurs solutions, mais ils ont choisi de faire l’impasse, jugeant qu’ils n’ont rien à y gagner, estime, dans sa chronique Raphaëlle Besse Desmoulières, journaliste au service Planète.",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
-   "at": "2026-12-06T04:45:08+00:00"
-  },
-  {
    "source": "France 24",
-   "title": "À Rome, Marine Le Pen mise sur Giorgia Meloni pour nouer des alliances européennes",
-   "desc": "Marine Le Pen doit rencontrer dimanche à Rome la Première ministre italienne, Giorgia Meloni, avec qui elle souhaite renforcer les alliances de la droite nationaliste européenne. Les deux dirigeantes, qui partagent des positions sur l'immigration et la sécurité, affichent toutefois des divergences sur la politique étrangère et leurs relations avec l'Union européenne.",
-   "url": "https://www.france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes",
-   "at": "2026-12-06T04:35:39+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "Présidentielle 2027 : Raphaël Glucksmann joue gros pour son premier meeting à Paris",
-   "desc": "Raphaël Glucksmann tient dimanche son premier grand meeting à Paris, deux mois après sa victoire à la primaire social-démocrate. Crédité de 10 à 12 % des intentions de vote, le candidat de Place publique espère mobiliser les socialistes et créer une dynamique face à Jean-Luc Mélenchon.",
+   "title": "Présidentielle 2027 : à Paris, Raphaël Glucksmann joue gros pour son premier meeting",
+   "desc": "Raphaël Glucksmann tient, dimanche à Paris, son premier meeting, deux mois après avoir remporté la primaire de la gauche sociale-démocrate. Crédité de 10 à 12 % des intentions de vote, le patron de Place publique espère mobiliser les socialistes et relancer sa candidature.",
    "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
    "at": "2026-12-06T04:33:32+00:00"
   },
@@ -186,24 +235,24 @@
   },
   {
    "source": "Le Monde",
-   "title": "Giorgia Meloni de retour à Atreju, la fête de son parti devenue un rendez-vous de l’internationale réactionnaire",
-   "desc": "Lancé en 1998 par Giorgia Meloni comme une sorte de festival néofasciste bardé de références à la culture fantastique, Atreju a changé de dimension avec l’accession au pouvoir de sa fondatrice. Marine Le Pen doit s’y rendre, dimanche.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/06/giorgia-meloni-de-retour-a-atreju-la-fete-de-son-parti-devenue-un-rendez-vous-de-l-internationale-reactionnaire_6818767_3210.html",
-   "at": "2026-12-06T04:30:08+00:00"
+   "title": "Sébastien Ledoux, historien : « Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine criante d’actualité »",
+   "desc": "Les circonstances de la mort du jeune homme, tué par deux policiers voltigeurs dans la nuit du 5 au 6 décembre 1986, portent un très long héritage national, analyse le spécialiste des questions mémorielles, dans un entretien au « Monde ».",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
+   "at": "2026-12-06T04:30:16+00:00"
   },
   {
    "source": "Le Monde",
-   "title": "La sexualité des jeunes aux abonnés absents",
-   "desc": "Phénomène dans plusieurs pays occidentaux, le renoncement au sexe n’implique pas les mêmes motivations selon son genre, explique Maïa Mazaurette, chroniqueuse pour La Matinale du Monde.",
-   "url": "https://www.lemonde.fr/intimites/article/2026/12/06/la-sexualite-des-jeunes-aux-abonnes-absents_6818766_6190330.html",
-   "at": "2026-12-06T04:30:08+00:00"
+   "title": "Le phénomène « Los Javis », réalisateurs de « La bola negra », de Cannes à Hollywood",
+   "desc": "Leur deuxième long-métrage, prix de la mise en scène à Cannes, fait un carton au box-office ibérique. Avec cette histoire d’amour homosexuelle pendant la guerre civile espagnole, les flamboyants réalisateurs espagnols mettent un peu de baume au cœur à l’Espagne progressiste, secouée par la montée de l’extrême droite aux élections législatives de novembre.",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/de-cannes-a-hollywood-le-phenomene-los-javis-realisateurs-de-la-bola-negra_6818764_4500055.html",
+   "at": "2026-12-06T04:00:16+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "EN DIRECT, guerre en Ukraine : le Royaume-Uni envisage de soutenir l’appel de la Pologne pour que l’OTAN abatte les missiles et drones russes au-dessus de l’Ukraine",
-   "desc": "Le ministre de la défense britannique, Wes Streeting, a rappelé, samedi, qu’il considérait comme « extrêmement grave » l’incident survenu en novembre au cours duquel trois missiles russes ont frappé le territoire polonais.",
-   "url": "https://www.lemonde.fr/international/live/2026/12/06/en-direct-guerre-en-ukraine-le-royaume-uni-envisage-de-soutenir-l-appel-de-la-pologne-a-abattre-les-missiles-et-drones-russes-au-dessus-de-l-ukraine_6818765_3210.html",
-   "at": "2026-12-06T04:15:46+00:00"
+   "source": "franceinfo",
+   "title": "Drogues : quand les laveries de la métropole lilloise blanchissent l'argent des dealers",
+   "desc": "Dans le cadre de l’enquête qui avait permis la saisie de cocaïne dans un conteneur dans le port de Dunkerque, plusieurs dockers soupçonnés d’être complices avaient été interpellés. Les profits de ce trafic faisaient l’objet d’un blanchiment d'argent, via des laveries situées dans la métropole lilloise.",
+   "url": "https://www.franceinfo.fr/societe/drogue/drogues-quand-les-laveries-de-la-metropole-lilloise-blanchissent-l-argent-des-dealers_8316531.html",
+   "at": "2026-12-05T20:27:31+00:00"
   },
   {
    "source": "France 24",
@@ -225,27 +274,6 @@
    "desc": "Le ministre de la Défense avait proposé que cette exécution, la première réalisée par l'armée américaine depuis 1961, soit retransmise en direct. Après avoir initialement soutenu cette idée, le président Donald Trump y avait renoncé face aux critiques.",
    "url": "https://www.franceinfo.fr/monde/usa/auteur-d-un-attentat-mortel-contre-des-soldats-americains-en-2009-nidal-hasan-a-ete-fusille-au-texas-par-l-armee-americaine_8316528.html",
    "at": "2026-12-05T19:55:40+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "\"Ça empêche parfois de s'endormir\" : qui sont les mystérieux corbeaux qui terrorisent les villages à coups de courriers anonymes ?",
-   "desc": "Ils peuvent régulièrement hanter la vie d’une commune ou d’une famille. Dans les Vosges, la réapparition de lettres anonymes, d’insultes et de menaces en 2020 avait résonné avec l’affaire Grégory. Que risquent ces corbeaux, et les affaires sont-elles prises au sérieux par les enquêteurs ? Enquête.",
-   "url": "https://www.franceinfo.fr/faits-divers/ca-empeche-parfois-de-s-endormir-qui-sont-les-mysterieux-corbeaux-qui-terrorisent-les-villages-a-coups-de-courriers-anonymes_8316507.html",
-   "at": "2026-12-05T19:51:05+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
-   "desc": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, a été exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guerre mondiale, dont les leçons semblent avoir été oubliées.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
-   "at": "2026-12-05T19:24:06+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Vote de confiance obligatoire, proportionnelle intégrale, suppression du 49.3... Yaël Braun-Pivet présente un projet de réforme institutionnelle pour un \"big bang démocratique\"",
-   "desc": "\"Ce sont les leçons que je tire d'une décennie passée à l'Assemblée\", explique auprès du quotidien \"Ouest-France\" la présidente de l'Assemblée nationale, qui veut \"améliorer la pratique d'un pouvoir à bout de souffle\".",
-   "url": "https://www.franceinfo.fr/politique/parlement-francais/assemblee-nationale/vote-de-confiance-obligatoire-proportionnelle-integrale-suppression-du-49-3-yael-braun-pivet-presente-un-projet-de-reforme-institutionnelle-pour-un-big-bang-democratique_8316486.html",
-   "at": "2026-12-05T19:14:20+00:00"
   },
   {
    "source": "franceinfo",
@@ -274,41 +302,6 @@
    "desc": "Le président ukrainien Volodymyr Zelensky a évoqué des frappes effectuées à l'aide de drones et de missiles qui ont visé plusieurs régions d'Ukraine.",
    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html",
    "at": "2026-12-05T17:05:06+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Trois cas de diphtérie diagnostiqués au sein d'une même famille au CHU de Lille",
-   "desc": "Le premier cas a été détecté chez un enfant en bas âge admis aux urgences pédiatriques de l'hôpital qui a immédiatement mis en place un dépistage auprès des membres de sa famille ainsi que des soignants ayant été en contact avec l'enfant.",
-   "url": "https://www.franceinfo.fr/sante/maladie/trois-cas-de-diphterie-diagnostiques-au-sein-d-une-meme-famille-au-chu-de-lille_8316237.html",
-   "at": "2026-12-05T15:11:10+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Ce que l'on sait de l'enquête sur les frais de campagne du RN en 2022 et 2024, après la mise en examen de deux ex-proches de Marine Le Pen",
-   "desc": "Frédéric Chatillon et Axel Loustau, figures emblématiques du GUD, un groupe d'extrême droite dissous, sont poursuivis pour détournements de fonds publics en bande organisée.",
-   "url": "https://www.franceinfo.fr/politique/front-national/ce-que-l-on-sait-de-l-enquete-sur-les-frais-de-campagne-du-rn-en-2022-et-2024-apres-la-mise-en-examen-de-deux-ex-proches-de-marine-le-pen_8315916.html",
-   "at": "2026-12-05T14:40:24+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
-   "desc": "Le quotidien affirme que le député insoumis a échangé des messages avec les militants antifascistes mis en cause dans la mort de Quentin Deranque quelques heures après les violences à l'origine de son décès.",
-   "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html",
-   "at": "2026-12-05T13:48:53+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Jean-Jacques Goldman fait une apparition surprise au Téléthon 2026",
-   "desc": "Enorme surprise hier soir sur le plateau du Téléthon : Jean-Jacques Goldman, très discret dans les médias, a répondu à l'invitation de Patrick Fiori, parrain de l'édition 2026. Il a offert un cadeau exceptionnel à la tombola de l'événement. Pour faire un don, un seul numéro de téléphone : le 3637.",
-   "url": "https://www.franceinfo.fr/societe/telethon/jean-jacques-goldman-fait-une-apparition-surprise-au-telethon-2026_8315979.html",
-   "at": "2026-12-05T10:00:35+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "Mélenchon au Havre, Glucksmann à Paris : un duel à distance entre les deux figures de la gauche",
-   "desc": "Jean-Luc Mélenchon lance samedi au Havre un gros week-end de meetings à gauche, qui comprendra notamment le premier rassemblement de Raphaël Glucksmann, dimanche à Paris. Le candidat issu de la primaire sociale-démocrate va tenter de donner de la visibilité à son projet alors que le leader de La France insoumise le dépasse largement dans les sondages.",
-   "url": "https://www.france24.com/fr/france/20261205-m%C3%A9lenchon-au-havre-glucksmann-%C3%A0-paris-un-duel-%C3%A0-distance-entre-les-deux-figures-de-la-gauche",
-   "at": "2026-12-05T09:31:33+00:00"
   }
  ]
 }

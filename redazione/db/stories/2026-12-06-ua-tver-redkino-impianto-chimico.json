@@ -1,0 +1,38 @@
+{
+ "title": "Ucraina: missili e droni su un impianto chimico a Redkino, nella regione di Tver",
+ "figure": {"value": "10", "label": "le esplosioni segnalate nell'area dell'impianto"},
+ "section": "mondo",
+ "rank": 15,
+ "status": "live",
+ "summary": "Secondo le forze armate ucraine il sito produce carburante per missili da crociera. Mosca non ha commentato nelle fonti lette.",
+ "article": "Missili e droni ucraini hanno colpito nella notte di domenica 6 dicembre un impianto chimico a Redkino, nella regione di Tver, a circa 130 chilometri a nord di Mosca. Lo riportano due fonti sulla base di notizie non verificate in modo indipendente.\n\nUn canale ucraino di monitoraggio, Exilenova Plus, parla di almeno dieci esplosioni nell'area. Secondo le forze armate ucraine il sito fabbrica carburante per missili da crociera e additivi per gasolio e cherosene per l'aviazione. L'impianto è sotto sanzioni di Ucraina, Unione europea e Regno Unito per il suo ruolo nello sforzo bellico russo.\n\nLe forze armate ucraine dicono che il sito era già stato colpito il 9 ottobre. Le fonti lette non riportano danni, vittime o commenti del governatore regionale e del ministero della Difesa russo.\n\nSabato lo stato maggiore ucraino aveva detto di aver colpito la fabbrica di esplosivi Sverdlov e un deposito di munizioni in territorio russo. Sempre sabato missili balistici russi hanno colpito Kyiv, con almeno due morti, mentre il capo della Cia, John Ratcliffe, ha detto che Vladimir Putin non valuterà una soluzione diplomatica almeno fino alla prossima primavera.",
+ "facts": [
+  {"text": "Missili e droni ucraini avrebbero colpito un impianto chimico a Redkino, nella regione di Tver.", "who": ["Kyiv Independent", "ANSA"]},
+  {"text": "Un canale ucraino di monitoraggio parla di almeno dieci esplosioni.", "who": ["Exilenova Plus"]},
+  {"text": "Secondo le forze armate ucraine il sito produce carburante per missili da crociera.", "who": ["forze armate ucraine"]},
+  {"text": "Il capo della Cia dice che Putin non valuterà un accordo prima della primavera.", "who": ["John Ratcliffe"]}
+ ],
+ "view": "Non c'è conferma indipendente dell'attacco né dei danni: le informazioni vengono da fonti ucraine. Si sa che il sito era già stato colpito e che è sanzionato.\n\nDa guardare: la versione di Mosca, le immagini satellitari e se gli attacchi ucraini a siti industriali russi continuano.",
+ "open": [
+  "Quali danni ha subito l'impianto?",
+  "Che cosa dicono le autorità russe?"
+ ],
+ "sources": [
+  {"name": "Kyiv Independent", "kind": "quotidiano online", "country": "Ucraina", "area": "Ucraina e Russia", "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/", "angle": "Le esplosioni, la produzione del sito e il precedente attacco del 9 ottobre.", "date": "2026-12-06"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/media-missili-e-droni-ucraini-su-impianto-chimico-russo_30266e29-596b-4d19-88a2-c39046a4892f.html", "angle": "Le sanzioni sull'impianto e la sua posizione rispetto a Mosca.", "date": "2026-12-06"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says", "angle": "Le parole del capo della Cia sul negoziato.", "date": "2026-12-06"}
+ ],
+ "firstSeen": "2026-12-06T07:21:14+01:00",
+ "updated": "2026-12-06T07:21:14+01:00",
+ "change": "",
+ "tags": ["Ucraina", "Russia", "Guerra"],
+ "themes": ["ucraina"],
+ "places": ["RU", "UA"],
+ "city": {"name": "Redkino", "lat": 56.85, "lon": 36.17},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-06T07:21:14+01:00", "text": "Prima notizia: attacco ucraino a un impianto chimico di Redkino."}
+ ],
+ "prev": "2026-12-05-ua-kyiv-missili-balistici-venerdi"
+}

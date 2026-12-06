@@ -1,0 +1,39 @@
+{
+ "title": "Pakistan: otto morti nell'attacco separatista alla miniera Reko Diq",
+ "photo": {"wiki": "en", "title": "Reko Diq mine"},
+ "section": "mondo",
+ "rank": 14,
+ "status": "live",
+ "summary": "Militanti hanno preso ostaggi nel progetto di rame e oro gestito da Barrick, nel Belucistan. Sono morte otto persone, tra cui tre stranieri, e Barrick ha sospeso le attività.",
+ "article": "Militanti separatisti hanno attaccato venerdì 4 dicembre il progetto minerario di Reko Diq, nel distretto di Chagai, in Belucistan, e hanno preso decine di ostaggi. Secondo la società canadese Barrick, che lo gestisce, sono morte otto persone, e tutte le attività sono sospese.\n\nTra le vittime ci sono tre stranieri, un australiano e due sudafricani, e cinque pakistani. Il ministero degli Esteri del Sudafrica ha confermato la morte di due cittadini; la ministra degli Esteri australiana, Penny Wong, ha confermato quella di un australiano. Il capo del governo del Belucistan, Sarfraz Bugti, dice che l'operazione di soccorso è durata circa 24 ore: sono morti i sette assalitori e un soldato, e le forze di sicurezza hanno messo in salvo oltre 950 persone.\n\nL'attacco è stato rivendicato dal Fronte di liberazione del Belucistan. Bugti lo attribuisce a militanti legati all'Esercito di liberazione del Belucistan, gruppo alleato. Il Fronte ha chiesto alla Croce Rossa internazionale di facilitare le comunicazioni con le autorità e ha avvertito che un uso massiccio della forza potrebbe causare una tragedia irreversibile. Il governo pakistano accusa i due gruppi di agire per conto dell'India; Nuova Delhi in passato ha respinto accuse simili e nelle fonti lette non ha risposto subito.\n\nReko Diq è uno dei più grandi giacimenti di rame e oro ancora non sfruttati. Barrick ne ha il 50 per cento, tre società statali pakistane il 25 per cento, il resto è del governo del Belucistan. Nel novembre 2025 la banca americana Exim aveva approvato un finanziamento da 1,25 miliardi di dollari. Un video diffuso tramite canali del Fronte mostra ostaggi stranieri in una stanza: non è stato verificato in modo indipendente.",
+ "facts": [
+  {"text": "Otto persone sono morte nell'attacco al progetto Reko Diq, tra cui un australiano e due sudafricani.", "who": ["Barrick", "ministero degli Esteri sudafricano", "Penny Wong"]},
+  {"text": "Il governo del Belucistan dice che sono stati salvati oltre 950 persone e sono morti sette assalitori e un soldato.", "who": ["Sarfraz Bugti"]},
+  {"text": "Il Fronte di liberazione del Belucistan ha rivendicato l'attacco.", "who": ["Fronte di liberazione del Belucistan"]},
+  {"text": "Barrick ha sospeso tutte le attività a Reko Diq.", "who": ["Barrick"]}
+ ],
+ "view": "Il bilancio di otto morti è confermato dall'azienda e dai governi di Australia e Sudafrica. Restano da chiarire il numero degli ostaggi ancora in mano ai militanti e l'attribuzione dell'attacco, contesa tra le parti.\n\nDa guardare: la ripresa dei lavori nella miniera, la risposta di Islamabad e la posizione dei finanziatori.",
+ "open": [
+  "Ci sono ancora ostaggi in mano ai militanti?",
+  "Quando riprenderanno i lavori a Reko Diq?",
+  "Quali prove ha il governo pakistano sul coinvolgimento dell'India?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/05/militants-attack-barrick-s-reko-diq-project-in-pakistan-take-hostages", "angle": "Bilancio, versioni delle parti, quote del progetto e contesto della sicurezza.", "date": "2026-12-05"},
+  {"name": "Euronews", "kind": "emittente", "country": "Francia", "area": "Europa", "url": "https://www.euronews.com/2026/12/05/attack-on-canadian-operated-mining-project-in-pakistan-kills-five", "angle": "Un primo bilancio di cinque morti.", "date": "2026-12-05"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/05/pakistan-attacco-armato-miniera-belucistan-separatisti/", "angle": "La conclusione dello scontro con la morte di tutti gli assalitori e di otto ostaggi.", "date": "2026-12-05"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine", "angle": "La presa di ostaggi stranieri alla miniera.", "date": "2026-12-05"}
+ ],
+ "firstSeen": "2026-12-06T07:21:14+01:00",
+ "updated": "2026-12-06T07:21:14+01:00",
+ "change": "",
+ "tags": ["Pakistan", "Miniere", "Terrorismo"],
+ "themes": [],
+ "places": ["PK", "AU", "ZA"],
+ "city": {"name": "Reko Diq", "lat": 28.88, "lon": 62.00},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-06T07:21:14+01:00", "text": "Prima notizia: attacco separatista alla miniera Reko Diq, otto morti."}
+ ]
+}

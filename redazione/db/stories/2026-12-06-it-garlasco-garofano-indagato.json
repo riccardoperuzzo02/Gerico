@@ -1,0 +1,36 @@
+{
+ "title": "Garlasco: la procura di Pavia indaga anche l'ex comandante del Ris Garofano",
+ "photo": {"wiki": "it", "title": "Reparto investigazioni scientifiche"},
+ "section": "italia",
+ "rank": 8,
+ "status": "live",
+ "summary": "Luciano Garofano è indagato per false informazioni ai pm, dopo la perquisizione al tenente colonnello Marino. Lui dice di non aver ricevuto nessun avviso.",
+ "article": "Luciano Garofano, ex comandante del Ris di Parma, è indagato dalla procura di Pavia per false informazioni ai pubblici ministeri nell'inchiesta sull'omicidio di Chiara Poggi, uccisa a Garlasco nel 2007. La notizia l'ha data per prima il Tg1, e la procura non ha rilasciato comunicati nelle fonti lette.\n\nIl nuovo indagato si aggiunge al tenente colonnello Alberto Marino, comandante della sezione di biologia del Ris, indagato per lo stesso reato e perquisito il 4 dicembre. Marino nel 2007 era consulente della procura di Vigevano sotto la guida di Garofano. Il decreto di perquisizione descrive come «anomali» alcuni contatti tra i due del 5 gennaio 2026.\n\nL'inchiesta riguarda le analisi del Ris del 2007, tra cui quelle sui pedali della bicicletta di Alberto Stasi, dove fu trovata una piccola quantità di Dna riconducibile alla vittima. Secondo l'accusa, i risultati di altri due esami, negativi, non furono comunicati agli inquirenti né allora né adesso. Stasi è stato condannato per l'omicidio e questa settimana i pm hanno chiesto la revisione del processo. È separata l'indagine su Andrea Sempio, per cui la procura ha chiesto il rinvio a giudizio per omicidio.\n\nGarofano, ascoltato dai pm il 25 settembre, dice di non aver ricevuto nessuna comunicazione sul procedimento. Lo conferma il suo avvocato, Daniele Carra, che dice di non aver ricevuto informazioni di garanzia.",
+ "facts": [
+  {"text": "Garofano è indagato dalla procura di Pavia per false informazioni ai pm.", "who": ["Open", "Il Post"]},
+  {"text": "Marino è indagato per lo stesso reato ed è stato perquisito il 4 dicembre.", "who": ["Open"]},
+  {"text": "Garofano e il suo legale dicono di non aver ricevuto alcun avviso.", "who": ["Daniele Carra", "Luciano Garofano"]}
+ ],
+ "view": "Il fatto accertato è l'iscrizione nel registro degli indagati, riferita dalla stampa; mancano atti ufficiali e Garofano non è colpevole di nulla finché non c'è una sentenza definitiva. L'oggetto del contendere sono omissioni nei test del 2007.\n\nDa guardare: eventuali comunicazioni della procura, gli interrogatori e l'esito della richiesta di revisione per Stasi.",
+ "open": [
+  "La procura confermerà ufficialmente l'iscrizione di Garofano?",
+  "Che peso hanno i due esami negativi non comunicati?"
+ ],
+ "sources": [
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/05/garlasco-indagato-ex-comandante-ris-luciano-garofano-false-informazioni-pm/", "angle": "I contatti anomali con Marino e la replica di Garofano e del suo avvocato.", "date": "2026-12-05"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/05/luciano-garofano-ris-parma-indagato-garlasco/", "angle": "Le analisi del 2007 sui pedali della bicicletta e i risultati negativi non comunicati.", "date": "2026-12-05"}
+ ],
+ "firstSeen": "2026-12-06T07:21:14+01:00",
+ "updated": "2026-12-06T07:21:14+01:00",
+ "change": "",
+ "tags": ["Cronaca", "Garlasco", "Inchieste"],
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "Garlasco", "lat": 45.19, "lon": 8.92},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-06T07:21:14+01:00", "text": "Prima notizia: indagato anche l'ex comandante del Ris Garofano."}
+ ],
+ "prev": "2026-12-05-it-garlasco-marino-ris-indagato"
+}

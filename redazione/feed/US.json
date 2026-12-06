@@ -1,20 +1,48 @@
 {
  "code": "US",
- "asOf": "2026-12-06T11:17:40+00:00",
+ "asOf": "2026-12-06T13:17:35+00:00",
  "items": [
   {
-   "source": "CNBC",
-   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-   "desc": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
-   "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-   "at": "2026-12-06T10:24:14+00:00"
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "His planned departure will end nearly half a century in Congress and clear the way for a major contest for a rare open Senate seat in New York.",
+   "url": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest",
+   "at": "2026-12-06T13:01:08+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "California could be the first state to require standards for powerful AI models",
+   "desc": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+   "at": "2026-12-06T12:38:44+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+   "desc": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation.",
+   "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+   "at": "2026-12-06T12:25:35+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+   "desc": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+   "at": "2026-12-06T12:00:00+00:00"
   },
   {
    "source": "New York Times",
    "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
    "desc": "The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.",
    "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-   "at": "2026-12-06T10:18:55+00:00"
+   "at": "2026-12-06T11:56:57+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "desc": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+   "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+   "at": "2026-12-06T10:24:14+00:00"
   },
   {
    "source": "New York Times",
@@ -290,25 +318,11 @@
    "at": "2026-12-05T19:35:00+00:00"
   },
   {
-   "source": "NPR",
-   "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-   "desc": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-   "at": "2026-12-05T19:27:13+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
    "desc": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
    "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
    "at": "2026-12-05T19:16:29+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "desc": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "at": "2026-12-05T18:25:34+00:00"
   },
   {
    "source": "CBS News",
@@ -381,13 +395,6 @@
    "at": "2026-12-05T14:30:01+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-   "desc": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-   "at": "2026-12-05T14:22:41+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "AI notetakers are spreading at work. The legal risks are growing",
    "desc": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
@@ -407,41 +414,6 @@
    "desc": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
    "url": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
    "at": "2026-12-05T13:35:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
-   "desc": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
-   "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
-   "at": "2026-12-05T13:06:29+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "The role Elvis played in preserving a piece of American history",
-   "desc": "Nearly 85 years ago, Japan's surprise attack on American troops stationed at Pearl Harbor stunned a nation and launched the U.S. into World War II. CBS News' Jared Ochacher looks back at the history of the USS Arizona Memorial and details the work of Operation 85, an organization toiling to identify the unknown servicemen who died aboard the battleship.",
-   "url": "https://www.cbsnews.com/video/the-role-elvis-played-in-preserving-a-piece-of-american-history/",
-   "at": "2026-12-05T13:00:04+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "AI is changing the labor market — even if it’s not killing jobs",
-   "desc": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-   "at": "2026-12-05T13:00:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-   "desc": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
-   "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
-   "at": "2026-12-05T12:15:49+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-   "desc": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-   "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-   "at": "2026-12-05T12:00:01+00:00"
   }
  ]
 }

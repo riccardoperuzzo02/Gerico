@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-05T07:22:00+01:00",
- "label": "Chiusura di Wall Street",
- "summary": "Venerdì Wall Street ha chiuso in forte calo: Nasdaq -2,37%, S&P 500 -1,47%, Dow Jones -0,77%, per i dubbi su OpenAI e Nvidia. Milano ha perso lo 0,4%, lo spread Btp-Bund è a 100,1 punti e il Bitcoin è sceso sotto i 50.000 dollari.",
+ "asOf": "2026-12-07T07:22:52+01:00",
+ "label": "Chiusure di venerdì e Asia stamattina",
+ "summary": "Venerdì Wall Street ha chiuso in forte calo: Nasdaq -2,37%, S&P 500 -1,47%, Dow Jones -0,77%, per i dubbi su OpenAI e Nvidia. Milano ha perso lo 0,4% e lo spread Btp-Bund è a 100,1 punti. Stamattina Tokyo e Hong Kong sono quasi invariate, Shanghai cede lo 0,5%.",
  "classes": [
   {
    "key": "indici",
@@ -13,9 +13,12 @@
     {"name": "Ftse Mib", "chg": -0.4, "value": "49.893", "note": "Chiusura di venerdì 4 dicembre", "why": "Pesano Technoprobe, Prysmian e Stm per i dubbi sul settore dell'intelligenza artificiale.", "story": ""},
     {"name": "Dax", "chg": 0.4, "value": "25.917", "note": "Chiusura di venerdì 4 dicembre", "why": "", "story": ""},
     {"name": "Cac 40", "chg": -0.22, "value": "8.347", "note": "Chiusura di venerdì 4 dicembre", "why": "", "story": ""},
-    {"name": "Ftse 100", "chg": 0.46, "value": "10.976", "note": "Chiusura di venerdì 4 dicembre", "why": "", "story": ""}
+    {"name": "Ftse 100", "chg": 0.46, "value": "10.976", "note": "Chiusura di venerdì 4 dicembre", "why": "", "story": ""},
+    {"name": "Nikkei 225", "chg": -0.04, "value": "n.d.", "note": "Lunedì 7 dicembre, alle 3:50 ora italiana, dopo un'apertura a +0,94%", "why": "", "story": ""},
+    {"name": "Hong Kong", "chg": -0.09, "value": "n.d.", "note": "Lunedì 7 dicembre, alle 6:20 ora italiana", "why": "", "story": ""},
+    {"name": "Shanghai", "chg": -0.46, "value": "n.d.", "note": "Lunedì 7 dicembre, apertura pomeridiana", "why": "", "story": ""}
    ],
-   "note": "Nessun dato verificato su Aex, Smi, Tokyo e Hong Kong in questo aggiornamento."
+   "note": "Nessun dato verificato su Aex e Smi in questo aggiornamento."
   },
   {
    "key": "azioni",
@@ -43,7 +46,7 @@
    "key": "materie",
    "label": "Materie prime",
    "items": [
-    {"name": "Gas TTF", "value": "sopra 80 euro/MWh", "note": "Amsterdam, venerdì 4 dicembre, alle 18:10", "why": "", "story": ""}
+    {"name": "Gas TTF", "value": "80,2 €/MWh", "note": "Amsterdam, chiusura di venerdì 4 dicembre", "why": "Terzo ribasso settimanale consecutivo.", "story": ""}
    ],
    "note": "Nessuna quotazione di chiusura verificata per il petrolio in questo aggiornamento."
   },
@@ -51,7 +54,7 @@
    "key": "cripto",
    "label": "Cripto",
    "items": [
-    {"name": "Bitcoin", "chg": -7.8, "value": "49.500 $", "note": "Venerdì 4 dicembre, alle 19:12", "why": "Timori sulla sicurezza della crittografia dopo un allarme della National Security Agency.", "story": "2026-12-05-us-wall-street-nasdaq-ia-lavoro"}
+    {"name": "Bitcoin", "value": "sotto 42.000 $", "note": "Sabato 5 dicembre", "why": "Prosegue il calo dopo i timori sulla sicurezza della crittografia.", "story": "2026-12-05-us-wall-street-nasdaq-ia-lavoro"}
    ],
    "note": ""
   }
@@ -63,6 +66,8 @@
   {"name": "ANSA, Borsa: l'Europa chiude a 2 velocità, Parigi -0,22%, Londra +0,46% (4 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/borsa-leuropa-chiude-a-2-velocita-parigi-022-londra-046_0e065c4e-c832-4ad2-8cae-c6b3f984397b.html"},
   {"name": "ANSA, Lo spread tra Btp e Bund tedeschi chiude a 100,1 punti (4 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/lo-spread-tra-btp-e-bund-tedeschi-chiude-a-1001-punti_544bc025-9f53-4030-9bc9-86faa38a9532.html"},
   {"name": "ANSA, Il gas risale sopra quota 80 euro sulla piazza Ttf di Amsterdam (4 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/il-gas-risale-sopra-quota-80-euro-sulla-piazza-ttf-di-amsterdam_2d57da22-555a-4728-b872-30f1ee13532c.html"},
+  {"name": "Teleborsa, notizie di lunedì 7 dicembre sulle Borse asiatiche", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-7-dicembre-2026-1_2026-12-07_TLB-BIT.html"},
+  {"name": "ANSA, Bitcoin ancora in calo, scende sotto i 42.000 dollari (5 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/bitcoin-ancora-in-calo-scende-sotto-i-42.000-dollari_4a95ba2d-a1d4-4701-9e8f-6cfb3a8d5b73.html"},
   {"name": "ANSA, Bitcoin scivola sotto i 50.000 dollari per la prima volta dal 2024 (4 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/04/bitcoin-scivola-sotto-i-50.000-dollari-per-la-prima-volta-dal-2024_e43e1bc6-d94f-47c1-85a8-515b59b95c5b.html"}
  ]
 }

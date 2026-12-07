@@ -1,0 +1,39 @@
+{
+ "title": "Iran-Usa: l'F-16 caduto a Hormuz colpito per errore da un aereo Usa",
+ "section": "mondo",
+ "rank": 2,
+ "status": "live",
+ "summary": "L'esercito americano dice che il caccia precipitato venerdì era stato preso di mira per errore da un altro velivolo statunitense. Il Pentagono userà l'espressione «incorrect targeting» al posto di «fuoco amico».",
+ "article": "L'esercito americano ha comunicato che l'F-16 precipitato venerdì 4 dicembre nello Stretto di Hormuz è stato colpito per errore da un altro aereo degli Stati Uniti, e non da forze iraniane. Il comando militare parla di «incorrect targeting», una individuazione sbagliata del bersaglio, e non precisa se l'altro velivolo abbia aperto il fuoco.\n\nLa versione cambia le ipotesi circolate nei giorni scorsi. Subito dopo la caduta il presidente Donald Trump aveva detto di non sapere se il jet fosse stato colpito o avesse avuto un guasto, e indiscrezioni riportate da media israeliani attribuivano al Pentagono il sospetto di un missile iraniano. Nessuna delle due è stata confermata.\n\nSecondo l'esercito, l'incidente è avvenuto in una situazione operativa in rapida evoluzione, con numerose minacce di droni e missili dei Guardiani della Rivoluzione iraniani contro navi commerciali e forze americane nella zona. Un portavoce del Pentagono ha detto che il dipartimento della Difesa userà d'ora in poi l'espressione «incorrect targeting» al posto di «fuoco amico».\n\nIl pilota si è lanciato con il seggiolino eiettabile, è stato recuperato da un drone navale americano vicino alla costa dell'Oman e, dice l'esercito, sta bene. L'F-16 partecipava alla missione di blocco navale del traffico iraniano nello Stretto.\n\nDa Doha il primo ministro del Qatar, lo sceicco Mohammed bin Abdulrahman Al Thani, ha detto che solo la diplomazia può evitare che gli attacchi quotidiani alle navi nello Stretto diventino «la nuova normalità». Nelle fonti lette l'Iran non ha commentato la notizia.",
+ "facts": [
+  {"text": "L'F-16 caduto il 4 dicembre vicino a Hormuz è stato preso di mira per errore da un altro aereo americano.", "who": ["esercito americano"]},
+  {"text": "L'esercito non precisa se l'altro velivolo abbia aperto il fuoco.", "who": ["esercito americano"]},
+  {"text": "Il pilota è stato recuperato da un drone navale vicino alla costa dell'Oman ed è in buone condizioni.", "who": ["esercito americano"]},
+  {"text": "Il Pentagono userà «incorrect targeting» al posto di «fuoco amico».", "who": ["portavoce del Pentagono"]},
+  {"text": "Il premier del Qatar dice che solo la diplomazia può fermare gli attacchi quotidiani alle navi nello Stretto.", "who": ["Mohammed bin Abdulrahman Al Thani"]}
+ ],
+ "view": "È certo che il caccia è stato colpito da un velivolo americano e che il pilota è vivo. Non si sa come sia avvenuto l'errore, né se qualcuno ne risponderà.\n\nL'episodio mostra quanto sia affollato e rischioso lo spazio aereo e navale intorno allo Stretto. Da guardare: un'eventuale indagine formale e il modo in cui la missione di blocco navale cambia le regole d'ingaggio.",
+ "open": [
+  "Il secondo aereo americano ha sparato, e con quale arma?",
+  "Quali regole d'ingaggio cambiano nella missione di blocco navale?",
+  "L'Iran commenterà l'episodio?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft", "angle": "La comunicazione dell'esercito americano e la posizione del premier del Qatar.", "date": "2026-12-07"},
+  {"name": "Euronews", "kind": "emittente", "country": "Francia", "area": "Europa", "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says", "angle": "La conferma dell'esercito: colpito dalle proprie forze.", "date": "2026-12-07"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/06/jet-militare-caduto-stretto-di-hormuz-fuoco-amico/", "angle": "Il contesto operativo, il recupero del pilota e la scelta dei termini del Pentagono.", "date": "2026-12-06"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/usa-f-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_565b08df-884c-4df2-8c89-fbc2d740a0a7.html", "angle": "La notizia in breve.", "date": "2026-12-06"}
+ ],
+ "firstSeen": "2026-12-07T07:20:33+01:00",
+ "updated": "2026-12-07T07:20:33+01:00",
+ "change": "",
+ "tags": ["Iran", "Stati Uniti", "Medio Oriente"],
+ "themes": ["iran-usa"],
+ "places": ["IR", "OM", "US"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-07T07:20:33+01:00", "text": "Prima notizia: l'F-16 caduto a Hormuz è stato colpito per errore da un aereo americano."}
+ ],
+ "prev": "2026-12-05-us-f16-hormuz-pilota-salvato"
+}

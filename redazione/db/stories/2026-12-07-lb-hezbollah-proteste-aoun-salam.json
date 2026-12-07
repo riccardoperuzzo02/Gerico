@@ -1,0 +1,37 @@
+{
+ "title": "Libano: quinto giorno di proteste pro-Hezbollah, Aoun chiede calma",
+ "section": "mondo",
+ "rank": 3,
+ "status": "live",
+ "summary": "Il premier Salam dice che più di 80 militari sono rimasti feriti negli scontri a Beirut. Il leader di Hezbollah, Naim Qassem, annuncia che le proteste andranno avanti a oltranza.",
+ "article": "I sostenitori di Hezbollah hanno protestato anche domenica sera a Beirut, al quinto giorno di scontri con le forze di sicurezza. Il presidente libanese Joseph Aoun ha chiesto a tutte le parti di fermare le azioni che possono aumentare la tensione e ha detto che le proteste «servono solo ai nemici del Libano».\n\nIl primo ministro Nawaf Salam dice che più di 80 militari e agenti sono rimasti feriti. Sabato ha descritto le violenze, con esplosivi, bottiglie incendiarie e petardi caricati di chiodi, come «guerra» e non come protesta. Il ministro dell'Interno, Ahmad Hajjar, afferma che i manifestanti hanno lanciato bombe a mano contro gli agenti e che sono in corso accertamenti. L'esercito si è schierato lungo le strade principali della capitale, dove i manifestanti hanno bloccato le vie con pneumatici in fiamme.\n\nLa protesta è cominciata dopo la decisione del governo di processare 13 persone per un carico di esplosivi di Hezbollah, sequestrato a ottobre su un camion diretto verso Beirut, e dopo il piano governativo per disarmare il gruppo. Il leader di Hezbollah, Naim Qassem, chiama il processo una «aggressione giudiziaria» e il disarmo «l'errore politico più grande e pericoloso». Sabato ha detto che le proteste andranno avanti «a tempo indeterminato» e accusa il governo di obbedire a Stati Uniti e Israele.\n\nStati Uniti e Israele chiedono il disarmo di Hezbollah come condizione per ritirare le truppe dalle zone che occupano nel sud del Libano. Domenica il presidente del parlamento iraniano, Mohammad Bagher Ghalibaf, ha annunciato il sostegno dell'Iran alla «resistenza islamica in Libano». Una fonte governativa anonima teme, secondo un quotidiano israeliano, che la protesta diventi più violenta fino a una nuova guerra civile.",
+ "facts": [
+  {"text": "Le proteste pro-Hezbollah a Beirut sono al quinto giorno, con scontri con le forze di sicurezza.", "who": ["governo libanese"]},
+  {"text": "Più di 80 militari e agenti sono rimasti feriti.", "who": ["Nawaf Salam"]},
+  {"text": "Aoun chiede di fermare le azioni che aumentano la tensione.", "who": ["Joseph Aoun"]},
+  {"text": "Qassem dice che le proteste andranno avanti a tempo indeterminato.", "who": ["Naim Qassem"]},
+  {"text": "Il governo ha deciso di processare 13 persone per un carico di esplosivi sequestrato a ottobre.", "who": ["governo libanese"]}
+ ],
+ "view": "È certo che le proteste continuano e che ci sono stati molti feriti tra le forze di sicurezza. Non si sa quanti manifestanti siano feriti, né se il governo manterrà il piano di disarmo.\n\nDa guardare: il ruolo dell'esercito, i prossimi passi del processo ai 13 imputati e l'eventuale intervento dell'Iran.",
+ "open": [
+  "Quanti manifestanti sono stati feriti o arrestati?",
+  "Il governo manterrà il piano per disarmare Hezbollah?",
+  "Cosa significa in concreto il sostegno annunciato dall'Iran?"
+ ],
+ "sources": [
+  {"name": "Times of Israel", "kind": "quotidiano online", "country": "Israele", "area": "Medio Oriente", "url": "https://www.timesofisrael.com/lebanons-aoun-warns-against-escalation-as-pro-hezbollah-unrest-continues/", "angle": "Le parole di Aoun, le accuse del governo e l'appoggio iraniano.", "date": "2026-12-06"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/06/hezbollah-libano-scontro-proteste/", "angle": "Il contesto del disarmo e la posizione di Qassem.", "date": "2026-12-06"}
+ ],
+ "firstSeen": "2026-12-07T07:20:33+01:00",
+ "updated": "2026-12-07T07:20:33+01:00",
+ "change": "",
+ "tags": ["Libano", "Hezbollah", "Medio Oriente"],
+ "themes": [],
+ "places": ["LB", "IR", "IL"],
+ "city": {"name": "Beirut", "lat": 33.89, "lon": 35.50},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-07T07:20:33+01:00", "text": "Prima notizia: quinto giorno di proteste pro-Hezbollah a Beirut."}
+ ]
+}

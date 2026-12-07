@@ -4,10 +4,10 @@
     "esito": "Nessun risultato aggiunto: ordini industriali tedeschi e Pil area euro non trovati con data di oggi. Gli eventi Eur e Usd c'erano già nell'agenda."
   },
   "lastPublish": {
-    "at": "2026-12-07T12:11:22+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 2 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (235 parole); titoli.py: nessun titolo nel database; cancellate 11 storie archiviate da più di 7 giorni; controlla: 1 cose da sistemare."
+    "at": "2026-12-07T13:22:01+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (235 parole); titoli.py: nessun titolo nel database; cancellate 4 storie archiviate da più di 7 giorni; controlla: 5 cose da sistemare."
   },
-  "lastRun": "2026-12-07T07:23:30+01:00",
+  "lastRun": "2026-12-07T13:21:16+01:00",
   "marketsRun": {
     "at": "2026-12-04T18:46:32+01:00",
     "esito": "Aggiornati Ftse Mib, Dax, Cac 40, Ftse 100, spread Btp-Bund e gas TTF (chiusura del 4 dicembre, ANSA). Aex, Smi, euro/dollaro, Brent e rendimenti non trovati; agenda non toccata."
@@ -31,18 +31,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 18,
-    "at": "2026-12-07T07:23:30+01:00",
-    "factsChecked": 4,
+    "articlesRead": 10,
+    "at": "2026-12-07T13:21:16+01:00",
+    "factsChecked": 3,
     "factsCorrected": 0,
-    "storiesArchived": 5,
-    "storiesNew": 4,
-    "storiesUpdated": 0
+    "storiesArchived": 1,
+    "storiesNew": 2,
+    "storiesUpdated": 1
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 19
+  "storiesLive": 20
 }

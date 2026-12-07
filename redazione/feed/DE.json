@@ -1,24 +1,80 @@
 {
  "code": "DE",
- "asOf": "2026-12-07T15:17:35+00:00",
+ "asOf": "2026-12-07T17:17:36+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Israel: Kann Eisenkot eine stabile israelische Regierung bilden?",
+   "desc": "Es reicht für eine Notstandsregierung in Israel, eine sichere Mehrheit hat Gadi Eisenkot noch nicht. Von wem sein Plan abhängt und warum er riskant ist – ein Überblick.",
+   "url": "https://www.zeit.de/politik/2026-12/israel-gadi-eisenkot-benjamin-netanjahu-regierungsbildung-knesset",
+   "at": "2026-12-07T17:13:28+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "CDU-Kandidatin in Sachsen-Anhalt: Warum auch die CDU jemanden gegen die AfD ins Rennen schickt",
+   "desc": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt stellt die CDU eine eigene Kandidatin auf. Was heißt das für die Wahl? Und: Eisenkots Regierungspläne in Israel",
+   "url": "https://www.zeit.de/politik/2026-12/cdu-kandidatin-sachsen-anhalt-ministerpraesidentenwahl-tamara-zieschang-nachrichtenpodcast",
+   "at": "2026-12-07T17:12:57+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Glatteis sorgt in Deutschland für Unfälle und Stürze",
+   "desc": "Verkehrsunfälle auf glatten Straßen und Stürze von Fußgängern: Der Deutsche Wetterdienst mahnt in einigen Teilen Deutschlands zur Vorsicht, weil Regen und Schnee auf gefrorene Böden fallen kann.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/glaette-strassen-100.html",
+   "at": "2026-12-07T16:47:55+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
+   "desc": "Am Dienstagvormittag steht die Ministerpräsidentenwahl in Sachsen-Anhalt an. Unionsfraktionschef Frei ist überzeugt: Kein CDU-Abgeordneter wird für den AfD-Kandidaten Siegmund stimmen. Bislang ist aber noch nicht klar, wer gegen ihn antritt.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
+   "at": "2026-12-07T16:38:47+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "»White Tiger«-Prozess: Bundesbeauftragte fordert mehr Jugendschutz im Internet",
+   "desc": "Das Mordurteil im »White Tiger«-Prozess zeigt, wie gefährlich das Netz für Kinder sein kann. Die Missbrauchsbeauftragte des Bundes verlangt mehr Schutzmechanismen.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/missbrauchsbeauftragte-kerstin-claus-white-tiger-internet-kinder",
+   "at": "2026-12-07T16:30:37+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "News des Tages: Drei Frauen gegen Ulrich Siegmund, »White Tiger«-Prozess, »Wetten, dass...?«",
+   "desc": "Mehrere Frauen wollen sich, Stand jetzt, gegen AfD-Mann Siegmund zur Wahl stellen. Onlinesadist »White Tiger« wegen Mordes verurteilt. Und Deutschland schwelgt im »Wetten, dass..?«-Glück. Das ist die Lage am Montagabend.",
+   "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-drei-frauen-gegen-ulrich-siegmund-white-tiger-prozess-wetten-dass-a-c233a56b-e047-4dce-a16b-6d3e20d4c332",
+   "at": "2026-12-07T16:16:00+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Russland und die Schattenflotte: Dobrindt verweigert Termin im Ausschuss",
+   "desc": "Deutschland bleibt beim Kampf gegen die russische Schattenflotte hinter seinen Ankündigungen zurück. Die Grünen wollten von Alexander Dobrindt wissen, warum. Doch der Innenminister hat ein Terminproblem.",
+   "url": "https://www.spiegel.de/politik/deutschland/russland-und-die-schattenflotte-dobrindt-verweigert-termin-im-ausschuss-a-dc9598a4-d6d4-45a3-b14e-5ccc08afd3d0",
+   "at": "2026-12-07T16:14:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "China-Besuch: Johann Wadephul fordert in China mehr Druck auf Russland",
+   "desc": "Außenminister Johann Wadephul hat an China appelliert, sich für ein Kriegsende in der Ukraine einzusetzen. »Jeder, der Einfluss auf Putin hat, muss diesen nutzen.«",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/johann-wadephul-china-wang-yi-peking-ukraine",
+   "at": "2026-12-07T15:46:24+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Sachsen-Anhalt: Ulrich Siegmund hat keine Mehrheit. Die Demokraten dürfen ihm keine verschaffen",
+   "desc": "Nie wieder sollten Rechtsextreme an die Macht kommen, das war Gründungskonsens dieser Republik. Bis zu diesem Dienstag? In Sachsen-Anhalt haben es die demokratischen Parteien in der Hand.",
+   "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-ulrich-siegmund-hat-keine-mehrheit-die-demokraten-duerfen-ihm-keine-verschaffen-a-19c71c65-2b1d-4ec5-b128-0442aab1374d",
+   "at": "2026-12-07T15:27:00+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: Tausende zu Protest gegen Wahl von Ulrich Siegmund erwartet",
    "desc": "Grüne und Linke erwägen, eine CDU-Kandidatin zu unterstützen, um die Wahl von Ulrich Siegmund zu verhindern. In Magdeburg sind Proteste geplant. Das Liveblog",
    "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live",
-   "at": "2026-12-07T15:04:40+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Sachsen-Anhalt: Frei rechnet nicht mit CDU-Stimmen für Siegmund",
-   "desc": "CDU, SPD, Grüne und Linke in Sachsen-Anhalt haben bis morgen Zeit, um eine gemeinsame Kandidatin zu finden. Unionsfraktionschef Frei zeigt sich überzeugt: Kein CDU-Abgeordneter wird für den AfD-Politiker Siegmund stimmen.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
-   "at": "2026-12-07T15:04:09+00:00"
+   "at": "2026-12-07T15:17:29+00:00"
   },
   {
    "source": "Der Spiegel",
-   "title": "Sachsen-Anhalt: CDU präsentiert kurzfristig Kandidatin für Ministerpräsidentenamt",
+   "title": "Sachsen-Anhalt: Was hinter dem Last-minute-Manöver der CDU steckt",
    "desc": "Kurz vor der Abstimmung stellt die CDU eine Kandidatin für das Ministerpräsidentenamt in Sachsen-Anhalt vor. Was aus Sicht einiger in der Partei für Tamara Zieschang spricht und wie ihre Chancen gegen AfD-Mann Ulrich Siegmund stehen.",
    "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-praesentiert-kurzfristig-kandidatin-fuer-ministerpraesidentenamt-a-31b85a5b-8448-4007-b470-777b2854ffd2",
    "at": "2026-12-07T14:44:00+00:00"
@@ -115,34 +171,6 @@
    "at": "2026-12-07T10:11:58+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Regierungsbildung in Sachsen-Anhalt: So wird der neue Ministerpräsident von Sachsen-Anhalt gewählt",
-   "desc": "Erstmals könnte in Sachsen-Anhalt ein AfD-Politiker zum Regierungschef gewählt werden. Es gibt Gegenkandidatinnen, eine Pattsituation ist denkbar. Das Wichtigste zur Wahl",
-   "url": "https://www.zeit.de/politik/2026-11/sachsen-anhalt-ministerpraesident-ulrich-siegmund-afd-linke-eva-von-angern",
-   "at": "2026-12-07T10:10:29+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Sachsen-Anhalt: »Nein« muss bei Ministerpräsidentenwahl in Sachsen-Anhalt Option sein",
-   "desc": "Bei einem dritten Wahlgang für den Ministerpräsidenten müssen Abgeordnete mit »Nein« stimmen dürfen. Das Landesverfassungsgericht gab in Sachsen-Anhalt den Grünen recht.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-verfassungsgericht-stimmzettel-nein-option-gxe",
-   "at": "2026-12-07T09:33:19+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Sachsen-Anhalt: »Nein« muss bei Ministerpräsidentenwahl in Sachsen-Anhalt Option sein",
-   "desc": "Bei einem dritten Wahlgang für den Ministerpräsidenten müssen Abgeordnete mit »Nein« stimmen dürfen. Das Landesverfassungsgericht gab in Sachsen-Anhalt den Grünen recht.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-verfassungsgericht-stimmzettel-nein-option-gxe",
-   "at": "2026-12-07T09:33:19+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Giorgia Meloni und Marine Le Pen: Was Meloni und Le Pen vereint",
-   "desc": "Beim Atreju-Festival der italienischen Rechten rücken Giorgia Meloni und Marine Le Pen zusammen. Sie wühlen tief in der Geschichtskiste, um ihre Verbindung zu begründen.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/giorgia-meloni-marine-le-pen-italien-frankreich-atreju-festival-5vor8",
-   "at": "2026-12-07T09:15:01+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Sachsen-Anhalt: Landesverfassungsgericht erklärt Stimmzettel für dritten Wahlgang für ungültig",
    "desc": "Morgen wählt das Landesparlament in Sachsen-Anhalt einen neuen Ministerpräsidenten. Kommt es zum dritten Wahlgang, waren bisher nur Jastimmen und Enthaltungen möglich. Nun muss die Auswahl erweitert werden.",
@@ -176,27 +204,6 @@
    "desc": "Kann sie die Wahl eines AfD-Ministerpräsidenten verhindern? Die CDU schickt bei der Abstimmung in Sachsen-Anhalt nach SPIEGEL-Informationen die bisherige Innenministerin Tamara Zieschang ins Rennen.",
    "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-benennt-eigene-kandidatin-fuer-ministerpraesidentenwahl-innenministerin-tamara-zieschang-tritt-an-a-ae4b78c4-b331-4a7e-8f9e-5787c605c245",
    "at": "2026-12-06T20:35:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "BSW: Frühere Vertraute legen gegen Sahra Wagenknecht nach - weitere Austritte",
-   "desc": "Das BSW kommt nach der Annäherung an die AfD nicht zur Ruhe. Frühere Spitzenfunktionäre melden sich mit neuer Kritik an Sahra Wagenknecht zu Wort. Weitere Mitglieder verlassen die Partei.",
-   "url": "https://www.spiegel.de/politik/deutschland/bsw-fruehere-vertraute-legen-gegen-wagenknecht-nach-weitere-austritte-a-0524c79c-f3f1-41b9-971b-32845473688b",
-   "at": "2026-12-06T16:22:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt",
-   "desc": "In Sachsen-Anhalt könnte die CDU nun doch noch mit einem eigenen Kandidaten versuchen, einen AfD-Ministerpräsidenten zu verhindern: Der neue Landesvorstand beschloss, dass die Fraktion einen Bewerber aufstellen kann.",
-   "url": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
-   "at": "2026-12-06T15:57:47+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "DAK-Gesundheit: Rauschtrinken bei jungen Menschen nimmt wieder zu",
-   "desc": "Nach einem jahrelangen Rückgang gab es laut der DAK-Gesundheit im Jahr 2025 wieder mehr stationäre Behandlungen von Kindern und Jugendlichen wegen Alkoholvergiftungen. Besonders eine Altersgruppe fällt dabei ins Auge.",
-   "url": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html",
-   "at": "2026-12-06T15:38:20+00:00"
   }
  ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-07-de-sassonia-anhalt-zieschang-candidata-cdu",
+  "prev": "2026-12-06-de-sassonia-anhalt-voto-martedi-cdu",
+  "title": "Germania: la Cdu candida Tamara Zieschang contro Siegmund in Sassonia-Anhalt",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Magdeburgo", "lat": 52.12, "lon": 11.63},
+  "photo": {"wiki": "de", "title": "Magdeburger Dom"},
+  "rank": 402,
+  "summary": "Alla AfD mancano tre voti per la maggioranza. Martedì sono previste proteste a Magdeburgo.",
+  "article": "La Cdu della Sassonia-Anhalt ha scelto una candidata per il voto di martedì sul presidente del governo regionale: Tamara Zieschang, ministra dell'Interno uscente del Land. Si presenterà contro Ulrich Siegmund, candidato dell'AfD, il partito di estrema destra.\n\nLa scelta ribalta il piano della vigilia, quando gran parte dei deputati della Cdu voleva lasciare l'aula. Il nuovo direttivo regionale aveva deciso sabato che il gruppo poteva presentare un proprio candidato. Alla AfD mancano tre voti per la maggioranza, e gli altri partiti cercano alternative.\n\nOmid Nouripour, vicepresidente del Bundestag per i Verdi, ha chiesto di nuovo di esaminare un divieto dell'AfD. Markus Söder, presidente della Csu bavarese, ha risposto che un divieto darebbe al partito solo lo status di martire. Per martedì sono annunciate proteste a Magdeburgo: l'alleanza «Widersetzen» non pianifica blocchi ma non li vieta ai partecipanti.\n\nLe fonti non dicono se i deputati degli altri partiti voteranno Zieschang né se la scheda segreta darà voti a Siegmund da fuori dell'AfD.",
+  "facts": [
+    {"text": "La Cdu candida la ministra dell'Interno Tamara Zieschang contro Siegmund.", "who": ["Cdu della Sassonia-Anhalt"]},
+    {"text": "Alla AfD mancano tre voti per la maggioranza.", "who": ["Parlamento della Sassonia-Anhalt"]},
+    {"text": "Nouripour chiede di esaminare un divieto dell'AfD, Söder lo respinge.", "who": ["Omid Nouripour, Verdi", "Markus Söder, Csu"]},
+    {"text": "Per martedì sono annunciate proteste a Magdeburgo.", "who": ["Alleanza Widersetzen"]}
+  ],
+  "view": "Si può dire con certezza che la Cdu ha una candidata e che alla AfD mancano tre voti. Non si sa come voteranno i deputati, perché il voto è segreto.\n\nUn candidato della Cdu rende meno scontata l'astensione o l'uscita dall'aula, che avrebbero lasciato più spazio alla AfD. Da guardare: l'esito dei turni di voto e le reazioni della Cdu federale.",
+  "open": [
+    "Gli altri partiti sosterranno Zieschang?",
+    "Siegmund otterrà voti oltre ai suoi?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html", "angle": "Alla AfD mancano tre voti, gli altri partiti cercano alternative.", "at": "2026-12-07T03:09:15+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-benennt-eigene-kandidatin-fuer-ministerpraesidentenwahl-innenministerin-tamara-zieschang-tritt-an-a-ae4b78c4-b331-4a7e-8f9e-5787c605c245", "angle": "La Cdu schiera Zieschang.", "at": "2026-12-06T20:35:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-ulrich-siegmund-ministerpraesident-sachsen-anhalt-omid-nouripour-markus-soeder", "angle": "Nouripour e Söder sul divieto dell'AfD.", "at": "2026-12-07T04:44:12+00:00"}
+  ],
+  "firstSeen": "2026-12-07T09:48:29+01:00",
+  "updated": "2026-12-07T09:48:29+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-07T09:48:29+01:00", "text": "Prima notizia: la Cdu candida Zieschang contro Siegmund."}
+  ],
+  "tags": ["Germania", "Politica", "AfD"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

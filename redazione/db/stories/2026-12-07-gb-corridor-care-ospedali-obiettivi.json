@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-07-gb-corridor-care-ospedali-obiettivi",
+  "title": "Regno Unito: il governo vuole eliminare entro dicembre 2028 le cure nei corridoi",
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.12},
+  "photo": {"wiki": "en", "title": "Royal London Hospital"},
+  "rank": 207,
+  "summary": "I vertici degli ospedali inglesi hanno un mese per presentare i piani. Gli ospedali con i dati peggiori finiranno in classifiche pubbliche.",
+  "article": "Il governo britannico vuole porre fine entro dicembre 2028 alle cure ai pazienti nei corridoi degli ospedali in Inghilterra. Ai vertici dei trust, gli enti che gestiscono gli ospedali del servizio sanitario nazionale, è stato dato un mese per presentare i piani.\n\nIl governo fisserà obiettivi per ogni trust e inserirà gli ospedali in classifiche pubbliche, in modo che chi ha i dati peggiori sia indicato. Per la prima volta la presenza di pazienti nei corridoi diventerà una misura ufficiale di prestazione, accanto ai tempi d'attesa dei pronto soccorso e delle cure oncologiche.\n\nSecondo un'analisi di un quotidiano britannico, più di 100.000 pazienti al mese vengono lasciati in aree di fortuna come corridoi e sale d'attesa. Lo stesso quotidiano scrive che i dirigenti che non raggiungeranno gli obiettivi rischiano il licenziamento: l'indicazione non ha avuto altre conferme tra le fonti consultate.\n\nLe cure nei corridoi sono una delle immagini più note della pressione sul servizio sanitario inglese. Il piano riguarda solo l'Inghilterra, perché la sanità è competenza dei governi di Scozia, Galles e Irlanda del Nord.",
+  "facts": [
+    {"text": "I trust hanno un mese per presentare i piani contro le cure nei corridoi.", "who": ["Governo britannico"]},
+    {"text": "L'obiettivo è eliminare la pratica entro dicembre 2028.", "who": ["Governo britannico"]},
+    {"text": "Gli ospedali saranno inseriti in classifiche pubbliche con obiettivi per ogni trust.", "who": ["Governo britannico"]},
+    {"text": "Più di 100.000 pazienti al mese sarebbero lasciati in aree di fortuna, secondo un'analisi giornalistica.", "who": ["Analisi di un quotidiano britannico"]}
+  ],
+  "view": "Si può dire con certezza che il governo ha fissato una scadenza di due anni, un termine di un mese per i piani e classifiche pubbliche. Il numero dei pazienti coinvolti viene da un'analisi giornalistica e non da un dato ufficiale, e non è chiaro quali conseguenze avranno i dirigenti.\n\nRendere pubblici i dati sposta la pressione sui singoli ospedali, che però dipendono da posti letto e personale. Da guardare: i piani presentati dai trust entro un mese e i primi dati delle classifiche.",
+  "open": [
+    "Quanti pazienti sono oggi nei corridoi secondo i dati ufficiali?",
+    "Quali conseguenze avranno i dirigenti che non raggiungono gli obiettivi?",
+    "Con quali fondi e personale si raggiungerà l'obiettivo?"
+  ],
+  "sources": [
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo", "angle": "Un mese ai trust per i piani, obiettivi e classifiche, scadenza dicembre 2028.", "at": "2026-12-07T07:08:15+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/hospitals-to-be-named-and-shamed-for-high-rates-of-corridor-care-as-government-pushes-to-end-practice-13621034", "angle": "Gli ospedali con più cure nei corridoi saranno indicati pubblicamente, entro due anni.", "at": "2026-12-07T02:26:00+00:00"},
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis", "angle": "Analisi con oltre 100.000 pazienti al mese in aree di fortuna e il rischio di licenziamento per i dirigenti.", "at": "2026-12-06T22:30:06+00:00"}
+  ],
+  "firstSeen": "2026-12-07T09:48:29+01:00",
+  "updated": "2026-12-07T09:48:29+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-07T09:48:29+01:00", "text": "Prima notizia: il governo fissa a dicembre 2028 la fine delle cure nei corridoi."}
+  ],
+  "tags": ["Regno Unito", "Sanità"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

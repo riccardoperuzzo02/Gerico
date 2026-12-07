@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-07-es-feijoo-vox-negoziato-governo",
+  "title": "Spagna: Feijóo tratta con Vox per un governo di coalizione",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "photo": {"wiki": "es", "title": "Palacio de la Moncloa"},
+  "rank": 506,
+  "summary": "Il leader del Pp vuole chiudere un accordo di programma entro dicembre. Vox non ha ancora detto con quale formula appoggerà i popolari.",
+  "article": "Alberto Núñez Feijóo, leader del Partito popolare, guida di persona la trattativa con Vox, il partito di estrema destra di Santiago Abascal, per formare il governo dopo le elezioni del 29 novembre. Feijóo spinge perché Vox entri nell'esecutivo e punta a un accordo di programma entro questo mese.\n\nVox non ha reso nota la formula con cui sosterrà i popolari. Per ora il partito di Abascal tiene riservate le sue carte.\n\nIl passaggio di poteri con il governo uscente di Pedro Sánchez è stato cordiale: Sánchez e Feijóo si sono salutati alla cerimonia del Giorno della Costituzione. Il Pp però chiede che non ci siano indulti e Moncloa, la sede del governo, non ha chiarito se concederà la grazia all'ex procuratore generale Álvaro García Ortiz. Il Pp ha inoltre inviato a Moncloa un documento in cui chiede di non assumere personale e di non fare operazioni dalla Sepi, la holding pubblica, e di consegnare tutta l'informazione di bilancio.\n\nLe fonti disponibili non indicano una data per il voto di investitura.",
+  "facts": [
+    {"text": "Feijóo guida di persona la trattativa con Vox e vuole un accordo di programma entro dicembre.", "who": ["Partito popolare"]},
+    {"text": "Vox non ha reso nota la formula del suo sostegno.", "who": ["Vox"]},
+    {"text": "Il Pp chiede che non ci siano indulti.", "who": ["Partito popolare"]},
+    {"text": "Il Pp ha chiesto al governo uscente di non assumere né operare dalla Sepi.", "who": ["Partito popolare"]}
+  ],
+  "view": "Si può dire con certezza che il Pp tratta con Vox e che il passaggio di poteri è cordiale. Non si sa se Vox entrerà nel governo né quando ci sarà l'investitura.\n\nLa trattativa decide la forma del prossimo esecutivo e il peso di Vox. Da guardare: un eventuale accordo di programma entro l'anno e la decisione sull'indulto a García Ortiz.",
+  "open": [
+    "Vox entrerà nel governo o lo sosterrà dall'esterno?",
+    "Quando si voterà l'investitura?",
+    "Il governo uscente concederà l'indulto a García Ortiz?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html", "angle": "Feijóo si impegna in prima persona e Vox non rivela la formula.", "at": "2026-12-07T04:30:01+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/feijoo-aprieta-para-que-vox-entre-gobierno-acelera-con-abascal-un-pacto-programa-para-cerrarlo-este-mes_7070362_0.html", "angle": "L'accordo di programma entro il mese e la richiesta di nessun indulto.", "at": "2026-12-07T06:40:58+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html", "angle": "Il documento del Pp a Moncloa su assunzioni, Sepi e dati di bilancio.", "at": "2026-12-06T21:30:40+00:00"}
+  ],
+  "firstSeen": "2026-12-07T09:48:29+01:00",
+  "updated": "2026-12-07T09:48:29+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-07T09:48:29+01:00", "text": "Prima notizia: Feijóo tratta con Vox per un governo di coalizione."}
+  ],
+  "tags": ["Spagna", "Governo", "Vox"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

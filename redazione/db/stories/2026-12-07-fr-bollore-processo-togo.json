@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-07-fr-bollore-processo-togo",
+  "title": "Francia: comincia a Parigi il processo a Vincent Bolloré per corruzione in Togo",
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.35},
+  "photo": {"wiki": "fr", "title": "Tribunal de Paris"},
+  "rank": 305,
+  "summary": "Il miliardario, 74 anni, rischia fino a dieci anni di carcere. Nel 2021 aveva accettato un patteggiamento che il giudice non ha omologato.",
+  "article": "Vincent Bolloré, miliardario francese di 74 anni, compare da lunedì davanti al tribunale di Parigi. È accusato di corruzione di un pubblico ufficiale straniero e rischia fino a dieci anni di carcere.\n\nSecondo l'accusa, tra il 2009 e il 2011 il gruppo Bolloré avrebbe fornito servizi di comunicazione sottopagati per la campagna elettorale del presidente togolese Faure Gnassingbé, in cambio di contratti nel porto di Lomé. Su prestazioni per 400.000 euro, 100.000 sarebbero stati fatturati al presidente e 300.000 pagati da una filiale del gruppo, SDV Afrique. I vantaggi contestati sono proroghe di concessioni, agevolazioni fiscali e la costruzione di un terzo molo.\n\nImputati sono anche Gilles Alix, direttore generale del gruppo, e Jean-Philippe Dorent, dirigente di Euro RSCG, oggi Havas Worldwide, accusato solo di complicità in abuso di fiducia. Gnassingbé, protetto dall'immunità, non è mai stato perseguito. Un'indagine su uno schema simile in Guinea è stata dichiarata prescritta.\n\nNel 2021 Bolloré aveva riconosciuto i fatti e accettato una multa di 375.000 euro, ma la giudice non ha omologato l'accordo. La difesa dovrebbe sostenere che quell'accordo ha danneggiato in modo irreparabile la presunzione di innocenza. Gli imputati sono innocenti fino a una sentenza definitiva. La durata del processo non è stata indicata dalle fonti.",
+  "facts": [
+    {"text": "Bolloré è imputato per corruzione di un pubblico ufficiale straniero e rischia fino a dieci anni.", "who": ["Tribunale di Parigi"]},
+    {"text": "I fatti contestati vanno dal 2009 al 2011 e riguardano contratti nel porto di Lomé.", "who": ["Accusa"]},
+    {"text": "Su prestazioni per 400.000 euro, 100.000 sarebbero stati fatturati al presidente togolese e 300.000 pagati da SDV Afrique.", "who": ["Accusa"]},
+    {"text": "Nel 2021 un accordo con multa di 375.000 euro non è stato omologato dalla giudice.", "who": ["Tribunale di Parigi"]}
+  ],
+  "view": "Si può dire con certezza che il processo si apre lunedì e che gli imputati non sono stati condannati. Resta da stabilire se i servizi di comunicazione siano stati davvero scambiati con i contratti del porto.\n\nLa difesa punta sulla regolarità della procedura dopo l'accordo non omologato, e questo può pesare quanto il merito. Da guardare: le eccezioni preliminari nei primi giorni e il calendario delle udienze.",
+  "open": [
+    "Quanto durerà il processo?",
+    "Il tribunale accoglierà le eccezioni sulla procedura?"
+  ],
+  "sources": [
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261207-le-milliardaire-fran%C3%A7ais-vincent-bollor%C3%A9-jug%C3%A9-%C3%A0-paris-pour-corruption-au-togo", "angle": "Accuse, coimputati, accordo del 2021 non omologato e linea della difesa.", "at": "2026-12-07T05:43:32+00:00"},
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html", "angle": "Il sospetto di corruzione di Gnassingbé per i contratti del porto di Lomé, pena fino a dieci anni.", "at": "2026-12-07T04:55:49+00:00"}
+  ],
+  "firstSeen": "2026-12-07T09:48:29+01:00",
+  "updated": "2026-12-07T09:48:29+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-07T09:48:29+01:00", "text": "Prima notizia: si apre a Parigi il processo a Bolloré per corruzione in Togo."}
+  ],
+  "tags": ["Francia", "Giustizia", "Corruzione"],
+  "themes": [],
+  "places": ["FR", "TG"],
+  "divergences": [],
+  "notCovered": []
+}

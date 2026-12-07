@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-07-us-nvidia-huang-indagine-blanche",
+  "title": "Stati Uniti: Blanche dice che non ci sono prove di reati di Nvidia",
+  "photo": {"wiki": "en", "title": "Robert F. Kennedy Department of Justice Building"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.9, "lon": -77.04},
+  "rank": 103,
+  "summary": "Il Dipartimento di Giustizia indaga però su Alice Huang, ex dirigente di Megaspeed, per possibili violazioni sugli agenti stranieri. Al Congresso la pressione è bipartisan.",
+  "article": "Todd Blanche, il ministro della Giustizia americano, ha detto domenica che al momento non ci sono prove che Nvidia o il suo amministratore delegato Jensen Huang abbiano commesso reati. Blanche ha aggiunto che le indagini su altre aziende e su altre persone vanno avanti e che, se emergessero crimini, ci saranno incriminazioni.\n\nIl caso riguarda il possibile dirottamento verso la Cina di chip avanzati per l'intelligenza artificiale, vietati dai controlli sulle esportazioni. Il Dipartimento di Giustizia indaga su Alice Huang, ex dirigente di Megaspeed, azienda con sede a Singapore, per possibili violazioni delle norme sugli agenti stranieri: secondo fonti citate dalla stampa americana, non avrebbe registrato un incarico per conto di un governo estero. Alice Huang non è stata accusata di alcun reato. Il direttore della Cia, John Ratcliffe, ha detto sabato che più agenzie seguivano lei e gli sforzi cinesi per ottenere i chip. Blanche non ha saputo dire se sia una spia.\n\nJensen Huang è stato sentito a porte chiuse alla Camera il 2 dicembre e in pubblico dalla commissione Banche del Senato il 4 dicembre. Secondo la trascrizione di 253 pagine della prima audizione, ha risposto «non ricordo» circa 140 volte. Tim Scott, presidente della commissione del Senato, ha ordinato a Nvidia di conservare i documenti interni su Megaspeed. Huang ha detto che il vicepresidente JD Vance ha dato al consiglio di amministrazione assicurazioni sul suo reintegro.\n\nBlanche ha detto di non avere visto prove che Huang abbia ricevuto l'offerta di una grazia dal presidente Donald Trump. Il senatore repubblicano Thom Tillis ha dichiarato che il segretario al Commercio, Howard Lutnick, «deve andarsene» se non risponde sulle esportazioni di chip verso la Cina. Il senatore democratico Mark Warner ha detto che sono in corso indagini dell'Fbi che coinvolgono Alice Huang.",
+  "facts": [
+    {"text": "Non ci sono prove di reati di Nvidia o di Jensen Huang, ma le indagini su altri proseguono.", "who": ["Todd Blanche, ministro della Giustizia"]},
+    {"text": "Il Dipartimento di Giustizia indaga su Alice Huang per possibili violazioni sugli agenti stranieri; non è accusata di reati.", "who": ["Fonti citate dalla stampa americana"]},
+    {"text": "Huang è stato sentito alla Camera il 2 dicembre e al Senato il 4 dicembre.", "who": ["Congresso degli Stati Uniti"]},
+    {"text": "Tim Scott ha ordinato a Nvidia di conservare i documenti interni su Megaspeed.", "who": ["Tim Scott, presidente della commissione Banche del Senato"]},
+    {"text": "Il senatore Tillis dice che il segretario al Commercio Lutnick deve andarsene se non risponde.", "who": ["Thom Tillis, senatore repubblicano"]}
+  ],
+  "view": "Si può dire con certezza che il ministro della Giustizia esclude, per ora, reati di Nvidia e di Huang e che l'inchiesta su Alice Huang riguarda le norme sugli agenti stranieri e non è sfociata in accuse. Non è chiaro se i chip siano arrivati in Cina né per quali canali.\n\nLa questione tiene insieme controlli sulle esportazioni, sicurezza nazionale e rapporti tra la Casa Bianca e l'azienda, e le critiche vengono da entrambi i partiti. Da guardare: le risposte di Lutnick al Congresso, i documenti che Nvidia dovrà conservare e un'eventuale incriminazione.",
+  "open": [
+    "Chip Nvidia soggetti a restrizioni sono davvero arrivati in Cina e per quali canali?",
+    "Alice Huang sarà accusata di qualche reato?",
+    "Lutnick risponderà al Congresso sulle esportazioni?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/", "angle": "Le dichiarazioni di Blanche a Face the Nation e le indagini dell'Fbi.", "at": "2026-12-06T18:55:13+00:00"},
+    {"name": "CNBC", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html", "angle": "L'indagine su Alice Huang, le audizioni e l'ordine di conservare i documenti.", "at": "2026-12-07T03:54:38+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html", "angle": "Le critiche dei repubblicani a Lutnick sulle esportazioni di chip.", "at": "2026-12-06T16:41:43+00:00"}
+  ],
+  "firstSeen": "2026-12-07T09:48:29+01:00",
+  "updated": "2026-12-07T09:48:29+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-07T09:48:29+01:00", "text": "Prima notizia: Blanche dice che non ci sono prove di reati di Nvidia, l'indagine su Alice Huang va avanti."}
+  ],
+  "tags": ["Stati Uniti", "Congresso", "Tecnologia"],
+  "themes": [],
+  "places": ["US", "CN", "SG"],
+  "divergences": [],
+  "notCovered": []
+}

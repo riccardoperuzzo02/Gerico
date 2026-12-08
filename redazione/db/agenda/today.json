@@ -1,18 +1,126 @@
 {
  "date": "2026-12-08",
- "asOf": "2026-12-08T07:23:38+01:00",
+ "asOf": "2026-12-08T12:11:26+01:00",
  "items": [
-  {"time": "03:30", "country": "CN", "currency": "CNY", "event": "Bilancia commerciale della Cina, in dollari", "expected": "120,4 mld", "previous": "105,3 mld", "actual": "", "impact": "basso"},
-  {"time": "04:30", "country": "AU", "currency": "AUD", "event": "Decisione sui tassi della Reserve Bank of Australia", "expected": "4,85%", "previous": "4,85%", "actual": "", "impact": "alto"},
-  {"time": "08:00", "country": "DE", "currency": "EUR", "event": "Produzione industriale tedesca, su mese", "expected": "-0,1%", "previous": "0,7%", "actual": "", "impact": "medio"},
-  {"time": "08:45", "country": "FR", "currency": "EUR", "event": "Bilancia commerciale francese", "expected": "-6,4 mld", "previous": "-7,3 mld", "actual": "", "impact": "basso"},
-  {"time": "12:00", "country": "US", "currency": "USD", "event": "Indice Nfib sulla fiducia delle piccole imprese", "expected": "98,0", "previous": "97,8", "actual": "", "impact": "basso"},
-  {"time": "14:30", "country": "US", "currency": "USD", "event": "Bilancia commerciale Usa", "expected": "-119,3 mld", "previous": "-105,0 mld", "actual": "", "impact": "medio"},
-  {"time": "14:30", "country": "US", "currency": "USD", "event": "Produttività non agricola, stima rivista, su trimestre", "expected": "4,5%", "previous": "3,6%", "actual": "", "impact": "basso"},
-  {"time": "14:30", "country": "US", "currency": "USD", "event": "Costo unitario del lavoro, su trimestre", "expected": "-1,4%", "previous": "-0,7%", "actual": "", "impact": "basso"},
-  {"time": "05:30", "country": "AU", "currency": "AUD", "event": "Conferenza stampa della Reserve Bank of Australia", "expected": "", "previous": "", "actual": "", "impact": "alto"}
+  {
+   "time": "03:30",
+   "country": "CN",
+   "currency": "CNY",
+   "event": "Bilancia commerciale della Cina, in dollari",
+   "expected": "120,4 mld",
+   "previous": "105,3 mld",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "04:30",
+   "country": "AU",
+   "currency": "AUD",
+   "event": "Decisione sui tassi della Reserve Bank of Australia",
+   "expected": "4,85%",
+   "previous": "4,85%",
+   "actual": "4,85%",
+   "impact": "alto"
+  },
+  {
+   "time": "04:30",
+   "country": "AU",
+   "currency": "AUD",
+   "event": "Comunicato della Reserve Bank of Australia sui tassi",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "08:00",
+   "country": "DE",
+   "currency": "EUR",
+   "event": "Produzione industriale tedesca, su mese",
+   "expected": "-0,1%",
+   "previous": "0,7%",
+   "actual": "",
+   "impact": "medio"
+  },
+  {
+   "time": "08:45",
+   "country": "FR",
+   "currency": "EUR",
+   "event": "Bilancia commerciale francese",
+   "expected": "-6,4 mld",
+   "previous": "-7,3 mld",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "12:00",
+   "country": "US",
+   "currency": "USD",
+   "event": "Indice Nfib sulla fiducia delle piccole imprese",
+   "expected": "98,0",
+   "previous": "97,8",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "14:16",
+   "country": "US",
+   "currency": "USD",
+   "event": "Occupati Adp, media settimanale",
+   "expected": "",
+   "previous": "21 mila",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "14:30",
+   "country": "US",
+   "currency": "USD",
+   "event": "Bilancia commerciale Usa",
+   "expected": "-119,3 mld",
+   "previous": "-105,0 mld",
+   "actual": "",
+   "impact": "medio"
+  },
+  {
+   "time": "14:30",
+   "country": "US",
+   "currency": "USD",
+   "event": "Produttività non agricola, stima rivista, su trimestre",
+   "expected": "4,5%",
+   "previous": "3,6%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "14:30",
+   "country": "US",
+   "currency": "USD",
+   "event": "Costo unitario del lavoro, su trimestre",
+   "expected": "-1,4%",
+   "previous": "-0,7%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "05:30",
+   "country": "AU",
+   "currency": "AUD",
+   "event": "Conferenza stampa della Reserve Bank of Australia",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "alto"
+  }
  ],
  "sources": [
-  {"name": "Forex Factory, calendario della settimana", "url": "https://www.forexfactory.com/calendar"}
+  {
+   "name": "Forex Factory, calendario della settimana",
+   "url": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "name": "Reserve Bank of Australia, decisione del Monetary Policy Board",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+  }
  ]
 }

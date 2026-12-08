@@ -1,0 +1,34 @@
+{
+ "title": "Le Borse americane passano a 23 ore di negoziazione al giorno",
+ "figure": {"value": "23 ore", "label": "le ore di negoziazione al giorno per le azioni Usa"},
+ "section": "mercati",
+ "rank": 14,
+ "status": "live",
+ "summary": "Da lunedì 7 dicembre Nasdaq, Nyse Arca e altre borse americane negoziano 23 ore al giorno, cinque giorni a settimana. La sessione regolare e la chiusura ufficiale non cambiano.",
+ "article": "Da lunedì 7 dicembre diverse Borse americane negoziano le azioni 23 ore al giorno, cinque giorni a settimana. Hanno aderito Nasdaq, Nyse Arca, Cboe EDGX, Memx e 24X. Le azioni americane si potevano già scambiare fuori orario, ma non sulle Borse ufficiali.\n\nIl nuovo orario aggiunge una sessione notturna, dalle 21:00 alle 04:00 a New York, cioè dalle 3:00 alle 10:00 in Italia. Seguono il pre-mercato fino alle 9:30 e la sessione regolare, dalle 9:30 alle 16:00, che resta uguale. Le contrattazioni dopo la chiusura durano fino alle 20:00. Una pausa di un'ora, dalle 20:00 alle 21:00 a New York, serve alla manutenzione dei sistemi e al cambio della data di negoziazione. La chiusura ufficiale resta alle 16:00 di New York, le 22:00 in Italia, quindi i prezzi di chiusura degli indici non cambiano.\n\nSecondo il Nasdaq la scelta segue le abitudini degli investitori, tra la diffusione degli scambi al dettaglio tramite app e il commercio continuo di criptovalute, valute e future. Il cambio permette soprattutto agli investitori asiatici di operare in orari di lavoro locali. Per i mercati europei, gli scambi sulle stesse azioni possono cominciare al mattino e non solo nel pomeriggio.",
+ "facts": [
+  {"text": "Nasdaq, Nyse Arca, Cboe EDGX, Memx e 24X negoziano le azioni Usa 23 ore al giorno dal 7 dicembre.", "who": ["Il Post", "Euronews"]},
+  {"text": "La sessione notturna va dalle 21:00 alle 04:00 a New York, le 3:00 e le 10:00 in Italia.", "who": ["Euronews"]},
+  {"text": "La sessione regolare e la chiusura ufficiale alle 16:00 di New York restano invariate.", "who": ["Euronews", "Il Post"]}
+ ],
+ "view": "Il cambio è in vigore e gli orari sono quelli indicati dalle Borse. Non si sa ancora quanti scambi ci saranno di notte né come cambierà la volatilità.\n\nDa guardare: i volumi della sessione notturna e il comportamento dei prezzi all'apertura in Europa.",
+ "open": [
+  "Quanti scambi passeranno per la sessione notturna?",
+  "Come cambieranno i prezzi all'apertura delle Borse europee?"
+ ],
+ "sources": [
+  {"name": "Euronews", "kind": "emittente", "country": "Francia", "area": "Europa", "url": "https://www.euronews.com/2026/12/07/us-stock-exchanges-take-major-step-toward-around-the-clock-trading", "angle": "Gli orari delle sessioni e la spiegazione del Nasdaq.", "date": "2026-12-07"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/07/borse-stati-uniti-23-ore/", "angle": "Le cinque Borse coinvolte e gli effetti per gli investitori asiatici ed europei.", "date": "2026-12-07"}
+ ],
+ "firstSeen": "2026-12-08T07:25:10+01:00",
+ "updated": "2026-12-08T07:25:10+01:00",
+ "change": "",
+ "tags": ["Wall Street", "Nasdaq", "Borse"],
+ "themes": ["borse-ia"],
+ "places": ["US"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-08T07:25:10+01:00", "text": "Prima notizia: le Borse americane passano a 23 ore al giorno."}
+ ]
+}

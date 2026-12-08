@@ -1,0 +1,34 @@
+{
+ "title": "Tesla e SpaceX interrompono le trattative per la fusione",
+ "figure": {"value": "3.600 mld $", "label": "il valore stimato del gruppo che sarebbe nato dalla fusione"},
+ "section": "tecnologia",
+ "rank": 11,
+ "status": "live",
+ "summary": "Tesla dice che le trattative con SpaceX sono finite senza accordo sulle condizioni. Il titolo Tesla è arrivato a perdere circa l'11% a Wall Street.",
+ "article": "Tesla e SpaceX, le due società guidate da Elon Musk, hanno chiuso le trattative per una fusione senza raggiungere un accordo. Tesla ha detto che le parti non si sono intese sulle condizioni, in particolare sul valore di ciascuna società, da cui dipende chi avrebbe più peso nel gruppo unito.\n\nIl gruppo nato dalla fusione sarebbe valso circa 3.600 miliardi di dollari, tra le cinque società più grandi al mondo. Le trattative erano state annunciate a fine ottobre. Le due aziende già collaborano su intelligenza artificiale, robotica e semiconduttori. Un gruppo dedicato conduceva il negoziato, e Musk ha detto di esserne rimasto fuori per evitare un conflitto di interessi, visto che guida entrambe le società e ne possiede quote.\n\nDopo la notizia le azioni Tesla sono scese fino all'11% a Wall Street e quelle di SpaceX di circa il 2%. Le fonti lette non dicono se le trattative possano riprendere.",
+ "facts": [
+  {"text": "Tesla dice che le trattative con SpaceX sono finite senza accordo, soprattutto sul valore relativo delle due società.", "who": ["Il Post", "Teleborsa"]},
+  {"text": "La società unita sarebbe valsa circa 3.600 miliardi di dollari.", "who": ["Il Post"]},
+  {"text": "Le azioni Tesla sono scese fino all'11% e quelle di SpaceX di circa il 2%.", "who": ["Il Post", "Teleborsa"]}
+ ],
+ "view": "È certo che il negoziato è finito e che Tesla lo attribuisce al disaccordo sulle condizioni. Non si sa quali valori fossero in discussione né se l'idea sarà ripresa.\n\nPer chi segue il settore conta il precedente: due società con lo stesso azionista di riferimento non hanno trovato un'intesa sui rapporti di forza.",
+ "open": [
+  "Quali valutazioni proponevano le due società?",
+  "Le trattative potranno riprendere in futuro?"
+ ],
+ "sources": [
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/07/trattative-fusione-tesla-spacex-terminate/", "angle": "Il motivo dichiarato della rottura, il valore del gruppo unito e il ruolo di Musk.", "date": "2026-12-07"},
+  {"name": "Teleborsa", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "http://www.teleborsa.it/News/2026/12/07/wall-street-in-rosso-crescono-i-timori-sull-ai-tesla-crolla-dopo-lo-stop-alle-trattative-con-spacex-121.html", "angle": "La reazione di Borsa di Tesla dopo lo stop alle trattative.", "date": "2026-12-07"}
+ ],
+ "firstSeen": "2026-12-08T07:21:16+01:00",
+ "updated": "2026-12-08T07:21:16+01:00",
+ "change": "",
+ "tags": ["Tesla", "SpaceX", "Musk"],
+ "themes": ["borse-ia"],
+ "places": ["US"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-08T07:21:16+01:00", "text": "Prima notizia: Tesla e SpaceX interrompono le trattative per la fusione."}
+ ]
+}

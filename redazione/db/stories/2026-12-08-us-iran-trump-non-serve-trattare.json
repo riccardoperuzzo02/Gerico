@@ -1,0 +1,38 @@
+{
+ "title": "Iran-Usa: Trump dice che non serve trattare, Teheran chiede una pace vera",
+ "section": "mondo",
+ "rank": 7,
+ "figure": {"value": "500+", "label": "i siti huthi colpiti nello Yemen, dicono le cronache"},
+ "status": "live",
+ "summary": "Trump dice che Washington non ha più bisogno di trattare con l'Iran, il ministro degli Esteri Araghchi chiede un accordo che garantisca una pace reale. Il vicepresidente Vance esclude operazioni di combattimento su larga scala.",
+ "article": "Il presidente americano Donald Trump ha detto che Teheran non ha più petrolio e che gli Stati Uniti non hanno più bisogno di trattare con l'Iran. Il ministro degli Esteri iraniano, Abbas Araghchi, ha risposto che il suo paese vuole un accordo che garantisca una pace reale ed è pronto a reagire con durezza.\n\nLe dichiarazioni arrivano dopo l'incidente di sabato sullo Stretto di Hormuz, dove un caccia F-16 americano è caduto. L'esercito statunitense ha detto che il velivolo era stato colpito per errore da un altro aereo americano. Il pilota si è lanciato col paracadute ed è stato salvato.\n\nIl vicepresidente JD Vance ha dichiarato che gli Stati Uniti non sono impegnati in operazioni di combattimento su larga scala con l'Iran. Lunedì il Tesoro americano ha tolto dalla lista delle sanzioni otto petroliere legate all'Iran, un passo che secondo le prime letture prepara la loro demolizione.\n\nI combattimenti nella regione continuano su altri fronti. Secondo le cronache delle ultime ore, nello Stretto di Hormuz è stata colpita una petroliera e nello Yemen sono stati bersagliati più di 500 siti degli huthi, che da parte loro hanno detto di aver colpito con un drone un grattacielo nel centro di Riad. Le fonti lette non danno un bilancio verificato delle vittime.",
+ "facts": [
+  {"text": "Trump dice che Teheran non ha più petrolio e che gli Usa non devono più trattare con l'Iran.", "who": ["Al Jazeera"]},
+  {"text": "Araghchi chiede un accordo che garantisca una pace reale e dice che l'Iran è pronto a reagire con durezza.", "who": ["Al Jazeera"]},
+  {"text": "L'esercito americano dice che l'F-16 caduto vicino a Hormuz è stato colpito per errore da un altro aereo Usa.", "who": ["Euronews", "Reuters"]},
+  {"text": "Vance dice che gli Usa non sono in operazioni di combattimento su larga scala con l'Iran.", "who": ["Reuters"]}
+ ],
+ "view": "Le fonti permettono di dire che le due parti usano toni opposti sull'idea di un negoziato, mentre sul terreno gli scontri continuano. Non si sa se ci siano contatti riservati né cosa intenda Trump con la frase sul petrolio.\n\nDa guardare: eventuali segnali di mediazione dei paesi del Golfo e l'esito delle sanzioni sulle petroliere.",
+ "open": [
+  "Ci sono contatti indiretti tra Washington e Teheran?",
+  "Quante vittime hanno causato gli ultimi attacchi nella regione?",
+  "Perché il Tesoro ha tolto otto petroliere dalla lista delle sanzioni?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh", "angle": "Le parole di Trump e di Araghchi nella cronaca dal vivo.", "date": "2026-12-08"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/vance-us-not-in-major-combat-operations-with-iran-after-downed-jet-near-hormuz-strait", "angle": "Vance esclude operazioni di combattimento su larga scala.", "date": "2026-12-07"},
+  {"name": "Euronews", "kind": "emittente", "country": "Francia", "area": "Europa", "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says", "angle": "L'esercito Usa sul caccia colpito per errore.", "date": "2026-12-07"}
+ ],
+ "firstSeen": "2026-12-08T07:21:16+01:00",
+ "updated": "2026-12-08T07:21:16+01:00",
+ "change": "",
+ "tags": ["Iran", "Stati Uniti", "Medio Oriente"],
+ "themes": ["iran-usa"],
+ "places": ["IR", "US", "YE", "SA"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-08T07:21:16+01:00", "text": "Prima notizia: Trump dice che non serve trattare, Teheran chiede una pace vera."}
+ ],
+ "prev": "2026-12-07-us-f16-hormuz-colpito-da-aereo-americano"
+}

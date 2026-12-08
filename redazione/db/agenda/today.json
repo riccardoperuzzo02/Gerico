@@ -1,82 +1,18 @@
 {
- "date": "2026-12-07",
- "asOf": "2026-12-07T15:43:00+01:00",
+ "date": "2026-12-08",
+ "asOf": "2026-12-08T07:23:38+01:00",
  "items": [
-  {
-   "time": "08:00",
-   "country": "DE",
-   "currency": "EUR",
-   "event": "Ordini all'industria tedesca, su mese",
-   "expected": "0,9%",
-   "previous": "4,4%",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "10:15",
-   "country": "GB",
-   "currency": "GBP",
-   "event": "Discorso del governatore della Bank of England, Bailey",
-   "expected": "",
-   "previous": "",
-   "actual": "",
-   "impact": "medio"
-  },
-  {
-   "time": "10:30",
-   "country": "EU",
-   "currency": "EUR",
-   "event": "Fiducia degli investitori Sentix",
-   "expected": "1,9",
-   "previous": "2,4",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "11:00",
-   "country": "EU",
-   "currency": "EUR",
-   "event": "Pil dell'area euro, stima rivista, su trimestre",
-   "expected": "0,4%",
-   "previous": "0,4%",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "11:00",
-   "country": "EU",
-   "currency": "EUR",
-   "event": "Occupazione dell'area euro, stima finale, su trimestre",
-   "expected": "0,0%",
-   "previous": "0,0%",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "14:30",
-   "country": "EU",
-   "currency": "EUR",
-   "event": "Discorso di Hernández de Cos (Bce)",
-   "expected": "",
-   "previous": "",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "21:00",
-   "country": "US",
-   "currency": "USD",
-   "event": "Credito al consumo Usa, su mese",
-   "expected": "14,2 mld",
-   "previous": "27,8 mld",
-   "actual": "",
-   "impact": "basso"
-  }
+  {"time": "03:30", "country": "CN", "currency": "CNY", "event": "Bilancia commerciale della Cina, in dollari", "expected": "120,4 mld", "previous": "105,3 mld", "actual": "", "impact": "basso"},
+  {"time": "04:30", "country": "AU", "currency": "AUD", "event": "Decisione sui tassi della Reserve Bank of Australia", "expected": "4,85%", "previous": "4,85%", "actual": "", "impact": "alto"},
+  {"time": "08:00", "country": "DE", "currency": "EUR", "event": "Produzione industriale tedesca, su mese", "expected": "-0,1%", "previous": "0,7%", "actual": "", "impact": "medio"},
+  {"time": "08:45", "country": "FR", "currency": "EUR", "event": "Bilancia commerciale francese", "expected": "-6,4 mld", "previous": "-7,3 mld", "actual": "", "impact": "basso"},
+  {"time": "12:00", "country": "US", "currency": "USD", "event": "Indice Nfib sulla fiducia delle piccole imprese", "expected": "98,0", "previous": "97,8", "actual": "", "impact": "basso"},
+  {"time": "14:30", "country": "US", "currency": "USD", "event": "Bilancia commerciale Usa", "expected": "-119,3 mld", "previous": "-105,0 mld", "actual": "", "impact": "medio"},
+  {"time": "14:30", "country": "US", "currency": "USD", "event": "Produttività non agricola, stima rivista, su trimestre", "expected": "4,5%", "previous": "3,6%", "actual": "", "impact": "basso"},
+  {"time": "14:30", "country": "US", "currency": "USD", "event": "Costo unitario del lavoro, su trimestre", "expected": "-1,4%", "previous": "-0,7%", "actual": "", "impact": "basso"},
+  {"time": "05:30", "country": "AU", "currency": "AUD", "event": "Conferenza stampa della Reserve Bank of Australia", "expected": "", "previous": "", "actual": "", "impact": "alto"}
  ],
  "sources": [
-  {
-   "name": "Forex Factory, calendario della settimana",
-   "url": "https://www.forexfactory.com/calendar"
-  }
+  {"name": "Forex Factory, calendario della settimana", "url": "https://www.forexfactory.com/calendar"}
  ]
 }

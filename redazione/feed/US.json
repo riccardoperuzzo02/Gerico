@@ -1,20 +1,104 @@
 {
  "code": "US",
- "asOf": "2026-12-08T11:17:34+00:00",
+ "asOf": "2026-12-08T13:17:34+00:00",
  "items": [
   {
    "source": "CNBC",
-   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "desc": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-   "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-   "at": "2026-12-08T11:00:01+00:00"
+   "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
+   "desc": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
+   "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
+   "at": "2026-12-08T13:13:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+   "desc": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+   "at": "2026-12-08T13:12:17+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+   "desc": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+   "at": "2026-12-08T13:06:49+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Supreme Court to hear fight over Arizona voting laws",
+   "desc": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
+   "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
+   "at": "2026-12-08T12:41:39+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "desc": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "at": "2026-12-08T12:37:25+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "desc": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "at": "2026-12-08T12:35:41+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ex-FanDuel VIP host claims betting apps feast on addicts",
+   "desc": "FanDuel calls former VIP host disgruntled; says it invests in responsible gaming programs.",
+   "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling/",
+   "at": "2026-12-08T12:34:22+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+   "desc": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+   "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+   "at": "2026-12-08T12:33:16+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "A far-right party will lead a German state for the first time since the Nazi era",
+   "desc": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party's candidate to be the governor of Saxony-Anhalt.",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+   "at": "2026-12-08T12:29:28+00:00"
   },
   {
    "source": "CBS News",
    "title": "Hegseth prepared to halt Ukraine support if government shuts down",
    "desc": "Pete Hegseth has drafted an order to halt U.S. military support for Ukraine and for some troops to be redeployed from Europe if the U.S. government shuts down.",
    "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
-   "at": "2026-12-08T10:53:49+00:00"
+   "at": "2026-12-08T12:25:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Christians Unite Against AI’s Potential Threats to Humanity",
+   "desc": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
+   "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+   "at": "2026-12-08T12:17:58+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "desc": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "at": "2026-12-08T12:00:01+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+   "desc": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+   "at": "2026-12-08T11:57:52+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "desc": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "at": "2026-12-08T11:53:36+00:00"
   },
   {
    "source": "CBS News",
@@ -22,13 +106,6 @@
    "desc": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
    "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
    "at": "2026-12-08T10:41:19+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-   "desc": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
-   "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-   "at": "2026-12-08T10:10:20+00:00"
   },
   {
    "source": "New York Times",
@@ -66,20 +143,6 @@
    "at": "2026-12-08T10:01:30+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Christians Unite Against AI’s Potential Threats to Humanity",
-   "desc": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
-   "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
-   "at": "2026-12-08T10:00:09+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "desc": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "at": "2026-12-08T10:00:01+00:00"
-  },
-  {
    "source": "NPR",
    "title": "A Supreme Court case tests the limits of a state's power over voter registration",
    "desc": "A Supreme Court case out of Arizona is testing the limits of states' power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
@@ -109,10 +172,10 @@
   },
   {
    "source": "CNBC",
-   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-   "desc": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-   "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-   "at": "2026-12-08T06:31:53+00:00"
+   "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+   "desc": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+   "at": "2026-12-08T07:53:49+00:00"
   },
   {
    "source": "CNBC",
@@ -169,13 +232,6 @@
    "desc": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
    "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
    "at": "2026-12-08T02:33:29+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-   "desc": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
-   "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-   "at": "2026-12-08T02:17:56+00:00"
   },
   {
    "source": "CNBC",
@@ -381,20 +437,6 @@
    "at": "2026-12-07T23:30:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-   "desc": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
-   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-   "at": "2026-12-07T23:29:43+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-   "desc": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-   "at": "2026-12-07T23:26:57+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race",
    "desc": "Gov. Andy Beshear of Kentucky",
@@ -521,13 +563,6 @@
    "at": "2026-12-07T21:25:16+00:00"
   },
   {
-   "source": "NPR",
-   "title": "How 23/5 stock trading could change the markets",
-   "desc": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-   "at": "2026-12-07T21:13:50+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Torture Ruling in Sept. 11 Case Is Overturned",
    "desc": "A military appeals court decision reversed a lower court and found that Ammar al-Baluchi voluntarily confessed to his role in the attacks, reinstating critical government evidence.",
@@ -592,45 +627,10 @@
   },
   {
    "source": "CBS News",
-   "title": "Supreme Court to hear fight over Arizona voting laws",
-   "desc": "The Supreme Court on Tuesday will hear arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
-   "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
-   "at": "2026-12-07T19:47:29+00:00"
-  },
-  {
-   "source": "CBS News",
    "title": "Shipping holiday gifts? Here are USPS, UPS and FedEx deadlines.",
    "desc": "Don't miss the following shipping deadlines to ensure your gifts arrive in time for Christmas.",
    "url": "https://www.cbsnews.com/news/christmas-shipping-deadlines-2026-usps-ups-fedex/",
    "at": "2026-12-07T19:39:27+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Never Too Late: 54-year-old fulfills lifelong dream of learning gymnastics",
-   "desc": "Stacey Puckett-Walker always wanted to learn gymnastics. On this installment of Never Too Late, the 54-year-old fulfills her lifelong dream. (Sponsored by Humana)",
-   "url": "https://www.cbsnews.com/video/never-too-late-54-year-old-fulfills-lifelong-dream-of-learning-gymnastics/",
-   "at": "2026-12-07T19:39:22+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-   "desc": "Kalshi traders placed a 55% chance that a merger between SpaceX and Tesla will happen before 2028 despite SEC filings showing such talks have terminated.",
-   "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
-   "at": "2026-12-07T19:34:54+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-   "desc": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-   "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-   "at": "2026-12-07T19:34:51+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Wall Street now has 23-hour stock trading. Here's how it works.",
-   "desc": "The new trading hours could lead to less liquidity, which may result in larger short-term price moves, one expert said.",
-   "url": "https://www.cbsnews.com/news/23-hour-stock-trading-how-it-works/",
-   "at": "2026-12-07T18:40:35+00:00"
   }
  ]
 }

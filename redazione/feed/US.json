@@ -1,27 +1,111 @@
 {
  "code": "US",
- "asOf": "2026-12-08T09:17:34+00:00",
+ "asOf": "2026-12-08T11:17:34+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "desc": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "at": "2026-12-08T11:00:01+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Hegseth prepared to halt Ukraine support if government shuts down",
+   "desc": "Pete Hegseth has drafted an order to halt U.S. military support for Ukraine and for some troops to be redeployed from Europe if the U.S. government shuts down.",
+   "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+   "at": "2026-12-08T10:53:49+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Vietnam unveils plans for Trump Tower after new tariffs announced",
+   "desc": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
+   "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
+   "at": "2026-12-08T10:41:19+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+   "desc": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+   "at": "2026-12-08T10:10:20+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "We Found the Best Grocery Store Maple Syrup",
+   "desc": "Our expert shares how it’s made, what to look for on a label, and which ones he recommends.",
+   "url": "https://www.nytimes.com/2026/12/08/us/we-found-the-best-grocery-store-maple-syrup.html",
+   "at": "2026-12-08T10:03:46+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
+   "desc": "The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change.",
+   "url": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
+   "at": "2026-12-08T10:03:42+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
+   "desc": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+   "at": "2026-12-08T10:03:35+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "If Ocasio-Cortez Runs for NY Senate Seat, Who Will Progressives Turn to in 2028?",
+   "desc": "With Senator Chuck Schumer’s retirement announcement, the New York representative could become the prohibitive favorite for an open Senate seat. That would leave a void in the left wing of the presidential field.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+   "at": "2026-12-08T10:02:21+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Democrats Promised to Expand Medicaid. Trump’s Cuts Complicate That.",
+   "desc": "Promises by incoming Democratic leaders in Georgia and other states to expand Medicaid could be hampered by reduced federal funding and new work requirements.",
+   "url": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
+   "at": "2026-12-08T10:01:30+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Christians Unite Against AI’s Potential Threats to Humanity",
+   "desc": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
+   "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+   "at": "2026-12-08T10:00:09+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "desc": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "at": "2026-12-08T10:00:01+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+   "desc": "A Supreme Court case out of Arizona is testing the limits of states' power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+   "at": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Inside one company's plans to mass-produce nuclear power",
+   "desc": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+   "at": "2026-12-08T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+   "desc": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+   "at": "2026-12-08T10:00:00+00:00"
+  },
   {
    "source": "NPR",
    "title": "Trump celebrates Kennedy Center Honors that was moved across town",
    "desc": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
    "url": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
    "at": "2026-12-08T08:04:48+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-   "desc": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-   "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-   "at": "2026-12-08T07:53:49+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Treasury yields little changed ahead of Fed’s December meeting",
-   "desc": "Yields on U.S. Treasurys were little changed on Tuesday.",
-   "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-   "at": "2026-12-08T07:17:47+00:00"
   },
   {
    "source": "CNBC",
@@ -59,13 +143,6 @@
    "at": "2026-12-08T04:08:35+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Australia charges man who allegedly hired private investigator to spy for China",
-   "desc": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-   "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-   "at": "2026-12-08T04:02:20+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
    "desc": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
@@ -92,6 +169,13 @@
    "desc": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
    "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
    "at": "2026-12-08T02:33:29+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+   "desc": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+   "at": "2026-12-08T02:17:56+00:00"
   },
   {
    "source": "CNBC",
@@ -169,13 +253,6 @@
    "desc": "The Trump administration is using a $300 million payment from TikTok to settle claims regarding child privacy laws to remake part of the nation's capital.",
    "url": "https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/",
    "at": "2026-12-08T01:14:53+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
-   "desc": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
-   "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-   "at": "2026-12-08T01:12:37+00:00"
   },
   {
    "source": "CBS News",
@@ -290,11 +367,25 @@
    "at": "2026-12-07T23:36:35+00:00"
   },
   {
+   "source": "CNBC",
+   "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+   "desc": "With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker.",
+   "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+   "at": "2026-12-07T23:36:15+00:00"
+  },
+  {
    "source": "CBS News",
    "title": "12/7: CBS Evening News",
    "desc": "Suspects charged with murder in New York City beating death; destructive tornadoes batter the South.",
    "url": "https://www.cbsnews.com/video/120726-cbs-evening-news/",
    "at": "2026-12-07T23:30:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+   "desc": "The Trump administration's handling of export controls is a growing concern for Congress as it widens its investigations into Nvidia and Jensen Huang.",
+   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+   "at": "2026-12-07T23:29:43+00:00"
   },
   {
    "source": "New York Times",
@@ -375,13 +466,6 @@
   },
   {
    "source": "New York Times",
-   "title": "Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.",
-   "desc": "If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html",
-   "at": "2026-12-07T21:51:50+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Chris Murphy Says in Video He’s Recovering From Stroke",
    "desc": "The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.",
    "url": "https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html",
@@ -414,6 +498,13 @@
    "desc": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
    "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
    "at": "2026-12-07T21:38:10+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "How AOC's rise could offer a roadmap for a new generation of political outsiders",
+   "desc": "Alexandria Ocasio-Cortez has set a template for how a political outsider can build influence within a system they want to change — one that could offer a roadmap for a crop of incoming DSA lawmakers.",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-5946873/alexandria-ocasio-cortez-congress-dsa",
+   "at": "2026-12-07T21:33:09+00:00"
   },
   {
    "source": "CNBC",
@@ -507,13 +598,6 @@
    "at": "2026-12-07T19:47:29+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Justices Seem Receptive to Parental Rights in Case Over Trans Minors",
-   "desc": "A group of parents object to Washington State’s family notification policies for runaway children seeking gender-transition treatments.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html",
-   "at": "2026-12-07T19:43:35+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Shipping holiday gifts? Here are USPS, UPS and FedEx deadlines.",
    "desc": "Don't miss the following shipping deadlines to ensure your gifts arrive in time for Christmas.",
@@ -547,90 +631,6 @@
    "desc": "The new trading hours could lead to less liquidity, which may result in larger short-term price moves, one expert said.",
    "url": "https://www.cbsnews.com/news/23-hour-stock-trading-how-it-works/",
    "at": "2026-12-07T18:40:35+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-   "desc": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
-   "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-   "at": "2026-12-07T18:39:32+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-   "desc": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-   "at": "2026-12-07T18:24:16+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Trump Accounts could get SpaceX shares within a week, Musk says",
-   "desc": "Elon Musk is encouraging people to sign up their children for Trump Accounts, saying SpaceX shares will hit accounts within a week.",
-   "url": "https://www.cbsnews.com/news/spacex-shares-trump-accounts-musk-claim/",
-   "at": "2026-12-07T18:22:14+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "New York Times to acquire film review platform Letterboxd",
-   "desc": "The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
-   "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-   "at": "2026-12-07T17:15:51+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Extended interview: Tourist describes \"surreal\" moment when he fought off crocodile in Mexico",
-   "desc": "A Canadian tourist described the terrifying moment when he fought off a crocodile in Cozumel, an island off the Yucatán Peninsula in Mexico. \"I had a close-up, eyeball-to-eyeball look. Like, his eyeball was a foot from mine,\" Roland Marcotte told CBS News' Carter Evans.",
-   "url": "https://www.cbsnews.com/video/extended-interview-tourist-describes-surreal-moment-when-he-fought-off-crocodile-in-mexico/",
-   "at": "2026-12-07T17:04:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
-   "desc": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.",
-   "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-   "at": "2026-12-07T15:55:38+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
-   "desc": "",
-   "url": "https://www.cnbc.com/2026/12/07/michael-jordan-donates-20-million-to-nba-players-legacy-fund-.html",
-   "at": "2026-12-07T15:52:45+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Tesla and SpaceX call off a merger — at least for now",
-   "desc": "A merger between the two companies would have consolidated Elon Musk's power over both.",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-   "at": "2026-12-07T15:38:23+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-   "desc": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
-   "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-   "at": "2026-12-07T15:38:13+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Tesla, SpaceX call off merger discussions, regulatory filing says",
-   "desc": "The electric vehicle manufacturer and the space exploration company were unable to agree on valuation, according to a Tesla filing.",
-   "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/",
-   "at": "2026-12-07T15:01:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-   "desc": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
-   "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-   "at": "2026-12-07T14:51:53+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-   "desc": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
-   "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-   "at": "2026-12-07T13:51:42+00:00"
   }
  ]
 }

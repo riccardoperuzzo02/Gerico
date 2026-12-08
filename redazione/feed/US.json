@@ -1,13 +1,216 @@
 {
  "code": "US",
- "asOf": "2026-12-08T17:17:34+00:00",
+ "asOf": "2026-12-08T19:17:35+00:00",
  "items": [
+  {
+   "source": "New York Times",
+   "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "desc": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+   "at": "2026-12-08T19:15:10+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
+   "at": "2026-12-08T19:12:33+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+   "desc": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
+   "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+   "at": "2026-12-08T19:01:06+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "House of Singer James Taylor Destroyed by Fire in Massachusetts",
+   "desc": "The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.",
+   "url": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html",
+   "at": "2026-12-08T19:00:08+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+   "desc": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+   "at": "2026-12-08T19:00:00+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Frank Miller, creative force behind \"Dark Knight\" and \"300,\" dies at 69",
+   "desc": "Miller fell in love with art and comics at a young age. He would end up drastically influencing both Marvel and DC Comics.",
+   "url": "https://www.cbsnews.com/news/frank-miller-dies-comic-books-batman-dark-knight-returns-age-69/",
+   "at": "2026-12-08T18:59:09+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
+   "desc": "The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neighborhood is in the country illegally.",
+   "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/",
+   "at": "2026-12-08T18:57:04+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "desc": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+   "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+   "at": "2026-12-08T18:46:38+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Anthropic bans using Claude to break encryption",
+   "desc": "The change comes amid concerns that AI's growing mathematical skills could threaten widely used encryption.",
+   "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/",
+   "at": "2026-12-08T18:45:51+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
    "desc": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "at": "2026-12-08T17:16:06+00:00"
+   "at": "2026-12-08T18:44:42+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit",
+   "desc": "A jury found the fast food chain had illegally rescinded a job offer made to a disabled teenager who used a crutch to walk.",
+   "url": "https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html",
+   "at": "2026-12-08T18:43:23+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "New York Democrats Start Clearing the Field for Ocasio-Cortez",
+   "desc": "The announcement by Representative Alexandria Ocasio-Cortez that she would run for Senate in 2028 prompted would-be challengers to rally behind her candidacy.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/ny-democrats-race.html",
+   "at": "2026-12-08T18:33:22+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
+   "desc": "A Manhattan condo tower whose residents reportedly include Citadel CEO Ken Griffin is expected to be the largest taxpayer under the city's new pied-à-terre tax.",
+   "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+   "at": "2026-12-08T18:33:07+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+   "desc": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+   "at": "2026-12-08T18:31:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
+   "desc": "The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+   "at": "2026-12-08T18:25:25+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "We Solved a $300 Million Mystery",
+   "desc": "The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National Park Service account used to fund President Trump’s favored Washington projects was actually a settlement payment from TikTok.",
+   "url": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
+   "at": "2026-12-08T18:24:20+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "House unveils bill to avoid shutdown as Senate eyes broader deal",
+   "desc": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
+   "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
+   "at": "2026-12-08T18:20:24+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Judge tosses murder case for man who spent decades on death row",
+   "desc": "A judge dismissed a murder charge Tuesday against a 71-year-old man who spent decades on death row for a 1985 killing.",
+   "url": "https://www.cbsnews.com/news/utah-prosecutors-wont-retry-douglas-carter-decades-death-row/",
+   "at": "2026-12-08T18:16:03+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "AOC’s Senate Run Could Set Up Pricey New York Democratic Primary",
+   "desc": "Representative Alexandria Ocasio-Cortez already has more than $16 million in the bank, a commanding sum. Will fellow Democrats — or Republicans — go all-out to challenge her?",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-new-york-primary-fundraising.html",
+   "at": "2026-12-08T18:14:17+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
+   "desc": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
+   "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/",
+   "at": "2026-12-08T18:06:33+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
+   "desc": "Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been dominated by seniority.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
+   "at": "2026-12-08T18:05:48+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Iran war has cost the typical household $2,340, economist estimates",
+   "desc": "The Middle East conflict amounts to a \"direct hit\" on household budgets, according to Moody's Analytics chief economist Mark Zandi.",
+   "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
+   "at": "2026-12-08T18:01:54+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
+   "desc": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+   "at": "2026-12-08T18:01:15+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Democrats Want to Expand Medicaid. Here’s How Trump Made That Harder.",
+   "desc": "Promises by incoming Democratic leaders in Georgia and other states to expand the program could be hampered by reduced federal funding and new work requirements.",
+   "url": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
+   "at": "2026-12-08T17:59:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Christians Unite Against AI’s Potential Threats to Humanity",
+   "desc": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
+   "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+   "at": "2026-12-08T17:57:42+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Supreme Court hears fight over Arizona voting laws",
+   "desc": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
+   "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
+   "at": "2026-12-08T17:49:39+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "AOC’s Decision to Run for Senate Lets Down Some of NYC’s Democratic Socialists",
+   "desc": "The city’s chapter of the Democratic Socialists of America had been hoping Alexandria Ocasio-Cortez would run for president instead of the Senate.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-run-president-dsa.html",
+   "at": "2026-12-08T17:46:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Newly empowered Democrats could repeal the Arizona laws at the center of the case.",
+   "desc": "Arizona Democrats, who will control the governorship and both legislative houses, could seek to change the state’s proof of citizenship law.",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-democrats-could-repeal-voting-laws-supreme-court",
+   "at": "2026-12-08T17:26:35+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/heres-the-latest.html",
+   "at": "2026-12-08T17:21:11+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ford sued after 704K vehicles recalled over carbon monoxide leaks",
+   "desc": "Two class-action lawsuits allege that Ford concealed a safety defect that could cause carbon monoxide fumes to leak into some of its vehicles.",
+   "url": "https://www.cbsnews.com/news/ford-carbon-monoxide-recall-lawsuits/",
+   "at": "2026-12-08T17:16:41+00:00"
   },
   {
    "source": "CNBC",
@@ -22,13 +225,6 @@
    "desc": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm within the Trump administration.",
    "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
    "at": "2026-12-08T17:08:51+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
-   "desc": "An indictment of an executive who worked on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-   "at": "2026-12-08T17:05:48+00:00"
   },
   {
    "source": "CBS News",
@@ -52,13 +248,6 @@
    "at": "2026-12-08T16:58:06+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
-   "desc": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
-   "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/",
-   "at": "2026-12-08T16:56:56+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Amazon testing four-legged delivery robots in Austin",
    "desc": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
@@ -80,13 +269,6 @@
    "at": "2026-12-08T16:54:37+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
-   "desc": "The justices will consider whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-   "at": "2026-12-08T16:53:44+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
    "desc": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
@@ -99,20 +281,6 @@
    "desc": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
    "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
    "at": "2026-12-08T16:47:26+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Here’s the latest.",
-   "desc": "",
-   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
-   "at": "2026-12-08T16:45:30+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "House of Singer James Taylor Destroyed by Fire in Massachusetts",
-   "desc": "The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.",
-   "url": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html",
-   "at": "2026-12-08T16:32:29+00:00"
   },
   {
    "source": "CNBC",
@@ -178,13 +346,6 @@
    "at": "2026-12-08T15:15:01+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Listen Live: Supreme Court hears fight over Arizona voting laws",
-   "desc": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
-   "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
-   "at": "2026-12-08T15:11:09+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Arizona has a long and complicated history with proof of citizenship.",
    "desc": "Supreme Court officers guarded the building in 2013, when the justices issued a ruling striking down an Arizona law requiring voters to prove their citizenship.",
@@ -193,24 +354,10 @@
   },
   {
    "source": "New York Times",
-   "title": "Christians Unite Against AI’s Potential Threats to Humanity",
-   "desc": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
-   "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
-   "at": "2026-12-08T15:01:24+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Who will argue the Arizona voting case?",
    "desc": "The justices will hear from three lawyers on whether federal law prohibits state measures requiring voter identification and allowing voter roll purges.",
    "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/who-will-argue-the-arizona-voting-case",
    "at": "2026-12-08T15:01:04+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Here’s the latest.",
-   "desc": "The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.",
-   "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
-   "at": "2026-12-08T15:01:01+00:00"
   },
   {
    "source": "New York Times",
@@ -224,7 +371,7 @@
    "title": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
    "desc": "China used the satellite to intercept a ballistic missile as Beijing catches up with the United States.",
    "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
-   "at": "2026-12-08T14:59:04+00:00"
+   "at": "2026-12-08T14:59:05+00:00"
   },
   {
    "source": "CBS News",
@@ -298,13 +445,6 @@
   },
   {
    "source": "New York Times",
-   "title": "Democrats Want to Expand Medicaid. Here’s How Trump Made That Harder.",
-   "desc": "Promises by incoming Democratic leaders in Georgia and other states to expand the program could be hampered by reduced federal funding and new work requirements.",
-   "url": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
-   "at": "2026-12-08T14:19:38+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Seven states have passed laws since 2021 requiring proof of citizenship to register to vote.",
    "desc": "Voters waited to vote at the Coral Gables Library in Florida in October.",
    "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/seven-states-have-passed-laws-since-2021-requiring-proof-of-citizenship-to-register-to-vote",
@@ -353,20 +493,6 @@
    "at": "2026-12-08T13:51:48+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Utah prosecutors won't retry man who spent decades on death row",
-   "desc": "A 71-year-old man who spent decades on death row for a 1985 killing will likely not be retried.",
-   "url": "https://www.cbsnews.com/news/utah-prosecutors-wont-retry-douglas-carter-decades-death-row/",
-   "at": "2026-12-08T13:50:53+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
-   "desc": "The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
-   "at": "2026-12-08T13:42:24+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
    "desc": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
@@ -403,6 +529,13 @@
   },
   {
    "source": "NPR",
+   "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+   "desc": "President Trump has defended plans to pay for his triumphal arch with money from a TikTok child privacy settlement, though Democrats call it illegal. The arch is currently blocked by courts.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
+   "at": "2026-12-08T11:52:40+00:00"
+  },
+  {
+   "source": "NPR",
    "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
    "desc": "The source of $300 million for Trump's Washington makeover is no longer a mystery. Rep. Don Beyer explains how Democrats could challenge the funding come January.",
    "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
@@ -430,39 +563,11 @@
    "at": "2026-12-08T10:00:00+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
-   "desc": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-   "at": "2026-12-08T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "A Supreme Court case tests the limits of a state's power over voter registration",
-   "desc": "A Supreme Court case out of Arizona is testing the limits of states' power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
-   "at": "2026-12-08T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Trump celebrates Kennedy Center Honors that was moved across town",
-   "desc": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
-   "at": "2026-12-08T08:04:48+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
    "desc": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
    "at": "2026-12-08T07:53:49+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
-   "desc": "The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neighborhood is in the country illegally.",
-   "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/",
-   "at": "2026-12-08T04:45:08+00:00"
   },
   {
    "source": "New York Times",
@@ -486,32 +591,11 @@
    "at": "2026-12-08T02:43:35+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "U.S. State Department payment system hacked, shut down: NBC",
-   "desc": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
-   "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-   "at": "2026-12-08T02:33:29+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-   "desc": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
-   "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-   "at": "2026-12-08T02:14:58+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
    "desc": "The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.",
    "url": "https://www.nytimes.com/2026/12/07/us/politics/navy-suicides-aircraft-carriers.html",
    "at": "2026-12-08T02:06:45+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "In-N-Out Ordered to Pay More Than $21 Million in Disability Lawsuit",
-   "desc": "A jury found the fast food chain had illegally rescinded a job offer made to a disabled teenager who used a crutch to walk.",
-   "url": "https://www.nytimes.com/2026/12/07/us/in-n-out-lawsuit-disability-discrimination.html",
-   "at": "2026-12-08T01:58:55+00:00"
   },
   {
    "source": "New York Times",
@@ -529,20 +613,6 @@
   },
   {
    "source": "CBS News",
-   "title": "Man who faced a crocodile describes the fight for his life: \"I took some damage, but I won!\"",
-   "desc": "A tourist who was attacked by a crocodile near his Mexico hotel spoke with Carter Evans from his hospital bed about what made the reptile give up.",
-   "url": "https://www.cbsnews.com/video/man-faced-crocodile-describes-fight-life-took-some-damage-but-won/",
-   "at": "2026-12-08T01:37:29+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Remembering the attack on Pearl Harbor, 85 years later",
-   "desc": "Japan surprise-attacked Pearl Harbor 85 years ago, pulling the U.S. into World War II. Jonah Kaplan reports from Honolulu on the annual moment of silence.",
-   "url": "https://www.cbsnews.com/video/remembering-attack-pearl-harbor-85-years-later/",
-   "at": "2026-12-08T01:33:27+00:00"
-  },
-  {
-   "source": "CBS News",
    "title": "Lawmakers pursue DEA whistleblower's fentanyl claims",
    "desc": "The entire congressional delegation of New Mexico called for Senate action after a whistleblower claimed the DEA allowed millions of fentanyl pills to remain in circulation.",
    "url": "https://www.cbsnews.com/news/new-mexico-dea-walking-fentanyl-hearings/",
@@ -557,80 +627,10 @@
   },
   {
    "source": "CBS News",
-   "title": "NASA releases first breathtaking images from Roman Space Telescope",
-   "desc": "NASA released the Nancy Grace Roman Space Telescope's first images on Monday, giving humanity a new window into the cosmic world. Mark Strassmann reports on what they show.",
-   "url": "https://www.cbsnews.com/video/nasa-releases-first-breathtaking-images-roman-space-telescope/",
-   "at": "2026-12-08T01:12:22+00:00"
-  },
-  {
-   "source": "CBS News",
    "title": "Video shows American F-16 fighter jet accidentally downed by other U.S. pilot near Iran",
    "desc": "An American F-16 fighter jet was accidentally shot down by another American pilot near the Strait of Hormuz last week. Charlie D'Agata has new video and details on how the pilot was rescued.",
    "url": "https://www.cbsnews.com/video/video-shows-american-f-16-fighter-jet-accidentally-downed-other-us-pilot-near-iran/",
    "at": "2026-12-08T01:11:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Teens charged with murder in alleged NYC subway beating death of immigrant",
-   "desc": "As the grief and outrage over the fatal New York City subway beating of Chinese immigrant and chef Jacky Liang grows, so too does shock over the age of the suspects. Shanelle Kaul reports on the teens' Monday hearing.",
-   "url": "https://www.cbsnews.com/video/teens-charged-murder-alleged-nyc-subway-beating-death-immigrant/",
-   "at": "2026-12-08T00:59:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "It Was a Quiet Night in an Arkansas Town. Then Came the Tornado.",
-   "desc": "After the Sunday storm ravaged one man’s home in Siloam Springs, he had to rely on memory to reach safety. More than 30 people were hurt, and dozens were displaced.",
-   "url": "https://www.nytimes.com/2026/12/07/us/siloam-springs-tornado-arkansas.html",
-   "at": "2026-12-08T00:52:35+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Biden’s Search for a Presidential Library Site May Be Nearing a Conclusion",
-   "desc": "The former president’s library foundation has struggled to raise the money needed for a traditional presidential library. But now it has settled on a public library in Delaware as a site.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/biden-presidential-library-wilmington.html",
-   "at": "2026-12-08T00:28:14+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Know How Trump Is Funding His Washington Projects? We Want to Hear From You.",
-   "desc": "The president has said his capital makeover is being be paid for by private donors, but so far donations have not been enough.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html",
-   "at": "2026-12-08T00:13:15+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-   "desc": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-   "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-   "at": "2026-12-08T00:07:59+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "High winds batter Northeast after tornadoes splinter homes in the South",
-   "desc": "High winds battered the Northeast on Monday, with more than 50 million people under wind alerts. Rob Marciano has the forecast and Ian Lee reports on tornadoes that ripped up homes in Arkansas over the weekend.",
-   "url": "https://www.cbsnews.com/video/high-winds-batter-northeast-tornadoes-splinter-homes-south/",
-   "at": "2026-12-08T00:05:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-   "desc": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-   "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-   "at": "2026-12-08T00:00:31+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Can We Stop Gambling On Sports?",
-   "desc": "Former NBA player Jontay Porter says he wagered half a billion dollars before gambling apps ruined him. But what about plumbers, accountants, and the everyday people betting their rent money? The betting companies all claim to have guardrails to help problem gamblers. To put them to the test, ProPublica's Jake Pearson spent months betting like a problem gambler to see what would happen. FYI, DraftKings made him a VIP.",
-   "url": "https://www.cbsnews.com/video/can-we-stop-gambling-on-sports/",
-   "at": "2026-12-07T23:48:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Team Raised Over $250 Million in His First Year From Secret Donors",
-   "desc": "Over a half-billion was raised in 2025 for the Trump political operation, money that he largely spent on his failed midterms campaign.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
-   "at": "2026-12-07T23:38:32+00:00"
   }
  ]
 }

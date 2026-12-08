@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-08-de-rentenpaket-rinviato-merz",
+  "title": "Germania: la coalizione rinvia al 2027 il pacchetto pensioni voluto da Merz",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "photo": {"wiki": "de", "title": "Bundeskanzleramt (Berlin)"},
+  "rank": 403,
+  "summary": "Il governo non approverà la riforma entro Natale. La pensione di capitale dovrebbe partire comunque il 1° gennaio 2028.",
+  "article": "La coalizione di governo tra Cdu e Spd ha rinviato il pacchetto sulle pensioni, che il cancelliere Friedrich Merz voleva far approvare dal consiglio dei ministri entro Natale. Lo scrivono le testate tedesche, secondo cui il calendario sarebbe saltato dopo nuovi colloqui, ma i particolari non sono confermati dal governo.\n\nSecondo le stesse fonti, resta l'obiettivo di far partire la pensione di capitale il 1° gennaio 2028. Il pacchetto dovrebbe quindi essere deciso nei primi mesi del prossimo anno.\n\nLe fonti disponibili non dicono quali punti abbiano causato il rinvio né quando il consiglio dei ministri voterà il testo. Non riportano nemmeno commenti dei partiti della coalizione.\n\nResta da verificare il nuovo calendario e il contenuto della riforma, che si basa sul lavoro di una commissione sul sistema pensionistico.",
+  "facts": [
+    {"text": "Il pacchetto pensioni non sarà approvato dal governo entro Natale.", "who": ["Coalizione di governo"]},
+    {"text": "La pensione di capitale dovrebbe partire il 1° gennaio 2028.", "who": ["Coalizione di governo"]}
+  ],
+  "view": "Si può dire con certezza che il calendario annunciato da Merz è saltato. Non si sa quale punto abbia bloccato l'accordo né quando il testo arriverà in consiglio dei ministri.\n\nLa riforma delle pensioni è uno dei dossier più sensibili della coalizione. Da guardare: il nuovo calendario e le posizioni di Cdu e Spd.",
+  "open": [
+    "Quale punto ha causato il rinvio?",
+    "Quando il consiglio dei ministri voterà il pacchetto?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html", "angle": "Il calendario di Merz salta, la pensione di capitale deve partire nel 2028.", "at": "2026-12-08T06:41:08+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/rentenreform-zeitplan-kapitalrente-alterssicherungskommission", "angle": "La riforma passa al prossimo anno dopo altri colloqui.", "at": "2026-12-08T06:31:01+00:00"}
+  ],
+  "firstSeen": "2026-12-08T09:49:09+01:00",
+  "updated": "2026-12-08T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-08T09:49:09+01:00", "text": "Prima notizia: la coalizione rinvia al 2027 il pacchetto pensioni."}
+  ],
+  "tags": ["Germania", "Pensioni", "Governo"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

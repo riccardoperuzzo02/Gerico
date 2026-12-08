@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-08-us-arco-trump-fondi-tiktok",
+  "title": "Stati Uniti: fondi TikTok per i progetti di Trump a Washington",
+  "photo": {"wiki": "it", "title": "Casa Bianca"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.9, "lon": -77.04},
+  "rank": 101,
+  "summary": "L'amministrazione dice che l'uso dei fondi è legale. La senatrice democratica Patty Murray e alcuni giuristi sostengono il contrario.",
+  "article": "L'amministrazione Trump ha confermato che 300 milioni di dollari versati da TikTok in un accordo con il dipartimento di Giustizia finiranno in un conto del National Park Service, il servizio dei parchi nazionali, per finanziare i progetti del presidente a Washington. Lo ha detto lunedì il vicepresidente JD Vance in conferenza stampa.\n\nL'accordo, annunciato ad agosto, vale 400 milioni di dollari e chiude le accuse di violazione delle norme sulla privacy dei minori contro TikTok e la ex proprietaria ByteDance. Il denaro servirebbe per un arco trionfale alto circa 76 metri, la sala da ballo della Casa Bianca, il Kennedy Center, la vasca del Lincoln Memorial e il «Garden of American Heroes». Il dipartimento di Giustizia non ha spiegato come siano stati decisi i trasferimenti.\n\nUn portavoce della Casa Bianca dice che l'uso dei fondi è stato esaminato e giudicato legale dal dipartimento di Giustizia. Donald Trump ha detto lunedì sera di aver «fatto guadagnare molti soldi al Paese» e di poterli quindi usare per le infrastrutture. Secondo un promemoria interno di settembre del vice procuratore generale Stanley Woodward, i trasferimenti sono leciti se rispettano lo statuto sulle donazioni dell'agenzia che li riceve.\n\nLa senatrice democratica Patty Murray, vicepresidente della commissione Stanziamenti, accusa Trump di togliere denaro alle famiglie per progetti di prestigio e chiede come siano stati trasferiti i fondi. Rupa Bhattacharyya, del Georgetown Institute for Constitutional Advocacy and Protection, sostiene che la logica del governo permetterebbe di dirottare qualsiasi somma di un accordo e che potrebbe violare la Costituzione. In una causa sulla sala da ballo, un giudice federale ha definito lo schema un meccanismo «alla Rube Goldberg». A gennaio i democratici assumeranno il controllo di Camera e Senato.",
+  "facts": [
+    {"text": "Trecento milioni di dollari dell'accordo con TikTok vanno a un conto del National Park Service per i progetti di Trump a Washington.", "who": ["JD Vance", "Casa Bianca"]},
+    {"text": "L'accordo con TikTok e ByteDance vale 400 milioni di dollari e riguarda la privacy dei minori.", "who": ["Dipartimento di Giustizia"]},
+    {"text": "La Casa Bianca dice che l'uso dei fondi è legale; la senatrice Patty Murray chiede chiarimenti.", "who": ["Casa Bianca", "Patty Murray"]},
+    {"text": "I democratici controlleranno Camera e Senato da gennaio.", "who": ["Risultati elettorali"]}
+  ],
+  "view": "Si può dire con certezza che il denaro di un accordo giudiziario è stato destinato a un conto federale usato per i progetti del presidente. Resta aperta la questione legale: il governo la dice lecita, i critici no, e nessun tribunale si è ancora pronunciato su questo schema.\n\nIl punto riguarda chi decide come si spende il denaro delle sanzioni pagate allo Stato. Da guardare: le richieste di chiarimenti del Congresso e le cause in corso sulla sala da ballo.",
+  "open": [
+    "Come sono stati scelti l'importo e la destinazione dei fondi?",
+    "Cosa sapeva TikTok dell'uso del denaro?",
+    "Un tribunale giudicherà lo schema?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/trumps-triumphal-arch-d-c-makeover-tiktok-settlement/", "angle": "Importi, conto del Park Service, posizioni di Vance, Casa Bianca e critici.", "at": "2026-12-08T01:14:53+00:00"},
+    {"name": "CNBC", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html", "angle": "Trump difende l'uso dei fondi; i parlamentari chiedono chiarimenti su centinaia di milioni di donazioni non rese note.", "at": "2026-12-08T01:12:37+00:00"},
+    {"name": "NPR", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money", "angle": "La Casa Bianca conferma il piano; i critici lo dicono illegale.", "at": "2026-12-07T21:38:10+00:00"}
+  ],
+  "firstSeen": "2026-12-08T09:49:09+01:00",
+  "updated": "2026-12-08T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-08T09:49:09+01:00", "text": "Prima notizia: i fondi dell'accordo con TikTok pagheranno i progetti di Trump a Washington."}
+  ],
+  "tags": ["Stati Uniti", "Casa Bianca", "Giustizia"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-08-fr-liceali-annunci-governo-mobilitazione",
+  "title": "Francia: Lecornu annuncia misure per i giovani, l'Unef continua",
+  "photo": {"wiki": "fr", "title": "Hôtel de Rochechouart"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.35},
+  "rank": 302,
+  "summary": "La Fage lascia il movimento. Restano focolai di mobilitazione in alcune città, con tensioni tra chi vuole continuare e chi vuole tornare in classe.",
+  "article": "Dopo quasi tre mesi di mobilitazione di liceali e studenti, il primo ministro Sébastien Lecornu ha annunciato lunedì misure per i giovani. Il governo creerà 60.000 posti in più nell'istruzione superiore, 30.000 già dal settembre 2027, e allargherà le borse di studio a 100.000 studenti in più.\n\nIl governo intende anche congelare gli aiuti personali per l'alloggio, le APL, e cambiarne il metodo di calcolo. L'Unef, il sindacato studentesco, ha riconosciuto alcune vittorie ma giudica le misure insufficienti. La segretaria generale Manon Moret ha detto che «si mettono cerotti su ferite aperte».\n\nL'Unef chiede un aumento del 16% delle borse e teme che i posti promessi non vengano mantenuti dopo le presidenziali. Il sindacato critica il congelamento delle APL, che potrebbe colpire centinaia di migliaia di studenti già da gennaio. Invita a proseguire la mobilitazione senza fissare una nuova data: decideranno le assemblee generali locali. La Fage, un altro sindacato studentesco, ha deciso invece di ritirarsi dal movimento.\n\nIl ministero dell'Istruzione non fornisce più il numero degli istituti con lezioni disturbate. A Parigi e Grenoble, secondo i resoconti, restano focolai con tensioni tra chi vuole proseguire e chi vuole riprendere le lezioni.",
+  "facts": [
+    {"text": "Il governo crea 60.000 posti in più nell'istruzione superiore, 30.000 dal settembre 2027.", "who": ["Sébastien Lecornu"]},
+    {"text": "Le borse di studio si allargano a 100.000 studenti in più.", "who": ["Sébastien Lecornu"]},
+    {"text": "Le APL saranno congelate e il metodo di calcolo cambierà.", "who": ["Governo francese"]},
+    {"text": "L'Unef continua la mobilitazione, la Fage si ritira.", "who": ["Unef", "Fage"]}
+  ],
+  "view": "Si può dire con certezza che il governo ha fatto concessioni e che il movimento si è diviso. Non si sa quanti istituti siano ancora bloccati, perché il ministero non dà più il conteggio.\n\nLe concessioni arrivano a pochi mesi dalle presidenziali. Da guardare: le decisioni delle assemblee generali e il peso del congelamento delle APL sugli studenti.",
+  "open": [
+    "Quanti istituti sono ancora perturbati?",
+    "Le assemblee generali decideranno altre giornate di protesta?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/video-on-est-en-train-de-mettre-des-pansements-sur-des-plaies-beantes-reagit-l-unef-apres-les-annonces-du-gouvernement_8319495.html", "angle": "Le misure annunciate e la reazione dell'Unef.", "at": "2026-12-08T06:45:30+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/societe/article/2026/12/08/mouvement-lyceen-de-paris-a-grenoble-les-derniers-foyers-de-mobilisation-sous-haute-tension_6819396_3224.html", "angle": "Gli ultimi focolai di mobilitazione e le tensioni interne al movimento.", "at": "2026-12-08T05:00:37+00:00"}
+  ],
+  "firstSeen": "2026-12-08T09:49:09+01:00",
+  "updated": "2026-12-08T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-08T09:49:09+01:00", "text": "Prima notizia: il governo annuncia misure per i giovani, l'Unef continua la protesta."}
+  ],
+  "tags": ["Francia", "Scuola", "Università"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

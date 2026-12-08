@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-08-de-sassonia-anhalt-voto-siegmund-zieschang",
+  "prev": "2026-12-07-de-sassonia-anhalt-zieschang-candidata-cdu",
+  "title": "Germania: oggi il voto in Sassonia-Anhalt, Spd e Verdi con Zieschang",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Magdeburgo", "lat": 52.12, "lon": 11.63},
+  "photo": {"wiki": "de", "title": "Domplatz (Magdeburg)", "alt": "Rathaus Magdeburg"},
+  "rank": 401,
+  "summary": "Se eletto, Ulrich Siegmund sarebbe il primo capo di governo regionale dell'AfD. Per l'esito il voto è segreto e le fonti non lo danno ancora.",
+  "article": "Martedì il Landtag della Sassonia-Anhalt, il parlamento regionale, elegge a Magdeburgo il nuovo presidente del governo del Land. Ulrich Siegmund, candidato dell'AfD, il partito di estrema destra arrivato primo alle regionali del 6 settembre, potrebbe diventare il primo capo di governo regionale del partito nella storia della Repubblica federale.\n\nSecondo le fonti, a Siegmund mancano tre voti per la maggioranza assoluta. Lunedì la socialdemocratica Petra Grimm-Benne ha ritirato la sua candidatura e la Spd e i Verdi sostengono ora Tamara Zieschang, ministra dell'Interno uscente della Cdu. I candidati restano tre.\n\nSepp Müller, presidente regionale della Cdu, propone un governo di esperti guidato da Zieschang. La Spd e la Cdu mettono in guardia contro l'elezione di Siegmund. Per il terzo turno basta la maggioranza semplice. Il Bsw, secondo quanto annunciato prima del voto, vuole astenersi.\n\nSono annunciate molte proteste a Magdeburgo, con deputati del Bundestag e ospiti. L'AfD prevede controlli severi all'ingresso del Landtag. Le fonti disponibili non riportano ancora l'esito del voto.",
+  "facts": [
+    {"text": "Il Landtag elegge martedì il presidente del governo regionale della Sassonia-Anhalt.", "who": ["Landtag della Sassonia-Anhalt"]},
+    {"text": "Alla AfD di Siegmund mancano tre voti per la maggioranza.", "who": ["Landtag della Sassonia-Anhalt"]},
+    {"text": "Grimm-Benne ritira la candidatura, Spd e Verdi sostengono Zieschang.", "who": ["Spd", "Verdi"]},
+    {"text": "Il presidente regionale della Cdu Sepp Müller propone un governo di esperti guidato da Zieschang.", "who": ["Sepp Müller"]}
+  ],
+  "view": "Si può dire con certezza che il voto è oggi e che l'AfD non ha da sola la maggioranza. Non si sa come voteranno i deputati, perché la scheda è segreta, né se ci sarà un terzo turno.\n\nUn eventuale presidente dell'AfD sarebbe un precedente nazionale. Da guardare: l'esito dei turni, il comportamento del Bsw e le reazioni della Cdu federale.",
+  "open": [
+    "Chi sarà eletto e a quale turno?",
+    "Come voterà il Bsw?",
+    "Siegmund otterrà voti oltre quelli della AfD?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html", "angle": "Grimm-Benne si ritira, Spd e Verdi sostengono Zieschang.", "at": "2026-12-07T19:39:30+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/wahl-sachsen-anhalt-ministerpraesident-afd-ulrich-siegmund-tamara-zieschang", "angle": "Müller propone un governo di esperti sotto Zieschang.", "at": "2026-12-08T03:16:41+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-strenge-einlasskontrollen-bei-ministerpraesidentenwahl-a-deb47546-1e0c-4216-bd42-db60eb5295dc", "angle": "Controlli severi all'ingresso del Landtag.", "at": "2026-12-08T00:02:00+00:00"}
+  ],
+  "firstSeen": "2026-12-08T09:49:09+01:00",
+  "updated": "2026-12-08T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-08T09:49:09+01:00", "text": "Prima notizia: oggi il Landtag della Sassonia-Anhalt vota il presidente, Spd e Verdi con Zieschang."}
+  ],
+  "tags": ["Germania", "Politica", "AfD"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

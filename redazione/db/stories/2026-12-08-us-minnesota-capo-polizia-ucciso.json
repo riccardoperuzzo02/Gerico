@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-08-us-minnesota-capo-polizia-ucciso",
+  "title": "Stati Uniti: due arresti per l'uccisione di un capo della polizia",
+  "photo": {"wiki": "en", "title": "Hennepin County Government Center"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Minneapolis", "lat": 44.98, "lon": -93.27},
+  "rank": 104,
+  "summary": "Il governo federale dice che uno dei due è nel paese illegalmente e chiede la sua custodia. Per ora non risultano accuse formali.",
+  "article": "Venerdì mattina, verso le 6, Craig Bell, 55 anni, capo della polizia di Elko New Market, in Minnesota, è stato ucciso a colpi d'arma da fuoco nel quartiere Kingfield di Minneapolis. È morto in ospedale. Due uomini sono in custodia.\n\nSecondo il Bureau of Criminal Apprehension, l'agenzia investigativa dello Stato, i due sospettati sono stati fermati in momenti diversi: uno è stato arrestato in un garage dopo una lunga trattativa, ferito, l'altro è stato trovato su un'auto rubata a circa 4 chilometri di distanza. L'agenzia esclude altri complici e dice di aver recuperato le armi di Bell e una pistola che ritiene dell'uomo ferito. Le prime ricostruzioni parlavano di una persona sorpresa mentre cercava di entrare in un'auto.\n\nMarkwayne Mullin, il segretario per la Sicurezza interna, afferma che l'uomo ferito, Jesdel Rabin Rodriguez Nicholas, è entrato negli Stati Uniti dal Messico in data e luogo non noti e vive nel paese illegalmente. L'ICE, il servizio federale per l'immigrazione, ha chiesto alla contea di Hennepin di consegnarlo. Mullin dice che l'uomo «è stato incriminato», ma al momento non risultano accuse formali, né locali né federali: i procuratori locali stanno valutando i capi d'accusa.\n\nIl governatore Tim Walz ha disposto le bandiere a mezz'asta. Gli indagati sono da ritenere innocenti fino a una sentenza definitiva.",
+  "facts": [
+    {"text": "Craig Bell, 55 anni, capo della polizia di Elko New Market, è stato ucciso venerdì a Minneapolis.", "who": ["Bureau of Criminal Apprehension"]},
+    {"text": "Due uomini sono in custodia e non risultano altri complici.", "who": ["Bureau of Criminal Apprehension"]},
+    {"text": "Uno dei due è nel paese illegalmente e l'ICE ne chiede la custodia.", "who": ["Markwayne Mullin, Sicurezza interna"]},
+    {"text": "Al momento non risultano accuse formali depositate.", "who": ["Procure locali"]}
+  ],
+  "view": "Si può dire con certezza che un capo della polizia è stato ucciso e che due uomini sono in custodia. Non sono note le accuse formali né le circostanze dello scontro a fuoco.\n\nLo status migratorio di uno dei sospettati porta il caso nel confronto tra autorità locali e federali sulla custodia. Da guardare: le accuse che la procura della contea di Hennepin deciderà di depositare e la risposta alla richiesta dell'ICE.",
+  "open": [
+    "Quali accuse formali verranno depositate e da chi?",
+    "La contea di Hennepin consegnerà l'uomo all'ICE?",
+    "Come è avvenuto l'incontro tra il capo della polizia e i due uomini?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/", "angle": "Arresti, ricostruzione dell'agenzia statale e posizione della Sicurezza interna.", "at": "2026-12-08T04:45:08+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html", "angle": "L'ICE chiede la custodia, il sospettato è in carcere e i procuratori locali valutano le accuse.", "at": "2026-12-08T03:39:13+00:00"}
+  ],
+  "firstSeen": "2026-12-08T09:49:09+01:00",
+  "updated": "2026-12-08T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-08T09:49:09+01:00", "text": "Prima notizia: due arrestati per l'uccisione del capo della polizia di Elko New Market."}
+  ],
+  "tags": ["Stati Uniti", "Cronaca", "Immigrazione"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

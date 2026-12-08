@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-08-gb-didcot-caserma-pacchi-sospetti",
+  "title": "Regno Unito: altri pacchi sospetti alla caserma di Didcot",
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Didcot", "lat": 51.61, "lon": -1.24},
+  "photo": {"wiki": "en", "title": "Vauxhall Barracks"},
+  "rank": 203,
+  "summary": "Il primo pacco sarebbe simile agli ordigni spediti di recente in Irlanda del Nord. La polizia nordirlandese si è unita alle indagini.",
+  "article": "La polizia antiterrorismo del sud-est dell'Inghilterra (Counter Terrorism Policing South East) sta esaminando due oggetti sospetti trovati domenica alla caserma Vauxhall di Didcot, nell'Oxfordshire, il giorno dopo il ritrovamento di un altro pacco nello stesso luogo. Gli esperti di forense sono al lavoro.\n\nDomenica la presenza di un oggetto sospetto aveva portato all'evacuazione dei residenti nelle vicinanze. Secondo indiscrezioni riportate dalla stampa britannica, che le autorità non hanno confermato, il primo pacco sarebbe simile agli ordigni spediti nelle ultime settimane in Irlanda del Nord.\n\nLa polizia dell'Irlanda del Nord ha affiancato gli investigatori inglesi. Le fonti non dicono cosa contengano i pacchi, chi li abbia spediti né se ci siano feriti.\n\nResta da verificare il legame con gli ordigni nordirlandesi e se altre sedi militari siano state prese di mira.",
+  "facts": [
+    {"text": "Due oggetti sospetti sono stati trovati alla caserma Vauxhall di Didcot, il giorno dopo un altro pacco.", "who": ["Counter Terrorism Policing South East"]},
+    {"text": "I residenti vicini erano stati evacuati domenica.", "who": ["Polizia"]},
+    {"text": "La polizia nordirlandese partecipa alle indagini.", "who": ["Polizia dell'Irlanda del Nord"]}
+  ],
+  "view": "Si può dire con certezza che l'antiterrorismo indaga su più pacchi nello stesso sito. Non si sa che cosa contengano né se siano collegati ai casi nordirlandesi.\n\nUna possibile serie di pacchi verso sedi militari preoccupa le forze dell'ordine. Da guardare: le informazioni ufficiali della polizia e eventuali arresti.",
+  "open": [
+    "Che cosa contengono i pacchi?",
+    "Sono collegati agli ordigni spediti in Irlanda del Nord?",
+    "Ci sono altri obiettivi?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks", "angle": "Due oggetti esaminati, forse simili agli ordigni nordirlandesi.", "at": "2026-12-07T19:52:31+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/suspicious-items-being-examined-at-oxfordshire-barracks-one-day-after-package-found-at-same-base-13621273", "angle": "La polizia nordirlandese si unisce all'indagine.", "at": "2026-12-07T16:00:00+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo", "angle": "Evacuazione dei residenti domenica e nuovi oggetti sospetti.", "at": "2026-12-07T18:11:14+00:00"}
+  ],
+  "firstSeen": "2026-12-08T09:49:09+01:00",
+  "updated": "2026-12-08T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-08T09:49:09+01:00", "text": "Prima notizia: altri pacchi sospetti alla caserma di Didcot."}
+  ],
+  "tags": ["Regno Unito", "Sicurezza", "Antiterrorismo"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

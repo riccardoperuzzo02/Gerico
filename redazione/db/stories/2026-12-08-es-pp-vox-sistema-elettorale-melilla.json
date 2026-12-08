@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-08-es-pp-vox-sistema-elettorale-melilla",
+  "title": "Spagna: Pp e Vox annunciano una commissione d'inchiesta sul sistema elettorale",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Melilla", "lat": 35.29, "lon": -2.94},
+  "photo": {"wiki": "es", "title": "Palacio de la Asamblea de Melilla"},
+  "rank": 501,
+  "summary": "I due partiti vogliono anche contestare il risultato di Melilla davanti alla Giunta elettorale centrale. Psoe e Cpm li accusano di alimentare la polarizzazione.",
+  "article": "Il Partito popolare e Vox hanno concordato lunedì di promuovere una commissione d'inchiesta al Congresso dei deputati sul sistema elettorale, dopo la loro vittoria alle elezioni del 29 novembre. I due partiti dicono che porteranno avanti «in modo coordinato» anche l'impugnazione del risultato di Melilla davanti alla Giunta elettorale centrale.\n\nL'obiettivo dichiarato è verificare possibili irregolarità su censo e voto. Il Psoe ha risposto difendendo la sicurezza del sistema elettorale e chiedendo a Pp e Vox di essere «all'altezza». La Coalición por Melilla, il partito della città autonoma, accusa Pp e Vox di «alimentare la polarizzazione e atteggiamenti razzisti» mettendo in dubbio il voto dei melillensi.\n\nLa mossa arriva mentre il Pp, guidato da Alberto Núñez Feijóo, prepara con il governo uscente il passaggio di poteri e tratta con Vox sul futuro esecutivo. Le fonti non dicono quando la commissione sarà costituita né su che basi giuridiche Pp e Vox contesteranno il risultato.\n\nResta da verificare se la Giunta elettorale centrale accoglierà il ricorso.",
+  "facts": [
+    {"text": "Pp e Vox vogliono una commissione d'inchiesta al Congresso sul sistema elettorale.", "who": ["Partito popolare", "Vox"]},
+    {"text": "I due partiti impugneranno il risultato di Melilla davanti alla Giunta elettorale centrale.", "who": ["Partito popolare", "Vox"]},
+    {"text": "Il Psoe difende la sicurezza del sistema elettorale.", "who": ["Psoe"]},
+    {"text": "La Coalición por Melilla accusa Pp e Vox di alimentare polarizzazione e razzismo.", "who": ["Coalición por Melilla"]}
+  ],
+  "view": "Si può dire con certezza che Pp e Vox hanno un accordo su commissione e ricorso e che Psoe e il partito di Melilla lo contestano. Non si sa su quali irregolarità si basino né quando comincerà la commissione.\n\nL'iniziativa mostra un terreno comune tra Pp e Vox, mentre trattano sul governo. Da guardare: la decisione della Giunta elettorale centrale e i tempi della commissione.",
+  "open": [
+    "Su quali irregolarità si basa la richiesta?",
+    "La Giunta elettorale centrale accoglierà il ricorso?",
+    "Quando comincerà la commissione?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html", "angle": "L'accordo Pp-Vox sulla commissione e sull'impugnazione di Melilla.", "at": "2026-12-07T18:58:03+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/psoe-defiende-seguridad-sistema-electoral-tras-las-criticas-los-resultados-melilla-pide-pp-vox-estar-altura_7070566_0.html", "angle": "La risposta del Psoe e l'accusa del partito di Melilla.", "at": "2026-12-07T14:52:11+00:00"}
+  ],
+  "firstSeen": "2026-12-08T09:49:09+01:00",
+  "updated": "2026-12-08T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-08T09:49:09+01:00", "text": "Prima notizia: Pp e Vox annunciano una commissione d'inchiesta sul sistema elettorale."}
+  ],
+  "tags": ["Spagna", "Elezioni", "Parlamento"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

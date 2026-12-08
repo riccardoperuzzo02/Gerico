@@ -4,10 +4,10 @@
     "esito": "Trovata la decisione della Reserve Bank of Australia: tassi invariati al 4,85% (comunicato ufficiale). Produzione industriale tedesca e indice Nfib non trovati."
   },
   "lastPublish": {
-    "at": "2026-12-08T12:11:35+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 2 correzioni; brevi.py: 13 brevi copiate; riepilogo.py: riepilogo copiato (240 parole); titoli.py: nessun titolo nel database; controlla: 2 cose da sistemare."
+    "at": "2026-12-08T13:20:43+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (240 parole); titoli.py: nessun titolo nel database; controlla: 4 cose da sistemare."
   },
-  "lastRun": "2026-12-08T07:25:16+01:00",
+  "lastRun": "2026-12-08T13:20:19+01:00",
   "marketsRun": {
     "at": "2026-12-07T18:46:33+01:00",
     "esito": "Aggiornati Ftse Mib, Dax, Cac 40, Ftse 100, spread Btp-Bund e gas TTF (chiusura del 7 dicembre, ANSA). Aex, Smi, euro/dollaro, Brent e rendimenti non trovati; agenda: nessun dato nuovo trovato."
@@ -32,11 +32,11 @@
   "quality": {
     "articlesDiscarded": 0,
     "articlesRead": 25,
-    "at": "2026-12-08T07:25:16+01:00",
-    "factsChecked": 5,
+    "at": "2026-12-08T13:20:19+01:00",
+    "factsChecked": 4,
     "factsCorrected": 0,
-    "storiesArchived": 13,
-    "storiesNew": 9,
+    "storiesArchived": 0,
+    "storiesNew": 2,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -44,5 +44,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 16
+  "storiesLive": 18
 }

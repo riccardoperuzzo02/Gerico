@@ -1,13 +1,272 @@
 {
  "code": "US",
- "asOf": "2026-12-08T13:17:34+00:00",
+ "asOf": "2026-12-08T15:17:34+00:00",
  "items": [
   {
    "source": "CNBC",
-   "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
+   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "desc": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "at": "2026-12-08T15:16:12+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+   "desc": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
+   "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+   "at": "2026-12-08T15:12:30+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Listen Live: Supreme Court hears fight over Arizona voting laws",
+   "desc": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
+   "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
+   "at": "2026-12-08T15:11:09+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Arizona has a long and complicated history with proof of citizenship.",
+   "desc": "Supreme Court Officers guarded the building in 2013, when the justices issued a ruling striking down an Arizona law requiring voters to prove their citizenship.",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-history-amendment-proof-of-citizenship",
+   "at": "2026-12-08T15:08:13+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "desc": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "at": "2026-12-08T15:07:35+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+   "desc": "The Swiss commodities trader declared $8.05 billion in dividends, with most of the payout expected to go to top traders and senior executives.",
+   "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+   "at": "2026-12-08T15:03:57+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Christians Unite Against AI’s Potential Threats to Humanity",
+   "desc": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
+   "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+   "at": "2026-12-08T15:01:24+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Who will argue the Arizona voting case?",
+   "desc": "The justices will hear from three lawyers on whether federal law prohibits state measures requiring voter identification and allowing voter roll purges.",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/who-will-argue-the-arizona-voting-case",
+   "at": "2026-12-08T15:01:04+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
+   "at": "2026-12-08T15:01:01+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
+   "desc": "The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change.",
+   "url": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
+   "at": "2026-12-08T15:00:17+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
+   "desc": "China used the satellite to intercept a ballistic missile as Beijing catches up with the United States.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+   "at": "2026-12-08T14:59:04+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "House of Singer James Taylor Destroyed by Fire in Massachusetts",
+   "desc": "The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.",
+   "url": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html",
+   "at": "2026-12-08T14:56:15+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ex-FanDuel VIP host claims betting apps feast on addicts",
+   "desc": "FanDuel calls former VIP host disgruntled; says it invests in responsible gaming programs.",
+   "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling/",
+   "at": "2026-12-08T14:50:38+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+   "desc": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+   "at": "2026-12-08T14:48:19+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
+   "at": "2026-12-08T14:47:34+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Boy charged in subway attack \"wasn't being loved enough,\" neighbor says",
+   "desc": "The then-12-year-old, who has since turned 13, is now being charged with second-degree murder in family court.",
+   "url": "https://www.cbsnews.com/news/neighbor-13-year-old-charged-nyc-subway-attack-wasnt-loved-enough/",
+   "at": "2026-12-08T14:43:08+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+   "desc": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
+   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "at": "2026-12-08T14:40:10+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Noncitizen voting has become a fixation for Republicans, despite how rare it is.",
+   "desc": "A federal review of nearly 50 million voter registrations this year found a tiny number of noncitizens, roughly .02 percent of all the names processed.",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/-scotus-arizona-politics",
+   "at": "2026-12-08T14:39:30+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Have an iPhone 15 or 16? File a claim by December 21 for up to $95.",
+   "desc": "Apple agreed to pay $250 million to settle claims that it misled customers about Siri's Apple Intelligence features.",
+   "url": "https://www.cbsnews.com/news/apple-settlement-iphone-siri-claim/",
+   "at": "2026-12-08T14:35:34+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "desc": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "at": "2026-12-08T14:32:57+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ruby Franke tells parole board she treated her kids like prisoners",
+   "desc": "A Utah parole board is considering the release date for Ruby Franke, who dispensed online parenting advice before being convicted of abusing her children.",
+   "url": "https://www.cbsnews.com/news/ruby-franke-utah-parole-board-hearing/",
+   "at": "2026-12-08T14:29:57+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ruby Franke admits to child abuse at parole board hearings",
+   "desc": "Ruby Franke, the former influencer and YouTuber convicted of child abuse, spoke at her parole board hearing Monday. Two of her children also spoke, urging the court to keep Franke in prison.",
+   "url": "https://www.cbsnews.com/video/ruby-franke-admits-to-child-abuse-at-parole-board-hearings/",
+   "at": "2026-12-08T14:27:13+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+   "desc": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+   "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+   "at": "2026-12-08T14:24:05+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Hegseth prepared to halt Ukraine support if government shuts down",
+   "desc": "Pete Hegseth has drafted an order to halt U.S. military support for Ukraine and for some troops to be redeployed from Europe if the U.S. government shuts down.",
+   "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+   "at": "2026-12-08T14:23:21+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Democrats Want to Expand Medicaid. Here’s How Trump Made That Harder.",
+   "desc": "Promises by incoming Democratic leaders in Georgia and other states to expand the program could be hampered by reduced federal funding and new work requirements.",
+   "url": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
+   "at": "2026-12-08T14:19:38+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Seven states have passed laws since 2021 requiring proof of citizenship to register to vote.",
+   "desc": "Voters waited to vote at the Coral Gables Library in Florida in October.",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/seven-states-have-passed-laws-since-2021-requiring-proof-of-citizenship-to-register-to-vote",
+   "at": "2026-12-08T14:15:04+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
+   "desc": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "at": "2026-12-08T14:08:42+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s what the Supreme Court has said recently about other voting rules.",
+   "desc": "The court’s orders in recent election-related matters provide some insight into how the justices might view some of the questions raised in the Arizona case.",
+   "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules",
+   "at": "2026-12-08T14:06:55+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Former FanDuel VIP host breaks down how gambling sites take advantage of addiction",
+   "desc": "Frank Cardenas, a former VIP host for FanDuel, sat down with David Scott to explain how betting sites take advantage of gambling addiction and talked about his own dealings with former NBA player Jontay Porter.",
+   "url": "https://www.cbsnews.com/video/former-fanduel-vip-host-breaks-down-how-gambling-sites-take-advantage-of-addiction/",
+   "at": "2026-12-08T14:02:56+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+   "desc": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+   "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+   "at": "2026-12-08T14:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts",
+   "desc": "Eric Mogelof, head of global client solutions at KKR, on why the long-term growth of alternative investments is likely to continue.",
+   "url": "https://www.cnbc.com/2026/12/08/kkrs-eric-mogelof-the-blue-wave-wont-stop-the-rising-tide-of-alts.html",
+   "at": "2026-12-08T14:00:01+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+   "desc": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+   "at": "2026-12-08T13:59:29+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+   "desc": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+   "at": "2026-12-08T13:58:43+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Congress eyes first farm bill passage since 2018",
    "desc": "The farm bill would allow rotisserie chickens to be bought with SNAP, which has long had restrictions on hot foods.",
    "url": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
-   "at": "2026-12-08T13:13:00+00:00"
+   "at": "2026-12-08T13:51:48+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Utah prosecutors won't retry man who spent decades on death row",
+   "desc": "A 71-year-old man who spent decades on death row for a 1985 killing will likely not be retried.",
+   "url": "https://www.cbsnews.com/news/utah-prosecutors-wont-retry-douglas-carter-decades-death-row/",
+   "at": "2026-12-08T13:50:53+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "desc": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "at": "2026-12-08T13:44:05+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
+   "desc": "The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+   "at": "2026-12-08T13:42:24+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+   "desc": "The S&P 500's annualized total return this year is 7.1% vs. the average this century of 8%.",
+   "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+   "at": "2026-12-08T13:35:52+00:00"
   },
   {
    "source": "CNBC",
@@ -24,67 +283,18 @@
    "at": "2026-12-08T13:06:49+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Supreme Court to hear fight over Arizona voting laws",
-   "desc": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
-   "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
-   "at": "2026-12-08T12:41:39+00:00"
-  },
-  {
    "source": "CNBC",
-   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "desc": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
-   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "at": "2026-12-08T12:37:25+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "desc": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "at": "2026-12-08T12:35:41+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Ex-FanDuel VIP host claims betting apps feast on addicts",
-   "desc": "FanDuel calls former VIP host disgruntled; says it invests in responsible gaming programs.",
-   "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling/",
-   "at": "2026-12-08T12:34:22+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-   "desc": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-   "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-   "at": "2026-12-08T12:33:16+00:00"
+   "title": "Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'",
+   "desc": "Tal Keinan, CEO of airplane hangar company Sky Harbour Group, talks about the merits of the airplane hangar business.",
+   "url": "https://www.cnbc.com/2026/12/08/ceo-says-this-real-estate-sector-is-almost-immune-to-economic-cycle.html",
+   "at": "2026-12-08T13:00:40+00:00"
   },
   {
    "source": "NPR",
    "title": "A far-right party will lead a German state for the first time since the Nazi era",
-   "desc": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party's candidate to be the governor of Saxony-Anhalt.",
+   "desc": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
    "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
    "at": "2026-12-08T12:29:28+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Hegseth prepared to halt Ukraine support if government shuts down",
-   "desc": "Pete Hegseth has drafted an order to halt U.S. military support for Ukraine and for some troops to be redeployed from Europe if the U.S. government shuts down.",
-   "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
-   "at": "2026-12-08T12:25:48+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Christians Unite Against AI’s Potential Threats to Humanity",
-   "desc": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
-   "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
-   "at": "2026-12-08T12:17:58+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "desc": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-   "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "at": "2026-12-08T12:00:01+00:00"
   },
   {
    "source": "NPR",
@@ -94,11 +304,11 @@
    "at": "2026-12-08T11:57:52+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "desc": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
-   "url": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-   "at": "2026-12-08T11:53:36+00:00"
+   "source": "NPR",
+   "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+   "desc": "The source of $300 million for Trump's Washington makeover is no longer a mystery. Rep. Don Beyer explains how Democrats could challenge the funding come January.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
+   "at": "2026-12-08T11:52:35+00:00"
   },
   {
    "source": "CBS News",
@@ -116,31 +326,10 @@
   },
   {
    "source": "New York Times",
-   "title": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
-   "desc": "The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change.",
-   "url": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
-   "at": "2026-12-08T10:03:42+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
    "desc": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.",
    "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
    "at": "2026-12-08T10:03:35+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "If Ocasio-Cortez Runs for NY Senate Seat, Who Will Progressives Turn to in 2028?",
-   "desc": "With Senator Chuck Schumer’s retirement announcement, the New York representative could become the prohibitive favorite for an open Senate seat. That would leave a void in the left wing of the presidential field.",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
-   "at": "2026-12-08T10:02:21+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Democrats Promised to Expand Medicaid. Trump’s Cuts Complicate That.",
-   "desc": "Promises by incoming Democratic leaders in Georgia and other states to expand Medicaid could be hampered by reduced federal funding and new work requirements.",
-   "url": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
-   "at": "2026-12-08T10:01:30+00:00"
   },
   {
    "source": "NPR",
@@ -199,13 +388,6 @@
    "at": "2026-12-08T04:22:53+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-   "desc": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-   "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-   "at": "2026-12-08T04:08:35+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
    "desc": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
@@ -217,7 +399,7 @@
    "title": "ICE Seeks Custody of Man Arrested in Minnesota Police Chief’s Death",
    "desc": "Federal officials say the man is from Mexico and in the United States illegally. He is being held in jail while local prosecutors weigh possible charges.",
    "url": "https://www.nytimes.com/2026/12/07/us/ice-minnesota-police-chief-shooting-suspect.html",
-   "at": "2026-12-08T03:39:13+00:00"
+   "at": "2026-12-08T03:39:14+00:00"
   },
   {
    "source": "New York Times",
@@ -260,20 +442,6 @@
    "desc": "An auction in Abu Dhabi also included his famous sequined glove, as Jackson’s supporters look past a legacy that includes allegations of sexually abusing children.",
    "url": "https://www.nytimes.com/2026/12/07/us/michael-jackson-thriller-jacket.html",
    "at": "2026-12-08T01:52:40+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Ruby Franke tells parole board she treated her kids like prisoners",
-   "desc": "A Utah parole board is considering the release date for Ruby Franke, who dispensed online parenting advice before being convicted of abusing her children.",
-   "url": "https://www.cbsnews.com/news/ruby-franke-utah-parole-board-hearing/",
-   "at": "2026-12-08T01:47:38+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-   "desc": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
-   "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
-   "at": "2026-12-08T01:46:07+00:00"
   },
   {
    "source": "CBS News",
@@ -399,7 +567,7 @@
    "title": "Can We Stop Gambling On Sports?",
    "desc": "Former NBA player Jontay Porter says he wagered half a billion dollars before gambling apps ruined him. But what about plumbers, accountants, and the everyday people betting their rent money? The betting companies all claim to have guardrails to help problem gamblers. To put them to the test, ProPublica's Jake Pearson spent months betting like a problem gambler to see what would happen. FYI, DraftKings made him a VIP.",
    "url": "https://www.cbsnews.com/video/can-we-stop-gambling-on-sports/",
-   "at": "2026-12-07T23:48:05+00:00"
+   "at": "2026-12-07T23:48:00+00:00"
   },
   {
    "source": "CNBC",
@@ -463,174 +631,6 @@
    "desc": "The district attorney in Butte County said the man’s “extreme recklessness and prior horrible record demanded the most severe penalty to bring justice to those who lost everything.”",
    "url": "https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stout.html",
    "at": "2026-12-07T22:33:51+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
-   "desc": "Bitcoin is showing signs of bottoming based on previous drawdowns",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
-   "at": "2026-12-07T22:19:46+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
-   "desc": "Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
-   "at": "2026-12-07T22:16:39+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades",
-   "desc": "After garnering attention last week with what he called “Operation Meat Stick,” the Canadian pilot decided to disappear for a while. He might be planning a new stunt.",
-   "url": "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html",
-   "at": "2026-12-07T22:15:45+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Navy tallies suicides in carrier strike groups since Iran war began",
-   "desc": "Acting Navy Secretary Hung Cao provided the suicide data figures at the request of Democratic Sen. Tammy Duckworth of Illinois.",
-   "url": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/",
-   "at": "2026-12-07T22:07:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "12/7: The Takeout with Major Garrett",
-   "desc": "Justice Department investigating Alice Huang, sources say; government using $300 million from TikTok settlement for Trump's D.C. makeover.",
-   "url": "https://www.cbsnews.com/video/120726-the-takeout-with-major-garrett/",
-   "at": "2026-12-07T22:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-   "desc": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-   "at": "2026-12-07T21:57:52+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Chris Murphy Says in Video He’s Recovering From Stroke",
-   "desc": "The Connecticut Democrat, who had not been seen since he was hospitalized in late October, did not say when he planned to return to the Senate.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html",
-   "at": "2026-12-07T21:47:37+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-   "desc": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-   "at": "2026-12-07T21:44:32+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies",
-   "desc": "His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.",
-   "url": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html",
-   "at": "2026-12-07T21:41:17+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "T. Cullen Davis, Among Richest Men Ever Tried for Murder in U.S., Has Died",
-   "desc": "Witnesses said the oil tycoon was the armed intruder at the mansion of his ex-wife the night his 12-year-old stepdaughter was found dead. He has died at 93.",
-   "url": "https://www.nytimes.com/2026/12/07/us/t-cullen-davis-dead.html",
-   "at": "2026-12-07T21:39:52+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-   "desc": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
-   "at": "2026-12-07T21:38:10+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "How AOC's rise could offer a roadmap for a new generation of political outsiders",
-   "desc": "Alexandria Ocasio-Cortez has set a template for how a political outsider can build influence within a system they want to change — one that could offer a roadmap for a crop of incoming DSA lawmakers.",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-5946873/alexandria-ocasio-cortez-congress-dsa",
-   "at": "2026-12-07T21:33:09+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
-   "desc": "Lilly CEO David Ricks spoke to CNBC about the company's obesity drug pipeline and new developments beyond the booming space.",
-   "url": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
-   "at": "2026-12-07T21:25:21+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "DOJ orders antitrust lawyers to help with ICE detention lawsuits",
-   "desc": "Nearly all DOJ Antitrust Division lawyers have been ordered to help defend the Trump administration against lawsuits by immigrants challenging their detention, according to a memo.",
-   "url": "https://www.cbsnews.com/news/doj-stanley-woodward-antitrust-lawyers-immigration-detention-lawsuits/",
-   "at": "2026-12-07T21:25:16+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Torture Ruling in Sept. 11 Case Is Overturned",
-   "desc": "A military appeals court decision reversed a lower court and found that Ammar al-Baluchi voluntarily confessed to his role in the attacks, reinstating critical government evidence.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/sept-11-torture-ruling-overturned.html",
-   "at": "2026-12-07T21:11:01+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "How one Kalshi user won $927,000 betting on Jensen Huang's return",
-   "desc": "Edwin Dorsey, 28, won big wagering that Nvidia would rehire Jensen Huang. Now the prediction market user is placing another bet on whether the CEO will survive the scandal.",
-   "url": "https://www.cbsnews.com/news/edwin-dorsey-jensen-huang-nvidia-kalshi-bet/",
-   "at": "2026-12-07T21:04:49+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "desc": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-   "at": "2026-12-07T20:42:19+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision",
-   "desc": "The deal, which comes after months of negotiations, would stiffen location-broadcasting requirements for pilots, including the military, to address last year’s accident.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html",
-   "at": "2026-12-07T20:36:18+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-   "desc": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-   "at": "2026-12-07T20:14:20+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses",
-   "desc": "A state court employee was accused of adjusting results on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of lawyers across the state, including the son of one of its members.",
-   "url": "https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html",
-   "at": "2026-12-07T20:07:47+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-   "desc": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
-   "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-   "at": "2026-12-07T19:53:26+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Supreme Court hears case on parental rights, transgender minors",
-   "desc": "The Supreme Court weighs whether parents whose children have experienced gender dysphoria or gender confusion have legal standing to sue over Washington's notification requirements for runaway youth.",
-   "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/",
-   "at": "2026-12-07T19:48:21+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
-   "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
-   "at": "2026-12-07T19:47:37+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Shipping holiday gifts? Here are USPS, UPS and FedEx deadlines.",
-   "desc": "Don't miss the following shipping deadlines to ensure your gifts arrive in time for Christmas.",
-   "url": "https://www.cbsnews.com/news/christmas-shipping-deadlines-2026-usps-ups-fedex/",
-   "at": "2026-12-07T19:39:27+00:00"
   }
  ]
 }

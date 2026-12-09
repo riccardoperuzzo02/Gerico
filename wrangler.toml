@@ -6,6 +6,13 @@ name = "gerico"
 main = "worker/index.js"
 compatibility_date = "2025-10-01"
 
+# l'indirizzo del sito: gericonews.com, comprato su Cloudflare Registrar il 9 dicembre 2026. Il dominio sta qui e non nel
+# pannello perché a ogni pubblicazione Wrangler rimette i domini scritti nel file. Il vecchio indirizzo
+# gerico.financialnews.workers.dev resta acceso (con dei domini nel file, senza questa riga si spegnerebbe): le sue pagine
+# dicono a Google che l'indirizzo giusto è gericonews.com
+workers_dev = true
+routes = [{ pattern = "gericonews.com", custom_domain = true }]
+
 [assets]
 directory = "./site"
 binding = "ASSETS"

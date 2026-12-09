@@ -298,6 +298,10 @@ TIPO_TESTATA = (r"(?:agenzia|agenzie|quotidiano|quotidiani|giornale|giornali|emi
 AGGETTIVO = (r"(?:\s+(?:di\s+stampa|di\s+[Ss]tato|(?!(?:di|del|della|delle|dei|degli|dello|dell|per|con|che|e|ed|o|a|al|alla|in|nel|"
              r"nella|su|sul|sulla|da|dal|dalla|tra|fra|il|la|lo|le|gli|i|un|una|uno|rating|spaziale|spaziali)\b)[a-zà-ù]+)){0,3}")
 ARTICOLO_FONTE = r"(?:da\s+|dal\s+|dalla\s+|dall'|dall’)?(?:l'|l’|il\s+|la\s+|lo\s+|i\s+|le\s+|gli\s+|the\s+)?"
+# per una testata che non è nella lista serve un tipo che non lascia dubbi: «agenzia» da sola è anche Frontex o l'agenzia Onu
+# per i rifugiati, «canale» è anche il canale Telegram di un ministero
+TIPO_SICURO = (r"(?:agenzia\s+di\s+stampa|agenzie\s+di\s+stampa|quotidiano|quotidiani|giornale|giornali|emittente|emittenti|tv|"
+               r"televisione|rete|sito|radio|settimanale|testata|testate)")
 
 
 def testate_nel_testo(testo, nomi):
@@ -317,7 +321,8 @@ def testate_nel_testo(testo, nomi):
             trovate.append(n)
     # una testata che non è nella lista: il testo dice che è un giornale o un'agenzia, e dopo c'è un nome con la maiuscola
     if not trovate:
-        rx = re.compile(r"\b" + VERBI_FONTE + r"\s+" + ARTICOLO_FONTE + TIPO_TESTATA + AGGETTIVO + r"\s+([A-Z][\w'’-]*(?:\s+[A-Z][\w'’-]*){0,3})")
+        # le parole prima del nome senza badare alle maiuscole («Secondo» a inizio frase), il nome con la maiuscola
+        rx = re.compile(r"(?i:\b" + VERBI_FONTE + r"\s+" + ARTICOLO_FONTE + TIPO_SICURO + r")" + AGGETTIVO + r"\s+([A-Z][\w'’-]*(?:\s+[A-Z][\w'’-]*){0,3})")
         trovate += [m.group(1) for m in rx.finditer(testo)]
     return trovate
 

@@ -21,15 +21,20 @@ def test_stime_raccolte_da_una_testata():
 
 
 def test_testata_che_non_e_nella_lista():
-    assert redazione.testate_nel_testo("Secondo l'agenzia di stampa Ukrinform i feriti sono dodici.", T) == ["Ukrinform"]
-    assert redazione.testate_nel_testo("L'ha scritto il quotidiano israeliano Maariv, citando fonti militari.", T) == ["Maariv"]
+    assert "Bernama" not in T and "Yediot Ahronot" not in T
+    assert redazione.testate_nel_testo("Secondo l'agenzia di stampa Bernama i feriti sono dodici.", T) == ["Bernama"]
+    assert redazione.testate_nel_testo("I feriti, secondo l'agenzia di stampa Bernama, sono dodici.", T) == ["Bernama"]
+    assert redazione.testate_nel_testo("L'ha scritto il quotidiano israeliano Yediot Ahronot, citando fonti militari.", T) == ["Yediot Ahronot"]
 
 
 def test_quello_che_resta_lecito():
     # chi parla a un giornale fa una dichiarazione, le agenzie di rating e le istituzioni sono fonti primarie
     for frase in ("Lo ha detto in un'intervista alla Bbc.", "Lo ha detto al «New York Times».",
                   "Secondo l'agenzia di rating Moody's il debito è stabile.", "Secondo l'Agenzia internazionale dell'energia la domanda cresce.",
-                  "Secondo l'agenzia spaziale europea il lancio è rinviato.", "Secondo i media statali iraniani l'attacco è fallito."):
+                  "Secondo l'agenzia spaziale europea il lancio è rinviato.", "Secondo i media statali iraniani l'attacco è fallito.",
+                  "Secondo l'agenzia Frontex gli arrivi sono in calo.", "Gli arrivi, secondo l'agenzia Frontex, sono in calo.",
+                  "I profughi, secondo l'agenzia Onu per i rifugiati, sono due milioni.", "Lo ha scritto il ministero sul canale Telegram ufficiale.",
+                  "Gli attacchi, secondo il canale Telegram Rybar, sono 40."):
         assert redazione.testate_nel_testo(frase, T) == [], frase
 
 

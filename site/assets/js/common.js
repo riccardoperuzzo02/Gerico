@@ -2696,7 +2696,9 @@
         nome: L("Scrivi il nome da mostrare, al massimo 40 caratteri.", "Type a display name, up to 40 characters."),
         email: L("L'email non sembra giusta: controllala, o lasciala vuota.", "The email doesn't look right: check it, or leave it empty."),
         "non-attivi": L("Gli account non sono ancora attivi.", "Accounts aren't switched on yet."),
-        "senza-accesso": L("La sessione è scaduta: rientra dal menu.", "Your session has expired: sign in again from the menu.")
+        "senza-accesso": L("La sessione è scaduta: rientra dal menu.", "Your session has expired: sign in again from the menu."),
+        "trasloco-scaduto": L("Il codice è scaduto o è già stato usato: torna sul vecchio indirizzo e riprova dal menu.", "The code has expired or was already used: go back to the old address and try again from the menu."),
+        "gia-qui": L("Sei già su gericonews.com.", "You're already on gericonews.com.")
       };
       if (m[c]) return m[c];
       if (/^passkey-/.test(c)) return L("La passkey non è stata accettata: riprova.", "The passkey wasn't accepted: try again.");
@@ -2858,6 +2860,72 @@
       via();
       primo = null;
       avvisa();
+    };
+
+    // ---------- il passaggio a gericonews.com (dal 9 dicembre 2026) ----------
+    // Le passkey valgono solo sull'indirizzo dove sono nate. Sul vecchio indirizzo, già dentro, il Worker dà un codice
+    // (10 minuti, una volta sola) e la pagina va su gericonews.com con il codice nel frammento (#, non arriva ai server).
+    // Lì: il nome dell'account, la conferma, l'accesso allo stesso account e la passkey nuova
+    const DOMINIO = "gericonews.com";
+    const vecchio = () => location.hostname !== DOMINIO && location.hostname !== "www." + DOMINIO;
+    const trasloca = async () => { const d = await api("trasloco", {}); location.assign(d.url); };
+    // una passkey in più per l'account di chi è dentro: quella di questo indirizzo
+    const aggiungiPasskey = async () => {
+      const o = await api("passkey/opzioni", {});
+      const pk = o.publicKey;
+      const cred = await navigator.credentials.create({ publicKey: Object.assign({}, pk, {
+        challenge: da64u(pk.challenge), user: Object.assign({}, pk.user, { id: da64u(pk.user.id) }),
+        excludeCredentials: (pk.excludeCredentials || []).map((x) => ({ type: x.type, id: da64u(x.id) })) }) });
+      const r = cred.response;
+      await api("passkey/verifica", {
+        sfida: o.sfida,
+        credenziale: { id: cred.id, rawId: b64u(cred.rawId), type: cred.type, response: { clientDataJSON: b64u(r.clientDataJSON), attestationObject: b64u(r.attestationObject), transports: r.getTransports ? r.getTransports() : [] } }
+      });
+    };
+    const arriva = async (codice) => {
+      const f = foglio(L("Il tuo account su gericonews.com", "Your account on gericonews.com"), '<p class="conto-p" role="status">' + L("Controllo il codice…", "Checking the code…") + "</p>");
+      const box = f.d.querySelector(".conto-in");
+      const scrivi = (html, fuoco) => { box.innerHTML = html + '<p class="conto-err" role="alert"></p>'; const b = fuoco && box.querySelector(fuoco); if (b) b.focus({ preventScroll: true }); };
+      let d;
+      try { d = await api("trasloco/usa", { codice }); }
+      catch (e) { scrivi('<p class="conto-p">' + G.esc(spiega(e)) + "</p>"); return; }
+      scrivi('<p class="conto-p">' + L("GERICO adesso sta su gericonews.com. Porti qui l'account di ", "GERICO now lives at gericonews.com. Bring over the account of ") + "<b>" + G.esc(d.nome) + "</b>?</p>" +
+        '<div class="conto-az"><button type="button" class="conto-b primario" data-tr="si">' + L("Porta l'account", "Bring the account") + '</button><button type="button" class="conto-b" data-tr="no">' +
+        L("Non è il mio", "It's not mine") + "</button></div>", "[data-tr='si']");
+      box.addEventListener("click", async (e) => {
+        const b = e.target.closest("[data-tr]");
+        if (!b) return;
+        const k = b.dataset.tr;
+        if (k === "no" || k === "chiudi") { f.chiudi(k === "no" ? "x" : "ok"); return; }
+        b.disabled = true;
+        const er = box.querySelector(".conto-err");
+        if (er) er.textContent = "";
+        try {
+          if (k === "si") {
+            const u = await api("trasloco/usa", { codice, conferma: true });
+            entrato(u.utente);
+            scrivi('<p class="conto-p">' + L("Sei dentro come ", "You're signed in as ") + "<b>" + G.esc(u.utente.nome) + "</b>. " +
+              (passkeyOk() ? L("Ora crea la passkey per gericonews.com: la prossima volta entri con quella. Quella del vecchio indirizzo resta valida là.", "Now create the passkey for gericonews.com: next time you sign in with it. The old address's passkey still works there.")
+                : L("Questo browser non sa creare passkey: crea quella di gericonews.com da Safari, Chrome, Edge o Firefox aggiornati.", "This browser can't create passkeys: create the one for gericonews.com from an up-to-date Safari, Chrome, Edge or Firefox.")) + "</p>" +
+              (passkeyOk() ? '<div class="conto-az"><button type="button" class="conto-b primario" data-tr="passkey">' + L("Crea la passkey", "Create the passkey") + "</button></div>" : ""), "[data-tr='passkey']");
+          } else if (k === "passkey") {
+            await aggiungiPasskey();
+            scrivi('<p class="conto-p" role="status">' + L("Fatto: la passkey per questo indirizzo è pronta.", "Done: the passkey for this address is ready.") + "</p>" +
+              '<div class="conto-az"><button type="button" class="conto-b" data-tr="chiudi">' + L("Chiudi", "Close") + "</button></div>", "[data-tr='chiudi']");
+          }
+        } catch (x) { const e2 = box.querySelector(".conto-err"); if (e2) e2.textContent = spiega(x); }
+        finally { if (b.isConnected) b.disabled = false; }
+      });
+    };
+    // l'arrivo con #trasloco=: il codice esce subito dall'indirizzo (cronologia, segnalibri), una volta per pagina
+    let arrivo = false;
+    const controllaArrivo = () => {
+      if (arrivo) return;
+      arrivo = true;
+      const m = /^#trasloco=([A-Za-z0-9_-]{43})$/.exec(location.hash);
+      if (!m) return;
+      try { history.replaceState(history.state, "", location.pathname + location.search); } catch (e) { /* niente */ }
+      G.afterIntro(() => { arriva(m[1]); });
     };
 
     // ---------- i fogli: proposta e iscrizione, i tuoi dati ----------
@@ -3048,6 +3116,8 @@
           box.innerHTML = '<p class="opt-l" id="opt-conto">' + L("Il tuo account", "Your account") + '</p><div class="menu-links conto-links" role="group" aria-labelledby="opt-conto">' +
             '<div class="conto-chi"><span class="conto-av" aria-hidden="true">' + G.esc((Array.from(String(nota.nome))[0] || "?").toUpperCase()) + "</span><span><b>" + G.esc(nota.nome) + "</b><small>" + L("Entrato con la passkey", "Signed in with a passkey") + "</small></span></div>" +
             (nota.admin ? '<a href="/admin" data-gestionale>' + L("Gestionale", "Dashboard") + "</a>" : "") +
+            (vecchio() ? '<button type="button" data-conto="trasloco">' + L("Porta l'account su gericonews.com", "Move the account to gericonews.com") + "</button>" : "") +
+            (passkeyOk() ? '<button type="button" data-conto="passkey">' + L("Aggiungi una passkey", "Add a passkey") + "</button>" : "") +
             '<button type="button" data-conto="dati">' + L("I tuoi dati", "Your data") + "</button>" +
             '<a href="/api/miei-dati" download="gerico-i-miei-dati.json">' + L("Scarica i tuoi dati", "Download your data") + "</a>" +
             '<button type="button" data-conto="esci">' + L("Esci", "Sign out") + "</button>" +
@@ -3082,6 +3152,8 @@
         try {
           if (k === "accedi") { await accedi(); chiudiMenu(); }
           else if (k === "esci") { await esci(); chiudiMenu(); }
+          else if (k === "trasloco") await trasloca();
+          else if (k === "passkey") { await aggiungiPasskey(); G.toast(L("Passkey aggiunta: puoi entrare anche con questa.", "Passkey added: you can sign in with this one too.")); }
         } catch (x) { errore(spiega(x)); }
         finally { if (b.isConnected) b.disabled = false; }
       });
@@ -3174,6 +3246,7 @@
     });
     const pagina = () => {
       if (!G.CONTI) return;
+      controllaArrivo();
       visita();
       if (G.ls.get(K, null)) { chiedi().catch(() => {}); return; }
       // senza il promemoria nel browser si chiede lo stesso al server, una volta per scheda: se il cookie dell'accesso c'è

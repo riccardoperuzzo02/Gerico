@@ -1,9 +1,10 @@
-"""Il passaggio dell'account dal vecchio indirizzo a gericonews.com, nella pagina: il pulsante nel menu, l'arrivo con il
-codice, la conferma del nome, la passkey nuova (autenticatore virtuale di Chrome). Le API sono finte (page.route).
+"""L'account nella pagina: una passkey in più dal menu (autenticatore virtuale di Chrome), niente più passaggio dal vecchio
+indirizzo, il conteggio della visita. Le API sono finte (page.route).
 
-    python3 -m pytest -q tests/test_trasloco_pagina.py -p no:cacheprovider
+    python3 -m pytest -q tests/test_passkey_pagina.py -p no:cacheprovider
 """
 import json
+import re
 import socket
 import subprocess
 import sys
@@ -51,7 +52,7 @@ def browser():
         b.close()
 
 
-def pagina(browser, base, dentro=False, scaduto=False):
+def pagina(browser, base, dentro=False):
     """una pagina con le API finte: chiamate registra in pg.chiamate [(via, corpo)]"""
     ctx = browser.new_context(viewport={"width": 1280, "height": 900})
     pg = ctx.new_page()
@@ -71,12 +72,6 @@ def pagina(browser, base, dentro=False, scaduto=False):
         pg.chiamate.append((via, corpo))
         if via == "io":
             return route.fulfill(json={"attivo": True, "utente": UTENTE if dentro else None})
-        if via == "trasloco":
-            return route.fulfill(json={"url": base + "/?arrivo=1#trasloco=" + CODICE})
-        if via == "trasloco/usa":
-            if scaduto:
-                return route.fulfill(status=400, json={"errore": "trasloco-scaduto"})
-            return route.fulfill(json={"utente": UTENTE} if (corpo or {}).get("conferma") else {"nome": "Riccardo"})
         if via == "passkey/opzioni":
             return route.fulfill(json={"sfida": "s" * 22, "publicKey": {
                 "challenge": "Y2hhbGxlbmdlLWRpLXByb3ZhLWRpLXRyZW50YWR1ZQ", "rp": {"name": "GERICO", "id": "localhost"},
@@ -96,47 +91,6 @@ def apri_menu(pg):
     expect(pg.locator("#menu")).to_be_visible()
 
 
-def test_dal_vecchio_indirizzo_il_menu_porta_l_account(browser, base):
-    ctx, pg = pagina(browser, base, dentro=True)
-    pg.goto(base + "/index.html")
-    apri_menu(pg)
-    b = pg.get_by_role("button", name="Porta l'account su gericonews.com")
-    expect(b).to_be_visible()
-    b.click()
-    # la pagina va all'indirizzo che ha dato il Worker e lì comincia l'arrivo
-    pg.wait_for_url("**/?arrivo=1*")
-    expect(pg.locator("#conto-d")).to_contain_text("Riccardo")
-    assert ("trasloco", {}) in pg.chiamate
-    ctx.close()
-
-
-def test_arrivo_conferma_e_passkey_nuova(browser, base):
-    ctx, pg = pagina(browser, base)
-    pg.goto(base + "/index.html#trasloco=" + CODICE)
-    foglio = pg.locator("#conto-d")
-    expect(foglio).to_contain_text("Riccardo")
-    # il codice non resta nell'indirizzo (cronologia, segnalibri, chi guarda lo schermo)
-    assert "trasloco" not in pg.url
-    # prima di usarlo si chiede solo di chi è
-    assert pg.chiamate[[c[0] for c in pg.chiamate].index("trasloco/usa")] == ("trasloco/usa", {"codice": CODICE})
-    foglio.get_by_role("button", name="Porta l'account").click()
-    expect(foglio).to_contain_text("Sei dentro come Riccardo")
-    assert ("trasloco/usa", {"codice": CODICE, "conferma": True}) in pg.chiamate
-    foglio.get_by_role("button", name="Crea la passkey").click()
-    expect(foglio).to_contain_text("la passkey per questo indirizzo è pronta")
-    inviata = next(c for v, c in pg.chiamate if v == "passkey/verifica")
-    assert inviata["sfida"] == "s" * 22 and inviata["credenziale"]["response"]["attestationObject"]
-    ctx.close()
-
-
-def test_arrivo_con_un_codice_scaduto(browser, base):
-    ctx, pg = pagina(browser, base, scaduto=True)
-    pg.goto(base + "/index.html#trasloco=" + CODICE)
-    expect(pg.locator("#conto-d")).to_contain_text("scaduto")
-    assert "trasloco" not in pg.url
-    ctx.close()
-
-
 def test_una_passkey_in_piu_dal_menu(browser, base):
     ctx, pg = pagina(browser, base, dentro=True)
     pg.goto(base + "/index.html")
@@ -147,16 +101,26 @@ def test_una_passkey_in_piu_dal_menu(browser, base):
     ctx.close()
 
 
-def test_l_arrivo_con_il_codice_non_e_una_visita(browser, base):
-    # una pagina normale si conta; quella dell'arrivo no: è il passaggio dell'account, prima ancora di entrare
-    ctx, pg = pagina(browser, base)
+def test_il_menu_non_porta_piu_l_account_altrove(browser, base):
+    ctx, pg = pagina(browser, base, dentro=True)
     pg.goto(base + "/index.html")
-    pg.wait_for_timeout(800)
-    assert any(v == "visita" for v, _ in pg.chiamate)
+    apri_menu(pg)
+    expect(pg.get_by_role("button", name="Aggiungi una passkey")).to_be_visible()
+    expect(pg.get_by_role("button", name=re.compile("Porta l'account"))).to_have_count(0)
     ctx.close()
+
+
+def test_un_vecchio_codice_nell_indirizzo_non_apre_niente(browser, base):
+    # chi ha ancora un link con #trasloco= vede la pagina e basta, e la visita si conta come le altre
     ctx, pg = pagina(browser, base)
-    pg.goto(base + "/#trasloco=" + CODICE)
-    expect(pg.locator("#conto-d")).to_contain_text("Riccardo")
-    pg.wait_for_timeout(800)
-    assert not any(v == "visita" for v, _ in pg.chiamate)
+    pg.goto(base + "/index.html#trasloco=" + CODICE)
+    expect(pg.locator("main, #app, body").first).to_be_visible()
+    pg.wait_for_function("() => document.readyState === 'complete'")
+    for _ in range(50):
+        if any(v == "visita" for v, _ in pg.chiamate):
+            break
+        pg.wait_for_timeout(100)
+    assert any(v == "visita" for v, _ in pg.chiamate)
+    assert not any(v.startswith("trasloco") for v, _ in pg.chiamate)
+    expect(pg.locator("#conto-d[open]")).to_have_count(0)
     ctx.close()

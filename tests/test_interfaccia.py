@@ -59,7 +59,9 @@ def barra(browser, base, schema, tema, pagina="/index.html"):
     pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')" + (f";localStorage.setItem('gerico.theme',{json.dumps(json.dumps(tema))})" if tema else "") + "}catch(e){}")
     pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
     pg.goto(base + pagina)
-    pg.wait_for_timeout(400)
+    # i colori della barra li mette lo script della pagina: si aspetta che abbia girato, poi un attimo per i cambi di tema
+    pg.wait_for_function("() => window.G && document.readyState === 'complete'", timeout=5000)
+    pg.wait_for_timeout(300)
     colori = pg.evaluate("() => [...document.querySelectorAll('meta[name=theme-color]')].map(m => m.content.toUpperCase())")
     sfondo = pg.evaluate("() => getComputedStyle(document.body).backgroundColor")
     ctx.close()

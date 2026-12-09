@@ -5,6 +5,7 @@
 Le chiamate a /api/cerca e /api/titolo (il Worker) si fingono con page.route: il sito statico non le ha.
 """
 import json
+import re
 import socket
 import subprocess
 import sys
@@ -93,7 +94,8 @@ def pronto(pg):
 def test_il_campo_resta_in_vista_scorrendo(browser, base, larghezza):
     pg = apri(browser, base, larghezza)
     pg.evaluate("window.scrollTo(0, 2000)")
-    pg.wait_for_timeout(300)
+    # si aspetta che il campo si posi in vista (non un tempo fisso: su una macchina lenta non basterebbe)
+    pg.wait_for_function("() => { const r = document.querySelector('#tq').getBoundingClientRect(); return scrollY > 0 && r.top >= 0 && r.bottom <= 720; }", timeout=5000)
     box = pg.locator("#tq").bounding_box()
     assert box and box["y"] >= 0 and box["y"] + box["height"] <= 720 and box["width"] >= 120, box
     expect(pg.locator("#tq")).to_be_visible()
@@ -175,7 +177,9 @@ def test_scrivere_in_fretta_lascia_i_risultati_dell_ultimo_testo(browser, base):
     pronto(pg)
     for parziale in ["s", "st", "ste", "stel", "stell"]:
         pg.fill("#tq", parziale)
-    pg.wait_for_timeout(900)
+    # il primo risultato è quello dell'ultimo testo, e lo resta (anche dopo le risposte in ritardo dei testi di prima)
+    expect(pg.locator("#tq-l [role=option] .t-o-n").first).to_have_text(re.compile("^Stell"), timeout=5000)
+    pg.wait_for_timeout(600)
     nomi = pg.locator("#tq-l [role=option] .t-o-n").all_inner_texts()
     assert nomi and nomi[0].startswith("Stell"), nomi
     pg.context.close()
@@ -204,7 +208,8 @@ def test_sezioni_e_comandi(browser, base):
     pronto(pg)
     pg.keyboard.type("agenda")
     pg.keyboard.press("Enter")
-    pg.wait_for_timeout(1200)
+    # lo scorrimento fino all'Agenda finisce quando finisce: si aspetta la posizione, non un tempo fisso
+    pg.wait_for_function("() => { const t = document.querySelector('#p-agenda').getBoundingClientRect().top; return t >= 0 && t < 400; }", timeout=6000)
     top = pg.locator("#p-agenda").bounding_box()["y"]
     assert 0 <= top < 400, top
     pg.context.close()

@@ -251,47 +251,7 @@ async function registraVerifica(c) {
   return json({ utente: profilo(u), nuovo: true }, 200, { "Set-Cookie": cookieSessione(tok) });
 }
 
-// ---------- il passaggio al dominio nuovo ----------
-// Dal 9 dicembre 2026 GERICO sta su gericonews.com. Le passkey valgono solo sull'indirizzo dove sono nate, quindi chi ha un
-// account lo porta così: sul vecchio indirizzo, già dentro, chiede un codice (casuale, salvato solo come hash, vale 10
-// minuti e una volta sola); la pagina lo porta su gericonews.com nel frammento dell'indirizzo (#, non arriva ai server);
-// lì, dopo che la persona conferma il nome dell'account, il codice diventa l'accesso allo stesso account (stesso id,
-// amministratore e preferenze come prima) e la pagina propone la passkey nuova. La vecchia continua a valere sul vecchio
-// indirizzo. (env.INDIRIZZO serve alle prove in locale)
-const INDIRIZZO = "https://gericonews.com";
-const TRASLOCO_MS = 10 * 60 * 1000;
-async function trasloco(c) {
-  const s = await c.serveAccesso();
-  await c.limite("trasloco", 5);
-  const nuovo = c.env.INDIRIZZO || INDIRIZZO;
-  if (c.origine === nuovo) throw new Fallito(400, "gia-qui");
-  const codice = b64u(casuali(32));
-  await c.db.prepare("INSERT INTO sfide (id, sfida, tipo, dati, scade) VALUES (?1, '', 'trasloco', ?2, ?3)")
-    .bind(await sha256hex(codice), JSON.stringify({ utente: s.utente.id }), c.ora + TRASLOCO_MS).run();
-  return json({ url: nuovo + "/#trasloco=" + codice });
-}
-// senza «conferma» il codice dice solo di chi è l'account, e resta valido; con «conferma» si usa e apre la sessione
-async function traslocoUsa(c) {
-  await c.limite("trasloco-usa", 10);
-  await c.limite("trasloco-usa", 100, true);
-  if (c.origine !== (c.env.INDIRIZZO || INDIRIZZO)) throw new Fallito(404, "non-trovato");
-  const b = await c.corpo(500);
-  if (typeof b.codice !== "string" || !/^[A-Za-z0-9_-]{43}$/.test(b.codice)) throw new Fallito(400, "trasloco-scaduto");
-  const hash = await sha256hex(b.codice);
-  const r = b.conferma === true
-    ? await c.db.prepare("DELETE FROM sfide WHERE id = ?1 AND tipo = 'trasloco' RETURNING dati, scade").bind(hash).first()
-    : await c.db.prepare("SELECT dati, scade FROM sfide WHERE id = ?1 AND tipo = 'trasloco'").bind(hash).first();
-  if (!r || r.scade < c.ora) throw new Fallito(400, "trasloco-scaduto");
-  const u = await c.db.prepare("SELECT * FROM utenti WHERE id = ?1").bind(JSON.parse(r.dati).utente).first();
-  if (!u) throw new Fallito(400, "trasloco-scaduto");
-  if (b.conferma !== true) return json({ nome: u.nome });
-  const { tok, st } = await nuovaSessione(c, u.id);
-  await c.db.batch([st, c.db.prepare("UPDATE utenti SET ultimo = ?1 WHERE id = ?2").bind(c.ora, u.id)]);
-  u.ultimo = c.ora;
-  return json({ utente: profilo(u) }, 200, { "Set-Cookie": cookieSessione(tok) });
-}
-
-// ---------- una passkey in più per l'account di chi è dentro (dopo il passaggio, o su un altro dispositivo) ----------
+// ---------- una passkey in più per l'account di chi è dentro (per un altro dispositivo o un altro gestore di passkey) ----------
 async function passkeyOpzioni(c) {
   const s = await c.serveAccesso();
   await c.limite("passkey", 10);
@@ -756,8 +716,6 @@ const ROTTE = {
   "POST /api/registra/verifica": registraVerifica,
   "POST /api/accedi/opzioni": accediOpzioni,
   "POST /api/accedi/verifica": accediVerifica,
-  "POST /api/trasloco": trasloco,
-  "POST /api/trasloco/usa": traslocoUsa,
   "POST /api/passkey/opzioni": passkeyOpzioni,
   "POST /api/passkey/verifica": passkeyVerifica,
   "POST /api/esci": esci,

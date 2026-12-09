@@ -1,13 +1,132 @@
 {
  "code": "US",
- "asOf": "2026-12-09T11:17:34+00:00",
+ "asOf": "2026-12-09T13:17:34+00:00",
  "items": [
+  {
+   "source": "CBS News",
+   "title": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
+   "desc": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
+   "url": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/",
+   "at": "2026-12-09T13:15:45+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Why this investment could be a 'safe harbor'",
+   "desc": "Healthcare real estate is seeing a new wave of investment, as vacancies drop and demand rises.",
+   "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
+   "at": "2026-12-09T13:11:06+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+   "desc": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+   "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+   "at": "2026-12-09T13:10:34+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+   "desc": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+   "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+   "at": "2026-12-09T13:00:01+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+   "desc": "Cybersecurity experts say that hackers who compromised hundreds of water treatment facilities across the U.S. over the summer hit thousands of industrial devices in more than two dozen countries.",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+   "at": "2026-12-09T13:00:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+   "desc": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+   "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+   "at": "2026-12-09T12:52:46+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "desc": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
+   "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "at": "2026-12-09T12:51:21+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
+   "desc": "Inventiva delayed Phase 3 results for its liver drug lanifibranor beyond the fourth quarter after noting that biopsy readings could not be reliably interpreted.",
+   "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
+   "at": "2026-12-09T12:44:52+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "desc": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "at": "2026-12-09T12:26:13+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "desc": "AI is accelerating cyberattacks and wealthy households are not prepared for it.",
+   "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+   "at": "2026-12-09T12:23:48+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+   "desc": "Oracle options are implying an historically large move when it reports next week",
+   "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+   "at": "2026-12-09T12:21:29+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "The Wide Lens of The Times’s First Black Photographer",
+   "desc": "Don Hogan Charles endured racism to capture defining images of both the civil rights era and everyday Black life.",
+   "url": "https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-charles.html",
+   "at": "2026-12-09T12:18:56+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+   "desc": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+   "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+   "at": "2026-12-09T12:10:33+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+   "desc": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+   "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+   "at": "2026-12-09T12:00:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+   "desc": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
+   "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "at": "2026-12-09T12:00:02+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
    "desc": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
    "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
-   "at": "2026-12-09T11:08:17+00:00"
+   "at": "2026-12-09T11:39:59+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Supreme Court weighing Trump's \"third-country\" deportation policy",
+   "desc": "The Supreme Court is hearing arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
+   "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
+   "at": "2026-12-09T11:23:41+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Man accused in death of woman found hanging from tree is released",
+   "desc": "Eric Clark was one of three men charged in the death of 29-year-old Tasia Fortune, whose body was found Aug. 3 in the tree behind a vacant house.",
+   "url": "https://www.cbsnews.com/news/tasia-fortune-death-judge-orders-release-man-accused-woman-hanging-tree/",
+   "at": "2026-12-09T11:18:57+00:00"
   },
   {
    "source": "CNBC",
@@ -29,13 +148,6 @@
    "desc": "The Supreme Court is hearing a case that will determine the rights people have to due process when being deported to countries that they are not from. Our Supreme Court reporter Abbie VanSickle explains the case.",
    "url": "https://www.nytimes.com/video/us/politics/100000011324112/what-is-somebody-who-is-deported-to-a-third-country-entitled-to.html",
    "at": "2026-12-09T10:49:59+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-   "desc": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
-   "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-   "at": "2026-12-09T10:48:36+00:00"
   },
   {
    "source": "CNBC",
@@ -81,13 +193,6 @@
   },
   {
    "source": "New York Times",
-   "title": "The Wide Lens of The Times’s First Black Photographer",
-   "desc": "Don Hogan Charles endured racism to capture defining images of both the civil rights era and everyday Black life.",
-   "url": "https://www.nytimes.com/2026/12/09/us/nyt-first-black-photographer-don-hogan-charles.html",
-   "at": "2026-12-09T10:02:57+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "What to Know About Trump’s Third-Country Deportations",
    "desc": "The Supreme Court will weigh the legality of a tactic that is central to the Trump administration’s mass deportation campaign.",
    "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
@@ -116,23 +221,16 @@
   },
   {
    "source": "NPR",
+   "title": "Are you shopping for ACA health insurance? Tell us about your experience",
+   "desc": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year.",
+   "url": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+   "at": "2026-12-09T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
    "title": "As prices for new drugs soar, patients face tough choices",
    "desc": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patients?",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
-   "at": "2026-12-09T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
-   "desc": "The Supreme Court will weigh the legality of the Trump administration's policy on deporting migrants to countries where they have no prior ties; immigration advocates warn of torture and abuse.",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
-   "at": "2026-12-09T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "The best games of 2026, picked by NPR's staff",
-   "desc": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
    "at": "2026-12-09T10:00:00+00:00"
   },
   {
@@ -158,9 +256,16 @@
   },
   {
    "source": "NPR",
-   "title": "Are you shopping for ACA health insurance? Tell us about your experience",
-   "desc": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year.",
-   "url": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+   "title": "The best games of 2026, picked by NPR's staff",
+   "desc": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+   "at": "2026-12-09T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+   "desc": "The Supreme Court will weigh the legality of the Trump administration's policy on deporting migrants to countries where they have no prior ties; immigration advocates warn of torture and abuse.",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
    "at": "2026-12-09T10:00:00+00:00"
   },
   {
@@ -169,13 +274,6 @@
    "desc": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
    "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
    "at": "2026-12-09T08:47:51+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "desc": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-   "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "at": "2026-12-09T08:47:35+00:00"
   },
   {
    "source": "NPR",
@@ -190,13 +288,6 @@
    "desc": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
    "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
    "at": "2026-12-09T06:52:16+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
-   "desc": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-   "at": "2026-12-09T06:49:16+00:00"
   },
   {
    "source": "CNBC",
@@ -220,13 +311,6 @@
    "at": "2026-12-09T04:59:38+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "How ChatGPT helped fuel the Tumbler Ridge shooter's violent fantasies",
-   "desc": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
-   "url": "https://www.cbsnews.com/news/chatgpt-fueled-tumbler-ridge-shooter/",
-   "at": "2026-12-09T04:55:34+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Plan for Biden Presidential Center Meets Pushback From Wilmington Library",
    "desc": "A day after the mayor of Wilmington, Del., announced that the former president’s library foundation had settled on the city’s public library as a site, that institution’s board expressed opposition.",
@@ -246,13 +330,6 @@
    "desc": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
    "at": "2026-12-09T03:22:14+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-   "desc": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-   "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-   "at": "2026-12-09T03:01:08+00:00"
   },
   {
    "source": "CNBC",
@@ -288,13 +365,6 @@
    "desc": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
    "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
    "at": "2026-12-09T01:21:24+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-   "desc": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
-   "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-   "at": "2026-12-09T01:05:27+00:00"
   },
   {
    "source": "CBS News",
@@ -407,13 +477,6 @@
    "desc": "Democrats have vowed to pass a stock trading ban early in the next Congress if Republicans fail to do so.",
    "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
    "at": "2026-12-08T23:29:03+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
-   "desc": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-   "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "at": "2026-12-08T23:19:51+00:00"
   },
   {
    "source": "New York Times",
@@ -568,69 +631,6 @@
    "desc": "Principal Financial, which manages retirement plans for millions of workers, said it has no firm timeline for restoring access to its systems.",
    "url": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/",
    "at": "2026-12-08T20:40:45+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-   "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-   "at": "2026-12-08T20:26:50+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?",
-   "desc": "A recent poll found Alexandria Ocasio-Cortez was viewed more favorably than either of New York’s sitting senators.",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-polls-popularity.html",
-   "at": "2026-12-08T20:21:03+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-   "desc": "In the wake of \"suspicious activity,\" Principal Financial Group took systems offline. Experts explain how to protect a nest egg from cybersecurity threats.",
-   "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-   "at": "2026-12-08T20:09:30+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-   "desc": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.",
-   "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-   "at": "2026-12-08T20:01:35+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-   "desc": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
-   "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-   "at": "2026-12-08T19:59:07+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "White House communications director Steven Cheung to step down",
-   "desc": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
-   "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
-   "at": "2026-12-08T19:52:18+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-   "desc": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
-   "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-   "at": "2026-12-08T19:52:12+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Record-breaking shark named Magnus tracked off North Carolina coast",
-   "desc": "The shark was named Magnus, which derives from the Latin word for great, as a nod to its massive size, research organization OCEARCH said.",
-   "url": "https://www.cbsnews.com/news/record-breaking-shark-magnus-north-carolina-ocearch/",
-   "at": "2026-12-08T19:47:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Supreme Court to weigh Trump's \"third-country\" deportation policy",
-   "desc": "The Supreme Court will hear arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
-   "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
-   "at": "2026-12-08T19:44:24+00:00"
   }
  ]
 }

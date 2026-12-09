@@ -188,7 +188,7 @@ REF = re.compile(r'\b(?:src|href)="([^"]+)"')
 
 def check_pages(site):
     versions = {}
-    pages = sorted(glob.glob(os.path.join(site, "*.html")) + glob.glob(os.path.join(site, "s", "*.html")))
+    pages = sorted(glob.glob(os.path.join(site, "*.html")) + glob.glob(os.path.join(site, "s", "*.html")) + glob.glob(os.path.join(site, "en", "s", "*.html")))
     # il gestionale non sta in site/: lo manda il Worker (worker/admin.html), ma usa gli stessi file e la stessa versione
     admin = os.path.join(os.path.dirname(os.path.abspath(site)), "worker", "admin.html")
     if os.path.exists(admin):

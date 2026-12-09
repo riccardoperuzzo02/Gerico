@@ -1,0 +1,293 @@
+"""Le pagine per i motori di ricerca (scripts/share_pages.py): titoli, descrizioni, lingua inglese, sitemap, llms.txt.
+
+Uso: python3 -m pytest -q tests/test_share_pages.py -p no:cacheprovider
+Ogni prova costruisce un sito finto in una cartella temporanea con un'edizione di tre storie e le loro traduzioni."""
+import json
+import os
+import re
+import sys
+import types
+from html import unescape
+
+import pytest
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(QUI, "..", "scripts"))
+
+# le anteprime (Pillow, caratteri) non servono qui: senza, le pagine usano l'immagine di GERICO
+sys.modules["anteprime"] = types.SimpleNamespace(anteprime=lambda site, storie, tenere: {})
+
+import share_pages  # noqa: E402
+from traduci import impronta  # noqa: E402
+
+BASE = "https://gerico.test"
+
+TITOLO_LUNGO = "Ucraina: il Cremlino non prevede altri negoziati con Kyiv prima di Capodanno"
+TITOLO_CORTO = "Borse europee in calo dopo i dati sull'inflazione"
+SOMMARIO_A = ("Il portavoce di Putin dice che non ci sono incontri concordati con Kyiv entro la fine dell'anno. "
+              "A Londra Zelensky sostiene che la Russia si trova in difficoltà sul campo e chiede più aiuti agli alleati europei.")
+ARTICOLO_A = "Il Cremlino non prevede un altro round di negoziati.\n\nLo ha detto il portavoce lunedì 7 dicembre."
+PARERE_A = "È certo che Mosca non ha fissato date per nuovi incontri."
+APERTE_A = ["Si terrà un nuovo round prima della fine dell'anno?"]
+
+EN = {
+    TITOLO_LUNGO: "Ukraine: Kremlin foresees no further talks with Kyiv before New Year",
+    SOMMARIO_A: "Putin's spokesman says no meetings with Kyiv are planned before the end of the year.",
+    ARTICOLO_A: "The Kremlin does not foresee another round of talks.\n\nThe spokesman said so on Monday 7 December.",
+    PARERE_A: "It is certain that Moscow has set no dates for new meetings.",
+    APERTE_A[0]: "Will a new round be held before the end of the year?",
+    "La dichiarazione sui negoziati.": "The statement on the talks.",
+    TITOLO_CORTO: "European stocks fall after inflation data",
+    "Le Borse chiudono in calo.": "Stock markets close lower.",
+    "Le Borse chiudono in calo.\n\nPesa l'inflazione.": "Stock markets close lower.\n\nInflation weighs.",
+}
+
+
+def storia(sid, titolo, sommario, articolo, **kw):
+    s = {"id": sid, "title": titolo, "summary": sommario, "article": articolo, "section": "mondo", "rank": 1,
+         "firstSeen": "2026-12-07T13:21:16+01:00", "updated": "2026-12-07T13:21:16+01:00", "sources": [], "facts": []}
+    s.update(kw)
+    return s
+
+
+@pytest.fixture
+def sito(tmp_path):
+    site = tmp_path / "site"
+    (site / "data" / "tr").mkdir(parents=True)
+    (site / "s").mkdir()
+    (site / "index.html").write_text(
+        '<!doctype html><html lang="it"><head><meta property="og:url" content="' + BASE + '/">'
+        '<link rel="stylesheet" href="assets/css/gerico.css?v=20261209-1"></head><body><!--storie--><!--/storie--></body></html>',
+        encoding="utf-8")
+    (site / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
+    a = storia("2026-12-07-ua-cremlino", TITOLO_LUNGO, SOMMARIO_A, ARTICOLO_A, view=PARERE_A, open=APERTE_A, themes=["ucraina"],
+               tags=["Ucraina"], sources=[{"name": "ANSA", "url": "https://www.ansa.it/x", "angle": "La dichiarazione sui negoziati."}])
+    b = storia("2026-12-07-borse-inflazione", TITOLO_CORTO, "Le Borse chiudono in calo.", "Le Borse chiudono in calo.\n\nPesa l'inflazione.",
+               section="mercati", rank=2)
+    # la terza storia non ha ancora la traduzione: niente pagina inglese
+    c = storia("2026-12-07-it-senza-traduzione", "Una storia appena uscita e non ancora tradotta in inglese",
+               "Il sommario non tradotto.", "L'articolo non tradotto.", section="italia", rank=3)
+    ed = {"generatedAt": "2026-12-07T13:30:00+01:00", "themes": [{"id": "ucraina", "label": "Ucraina"}], "stories": [a, b, c], "archive": []}
+    (site / "data" / "edition.json").write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
+    (site / "data" / "tr" / "en.json").write_text(json.dumps({impronta(k): v for k, v in EN.items()}, ensure_ascii=False), encoding="utf-8")
+    return site
+
+
+def leggi(path):
+    return open(path, encoding="utf-8").read()
+
+
+def jsonld(html, tipo):
+    for blocco in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+        j = json.loads(blocco)
+        for x in j.get("@graph", [j]):
+            if x.get("@type") == tipo:
+                return x
+    return None
+
+
+def test_titolo_lungo_senza_marchio_e_corto_con_marchio(sito):
+    share_pages.main(str(sito))
+    lungo = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+    corto = leggi(sito / "s" / "2026-12-07-borse-inflazione.html")
+    assert f"<title>{TITOLO_LUNGO}</title>" in lungo
+    assert f"<title>{TITOLO_CORTO} · GERICO</title>".replace("'", "&#x27;") in corto
+
+
+def test_descrizione_al_massimo_155_caratteri(sito):
+    share_pages.main(str(sito))
+    html = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+    desc = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
+    assert len(desc) <= 155 and desc.endswith("…")
+    og = unescape(re.search(r'<meta property="og:description" content="([^"]*)"', html).group(1))
+    assert len(og) > 155
+
+
+def test_link_senza_rimandi(sito):
+    share_pages.main(str(sito))
+    html = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+    assert 'href="/come-funziona"' in html and 'href="/privacy"' in html
+    assert 'href="/storia?id=2026-12-07-ua-cremlino"' in html
+    assert not re.findall(r'href="[^"]*\.html', html)
+
+
+def test_il_parere_di_gerico_nella_pagina(sito):
+    share_pages.main(str(sito))
+    html = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+    assert "Il parere di GERICO" in html and PARERE_A in html
+
+
+def test_briciole_con_il_tema_o_con_il_mese(sito):
+    share_pages.main(str(sito))
+    a = jsonld(leggi(sito / "s" / "2026-12-07-ua-cremlino.html"), "BreadcrumbList")
+    assert [x["name"] for x in a["itemListElement"]] == ["GERICO", "Ucraina", TITOLO_LUNGO]
+    assert a["itemListElement"][1]["item"] == BASE + "/tema/ucraina"
+    b = jsonld(leggi(sito / "s" / "2026-12-07-borse-inflazione.html"), "BreadcrumbList")
+    assert [x["name"] for x in b["itemListElement"]][:2] == ["GERICO", "Dicembre 2026"]
+    assert b["itemListElement"][1]["item"] == BASE + "/archivio-2026-12"
+
+
+def test_pagina_inglese_con_hreflang(sito):
+    share_pages.main(str(sito))
+    en = leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html")
+    assert '<html lang="en"' in en
+    assert EN[TITOLO_LUNGO] in en and EN[SOMMARIO_A] in en and "The spokesman said so on Monday 7 December." in en
+    assert f'<link rel="canonical" href="{BASE}/en/s/2026-12-07-ua-cremlino">' in en
+    for lingua, path in (("it", "/s/"), ("en", "/en/s/"), ("x-default", "/s/")):
+        assert f'<link rel="alternate" hreflang="{lingua}" href="{BASE}{path}2026-12-07-ua-cremlino">' in en
+    assert "What is not known yet" in en and EN[APERTE_A[0]] in en
+    assert "GERICO's view" in en and EN[PARERE_A] in en
+    assert "The statement on the talks." in en
+    assert "Articles written with artificial intelligence, synthetic voice" in en
+    assert "Edited by" in en and 'href="/storia?id=2026-12-07-ua-cremlino&amp;lang=en"' in en
+    art = jsonld(en, "NewsArticle")
+    assert art["inLanguage"] == "en" and art["headline"] == EN[TITOLO_LUNGO]
+    assert art["translationOfWork"]["@id"] == BASE + "/s/2026-12-07-ua-cremlino"
+    # niente italiano rimasto nella pagina inglese
+    assert "Cosa non si sa ancora" not in en and "Nessun consiglio" not in en
+
+
+def test_pagina_italiana_rimanda_all_inglese(sito):
+    share_pages.main(str(sito))
+    it = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+    assert f'<link rel="alternate" hreflang="en" href="{BASE}/en/s/2026-12-07-ua-cremlino">' in it
+    assert f'<link rel="alternate" hreflang="it" href="{BASE}/s/2026-12-07-ua-cremlino">' in it
+    assert jsonld(it, "NewsArticle")["workTranslation"]["@id"] == BASE + "/en/s/2026-12-07-ua-cremlino"
+
+
+def test_senza_traduzione_niente_pagina_inglese(sito):
+    share_pages.main(str(sito))
+    assert not (sito / "en" / "s" / "2026-12-07-it-senza-traduzione.html").exists()
+    it = leggi(sito / "s" / "2026-12-07-it-senza-traduzione.html")
+    assert "hreflang" not in it
+
+
+def test_pagina_inglese_resta_se_la_traduzione_nuova_manca(sito):
+    share_pages.main(str(sito))
+    path = sito / "en" / "s" / "2026-12-07-ua-cremlino.html"
+    prima = leggi(path)
+    # la storia cambia: il testo nuovo non è ancora tradotto
+    ed = json.loads(leggi(sito / "data" / "edition.json"))
+    ed["stories"][0]["article"] = "Un articolo nuovo, non ancora tradotto."
+    (sito / "data" / "edition.json").write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
+    share_pages.main(str(sito))
+    assert leggi(path) == prima
+    assert 'hreflang="en"' in leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+
+
+def test_altre_notizie_in_inglese_solo_verso_pagine_inglesi(sito):
+    share_pages.main(str(sito))
+    en = leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html")
+    assert 'href="/en/s/2026-12-07-borse-inflazione"' in en and EN[TITOLO_CORTO] in en
+    assert "2026-12-07-it-senza-traduzione" not in en
+
+
+def test_sitemap_con_inglese_e_date(sito):
+    share_pages.main(str(sito))
+    sm = leggi(sito / "sitemap.xml")
+    assert f"<loc>{BASE}/en/s/2026-12-07-ua-cremlino</loc>" in sm
+    assert "2026-12-07-it-senza-traduzione" not in sm.split("/en/s/", 1)[-1].split("</loc>")[0]
+    for p in ("/archivio", "/archivio-2026-12", "/tema/ucraina"):
+        assert re.search(rf"<loc>{re.escape(BASE + p)}</loc><lastmod>2026-12-07T13:21:16\+01:00</lastmod>", sm), p
+
+
+def test_sitemap_notizie_fresche_anche_in_inglese(sito):
+    from datetime import datetime, timedelta, timezone
+    ora = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat(timespec="seconds")
+    ed = json.loads(leggi(sito / "data" / "edition.json"))
+    for s in ed["stories"]:
+        s["firstSeen"] = s["updated"] = ora
+    (sito / "data" / "edition.json").write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
+    share_pages.main(str(sito))
+    sm = leggi(sito / "sitemap.xml")
+    riga = re.search(rf"<url><loc>{re.escape(BASE)}/en/s/2026-12-07-ua-cremlino</loc>.*?</url>", sm).group(0)
+    assert "<news:language>en</news:language>" in riga and f"<news:title>{EN[TITOLO_LUNGO]}</news:title>" in riga
+
+
+def test_llms_txt(sito):
+    share_pages.main(str(sito))
+    llms = leggi(sito / "llms.txt")
+    assert llms.startswith("# GERICO\n\n> ")
+    assert f"[{TITOLO_LUNGO}]({BASE}/s/2026-12-07-ua-cremlino)" in llms
+    assert f"({BASE}/en/s/2026-12-07-ua-cremlino)" in llms
+    assert f"({BASE}/come-funziona)" in llms and f"({BASE}/llms-full.txt)" in llms
+    full = leggi(sito / "llms-full.txt")
+    assert "Lo ha detto il portavoce lunedì 7 dicembre." in full and PARERE_A in full
+
+
+def test_pagine_vecchie_prendono_i_link_nuovi(sito):
+    vecchia = sito / "s" / "2026-11-01-vecchia.html"
+    vecchia.write_text('<html><head><link rel="stylesheet" href="/assets/css/gerico.css?v=1"></head><body>'
+                       '<p class="s-apri"><a class="conto-b primario" href="/storia.html?id=2026-11-01-vecchia">Apri</a></p>'
+                       '<p class="foot-line"><a href="/come-funziona.html">Come funziona</a><a href="/privacy.html">Privacy</a></p></body></html>',
+                       encoding="utf-8")
+    share_pages.main(str(sito))
+    html = leggi(vecchia)
+    assert 'href="/storia?id=2026-11-01-vecchia"' in html
+    assert 'href="/come-funziona"' in html and 'href="/privacy"' in html
+
+
+def test_pensiero_titolo_descrizione_e_link(tmp_path):
+    import pensiero
+    db, site = tmp_path / "db", tmp_path / "site"
+    (db / "pensiero").mkdir(parents=True)
+    (site / "data").mkdir(parents=True)
+    (site / "index.html").write_text(f'<meta property="og:url" content="{BASE}/"><link href="assets/css/gerico.css?v=1">', encoding="utf-8")
+    lungo = "Il milione di auto lo promette solo chi non le costruisce, e lo sa bene"
+    (db / "pensiero" / "2026-12-08.json").write_text(json.dumps({
+        "date": "2026-12-08", "asOf": "2026-12-08T08:42:35+01:00", "title": lungo, "tema": "Stellantis",
+        "summary": "Il secondo turno di Mirafiori era fatto di interinali, quindi la promessa di un milione di auto pesa su chi non ha "
+                   "deciso niente e su chi ogni mattina entra in fabbrica senza sapere fino a quando.",
+        "text": "Un testo.\n\nUn altro paragrafo."}, ensure_ascii=False), encoding="utf-8")
+    pensiero.main(str(db), str(site))
+    html = leggi(site / "pensiero" / "2026-12-08.html")
+    assert f"<title>{lungo}</title>" in html
+    desc = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
+    assert len(desc) <= 155
+    assert 'href="/come-funziona"' in html and 'href="/privacy"' in html and ".html" not in "".join(re.findall(r'href="[^"]*"', html))
+    assert "<title>Il pensiero del giorno · GERICO</title>" in leggi(site / "pensiero.html")
+
+
+def test_cambio_di_indirizzo_rifa_tutte_le_pagine(tmp_path):
+    import subprocess
+    site = tmp_path / "site"
+    (site / "s").mkdir(parents=True)
+    (site / "en" / "s").mkdir(parents=True)
+    (site / "index.html").write_text(f'<head><meta property="og:url" content="{BASE}/">\n<link rel="canonical" href="{BASE}/">\n'
+                                     f'<meta property="og:image" content="{BASE}/assets/img/og-gerico.png">'
+                                     f'<script type="application/ld+json">{{"url":"{BASE}/"}}</script></head>', encoding="utf-8")
+    (site / "s" / "x.html").write_text(f'<link rel="canonical" href="{BASE}/s/x">', encoding="utf-8")
+    (site / "en" / "s" / "x.html").write_text(f'<link rel="alternate" hreflang="it" href="{BASE}/s/x">', encoding="utf-8")
+    (site / "sitemap.xml").write_text(f"<loc>{BASE}/s/x</loc>", encoding="utf-8")
+    (site / "llms.txt").write_text(f"- [x]({BASE}/s/x)", encoding="utf-8")
+    nuovo = "https://gerico.example"
+    # la cartella del sito come secondo argomento: senza, lo script lavorerebbe sul sito vero
+    subprocess.run([sys.executable, os.path.join(QUI, "..", "scripts", "set_site_url.py"), nuovo, str(site)], check=True, capture_output=True)
+    for f in ("index.html", "s/x.html", "en/s/x.html", "sitemap.xml", "llms.txt"):
+        testo = leggi(site / f)
+        assert BASE not in testo and nuovo in testo, f
+
+
+def test_pagine_vecchie_prendono_titolo_descrizione_e_percorso(sito):
+    sid = "2026-11-20-ua-kiev-ponti-attacco"
+    titolo = "Ucraina: attacco russo ai ponti di Kiev nella notte, la città resta senza metropolitana per ore"
+    desc = ("Nella notte i droni russi hanno colpito due ponti sul Dnipro e la rete elettrica della capitale. Le autorità dicono che "
+            "la metropolitana resterà chiusa fino a sera e che non ci sono vittime tra i civili, ma i danni…")
+    ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": titolo, "inLanguage": "it",
+          "mainEntityOfPage": {"@type": "WebPage", "@id": f"{BASE}/s/{sid}"}, "author": {"@type": "Organization", "name": "GERICO", "url": BASE + "/"}}
+    (sito / "s" / f"{sid}.html").write_text(
+        f'<html><head><title>{titolo} · GERICO</title>\n<meta name="description" content="{desc}">\n'
+        f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body></body></html>', encoding="utf-8")
+    (sito / "data" / "archivio.json").write_text(json.dumps({"temi": {"ucraina": "Ucraina"}, "storie": [
+        {"id": sid, "t": titolo, "s": desc, "sec": "mondo", "d": "2026-11-20T08:00:00+01:00", "u": "2026-11-20T08:00:00+01:00", "th": ["ucraina"]}]},
+        ensure_ascii=False), encoding="utf-8")
+    share_pages.main(str(sito))
+    html = leggi(sito / "s" / f"{sid}.html")
+    assert f"<title>{titolo}</title>" in html
+    assert len(unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))) <= 155
+    bc = jsonld(html, "BreadcrumbList")
+    assert [x["name"] for x in bc["itemListElement"]] == ["GERICO", "Ucraina", titolo]
+    assert jsonld(html, "NewsArticle")["author"]["url"] == BASE + "/come-funziona"
+    # rifare il giro non cambia più niente
+    share_pages.main(str(sito))
+    assert leggi(sito / "s" / f"{sid}.html") == html

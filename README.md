@@ -128,7 +128,7 @@ Add, tipo Secret): `ADMIN_TOKEN`, il codice che l'amministratore scrive una volt
 passkey (poi si può togliere), e `STATS_SALT`, una stringa casuale lunga da cui nasce il sale di ogni giorno per contare i
 visitatori unici. Le tabelle le crea il Worker alla prima richiesta (`worker/schema.sql`).
 In alternativa funziona anche Cloudflare Pages: Framework preset `None`, Build command `exit 0`, Build output directory `site`.
-Quando il sito ha il suo indirizzo: `python3 scripts/set_site_url.py https://<indirizzo>` e push.
+Quando il sito ha il suo indirizzo: `python3 scripts/set_site_url.py https://<indirizzo>` e push. Lo script cambia l'indirizzo vecchio anche nelle pagine scritte dalla pipeline (storie, temi, archivio, pensieri), nella sitemap, nel feed e in llms.txt. Poi: aggiungere il dominio in Search Console e in Bing Webmaster Tools, mandare la sitemap nuova e avviare a mano il workflow «Motori di ricerca». In `site/_headers` una regola con l'indirizzo intero (`https://gerico.financialnews.workers.dev/*`) vale solo per il vecchio indirizzo, se un giorno servisse.
 
 ## Motori di ricerca
 
@@ -137,6 +137,21 @@ Ogni storia ha una pagina scritta in HTML, `site/s/<id>.html`, con l'articolo in
 pubblicazione insieme a `sitemap.xml` (con i campi di Google News per le storie delle ultime 48 ore), a `feed.xml` (RSS) e
 all'elenco dei titoli in `index.html` per chi non esegue lo script. `storia.html?id=` resta la storia dentro l'app e indica
 come canonica la pagina in `/s/`.
+
+La pagina di una storia ha come titolo il titolo della notizia, con « · GERICO» solo se il tutto sta in 65 caratteri (Google
+taglia verso i 60 e il nome del sito lo mostra già sopra il risultato); la descrizione sta in 155 caratteri. Nei dati strutturati
+c'è anche il percorso (GERICO › tema della storia, o il mese dell'archivio) che Google mostra al posto dell'indirizzo, e nella
+pagina «Il parere di GERICO», come nell'app.
+
+Ogni storia ha anche la pagina in inglese, `site/en/s/<id>.html`, appena `data/tr/en.json` ha il titolo, il sommario e
+l'articolo tradotti (il workflow «Traduzione» parte dopo ogni giro: la pagina inglese nasce al giro dopo). Le due pagine si
+indicano a vicenda con hreflang e la sitemap ha entrambe. Se una storia cambia e il testo nuovo non è ancora tradotto, la
+pagina inglese resta com'era fino alla traduzione.
+
+Per gli assistenti come ChatGPT, Perplexity e Claude, `share_pages.py` scrive `llms.txt` (cos'è GERICO, le pagine principali,
+le storie di oggi in italiano e in inglese, i temi) e `llms-full.txt` (il testo intero delle storie in prima pagina). Google
+non li mostra tra i risultati (`X-Robots-Tag: noindex` in `_headers`). robots.txt lascia entrare tutti i motori e tutti gli
+assistenti.
 
 Le storie restano anche quando escono dall'edizione: `share_pages.py` tiene l'indice `data/archivio.json` (le storie con una
 pagina in `/s/`, i temi) e ne fa l'archivio statico, un mese per pagina e una pagina per ogni tema con almeno tre storie, tutti

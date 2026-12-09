@@ -4,7 +4,7 @@
 //  - dati (/data): prima la rete, poi la copia
 //  - file del sito con la versione (?v=) e caratteri: la copia, che non cambia mai (una versione nuova ha un indirizzo nuovo)
 //  - immagini: la copia se c'è, altrimenti la rete (e se ne tiene un numero limitato)
-const V = "20261126-2";
+const V = "20261209-1";
 const STATICI = "gerico-statici-" + V, CARATTERI = "gerico-caratteri", PAGINE = "gerico-pagine", DATI = "gerico-dati", IMMAGINI = "gerico-immagini";
 const TENUTE = [STATICI, CARATTERI, PAGINE, DATI, IMMAGINI];
 const PRIMA = ["/", "/storia", "/offline.html", "/assets/css/gerico.css?v=" + V, "/assets/js/common.js?v=" + V, "/assets/js/home.js?v=" + V, "/assets/js/story.js?v=" + V];
@@ -91,7 +91,7 @@ self.addEventListener("fetch", (e) => {
   if (u.origin !== self.location.origin) return;
   const p = u.pathname;
   if (p.startsWith("/api/") || p === "/admin" || p.startsWith("/admin/") || p.startsWith("/audio/") || p === "/sw.js" || req.headers.has("range")) return;
-  if (req.mode === "navigate" || req.destination === "document" || p.endsWith(".html") || p.startsWith("/s/") || p.startsWith("/tema/") || GUSCI.has(p) || /^\/(archivio|glossario)/.test(p)) {
+  if (req.mode === "navigate" || req.destination === "document" || p.endsWith(".html") || p.startsWith("/s/") || p.startsWith("/en/s/") || p.startsWith("/tema/") || GUSCI.has(p) || /^\/(archivio|glossario)/.test(p)) {
     e.respondWith(pagina(e, u));
     return;
   }

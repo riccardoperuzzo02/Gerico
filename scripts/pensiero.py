@@ -16,7 +16,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from share_pages import site_base, versione, short, giorno_lungo, scrivi_se_cambia  # noqa: E402
+from share_pages import site_base, versione, short, giorno_lungo, scrivi_se_cambia, titolo_pagina, DESC_MAX  # noqa: E402
 
 E = html.escape
 DATA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -26,7 +26,7 @@ TESTA = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} · GERICO</title>
+<title>{title_tag}</title>
 <meta name="description" content="{desc}">
 <meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="{url}">
@@ -34,7 +34,7 @@ TESTA = """<!doctype html>
 <meta property="og:site_name" content="GERICO">
 <meta property="og:locale" content="it_IT">
 <meta property="og:title" content="{title}">
-<meta property="og:description" content="{desc}">
+<meta property="og:description" content="{og_desc}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{base}/assets/img/og-gerico.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,7 +52,7 @@ TESTA = """<!doctype html>
 """
 PIEDE = """</main>
 <footer class="foot"><div class="wrap">
-<p class="foot-line"><a href="/">Prima pagina</a><a href="/pensiero">Il pensiero del giorno</a><a href="/archivio">Archivio</a><a href="/come-funziona.html">Come funziona</a><a href="/privacy.html">Privacy</a><span>Nessun consiglio di investimento</span><span>Articoli scritti con l'intelligenza artificiale, voce sintetica</span></p>
+<p class="foot-line"><a href="/">Prima pagina</a><a href="/pensiero">Il pensiero del giorno</a><a href="/archivio">Archivio</a><a href="/come-funziona">Come funziona</a><a href="/privacy">Privacy</a><span>Nessun consiglio di investimento</span><span>Articoli scritti con l'intelligenza artificiale, voce sintetica</span></p>
 </div></footer>
 </body>
 </html>
@@ -109,14 +109,15 @@ def pagina(p, base, v, storie, prima, dopo):
     if nav:
         corpo.append('<nav class="next pz-nav" aria-label="Altri pensieri">' + "".join(nav) + "</nav>")
     corpo.append("</article>")
-    return TESTA.format(title=E(short(titolo, 120)), desc=E(desc), url=url, base=base, v=v, ogtype="article",
+    return TESTA.format(title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), desc=E(short(desc, DESC_MAX)), og_desc=E(desc), url=url, base=base, v=v, ogtype="article",
                         jsonld='<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>") + "\n".join(x for x in corpo if x) + "\n" + PIEDE
 
 
 def elenco(pensieri, base, v):
     righe = "".join(f'<li><a href="/pensiero/{E(p["date"])}"><time datetime="{E(p["date"])}">{E(giorno_lungo(p["date"]))}</time>'
                     f'<span>{E(" ".join(str(p["title"]).split()))}</span></a></li>' for p in pensieri)
-    return TESTA.format(title="Il pensiero del giorno", desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
+    return TESTA.format(title_tag="Il pensiero del giorno · GERICO", title="Il pensiero del giorno", desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
+                        og_desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
                         url=f"{base}/pensiero", base=base, v=v, ogtype="website", jsonld="") + \
         ('<article class="story-main s-art pensiero"><h1>Il pensiero del giorno</h1><p class="sum">Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa. '
          "È un'opinione, distinta dagli articoli.</p>" + (f'<ol class="s-puntate">{righe}</ol>' if righe else "<p>Il primo pensiero arriva domattina.</p>") + "</article>\n") + PIEDE

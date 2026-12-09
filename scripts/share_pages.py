@@ -20,7 +20,13 @@ Scrive anche:
 - site/sitemap.xml, con tutte le storie, l'archivio, i temi e i campi di Google News per le storie delle ultime 48 ore;
 - site/feed.xml, il feed RSS delle ultime storie;
 - in index.html, tra i segni <!--storie--> e <!--/storie-->, l'elenco dei titoli di oggi per chi non esegue lo script;
-- la riga Sitemap di robots.txt.
+- la riga Sitemap di robots.txt;
+- site/en/s/<id>.html, la stessa storia in inglese, quando data/tr/en.json (scripts/traduci.py) ha già il titolo, il
+  sommario e l'articolo tradotti. Le due pagine si indicano a vicenda (hreflang): Google mostra quella nella lingua di chi
+  cerca. La traduzione arriva dopo la pubblicazione (workflow «Traduzione»): la pagina inglese nasce al giro dopo e, se la
+  storia cambia, resta com'era finché il testo nuovo non è tradotto;
+- site/llms.txt e site/llms-full.txt, per gli assistenti come ChatGPT, Perplexity e Claude: cos'è GERICO, le pagine
+  principali, le storie di oggi (llmstxt.org); il secondo con il testo intero delle storie in prima pagina.
 L'indirizzo del sito lo prende da og:url di index.html (lo scrive set_site_url.py)."""
 import html
 import json
@@ -31,33 +37,43 @@ import unicodedata
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from traduci import impronta  # noqa: E402  la stessa impronta delle traduzioni (G.hash nel sito)
+
 SAFE_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,150}$")
 FALLBACK = "https://gerico.financialnews.workers.dev"
 PAGES = ["", "terminal", "come-funziona", "glossario", "collabora"]
 SEZIONI = {"mondo": "Mondo", "italia": "Italia", "economia": "Economia", "mercati": "Mercati", "tecnologia": "Tecnologia"}
+SEZIONI_EN = {"mondo": "World", "italia": "Italy", "economia": "Economy", "mercati": "Markets", "tecnologia": "Technology"}
 MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
+DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+# Google taglia il titolo dei risultati verso i 60 caratteri e il nome del sito lo mostra già sopra: « · GERICO» solo se ci sta
+TITOLO_MAX = 65
+DESC_MAX = 155
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,60}$")
 MIN_TEMA = 3  # una pagina per un tema delle storie solo da tre storie in su
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$")
 E = html.escape
 
+# la pagina di una storia, in italiano (/s/<id>) o in inglese (/en/s/<id>): i testi fissi stanno in TESTI
 PAGINA = """<!doctype html>
-<html lang="it" class="nuova">
+<html lang="{lang}" class="nuova">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} · GERICO</title>
+<title>{title_tag}</title>
 <meta name="description" content="{desc}">
 <meta name="robots" content="max-image-preview:large">
-<link rel="canonical" href="{base}/s/{id}">
+<link rel="canonical" href="{url}">{alternative}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="GERICO">
-<meta property="og:locale" content="it_IT">
+<meta property="og:locale" content="{locale}">
 <meta property="og:title" content="{title}">
-<meta property="og:description" content="{desc}">
-<meta property="og:url" content="{base}/s/{id}">
-<meta property="og:image" content="{image}">
+<meta property="og:description" content="{og_desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{image}">{image_wh}
 <meta property="og:image:alt" content="{title}">
 <meta property="article:published_time" content="{published}">
 <meta property="article:modified_time" content="{modified}">
@@ -72,10 +88,10 @@ PAGINA = """<!doctype html>
 <script type="application/ld+json">{jsonld}</script>
 </head>
 <body class="pagina-s">
-<header class="top no-line"><div class="wrap top-row"><a class="brand" href="/" aria-label="GERICO, prima pagina">GERICO</a></div></header>
+<header class="top no-line"><div class="wrap top-row"><a class="brand" href="{home}" aria-label="{brand}">GERICO</a></div></header>
 <main id="main" class="wrap">
 <article class="story-main s-art">
-<p class="s-occhiello"><a href="/#{sec_id}">{section}</a> · <time datetime="{modified}">{quando}</time></p>
+<p class="s-occhiello"><a href="{home}#{sec_id}">{section}</a> · <time datetime="{modified}">{quando}</time></p>
 <h1>{title_full}</h1>
 <p class="sum">{summary}</p>
 {media}
@@ -87,13 +103,14 @@ PAGINA = """<!doctype html>
 {fonti}
 {puntate}
 {open}
+{parere}
 {temi}
-<p class="s-apri"><a class="conto-b primario" href="/storia.html?id={id}">Apri la storia in GERICO</a><span>con la mappa, i temi da seguire e gli aggiornamenti</span></p>
+<p class="s-apri"><a class="conto-b primario" href="/storia?id={id}{apri_q}">{apri}</a><span>{apri_s}</span></p>
 </article>
 {altre}
 </main>
 <footer class="foot"><div class="wrap">
-<p class="foot-line"><a href="/">Prima pagina</a><a href="/archivio">Archivio</a><a href="/glossario">Glossario</a><a href="/come-funziona.html">Come funziona</a><a href="/privacy.html">Privacy</a><span>Nessun consiglio di investimento</span><span>Articoli scritti con l'intelligenza artificiale, voce sintetica</span></p>
+<p class="foot-line">{piede}</p>
 </div></footer>
 </body>
 </html>
@@ -107,6 +124,7 @@ LISTA = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title} · GERICO</title>
 <meta name="description" content="{desc}">
+<meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="{base}{path}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GERICO">
@@ -134,7 +152,7 @@ LISTA = """<!doctype html>
 </div>
 </main>
 <footer class="foot"><div class="wrap">
-<p class="foot-line"><a href="/">Prima pagina</a><a href="/archivio">Archivio</a><a href="/glossario">Glossario</a><a href="/come-funziona.html">Come funziona</a><a href="/privacy.html">Privacy</a><span>Nessun consiglio di investimento</span><span>Articoli scritti con l'intelligenza artificiale, voce sintetica</span></p>
+<p class="foot-line">{piede}</p>
 </div></footer>
 </body>
 </html>
@@ -168,12 +186,20 @@ def short(text, limit=200):
     return cut + "…"
 
 
-def quando(iso):
+def quando(iso, lingua="it"):
     try:
         t = datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
+        if lingua == "en":
+            return f"{t.day} {MONTHS[t.month - 1]} {t.year}, {t.hour}:{t.minute:02d}"
         return f"{t.day} {MESI[t.month - 1]} {t.year}, ore {t.hour}:{t.minute:02d}"
     except ValueError:
         return ""
+
+
+def titolo_pagina(titolo):
+    """il <title> di una storia: il titolo della notizia, con « · GERICO» solo se ci sta"""
+    t = short(titolo, 120)
+    return t + " · GERICO" if len(t) + len(" · GERICO") <= TITOLO_MAX else t
 
 
 def url_ok(u):
@@ -297,10 +323,36 @@ def puntate(sid, indice):
     return prima, (dopo[0] if dopo else None)
 
 
-def pagina(s, base, v, altre, temi=None, altre_titolo="Le altre notizie di oggi", gloss=None, og=None, indice=None):
+def nome_mese(m):
+    """«2026-12» → «Dicembre 2026»"""
+    return f"{MESI[int(m[5:7]) - 1].capitalize()} {m[:4]}"
+
+
+def briciola(s, temi, base):
+    """il passaggio tra la prima pagina e la storia, nel percorso che Google mostra sopra il risultato («GERICO › Ucraina»):
+    la pagina del primo tema della storia, altrimenti l'archivio del suo mese"""
+    for k in [t for t in (s.get("themes") or []) if isinstance(t, str)] + [slug(t) for t in (s.get("tags") or []) if isinstance(t, str)]:
+        if k in temi:
+            return temi[k][0], f"{base}/tema/{k}"
+    pub = s.get("firstSeen") if ISO.match(str(s.get("firstSeen") or "")) else ""
+    g = giorno_di(pub or (s.get("updated") if ISO.match(str(s.get("updated") or "")) else ""))
+    return (nome_mese(g[:7]), f"{base}/archivio-{g[:7]}") if g else None
+
+
+def alternative(base, sid):
+    """le due lingue della stessa storia, nelle due pagine (hreflang): l'italiano è anche la pagina per tutti gli altri"""
+    return "".join(f'\n<link rel="alternate" hreflang="{h}" href="{base}{d}{sid}">' for h, d in (("it", "/s/"), ("en", "/en/s/"), ("x-default", "/s/")))
+
+
+def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingua="it", traduzione=False, puntata=None):
+    """la pagina di una storia nella lingua «lingua»: s e altre sono già in quella lingua (in inglese: in_inglese).
+    traduzione: c'è anche la pagina nell'altra lingua. puntata(x): (indirizzo, titolo) di una storia dell'indice nella
+    lingua della pagina, o None se in quella lingua non c'è"""
+    L = TESTI[lingua]
     sid = s["id"]
+    url = f"{base}{L['dir']}{sid}"
     titolo = " ".join(str(s["title"]).split())
-    sezione = SEZIONI.get(s.get("section"), "Notizie")
+    sezione = L["sezioni"].get(s.get("section"), L["notizie"])
     pub = s.get("firstSeen") if ISO.match(str(s.get("firstSeen") or "")) else ""
     mod = s.get("updated") if ISO.match(str(s.get("updated") or "")) else pub
     ph = s.get("photo") if isinstance(s.get("photo"), dict) else None
@@ -308,10 +360,11 @@ def pagina(s, base, v, altre, temi=None, altre_titolo="Le altre notizie di oggi"
     foto = ph and re.match(r"^img/foto/[\w.-]+\.jpg(\?v=\w+)?$", str(ph.get("src") or ""))
     # senza foto, l'anteprima disegnata da GERICO (scripts/anteprime.py): titolo e mappa o numero
     immagine = f"{base}/{ph['src']}" if foto else f"{base}/{og}" if og else f"{base}/assets/img/og-gerico.png"
+    larga, alta = (int(ph.get("w") or 1280), int(ph.get("h") or 720)) if foto else (1200, 630)
     if foto:
-        cred = "Foto: " + str(ph.get("author") or "") + (", " + ph["license"] if ph.get("license") else "") + ", da Wikimedia Commons"
+        cred = L["foto"] + ": " + str(ph.get("author") or "") + (", " + ph["license"] if ph.get("license") else "") + ", " + L["commons"]
         pag = url_ok(ph.get("page"))
-        media = (f'<figure class="media foto st-media"><img class="in" src="/{E(ph["src"])}" alt="{E(str(ph.get("alt") or ""))}" width="{int(ph.get("w") or 1280)}" height="{int(ph.get("h") or 720)}" fetchpriority="high">'
+        media = (f'<figure class="media foto st-media"><img class="in" src="/{E(ph["src"])}" alt="{E(str(ph.get("alt") or ""))}" width="{larga}" height="{alta}" fetchpriority="high">'
                  f'<figcaption class="m-cred">' + (f'<a href="{E(pag)}" rel="noopener">{E(cred)}</a>' if pag else E(cred)) + "</figcaption></figure>")
     elif fig and isinstance(fig.get("value"), str) and isinstance(fig.get("label"), str):
         media = f'<figure class="media cifra st-media"><div class="cf-in"><b class="cf-v{" lungo" if len(fig["value"]) > 8 else ""}">{E(fig["value"])}</b><span class="cf-l">{E(fig["label"])}</span></div></figure>'
@@ -319,9 +372,12 @@ def pagina(s, base, v, altre, temi=None, altre_titolo="Le altre notizie di oggi"
         media = ""
     testo = str(s.get("article") or "").strip() or str(s.get("summary") or "")
     paragrafi = [" ".join(p.split()) for p in re.split(r"\n\s*\n", testo) if p.strip()]
-    articolo = "\n".join(f"<p>{p}</p>" for p in (collega_glossario(paragrafi, gloss) if gloss and s.get("article") else [E(p) for p in paragrafi]))
+    articolo = "\n".join(f"<p>{p}</p>" for p in (collega_glossario(paragrafi, gloss) if gloss and lingua == "it" and s.get("article") else [E(p) for p in paragrafi]))
     aperte = [x for x in (s.get("open") or []) if isinstance(x, str) and x.strip()]
-    open_html = ('<section class="blk"><h2 class="blk-h">Cosa non si sa ancora</h2><ul class="s-lista">' + "".join(f"<li>{E(x)}</li>" for x in aperte) + "</ul></section>") if aperte else ""
+    open_html = (f'<section class="blk"><h2 class="blk-h">{L["aperte"]}</h2><ul class="s-lista">' + "".join(f"<li>{E(x)}</li>" for x in aperte) + "</ul></section>") if aperte else ""
+    # il parere di GERICO, dichiarato come tale: quello che è certo e quello che le fonti non dicono (come nell'app)
+    parere = [" ".join(p.split()) for p in re.split(r"\n\s*\n", str(s.get("view") or "")) if p.strip()]
+    parere_html = (f'<section class="view-panel"><h2>{L["parere"]}</h2>' + "".join(f"<p>{E(p)}</p>" for p in parere) + "</section>") if parere else ""
     fonti = [x for x in (s.get("sources") or []) if isinstance(x, dict) and x.get("name")]
     righe = []
     for x in fonti:
@@ -329,21 +385,26 @@ def pagina(s, base, v, altre, temi=None, altre_titolo="Le altre notizie di oggi"
         nome = f'<a href="{E(u)}" rel="noopener">{E(str(x["name"]))}</a>' if u else E(str(x["name"]))
         righe.append(f"<li><b>{nome}</b>" + (f"<span>{E(str(x['angle']))}</span>" if x.get("angle") else "") + "</li>")
     # le testate non stanno nel testo: sono il piè di pagina dell'articolo, come in un quotidiano
-    fonti_html = ('<section class="blk s-piede-fonti"><h2 class="blk-h">Fonti</h2><ul class="s-fonti">' + "".join(righe) + "</ul></section>") if fonti else ""
+    fonti_html = (f'<section class="blk s-piede-fonti"><h2 class="blk-h">{L["fonti"]}</h2><ul class="s-fonti">' + "".join(righe) + "</ul></section>") if fonti else ""
     # la vicenda a puntate: un articolo per giorno, legati da prev
+    voce_p = puntata or (lambda x: (f"/s/{x['id']}", x.get("t") or ""))
     prima, dopo = puntate(sid, indice or {})
-    seguito_html = (f'<p class="s-seguito">La vicenda è andata avanti: <a href="/s/{E(dopo["id"])}">{E(dopo.get("t") or "")}</a>'
-                    + (f' <span>({E(quando(dopo.get("d")) or "")})</span>' if dopo.get("d") else "") + "</p>") if dopo else ""
-    puntate_html = ('<section class="blk"><h2 class="blk-h">Le puntate precedenti</h2><ol class="s-puntate">' +
-                    "".join(f'<li><a href="/s/{E(x["id"])}"><time datetime="{E(x.get("d") or "")}">{E(giorno_lungo(giorno_di(x.get("d"))) if x.get("d") else "")}</time>'
-                            f'<span>{E(x.get("t") or "")}</span></a></li>' for x in prima) + "</ol></section>") if prima else ""
-    altre_html = ('<section class="blk altre"><h2 class="blk-h">' + E(altre_titolo) + '</h2><ol class="altre-l">' +
-                  "".join(f'<li><a href="/s/{E(a["id"])}"><span class="altre-n" aria-hidden="true">{i + 1:02d}</span><span class="altre-c"><span class="altre-k">{E(SEZIONI.get(a.get("section"), "Notizie"))}</span>'
+    prima = [(x, voce_p(x)) for x in prima]
+    prima = [(x, r) for x, r in prima if r]
+    dopo_r = voce_p(dopo) if dopo else None
+    seguito_html = (f'<p class="s-seguito">{L["seguito"]} <a href="{E(dopo_r[0])}">{E(dopo_r[1])}</a>'
+                    + (f' <span>({E(quando(dopo.get("d"), lingua) or "")})</span>' if dopo.get("d") else "") + "</p>") if dopo_r else ""
+    puntate_html = (f'<section class="blk"><h2 class="blk-h">{L["puntate"]}</h2><ol class="s-puntate">' +
+                    "".join(f'<li><a href="{E(r[0])}"><time datetime="{E(x.get("d") or "")}">{E(giorno_lungo(giorno_di(x.get("d")), lingua) if x.get("d") else "")}</time>'
+                            f'<span>{E(r[1])}</span></a></li>' for x, r in prima) + "</ol></section>") if prima else ""
+    altre_html = (f'<section class="blk altre"><h2 class="blk-h">{L["altre"]}</h2><ol class="altre-l">' +
+                  "".join(f'<li><a href="{L["dir"]}{E(a["id"])}"><span class="altre-n" aria-hidden="true">{i + 1:02d}</span><span class="altre-c"><span class="altre-k">{E(L["sezioni"].get(a.get("section"), L["notizie"]))}</span>'
                           f'<span class="altre-t">{E(" ".join(str(a["title"]).split()))}</span></span></a></li>' for i, a in enumerate(altre)) + "</ol></section>") if altre else ""
-    ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": titolo[:110], "description": short(s.get("summary"), 300),
-          "image": [immagine], "articleSection": sezione, "inLanguage": "it", "isAccessibleForFree": True,
-          "mainEntityOfPage": {"@type": "WebPage", "@id": f"{base}/s/{sid}"},
-          "author": {"@type": "Organization", "name": "GERICO", "url": base + "/"},
+    ld = {"@type": "NewsArticle", "headline": titolo[:110], "description": short(s.get("summary"), 300),
+          "image": [immagine], "articleSection": sezione, "inLanguage": lingua, "isAccessibleForFree": True,
+          "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+          # chi scrive e come: la pagina del metodo (le fonti, l'intelligenza artificiale, i limiti)
+          "author": {"@type": "Organization", "name": "GERICO", "url": base + "/come-funziona"},
           "publisher": {"@type": "Organization", "name": "GERICO", "url": base + "/", "logo": {"@type": "ImageObject", "url": base + "/assets/img/apple-touch-icon.png"}}}
     if pub:
         ld["datePublished"] = pub
@@ -352,12 +413,48 @@ def pagina(s, base, v, altre, temi=None, altre_titolo="Le altre notizie di oggi"
     if fonti:
         ld["citation"] = [url_ok(x.get("url")) for x in fonti if url_ok(x.get("url"))][:12]
     if prima:
-        ld["isBasedOn"] = f"{base}/s/{prima[0]['id']}"
-    return PAGINA.format(title=E(short(titolo, 120)), title_full=E(titolo), desc=E(short(s.get("summary"))), summary=E(" ".join(str(s.get("summary") or "").split())),
-                         base=base, id=sid, image=E(immagine), published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")),
-                         quando=E(quando(mod) or ""), v=v, media=media, article=articolo, open=open_html, fonti=fonti_html, altre=altre_html,
-                         temi=temi_storia(s, temi or {}), byline=BYLINE, seguito=seguito_html, puntate=puntate_html,
-                         jsonld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"))
+        ld["isBasedOn"] = base + prima[0][1][0]
+    if traduzione:
+        if lingua == "it":
+            ld["workTranslation"] = {"@type": "NewsArticle", "@id": f"{base}/en/s/{sid}", "inLanguage": "en"}
+        else:
+            ld["translationOfWork"] = {"@type": "NewsArticle", "@id": f"{base}/s/{sid}", "inLanguage": "it"}
+    passo = briciola(s, temi or {}, base) if lingua == "it" else None
+    passi = [("GERICO", base + "/")] + ([passo] if passo else []) + [(titolo, url)]
+    bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(passi)]}
+    jsonld = {"@context": "https://schema.org", "@graph": [ld, bc]}
+    return PAGINA.format(lang=lingua, locale=L["locale"], title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), title_full=E(titolo),
+                         desc=E(short(s.get("summary"), DESC_MAX)), og_desc=E(short(s.get("summary"))), summary=E(" ".join(str(s.get("summary") or "").split())),
+                         url=url, alternative=alternative(base, sid) if traduzione else "", id=sid, image=E(immagine),
+                         image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',
+                         published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"],
+                         quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
+                         temi=temi_storia(s, temi or {}) if lingua == "it" else "", byline=L["byline"], seguito=seguito_html, puntate=puntate_html,
+                         apri=L["apri"], apri_s=L["apri_s"], apri_q=L["apri_q"], piede=L["piede"],
+                         jsonld=json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/"))
+
+
+def in_inglese(s, tr):
+    """la storia in inglese, dalle traduzioni di scripts/traduci.py (data/tr/en.json, {impronta del testo italiano: testo
+    inglese}); None se manca il titolo, il sommario o l'articolo. Le parti senza traduzione restano fuori dalla pagina"""
+    def t(x):
+        x = str(x or "")
+        return tr.get(impronta(x)) if x.strip() else None
+    titolo, sommario = t(s.get("title")), t(s.get("summary"))
+    ha_articolo = bool(str(s.get("article") or "").strip())
+    articolo = t(s.get("article")) if ha_articolo else ""
+    if not titolo or not sommario or articolo is None:
+        return None
+    en = dict(s, title=titolo, summary=sommario, article=articolo, view=t(s.get("view")) or "")
+    aperte = [t(x) for x in (s.get("open") or []) if isinstance(x, str) and x.strip()]
+    en["open"] = aperte if all(aperte) else []
+    en["sources"] = [dict(x, angle=t(x.get("angle")) or "") for x in (s.get("sources") or []) if isinstance(x, dict)]
+    if isinstance(s.get("figure"), dict):
+        lab = t(s["figure"].get("label"))
+        en["figure"] = dict(s["figure"], label=lab) if lab else None
+    if isinstance(s.get("photo"), dict):
+        en["photo"] = dict(s["photo"], alt=t(s["photo"].get("alt")) or "")
+    return en
 
 
 def slug(testo):
@@ -371,9 +468,11 @@ def giorno_di(iso):
     return str(iso or "")[:10] if re.match(r"^\d{4}-\d{2}-\d{2}", str(iso or "")) else ""
 
 
-def giorno_lungo(g):
+def giorno_lungo(g, lingua="it"):
     try:
         d = datetime.strptime(g, "%Y-%m-%d")
+        if lingua == "en":
+            return f"{DAYS[d.weekday()]} {d.day} {MONTHS[d.month - 1]} {d.year}"
         return f"{GIORNI[d.weekday()]} {d.day} {MESI[d.month - 1]} {d.year}"
     except ValueError:
         return g
@@ -478,11 +577,12 @@ def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco)
                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{base}/s/{x['id']}"} for i, x in enumerate(elenco[:100])]}}
     bric = "".join(f'<a href="{E(u)}">{E(n)}</a>' if u else f'<span aria-current="page">{E(n)}</span>' for n, u in briciole)
     return LISTA.format(title=E(title), desc=E(desc), base=base, path=path, v=v, h1=E(h1), intro=E(intro), corpo=corpo, briciole=bric,
-                        jsonld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"))
+                        piede=TESTI["it"]["piede"], jsonld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"))
 
 
 def pagine_archivio(site, base, v, indice):
-    """l'archivio (mesi e temi), un mese per pagina e una pagina per tema; restituisce gli indirizzi per la sitemap"""
+    """l'archivio (mesi e temi), un mese per pagina e una pagina per tema; restituisce gli indirizzi per la sitemap, ognuno
+    con la data della storia più recente che contiene: [(indirizzo, data)]"""
     storie = indice.get("storie") or []
     temi = temi_pagine(indice)
     mesi = {}
@@ -492,7 +592,7 @@ def pagine_archivio(site, base, v, indice):
             mesi.setdefault(g[:7], []).append(x)
     indirizzi = []
     os.makedirs(os.path.join(site, "tema"), exist_ok=True)
-    nome_mese = lambda m: f"{MESI[int(m[5:7]) - 1].capitalize()} {m[:4]}"
+    ultima = lambda lista: max((str(x.get("u") or x.get("d") or "") for x in lista), default="")
     for m, lista in mesi.items():
         giorni = {}
         for x in lista:
@@ -504,7 +604,7 @@ def pagine_archivio(site, base, v, indice):
                              nome_mese(m), f"Le {n} storie del mese, giorno per giorno, dalla più recente.", corpo,
                              [("Prima pagina", "/"), ("Archivio", "/archivio"), (nome_mese(m), "")], lista)
         scrivi_se_cambia(os.path.join(site, "archivio-" + m + ".html"), testo)
-        indirizzi.append(f"/archivio-{m}")
+        indirizzi.append((f"/archivio-{m}", ultima(lista)))
     for k, (nome, lista) in temi.items():
         corpo = '<ul class="arch-l">' + "".join(riga_lista(x) for x in lista) + "</ul>"
         n = len(lista)
@@ -512,7 +612,7 @@ def pagine_archivio(site, base, v, indice):
                              nome, (f"Le {n} storie" if n > 1 else "La storia") + " di GERICO su questo tema, dalla più recente. Ognuna è scritta confrontando quello che dicono le testate.",
                              corpo, [("Prima pagina", "/"), ("Archivio", "/archivio"), (nome, "")], lista)
         scrivi_se_cambia(os.path.join(site, "tema", k + ".html"), testo)
-        indirizzi.append(f"/tema/{k}")
+        indirizzi.append((f"/tema/{k}", ultima(lista)))
     # l'archivio: i mesi, i temi e gli ultimi sette giorni
     ultimi = {}
     for x in storie:
@@ -530,25 +630,76 @@ def pagine_archivio(site, base, v, indice):
                          f"Tutte le {len(storie)} storie uscite su GERICO, anche quelle che non sono più in prima pagina: per mese, per tema e, qui sotto, gli ultimi giorni.",
                          corpo, [("Prima pagina", "/"), ("Archivio", "")], storie)
     scrivi_se_cambia(os.path.join(site, "archivio.html"), testo)
-    return ["/archivio"] + indirizzi, temi
+    return [("/archivio", ultima(storie))] + indirizzi, temi
 
 
 BYLINE = '<p class="byline">A cura di <span class="by">R.P.</span></p>'
 BYLINE_IA = '<p class="byline">A cura di <span class="by">R.P.</span><span class="sep" aria-hidden="true">·</span><span class="ia">Scritto con l\'intelligenza artificiale</span></p>'
 PIEDE_IA = "<span>Articoli scritti con l'intelligenza artificiale</span>"
 PIEDE = "<span>Articoli scritti con l'intelligenza artificiale, voce sintetica</span>"
+TESTI = {
+    "it": {"dir": "/s/", "locale": "it_IT", "home": "/", "brand": "GERICO, prima pagina", "sezioni": SEZIONI, "notizie": "Notizie",
+           "aperte": "Cosa non si sa ancora", "parere": "Il parere di GERICO", "fonti": "Fonti", "puntate": "Le puntate precedenti",
+           "altre": "Le altre notizie di oggi", "seguito": "La vicenda è andata avanti:", "foto": "Foto", "commons": "da Wikimedia Commons",
+           "apri": "Apri la storia in GERICO", "apri_s": "con la mappa, i temi da seguire e gli aggiornamenti", "apri_q": "", "byline": BYLINE,
+           "piede": '<a href="/">Prima pagina</a><a href="/archivio">Archivio</a><a href="/glossario">Glossario</a><a href="/come-funziona">Come funziona</a>'
+                    '<a href="/privacy">Privacy</a><span>Nessun consiglio di investimento</span>' + PIEDE},
+    "en": {"dir": "/en/s/", "locale": "en_GB", "home": "/?lang=en", "brand": "GERICO, front page", "sezioni": SEZIONI_EN, "notizie": "News",
+           "aperte": "What is not known yet", "parere": "GERICO's view", "fonti": "Sources", "puntate": "Previous instalments",
+           "altre": "Other news today", "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
+           "apri": "Read it in GERICO", "apri_s": "with the map, the topics to follow and the updates", "apri_q": "&amp;lang=en",
+           "byline": '<p class="byline">Edited by <span class="by">R.P.</span></p>',
+           "piede": '<a href="/?lang=en">Front page</a><a href="/glossario?lang=en">Glossary</a><a href="/come-funziona?lang=en">How it works</a>'
+                    '<a href="/privacy?lang=en">Privacy</a><span>Not investment advice</span><span>Articles written with artificial intelligence, synthetic voice</span>'},
+}
+# i link vecchi che passano da un rimando di Cloudflare (/privacy.html → /privacy): nelle pagine scritte prima del 9 dicembre
+LINK_VECCHI = (('href="/come-funziona.html"', 'href="/come-funziona"'), ('href="/privacy.html"', 'href="/privacy"'), ('href="/storia.html?id=', 'href="/storia?id='))
 
 
-def ripara_foto(site, in_edizione, v=""):
+def aggiorna_vecchia(t, x, temi, base):
+    """una pagina di storia scritta con le regole di prima: il titolo senza « · GERICO» se non ci sta, la descrizione in 155
+    caratteri, il percorso (GERICO › tema o mese) nei dati strutturati. x è la storia nell'indice dell'archivio"""
+    m = re.search(r"<title>(.*?) · GERICO</title>", t)
+    if m and len(html.unescape(m.group(1))) + len(" · GERICO") > TITOLO_MAX:
+        t = t.replace(m.group(0), f"<title>{m.group(1)}</title>", 1)
+    m = re.search(r'<meta name="description" content="([^"]*)">', t)
+    if m and len(html.unescape(m.group(1))) > DESC_MAX:
+        t = t.replace(m.group(0), f'<meta name="description" content="{E(short(html.unescape(m.group(1)), DESC_MAX))}">', 1)
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
+    if not (m and x and '"BreadcrumbList"' not in m.group(1)):
+        return t
+    try:
+        ld = json.loads(m.group(1))
+    except ValueError:
+        return t
+    if not isinstance(ld, dict) or ld.get("@type") != "NewsArticle":
+        return t
+    ld.pop("@context", None)
+    if isinstance(ld.get("author"), dict):
+        ld["author"]["url"] = base + "/come-funziona"
+    url = (ld.get("mainEntityOfPage") or {}).get("@id") or f"{base}/s/{x['id']}"
+    passo = briciola({"themes": x.get("th") or [], "tags": x.get("tags") or [], "firstSeen": x.get("d"), "updated": x.get("u")}, temi or {}, base)
+    passi = [("GERICO", base + "/")] + ([passo] if passo else []) + [(x.get("t") or ld.get("headline") or "", url)]
+    bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(passi)]}
+    nuovo = json.dumps({"@context": "https://schema.org", "@graph": [ld, bc]}, ensure_ascii=False).replace("</", "<\\/")
+    return t.replace(m.group(0), f'<script type="application/ld+json">{nuovo}</script>', 1)
+
+
+def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None):
     """le pagine delle storie uscite dall'edizione restano, ma la loro foto può essere stata tolta (foto.py tiene solo
     quelle delle storie in corso): via il riquadro della foto e, come immagine dell'anteprima, quella di GERICO.
     Prendono anche la versione del foglio di stile di adesso e il manifest del sito installabile"""
-    cartella, base = os.path.join(site, "s"), site_base(site)
+    base = site_base(site)
     n = 0
-    for f in os.listdir(cartella):
-        if not f.endswith(".html") or f[:-5] in in_edizione:
+    pagine = [os.path.join(site, "s", f) for f in os.listdir(os.path.join(site, "s"))]
+    if os.path.isdir(os.path.join(site, "en", "s")):
+        pagine += [os.path.join(site, "en", "s", f) for f in os.listdir(os.path.join(site, "en", "s"))]
+    for path in pagine:
+        f = os.path.basename(path)
+        # le pagine appena scritte sono già a posto (in inglese: quelle rifatte in questo giro)
+        fatte = in_edizione if os.path.basename(os.path.dirname(os.path.dirname(path))) != "en" else (en_fatte or set())
+        if not f.endswith(".html") or f[:-5] in fatte:
             continue
-        path = os.path.join(cartella, f)
         t = t2 = open(path, encoding="utf-8").read()
         m = re.search(r'src="/(img/foto/[\w.-]+\.jpg)', t)
         if m and not os.path.exists(os.path.join(site, m.group(1))):
@@ -564,12 +715,76 @@ def ripara_foto(site, in_edizione, v=""):
         t2 = t2.replace(BYLINE_IA, BYLINE, 1)
         if PIEDE not in t2:
             t2 = t2.replace(PIEDE_IA, PIEDE)
+        for vecchio, nuovo in LINK_VECCHI:
+            t2 = t2.replace(vecchio, nuovo)
+        if fatte is in_edizione:
+            t2 = aggiorna_vecchia(t2, (indice or {}).get(f[:-5]), temi, base)
         if 'rel="manifest"' not in t2 and "noindex" not in t2:
             t2 = t2.replace('<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">\n',
                             '<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">\n<link rel="manifest" href="/manifest.webmanifest">\n', 1)
         if t2 != t:
             n += scrivi_se_cambia(path, t2)
     return n
+
+
+def traduzioni(site):
+    """le traduzioni inglesi dei testi della redazione: {impronta del testo italiano: testo inglese}"""
+    try:
+        tr = json.load(open(os.path.join(site, "data", "tr", "en.json"), encoding="utf-8"))
+        return tr if isinstance(tr, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+LLMS_IT = ("Notizie del giorno in italiano, con la versione inglese. Per ogni fatto GERICO legge testate italiane e internazionali "
+           "e scrive un articolo: i fatti verificati, le posizioni delle parti, quello che non si sa ancora e, in fondo, le fonti. "
+           "Gli articoli sono scritti con l'intelligenza artificiale a partire dalle fonti citate e sono curati da R.P. "
+           "Nessun consiglio di investimento.")
+LLMS_EN = ("GERICO is an Italian news site with English versions of its stories. For every story it reads Italian and international "
+           "outlets and writes one article: the verified facts, each side's position, what is still unknown and, at the end, the sources.")
+
+
+def llms(site, base, ed, prime, inglesi, temi, n_storie):
+    """llms.txt (llmstxt.org): cos'è GERICO, le pagine principali, le storie di oggi in italiano e in inglese, i temi;
+    llms-full.txt: il testo intero delle storie in prima pagina, con quello che non si sa, il parere e le fonti"""
+    md = lambda x: " ".join(str(x or "").replace("[", "(").replace("]", ")").split())
+    pagine = [("Prima pagina", "/", "le notizie di oggi e i mercati"), ("Come funziona", "/come-funziona", "il metodo, le fonti, i limiti"),
+              ("Archivio", "/archivio", f"tutte le {n_storie} storie, per mese e per tema"),
+              ("Glossario", "/glossario", "le parole dell'economia, dei mercati e della politica spiegate in poche righe")]
+    if os.path.exists(os.path.join(site, "pensiero.html")):
+        pagine.append(("Il pensiero del giorno", "/pensiero", "l'opinione di GERICO, dichiarata come tale"))
+    pagine += [("Terminal", "/terminal", "i mercati: indici, titoli, valute, materie prime e agenda"), ("Feed RSS", "/feed.xml", "le ultime 30 storie"),
+               ("Le storie di oggi per intero", "/llms-full.txt", "il testo completo delle storie in prima pagina")]
+    righe = ["# GERICO", "", "> " + LLMS_IT, "", LLMS_EN, "", "## Il sito", ""]
+    righe += [f"- [{n}]({base}{p}): {c}" for n, p, c in pagine]
+    righe += ["", "## Le storie di oggi", ""]
+    righe += [f"- [{md(s['title'])}]({base}/s/{s['id']}): {md(short(s.get('summary'), 220))}" for s in prime]
+    en = [inglesi[s["id"]] for s in prime if s["id"] in inglesi]
+    if en:
+        righe += ["", "## Today's stories in English", ""]
+        righe += [f"- [{md(s['title'])}]({base}/en/s/{s['id']}): {md(short(s.get('summary'), 220))}" for s in en]
+    if temi:
+        righe += ["", "## Temi", ""]
+        righe += [f"- [{md(n)}]({base}/tema/{k}): {len(l)} storie" for k, (n, l) in sorted(temi.items(), key=lambda kv: (-len(kv[1][1]), kv[1][0].lower()))[:25]]
+    quando_ed = quando(ed.get("generatedAt")) if ISO.match(str(ed.get("generatedAt") or "")) else ""
+    full = ["# GERICO: le storie di oggi", "",
+            "> Il testo intero delle storie in prima pagina. Ogni storia ha la sua pagina, con l'indirizzo sotto il titolo. Gli articoli sono "
+            "scritti con l'intelligenza artificiale a partire dalle fonti citate. Nessun consiglio di investimento." +
+            (f" Ultimo aggiornamento: {quando_ed}." if quando_ed else "")]
+    for s in prime:
+        mod = s.get("updated") if ISO.match(str(s.get("updated") or "")) else ""
+        full += ["", f"## {md(s['title'])}", "", " · ".join(x for x in (f"{base}/s/{s['id']}", SEZIONI.get(s.get("section"), "Notizie"), quando(mod) if mod else "") if x),
+                 "", " ".join(str(s.get("summary") or "").split())]
+        full += ["", "\n\n".join(" ".join(p.split()) for p in re.split(r"\n\s*\n", str(s.get("article") or "")) if p.strip())] if str(s.get("article") or "").strip() else []
+        aperte = [x for x in (s.get("open") or []) if isinstance(x, str) and x.strip()]
+        if aperte:
+            full += ["", "### Cosa non si sa ancora", ""] + [f"- {md(x)}" for x in aperte]
+        if str(s.get("view") or "").strip():
+            full += ["", "### Il parere di GERICO", "", " ".join(str(s["view"]).split())]
+        fonti = [x for x in (s.get("sources") or []) if isinstance(x, dict) and x.get("name")]
+        if fonti:
+            full += ["", "### Fonti", ""] + [f"- {md(x['name'])}" + (f" ({url_ok(x.get('url'))})" if url_ok(x.get("url")) else "") + (f": {md(x['angle'])}" if x.get("angle") else "") for x in fonti]
+    return "\n".join(righe) + "\n", "\n".join(full) + "\n"
 
 
 def scrivi_se_cambia(path, testo):
@@ -618,13 +833,32 @@ def main(site):
     except Exception as e:  # noqa: BLE001  senza anteprime le pagine usano l'immagine di GERICO
         print(f"anteprime: {type(e).__name__}: {e}")
         og = {}
+    # l'inglese: le storie con il titolo, il sommario e l'articolo già tradotti (scripts/traduci.py, dopo ogni giro)
+    tr = traduzioni(site)
+    out_en = os.path.join(site, "en", "s")
+    os.makedirs(out_en, exist_ok=True)
+    inglesi = {s["id"]: en for s in buone for en in [in_inglese(s, tr)] if en}
+    # una pagina inglese scritta prima resta, anche quando il testo nuovo della storia non è ancora tradotto
+    con_en = set(inglesi) | {f[:-5] for f in os.listdir(out_en) if f.endswith(".html")}
+
+    def puntata_en(x):
+        if x["id"] not in con_en:
+            return None
+        t = inglesi[x["id"]]["title"] if x["id"] in inglesi else tr.get(impronta(str(x.get("t") or "")))
+        return (f"/en/s/{x['id']}", " ".join(t.split())) if t else None
+
     written = 0
     for s in buone:
         altre = [a for a in prime if a["id"] != s["id"]][:6]
-        written += scrivi_se_cambia(os.path.join(out, s["id"] + ".html"), pagina(s, base, v, altre, temi_prima, gloss=gloss, og=og.get(s["id"]), indice=per_id))
-    ripara_foto(site, {s["id"] for s in buone}, v)
+        written += scrivi_se_cambia(os.path.join(out, s["id"] + ".html"), pagina(s, base, v, altre, temi_prima, gloss=gloss, og=og.get(s["id"]), indice=per_id,
+                                                                               traduzione=s["id"] in con_en))
+    for sid, en in inglesi.items():
+        altre = [inglesi[a["id"]] for a in prime if a["id"] != sid and a["id"] in inglesi][:6]
+        written += scrivi_se_cambia(os.path.join(out_en, sid + ".html"), pagina(en, base, v, altre, indice=per_id, lingua="en", traduzione=True, puntata=puntata_en))
+    ripara_foto(site, {s["id"] for s in buone}, v, en_fatte=set(inglesi), indice=per_id, temi=temi_prima)
     indice = aggiorna_archivio(site, buone, ed.get("themes"))
-    extra, _temi = pagine_archivio(site, base, v, indice)
+    extra, temi_ora = pagine_archivio(site, base, v, indice)
+    per_id = {x["id"]: x for x in indice.get("storie") or []}
 
     # ---------- sitemap, con i campi di Google News per le storie delle ultime 48 ore ----------
     when = ed.get("generatedAt") or ""
@@ -635,8 +869,8 @@ def main(site):
         mod = when if p == "" and ISO.match(when) else ""
         lines.append(f"<url><loc>{E(base + '/' + p)}</loc>" + (f"<lastmod>{mod}</lastmod>" if mod else "") + "</url>")
     n_urls = len(PAGES)
-    for p in extra:
-        lines.append(f"<url><loc>{E(base + p)}</loc></url>")
+    for p, mod in extra:
+        lines.append(f"<url><loc>{E(base + p)}</loc>" + (f"<lastmod>{mod}</lastmod>" if ISO.match(mod) else "") + "</url>")
         n_urls += 1
     # il pensiero del giorno: l'elenco e una pagina per giorno (scripts/pensiero.py)
     if os.path.exists(os.path.join(site, "pensiero.html")):
@@ -654,18 +888,32 @@ def main(site):
         mod = str(x.get("u") or "")
         lines.append(f"<url><loc>{E(base + '/s/' + x['id'])}</loc>" + (f"<lastmod>{mod}</lastmod>" if ISO.match(mod) else "") + "</url>")
         n_urls += 1
-    for s in buone:
+    def riga_storia(s, path, lingua, titolo):
         mod = str(s.get("updated") or "")
-        riga = f"<url><loc>{E(base + '/s/' + s['id'])}</loc>" + (f"<lastmod>{mod}</lastmod>" if ISO.match(mod) else "")
+        riga = f"<url><loc>{E(base + path)}</loc>" + (f"<lastmod>{mod}</lastmod>" if ISO.match(mod) else "")
         pub = str(s.get("firstSeen") or "")
         try:
             fresca = ISO.match(pub) and adesso - datetime.fromisoformat(pub.replace("Z", "+00:00")) < timedelta(hours=48)
         except ValueError:
             fresca = False
-        if fresca:
-            riga += ("<news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication>"
-                     f"<news:publication_date>{pub}</news:publication_date><news:title>{E(' '.join(str(s['title']).split()))}</news:title></news:news>")
-        lines.append(riga + "</url>")
+        if fresca and titolo:
+            riga += (f"<news:news><news:publication><news:name>GERICO</news:name><news:language>{lingua}</news:language></news:publication>"
+                     f"<news:publication_date>{pub}</news:publication_date><news:title>{E(' '.join(str(titolo).split()))}</news:title></news:news>")
+        return riga + "</url>"
+    for s in buone:
+        lines.append(riga_storia(s, "/s/" + s["id"], "it", s["title"]))
+        n_urls += 1
+    # le pagine inglesi: quelle delle storie di adesso con i campi di Google News, le altre con la data dell'indice
+    per_buone = {s["id"]: s for s in buone}
+    for f in sorted(os.listdir(out_en)):
+        sid = f[:-5]
+        if not f.endswith(".html") or not SAFE_ID.match(sid):
+            continue
+        if sid in per_buone:
+            lines.append(riga_storia(per_buone[sid], "/en/s/" + sid, "en", (inglesi.get(sid) or {}).get("title")))
+        else:
+            mod = str((per_id.get(sid) or {}).get("u") or "")
+            lines.append(f"<url><loc>{E(base + '/en/s/' + sid)}</loc>" + (f"<lastmod>{mod}</lastmod>" if ISO.match(mod) else "") + "</url>")
         n_urls += 1
     lines.append("</urlset>")
     scrivi_se_cambia(os.path.join(site, "sitemap.xml"), "\n".join(lines) + "\n")
@@ -686,6 +934,11 @@ def main(site):
                     f"<description>{E(' '.join(str(s.get('summary') or '').split()))}</description></item>")
     feed.append("</channel></rss>")
     scrivi_se_cambia(os.path.join(site, "feed.xml"), "\n".join(feed) + "\n")
+
+    # ---------- per gli assistenti (ChatGPT, Perplexity, Claude): llms.txt e il testo intero delle storie di oggi ----------
+    llms_txt, llms_full = llms(site, base, ed, prime, inglesi, temi_ora, len(indice.get("storie") or []))
+    scrivi_se_cambia(os.path.join(site, "llms.txt"), llms_txt)
+    scrivi_se_cambia(os.path.join(site, "llms-full.txt"), llms_full)
 
     # ---------- in prima pagina, per chi non esegue lo script: i titoli di oggi con il link alla loro pagina ----------
     idx = os.path.join(site, "index.html")

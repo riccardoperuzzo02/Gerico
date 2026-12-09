@@ -1,0 +1,86 @@
+# GERICO
+
+> Notizie del giorno in italiano, con la versione inglese. Per ogni fatto GERICO legge testate italiane e internazionali e scrive un articolo: i fatti verificati, le posizioni delle parti, quello che non si sa ancora e, in fondo, le fonti. Gli articoli sono scritti con l'intelligenza artificiale a partire dalle fonti citate e sono curati da R.P. Nessun consiglio di investimento.
+
+GERICO is an Italian news site with English versions of its stories. For every story it reads Italian and international outlets and writes one article: the verified facts, each side's position, what is still unknown and, at the end, the sources.
+
+## Il sito
+
+- [Prima pagina](https://gerico.financialnews.workers.dev/): le notizie di oggi e i mercati
+- [Come funziona](https://gerico.financialnews.workers.dev/come-funziona): il metodo, le fonti, i limiti
+- [Archivio](https://gerico.financialnews.workers.dev/archivio): tutte le 373 storie, per mese e per tema
+- [Glossario](https://gerico.financialnews.workers.dev/glossario): le parole dell'economia, dei mercati e della politica spiegate in poche righe
+- [Il pensiero del giorno](https://gerico.financialnews.workers.dev/pensiero): l'opinione di GERICO, dichiarata come tale
+- [Terminal](https://gerico.financialnews.workers.dev/terminal): i mercati: indici, titoli, valute, materie prime e agenda
+- [Feed RSS](https://gerico.financialnews.workers.dev/feed.xml): le ultime 30 storie
+- [Le storie di oggi per intero](https://gerico.financialnews.workers.dev/llms-full.txt): il testo completo delle storie in prima pagina
+
+## Le storie di oggi
+
+- [Ucraina: il Cremlino non prevede altri negoziati con Kyiv prima di Capodanno](https://gerico.financialnews.workers.dev/s/2026-12-07-ua-cremlino-niente-negoziati-zelensky-londra): Il portavoce di Putin dice che non ci sono incontri concordati con Kyiv entro la fine dell'anno. A Londra Zelensky sostiene che la Russia sia debole sul campo e che i missili balistici restino un problema.
+- [Usa: il Pentagono prepara lo stop agli aiuti all'Ucraina se c'è lo shutdown](https://gerico.financialnews.workers.dev/s/2026-12-08-us-shutdown-pentagono-aiuti-ucraina): Secondo un documento interno del Pentagono, il segretario alla Difesa Hegseth è pronto a fermare gli aiuti a Kyiv e a spostare truppe dall'Europa se il Congresso non approva i fondi. Il governo federale resta senza…
+- [Libano: quinto giorno di proteste pro-Hezbollah, Aoun chiede calma](https://gerico.financialnews.workers.dev/s/2026-12-07-lb-hezbollah-proteste-aoun-salam): Il premier Salam dice che più di 80 militari sono rimasti feriti negli scontri a Beirut. Il leader di Hezbollah, Naim Qassem, annuncia che le proteste andranno avanti a oltranza.
+- [Stati Uniti: Schumer annuncia che non si ricandiderà al Senato nel 2028](https://gerico.financialnews.workers.dev/s/2026-12-07-us-schumer-non-si-ricandida-2028): Il leader dei Democratici al Senato lo ha detto al «New York Times» dopo essere stato riconfermato alla guida del gruppo. Lascerà un seggio di New York molto ambito.
+- [Gaza: Israele dice di aver ucciso il capo militare di Hamas, Nafez Sabih](https://gerico.financialnews.workers.dev/s/2026-12-06-il-gaza-hamas-sabih-ucciso): Un raid su un palazzo di Gaza City ha colpito Sabih, indicato da Israele come capo dell'ala armata di Hamas. La Protezione Civile palestinese parla di almeno sei morti, tra cui un bambino.
+- [Garlasco: la procura di Pavia indaga anche l'ex comandante del Ris Garofano](https://gerico.financialnews.workers.dev/s/2026-12-06-it-garlasco-garofano-indagato): Luciano Garofano è indagato per false informazioni ai pm, dopo la perquisizione al tenente colonnello Marino. Lui dice di non aver ricevuto nessun avviso.
+- [Iran-Usa: Trump dice che non serve trattare, Teheran chiede una pace vera](https://gerico.financialnews.workers.dev/s/2026-12-08-us-iran-trump-non-serve-trattare): Trump dice che Washington non ha più bisogno di trattare con l'Iran, il ministro degli Esteri Araghchi chiede un accordo che garantisca una pace reale. Il vicepresidente Vance esclude operazioni di combattimento su…
+- [Wall Street chiude in calo, Tesla e Nvidia pesano sul Nasdaq](https://gerico.financialnews.workers.dev/s/2026-12-08-us-wall-street-calo-tesla-nvidia): Lunedì i tre indici di Wall Street hanno chiuso in calo, con la tecnologia in testa alle vendite. Mercoledì la Fed decide sui tassi.
+- [Galliani è indagato per false fatture sul trasferimento di Caprari](https://gerico.financialnews.workers.dev/s/2026-12-08-it-galliani-indagato-false-fatture): La procura di Roma indaga Adriano Galliani, candidato alla presidenza della Figc, per fatture su operazioni inesistenti legate al passaggio di Caprari al Monza. Lui dice che le accuse sono infondate e non ritira la…
+- [Israele: Eisenkot annuncia un governo di minoranza, serve la fiducia](https://gerico.financialnews.workers.dev/s/2026-12-07-il-eisenkot-governo-minoranza-fiducia): Gadi Eisenkot ha detto a Herzog di aver formato un governo con l'appoggio di almeno un partito arabo. Il voto di fiducia deve tenersi entro pochi giorni e il Likud contesta l'alleanza.
+- [Tesla e SpaceX interrompono le trattative per la fusione](https://gerico.financialnews.workers.dev/s/2026-12-08-us-tesla-spacex-fusione-saltata): Tesla dice che le trattative con SpaceX sono finite senza accordo sulle condizioni. Il titolo Tesla è arrivato a perdere circa l'11% a Wall Street.
+- [Cina: a novembre le esportazioni salgono del 30,2% sull'anno](https://gerico.financialnews.workers.dev/s/2026-12-08-cn-export-novembre-30-per-cento): Secondo le dogane cinesi l'export è cresciuto del 30,2% e l'import del 41,8%. L'avanzo commerciale da gennaio a novembre arriva a 1.160 miliardi di dollari.
+- [È morto Franco Freda, assolto in via definitiva per piazza Fontana](https://gerico.financialnews.workers.dev/s/2026-12-08-it-freda-morto-piazza-fontana): Franco Freda, saggista ed editore dell'estrema destra neofascista, è morto a 85 anni. Una sentenza della Cassazione del 2005 lo ritiene tra gli organizzatori della strage del 1969, senza possibilità di nuovo processo.
+- [Le Borse americane passano a 23 ore di negoziazione al giorno](https://gerico.financialnews.workers.dev/s/2026-12-08-us-borse-23-ore-negoziazione): Da lunedì 7 dicembre Nasdaq, Nyse Arca e altre borse americane negoziano 23 ore al giorno, cinque giorni a settimana. La sessione regolare e la chiusura ufficiale non cambiano.
+- [Nasa: il telescopio Roman diffonde le prime immagini del cielo](https://gerico.financialnews.workers.dev/s/2026-12-08-us-nasa-roman-prime-immagini): La Nasa ha pubblicato le prime immagini del telescopio spaziale Nancy Grace Roman, tra cui il centro della Via Lattea con 300 milioni di stelle. Le osservazioni scientifiche cominciano il mese prossimo.
+- [Stellantis porta Mirafiori a un turno da gennaio e non conferma 330 interinali](https://gerico.financialnews.workers.dev/s/2026-12-07-it-stellantis-mirafiori-un-turno): Stellantis ha comunicato ai sindacati che da gennaio le carrozzerie di Mirafiori lavoreranno su un turno solo. Mercoledì un tavolo al ministero delle Imprese esamina la situazione di Marelli.
+- [Germania: Siegmund, dell'AfD, eletto presidente della Sassonia-Anhalt](https://gerico.financialnews.workers.dev/s/2026-12-08-de-siegmund-eletto-sassonia-anhalt): Il parlamento regionale di Magdeburgo ha eletto al secondo voto Ulrich Siegmund, dell'AfD, con 44 voti su 83. È il primo esponente dell'ultradestra a guidare un Land tedesco dal dopoguerra.
+- [Il Pakistan dice di aver ucciso oltre 36 militanti in raid in Afghanistan](https://gerico.financialnews.workers.dev/s/2026-12-08-pk-raid-afghanistan-nimroz-reko-diq): Islamabad afferma di aver colpito un complesso a Nimroz legato all'attacco alla miniera di Reko Diq. Un funzionario afghano parla di tre soldati uccisi e quattro feriti.
+
+## Today's stories in English
+
+- [Ukraine: Kremlin foresees no further negotiations with Kyiv before New Year](https://gerico.financialnews.workers.dev/en/s/2026-12-07-ua-cremlino-niente-negoziati-zelensky-londra): Putin's spokesman says there are no agreed meetings with Kyiv by the end of the year. In London, Zelensky argues that Russia is weak on the ground and that ballistic missiles remain a problem.
+- [USA: The Pentagon prepares to stop aid to Ukraine if there is a shutdown](https://gerico.financialnews.workers.dev/en/s/2026-12-08-us-shutdown-pentagono-aiuti-ucraina): According to an internal Pentagon document, Secretary of Defense Hegseth is prepared to stop aid to Kyiv and move troops from Europe if Congress does not approve the funds. The federal government will run out of…
+- [Lebanon: fifth day of pro-Hezbollah protests, Aoun calls for calm](https://gerico.financialnews.workers.dev/en/s/2026-12-07-lb-hezbollah-proteste-aoun-salam): Premier Salam says more than 80 soldiers were injured in the clashes in Beirut. The leader of Hezbollah, Naim Qassem, announces that the protests will continue indefinitely.
+- [United States: Schumer announces he will not run for the Senate again in 2028](https://gerico.financialnews.workers.dev/en/s/2026-12-07-us-schumer-non-si-ricandida-2028): The Democratic leader in the Senate told «The New York Times» after being reconfirmed as head of the group. He will vacate a highly coveted New York seat.
+- [Gaza: Israel says it killed Hamas military chief Nafez Sabih](https://gerico.financialnews.workers.dev/en/s/2026-12-06-il-gaza-hamas-sabih-ucciso): A raid on a building in Gaza City struck Sabih, identified by Israel as the head of Hamas's armed wing. Palestinian Civil Defence reported at least six dead, including a child.
+- [Garlasco: Pavia prosecutor's office also investigating former Ris commander Garofano](https://gerico.financialnews.workers.dev/en/s/2026-12-06-it-garlasco-garofano-indagato): Luciano Garofano is under investigation for providing false information to prosecutors, following the search of Lieutenant Colonel Marino. He says he has received no notice.
+- [Iran-USA: Trump says there is no need to negotiate, Tehran calls for a real peace.](https://gerico.financialnews.workers.dev/en/s/2026-12-08-us-iran-trump-non-serve-trattare): Trump says Washington no longer needs to negotiate with Iran, Foreign Minister Araghchi calls for an agreement that guarantees a real peace. Vice President Vance rules out large-scale combat operations.
+- [Wall Street closes lower, Tesla and Nvidia weigh on the Nasdaq](https://gerico.financialnews.workers.dev/en/s/2026-12-08-us-wall-street-calo-tesla-nvidia): On Monday, the three Wall Street indices closed lower, with technology leading the sell-off. On Wednesday, the Fed will decide on interest rates.
+- [Galliani under investigation for false invoices regarding the Caprari transfer](https://gerico.financialnews.workers.dev/en/s/2026-12-08-it-galliani-indagato-false-fatture): The Rome public prosecutor's office is investigating Adriano Galliani, candidate for the FIGC presidency, for invoices regarding non-existent transactions linked to Caprari's move to Monza. He says the accusations are…
+- [Israel: Eisenkot announces minority government, vote of confidence needed](https://gerico.financialnews.workers.dev/en/s/2026-12-07-il-eisenkot-governo-minoranza-fiducia): Gadi Eisenkot told Herzog he has formed a government with the support of at least one Arab party. The vote of confidence must be held within a few days and Likud is contesting the alliance.
+- [Tesla and SpaceX halt merger negotiations](https://gerico.financialnews.workers.dev/en/s/2026-12-08-us-tesla-spacex-fusione-saltata): Tesla says that negotiations with SpaceX have ended without an agreement on the terms. Tesla shares fell by about 11% on Wall Street.
+- [China: in November exports rose by 30.2% year-on-year](https://gerico.financialnews.workers.dev/en/s/2026-12-08-cn-export-novembre-30-per-cento): According to Chinese customs, exports grew by 30.2% and imports by 41.8%. The trade surplus from January to November reached $1,160 billion.
+- [Franco Freda has died, acquitted definitively for Piazza Fontana](https://gerico.financialnews.workers.dev/en/s/2026-12-08-it-freda-morto-piazza-fontana): Franco Freda, essayist and publisher of the neo-fascist far right, has died at 85. A 2005 Court of Cassation ruling considers him among the organisers of the 1969 massacre, without the possibility of a new trial.
+- [US stock exchanges move to 23 hours of trading per day](https://gerico.financialnews.workers.dev/en/s/2026-12-08-us-borse-23-ore-negoziazione): From Monday 7 December, Nasdaq, NYSE Arca and other American stock exchanges are trading 23 hours a day, five days a week. The regular session and the official closing remain unchanged.
+- [NASA: the Roman telescope releases the first images of the sky](https://gerico.financialnews.workers.dev/en/s/2026-12-08-us-nasa-roman-prime-immagini): NASA has published the first images from the Nancy Grace Roman Space Telescope, including the centre of the Milky Way with 300 million stars. Scientific observations begin next month.
+- [Stellantis moves Mirafiori to one shift from January and drops 330 agency workers](https://gerico.financialnews.workers.dev/en/s/2026-12-07-it-stellantis-mirafiori-un-turno): Stellantis has informed trade unions that from January the Mirafiori body shop will operate on a single shift. On Wednesday, talks at the Ministry of Enterprises will examine the situation at Marelli.
+- [Germany: AfD's Siegmund elected premier of Saxony-Anhalt](https://gerico.financialnews.workers.dev/en/s/2026-12-08-de-siegmund-eletto-sassonia-anhalt): The regional parliament in Magdeburg has elected Ulrich Siegmund of the AfD on the second vote, with 44 out of 83 votes. He is the first far-right figure to lead a German Land since the post-war period.
+- [Pakistan says it killed over 36 militants in raids in Afghanistan](https://gerico.financialnews.workers.dev/en/s/2026-12-08-pk-raid-afghanistan-nimroz-reko-diq): Islamabad claims to have struck a compound in Nimroz linked to the attack on the Reko Diq mine. An Afghan official speaks of three soldiers killed and four wounded.
+
+## Temi
+
+- [Stati Uniti](https://gerico.financialnews.workers.dev/tema/stati-uniti): 80 storie
+- [Giustizia](https://gerico.financialnews.workers.dev/tema/giustizia): 50 storie
+- [Regno Unito](https://gerico.financialnews.workers.dev/tema/regno-unito): 39 storie
+- [Governo](https://gerico.financialnews.workers.dev/tema/governo): 38 storie
+- [Elezioni](https://gerico.financialnews.workers.dev/tema/elezioni): 33 storie
+- [Medio Oriente](https://gerico.financialnews.workers.dev/tema/medio-oriente): 33 storie
+- [Spagna](https://gerico.financialnews.workers.dev/tema/spagna): 31 storie
+- [Ucraina](https://gerico.financialnews.workers.dev/tema/ucraina): 31 storie
+- [Francia](https://gerico.financialnews.workers.dev/tema/francia): 30 storie
+- [Germania](https://gerico.financialnews.workers.dev/tema/germania): 29 storie
+- [Russia](https://gerico.financialnews.workers.dev/tema/russia): 25 storie
+- [Iran-Usa](https://gerico.financialnews.workers.dev/tema/iran-usa): 23 storie
+- [Borse e Ia](https://gerico.financialnews.workers.dev/tema/borse-ia): 21 storie
+- [Conti pubblici](https://gerico.financialnews.workers.dev/tema/conti-pubblici): 21 storie
+- [Iran](https://gerico.financialnews.workers.dev/tema/iran): 18 storie
+- [Energia](https://gerico.financialnews.workers.dev/tema/energia): 17 storie
+- [Cronaca](https://gerico.financialnews.workers.dev/tema/cronaca): 16 storie
+- [Intelligenza artificiale](https://gerico.financialnews.workers.dev/tema/intelligenza-artificiale): 16 storie
+- [Cina](https://gerico.financialnews.workers.dev/tema/cina): 15 storie
+- [Israele](https://gerico.financialnews.workers.dev/tema/israele-governo): 15 storie
+- [Partiti](https://gerico.financialnews.workers.dev/tema/partiti): 15 storie
+- [Congresso](https://gerico.financialnews.workers.dev/tema/congresso): 13 storie
+- [Immigrazione](https://gerico.financialnews.workers.dev/tema/immigrazione): 13 storie
+- [Italia](https://gerico.financialnews.workers.dev/tema/italia): 13 storie
+- [Nvidia](https://gerico.financialnews.workers.dev/tema/nvidia): 13 storie

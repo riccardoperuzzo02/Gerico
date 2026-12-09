@@ -49,7 +49,7 @@ def cambiate(site, inizio):
         if 'name="robots" content="noindex' in testo[:4000]:
             continue  # le pagine escluse dai motori non si segnalano
         if stato == "M" and not (rel == "index.html" or rel.startswith("archivio")):
-            if not rel.startswith("s/"):
+            if not rel.startswith(("s/", "en/s/")):
                 continue  # un tema già esistente: lo trovano dalla sitemap
             prima = subprocess.run(["git", "show", inizio + ":" + f], capture_output=True, text=True).stdout
             nuova, vecchia = DATA_MOD.search(testo), DATA_MOD.search(prima)

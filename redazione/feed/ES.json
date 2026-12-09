@@ -1,26 +1,33 @@
 {
  "code": "ES",
- "asOf": "2026-12-09T05:17:36+00:00",
+ "asOf": "2026-12-09T07:17:36+00:00",
  "items": [
   {
+   "source": "El Mundo",
+   "title": "Eurobarómetro",
+   "desc": "Siete de cada diez europeos reclaman más recursos para la UE, pero discrepan sobre cómo financiar el presupuesto comunitario Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/09/6b18f43fe9cf4a223d8b4581.html",
+   "at": "2026-12-09T06:25:29+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "Política",
+   "desc": "La mayoría de afines a Pedro Sánchez defiende la gestión del Gobierno separándola de su hiperliderazgo durante casi 10 años Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/09/6b18244de85eceda378b45a2.html",
+   "at": "2026-12-09T06:13:11+00:00"
+  },
+  {
    "source": "20minutos",
-   "title": "Las prisas del traspaso",
-   "desc": "Las 93 exigencias enviadas por los aspirantes para el traspaso de poderes resultan, cuando menos, algo prematuras.",
-   "url": "https://www.20minutos.es/nacional/las-prisas-traspaso_7070909_3.html",
+   "title": "El ajuste de 28.000 millones que la OCDE recomienda a España resta margen al nuevo gobierno para bajar impuestos y subir el gasto",
+   "desc": "El 'club' de las economías más desarrolladas daba un toque de atención al país por no aprovechar el dinamismo de su economía para sanear más sus cuentas",
+   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/ajuste-28-000-millones-que-ocde-recomienda-espana-resta-margen-nuevo-gobierno-para-bajar-impuestos-subir-gasto_7070020_0.html",
    "at": "2026-12-09T04:00:00+00:00"
   },
   {
    "source": "20minutos",
-   "title": "El frío de hasta -6ºC y la niebla ponen este miércoles en aviso a ocho comunidades: estas son las zonas en alerta",
-   "desc": "La Aemet ha avanzado que la influencia del anticiclón, con su centro situado al noroeste de Galicia, dejará una jornada estable en la Península y Baleares, con predominio de cielos poco nubosos o despejados.",
-   "url": "https://www.20minutos.es/nacional/frio-hasta-6oc-niebla-ponen-este-miercoles-aviso-ocho-comunidades-estas-son-las-zonas-alerta_7070856_0.html",
-   "at": "2026-12-09T04:00:00+00:00"
-  },
-  {
-   "source": "20minutos",
-   "title": "La izquierda y la cuestión nacional",
-   "desc": "Algunos ciudadanos de izquierdas sienten una enorme incomodidad cuando el partido que más se acerca a sus postulados pacta con ERC o con Bildu.",
-   "url": "https://www.20minutos.es/nacional/izquierda-cuestion-nacional_7070830_3.html",
+   "title": "Las dos mil cien peticiones al nuevo Gobierno: qué nos preocupa y qué necesitamos",
+   "desc": "20minutos publica un especial con todas las peticiones que le hacen los lectores al próximo Gobierno. Entre sus principales prioridades, destacan la vivienda, la migración, el coste de la vida y la corrupción. Esto es todo lo que nos habéis contado sobre lo que os preocupa. Gracias por participar.",
+   "url": "https://www.20minutos.es/nacional/peticiones-lectores-gobierno-2026_7068033_4.html",
    "at": "2026-12-09T04:00:00+00:00"
   },
   {
@@ -32,6 +39,13 @@
   },
   {
    "source": "20minutos",
+   "title": "El frío de hasta -6ºC y la niebla ponen este miércoles en aviso a ocho comunidades",
+   "desc": "La Aemet ha avanzado que la influencia del anticiclón, con su centro situado al noroeste de Galicia, dejará una jornada estable en la Península y Baleares, con predominio de cielos poco nubosos o despejados.",
+   "url": "https://www.20minutos.es/nacional/frio-hasta-6oc-niebla-ponen-este-miercoles-aviso-ocho-comunidades-estas-son-las-zonas-alerta_7070856_0.html",
+   "at": "2026-12-09T04:00:00+00:00"
+  },
+  {
+   "source": "20minutos",
    "title": "Gestionar una herencia en pleno duelo en el laberinto de la testamentaría bancaria: \"He pensado en tirar la toalla, pero es mi dinero\"",
    "desc": "Herederos denuncian meses de retrasos, peticiones sucesivas de documentos y falta de interlocutores para acceder al dinero y los productos financieros de familiares fallecidos.",
    "url": "https://www.20minutos.es/nacional/gestionar-una-herencia-pleno-duelo-laberinto-testamentaria-bancaria-he-pensado-tirar-toalla-pero-es-mi-dinero_7069417_0.html",
@@ -39,9 +53,16 @@
   },
   {
    "source": "20minutos",
-   "title": "Las dos mil cien peticiones al nuevo Gobierno: qué nos preocupa y qué necesitamos",
-   "desc": "20minutos publica un especial con todas las peticiones que le hacen los lectores al próximo Gobierno. Entre sus principales prioridades, destacan la vivienda, la migración, el coste de la vida y la corrupción. Esto es todo lo que nos habéis contado sobre lo que os preocupa. Gracias por participar.",
-   "url": "https://www.20minutos.es/nacional/peticiones-lectores-gobierno-2026_7068033_4.html",
+   "title": "Las prisas del traspaso",
+   "desc": "Las 93 exigencias enviadas por los aspirantes para el traspaso de poderes resultan, cuando menos, algo prematuras.",
+   "url": "https://www.20minutos.es/nacional/las-prisas-traspaso_7070909_3.html",
+   "at": "2026-12-09T04:00:00+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "La izquierda y la cuestión nacional",
+   "desc": "Algunos ciudadanos de izquierdas sienten una enorme incomodidad cuando el partido que más se acerca a sus postulados pacta con ERC o con Bildu.",
+   "url": "https://www.20minutos.es/nacional/izquierda-cuestion-nacional_7070830_3.html",
    "at": "2026-12-09T04:00:00+00:00"
   },
   {
@@ -113,6 +134,13 @@
    "desc": "jams",
    "url": "https://www.20minutos.es/nacional/blogs/se-nos-vio-el-plumero/que-pensaria-pau-casals-vox_7070900_0.html",
    "at": "2026-12-08T20:22:20+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Riduan Moh, diputado electo del PSOE por Melilla, niega irregularidades en el 29N: \"No son votos de marroquíes\"",
+   "desc": "El socialista defiende que el incremento de los votos responde a la confianza que los ciudadanos han depositado en el proyecto.",
+   "url": "https://www.20minutos.es/melilla/riduan-moh-diputado-electo-psoe-por-melilla-niega-irregularidades-29n-no-son-votos-marroquies_7070904_0.html",
+   "at": "2026-12-08T19:54:08+00:00"
   },
   {
    "source": "20minutos",

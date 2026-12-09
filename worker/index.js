@@ -287,6 +287,38 @@ async function passkeyVerifica(c) {
   return json({ aggiunta: true });
 }
 
+// ---------- entrare su un altro dispositivo con un codice ----------
+// Per i computer dove il QR delle passkey non funziona (il telefono parla al computer via Bluetooth, che sui PC aziendali
+// spesso è spento): dal dispositivo dove è già dentro, la persona chiede un codice di 8 caratteri e lo scrive sull'altro.
+// Vale 5 minuti e una volta sola, si salva solo come hash. 32 simboli (niente 0/O, 1/I) fanno 40 bit: con 10 tentativi al
+// minuto per indirizzo e 100 in tutto, indovinarne uno in 5 minuti ha una probabilità di circa uno su due miliardi
+const SIMBOLI = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+const CODICE_MS = 5 * 60 * 1000;
+async function codice(c) {
+  const s = await c.serveAccesso();
+  await c.limite("codice", 5);
+  const b = casuali(8);
+  const k = Array.from(b, (x) => SIMBOLI[x & 31]).join("");
+  await c.db.prepare("INSERT INTO sfide (id, sfida, tipo, dati, scade) VALUES (?1, '', 'codice', ?2, ?3)")
+    .bind(await sha256hex("gerico-codice|" + k), JSON.stringify({ utente: s.utente.id }), c.ora + CODICE_MS).run();
+  return json({ codice: k.slice(0, 4) + "-" + k.slice(4), minuti: CODICE_MS / 60000 });
+}
+async function codiceUsa(c) {
+  await c.limite("codice-usa", 10);
+  await c.limite("codice-usa", 100, true);
+  const b = await c.corpo(500);
+  const k = typeof b.codice === "string" ? b.codice.toUpperCase().replace(/[\s-]/g, "") : "";
+  if (!new RegExp("^[" + SIMBOLI + "]{8}$").test(k)) throw new Fallito(400, "codice-scaduto");
+  const r = await c.db.prepare("DELETE FROM sfide WHERE id = ?1 AND tipo = 'codice' RETURNING dati, scade").bind(await sha256hex("gerico-codice|" + k)).first();
+  if (!r || r.scade < c.ora) throw new Fallito(400, "codice-scaduto");
+  const u = await c.db.prepare("SELECT * FROM utenti WHERE id = ?1").bind(JSON.parse(r.dati).utente).first();
+  if (!u) throw new Fallito(400, "codice-scaduto");
+  const { tok, st } = await nuovaSessione(c, u.id);
+  await c.db.batch([st, c.db.prepare("UPDATE utenti SET ultimo = ?1 WHERE id = ?2").bind(c.ora, u.id)]);
+  u.ultimo = c.ora;
+  return json({ utente: profilo(u) }, 200, { "Set-Cookie": cookieSessione(tok) });
+}
+
 async function accediOpzioni(c) {
   await c.limite("accedi", 20);
   const sfida = b64u(casuali(32)), id = b64u(casuali(16));
@@ -718,6 +750,8 @@ const ROTTE = {
   "POST /api/accedi/verifica": accediVerifica,
   "POST /api/passkey/opzioni": passkeyOpzioni,
   "POST /api/passkey/verifica": passkeyVerifica,
+  "POST /api/codice": codice,
+  "POST /api/codice/usa": codiceUsa,
   "POST /api/esci": esci,
   "POST /api/cancella": cancella,
   "POST /api/preferenze": preferenze,

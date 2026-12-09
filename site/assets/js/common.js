@@ -2693,6 +2693,7 @@
         "troppi-tentativi": L("Troppi tentativi in poco tempo: riprova tra un minuto.", "Too many attempts in a short time: try again in a minute."),
         "passkey-sconosciuta": L("Questa passkey non è legata a nessun account GERICO: forse l'account è stato cancellato.", "This passkey isn't linked to any GERICO account: the account may have been deleted."),
         "sfida-scaduta": L("È passato troppo tempo: riprova.", "Too much time went by: try again."),
+        "codice-scaduto": L("Il codice non va: è sbagliato, scaduto o già usato. Chiedine uno nuovo dall'altro dispositivo.", "That code doesn't work: it's wrong, expired or already used. Ask for a new one on the other device."),
         nome: L("Scrivi il nome da mostrare, al massimo 40 caratteri.", "Type a display name, up to 40 characters."),
         email: L("L'email non sembra giusta: controllala, o lasciala vuota.", "The email doesn't look right: check it, or leave it empty."),
         "non-attivi": L("Gli account non sono ancora attivi.", "Accounts aren't switched on yet."),
@@ -2871,6 +2872,41 @@
       await api("passkey/verifica", {
         sfida: o.sfida,
         credenziale: { id: cred.id, rawId: b64u(cred.rawId), type: cred.type, response: { clientDataJSON: b64u(r.clientDataJSON), attestationObject: b64u(r.attestationObject), transports: r.getTransports ? r.getTransports() : [] } }
+      });
+    };
+
+    // ---------- entrare su un altro dispositivo con un codice ----------
+    // Il QR delle passkey ha bisogno del Bluetooth tra telefono e computer, che sui PC aziendali spesso non c'è. Dal
+    // dispositivo dove è già dentro, la persona chiede un codice (5 minuti, una volta sola) e lo scrive sull'altro
+    const mostraCodice = async () => {
+      const d = await api("codice", {});
+      const f = foglio(L("Entra su un altro dispositivo", "Sign in on another device"),
+        '<p class="conto-p">' + L("Sull'altro dispositivo apri il menu, scegli «Entra con un codice» e scrivi:", "On the other device open the menu, choose “Sign in with a code” and type:") + "</p>" +
+        '<p class="conto-codice" translate="no">' + G.esc(d.codice) + "</p>" +
+        '<p class="conto-nota">' + L("Vale " + d.minuti + " minuti e una volta sola. Non darlo a nessuno: chi lo scrive entra nel tuo account.", "It works for " + d.minuti + " minutes, once. Don't give it to anyone: whoever types it gets into your account.") + "</p>" +
+        '<div class="conto-az"><button type="button" class="conto-b" data-chiudi>' + L("Chiudi", "Close") + "</button></div>");
+      return f;
+    };
+    const entraCodice = () => {
+      const f = foglio(L("Entra con un codice", "Sign in with a code"),
+        '<p class="conto-p">' + L("Per i computer dove la passkey non funziona. Sul telefono, o dove sei già dentro, apri il menu e scegli «Entra su un altro dispositivo»: ti dà il codice da scrivere qui.",
+          "For computers where the passkey doesn't work. On your phone, or wherever you're already signed in, open the menu and choose “Sign in on another device”: it gives you the code to type here.") + "</p>" +
+        '<form class="conto-form" novalidate><label class="conto-campo"><span>' + L("Il codice", "The code") + '</span><input class="conto-codice-in" name="codice" required maxlength="12" autocomplete="one-time-code" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="ABCD-EFGH" translate="no"></label>' +
+        '<button type="submit" class="conto-b primario">' + L("Entra", "Sign in") + '</button><p class="conto-err" role="alert"></p></form>');
+      const form = f.d.querySelector(".conto-form"), err = f.d.querySelector(".conto-err"), campo = form.querySelector("input");
+      campo.focus({ preventScroll: true });
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        err.textContent = "";
+        const b = form.querySelector("[type=submit]");
+        b.disabled = true;
+        try {
+          const d = await api("codice/usa", { codice: campo.value });
+          entrato(d.utente);
+          f.chiudi("ok");
+          G.toast(L("Bentornato, ", "Welcome back, ") + d.utente.nome);
+        } catch (x) { err.textContent = spiega(x); campo.focus({ preventScroll: true }); }
+        finally { b.disabled = false; }
       });
     };
 
@@ -3062,6 +3098,7 @@
           box.innerHTML = '<p class="opt-l" id="opt-conto">' + L("Il tuo account", "Your account") + '</p><div class="menu-links conto-links" role="group" aria-labelledby="opt-conto">' +
             '<div class="conto-chi"><span class="conto-av" aria-hidden="true">' + G.esc((Array.from(String(nota.nome))[0] || "?").toUpperCase()) + "</span><span><b>" + G.esc(nota.nome) + "</b><small>" + L("Entrato con la passkey", "Signed in with a passkey") + "</small></span></div>" +
             (nota.admin ? '<a href="/admin" data-gestionale>' + L("Gestionale", "Dashboard") + "</a>" : "") +
+            '<button type="button" data-conto="codice">' + L("Entra su un altro dispositivo", "Sign in on another device") + "</button>" +
             (passkeyOk() ? '<button type="button" data-conto="passkey">' + L("Aggiungi una passkey", "Add a passkey") + "</button>" : "") +
             '<button type="button" data-conto="dati">' + L("I tuoi dati", "Your data") + "</button>" +
             '<a href="/api/miei-dati" download="gerico-i-miei-dati.json">' + L("Scarica i tuoi dati", "Download your data") + "</a>" +
@@ -3072,6 +3109,7 @@
             (passkeyOk() ? L("Temi, paese e interessi su ogni dispositivo, con una passkey. Per leggere non serve.", "Topics, country and interests on every device, with a passkey. You don't need it to read.")
               : L("Questo browser non sa usare le passkey: per l'account prova Safari, Chrome, Edge o Firefox aggiornati.", "This browser can't use passkeys: for an account try an up-to-date Safari, Chrome, Edge or Firefox.")) + "</p>" +
             (passkeyOk() ? '<div class="conto-az"><button type="button" class="conto-b primario" data-conto="nuovo">' + L("Crea l'account", "Create an account") + '</button><button type="button" class="conto-b" data-conto="accedi">' + L("Accedi", "Sign in") + "</button></div>" : "") +
+            '<div class="conto-az"><button type="button" class="conto-b" data-conto="entra-codice">' + L("Entra con un codice", "Sign in with a code") + "</button></div>" +
             '<p class="conto-err" role="alert"></p></div>';
         }
       };
@@ -3092,11 +3130,13 @@
         if (k === "paese") { G.percorso.apri("paese"); return; }
         if (k === "interessi") { G.interessi.apri(); return; }
         if (k === "nuovo") { apri("nuovo"); return; }
+        if (k === "entra-codice") { entraCodice(); return; }
         if (k === "dati" || k === "cancella") { apri("dati", { cancella: k === "cancella" }); return; }
         b.disabled = true;
         try {
           if (k === "accedi") { await accedi(); chiudiMenu(); }
           else if (k === "esci") { await esci(); chiudiMenu(); }
+          else if (k === "codice") await mostraCodice();
           else if (k === "passkey") { await aggiungiPasskey(); G.toast(L("Passkey aggiunta: puoi entrare anche con questa.", "Passkey added: you can sign in with this one too.")); }
         } catch (x) { errore(spiega(x)); }
         finally { if (b.isConnected) b.disabled = false; }

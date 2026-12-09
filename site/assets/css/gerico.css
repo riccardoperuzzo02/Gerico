@@ -2135,6 +2135,12 @@ body.term .t-detail, body.term .t-vals button { background: var(--t-panel); }
 .segnala .btn-text { min-height: 44px; font-size: 0.9375rem; }
 .arch-vec .sum { margin: 10px 0 14px; font-size: 1.0625rem; line-height: 1.5; }
 .conto-nota { margin: 0 4px; font-size: 0.8125rem; line-height: 1.45; color: var(--muted); }
+/* il codice per entrare su un altro dispositivo: grande, con le cifre tutte larghe uguali, da leggere e ricopiare */
+.conto-codice {
+  margin: 4px 4px 16px; font-size: clamp(1.75rem, 9vw, 2.5rem); line-height: 1.1; font-weight: 700;
+  letter-spacing: 0.08em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; user-select: all;
+}
+.conto-campo input.conto-codice-in { font-size: 1.25rem; letter-spacing: 0.08em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
 .conto-in > .conto-nota { margin-top: 14px; }
 .conto-nota a { color: var(--link); font-weight: 700; }
 .conto-b {

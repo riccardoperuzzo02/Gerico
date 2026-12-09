@@ -80,6 +80,12 @@ def pagina(browser, base, dentro=False):
                 "authenticatorSelection": {"residentKey": "required", "requireResidentKey": True, "userVerification": "required"}}})
         if via == "passkey/verifica":
             return route.fulfill(json={"aggiunta": True})
+        if via == "codice":
+            return route.fulfill(json={"codice": "ABCD-EF23", "minuti": 5})
+        if via == "codice/usa":
+            if re.sub(r"[\s-]", "", (corpo or {}).get("codice", "")).upper() == "ABCDEF23":
+                return route.fulfill(json={"utente": UTENTE})
+            return route.fulfill(status=400, json={"errore": "codice-scaduto"})
         return route.fulfill(status=204, body="")
 
     pg.route("**/api/**", api)
@@ -123,4 +129,50 @@ def test_un_vecchio_codice_nell_indirizzo_non_apre_niente(browser, base):
     assert any(v == "visita" for v, _ in pg.chiamate)
     assert not any(v.startswith("trasloco") for v, _ in pg.chiamate)
     expect(pg.locator("#conto-d[open]")).to_have_count(0)
+    ctx.close()
+
+
+def test_dal_telefono_il_codice_per_un_altro_dispositivo(browser, base):
+    ctx, pg = pagina(browser, base, dentro=True)
+    pg.goto(base + "/index.html")
+    apri_menu(pg)
+    pg.get_by_role("button", name="Entra su un altro dispositivo").click()
+    foglio = pg.locator("#conto-d")
+    expect(foglio).to_contain_text("ABCD-EF23")
+    expect(foglio).to_contain_text("5 minuti")
+    pg.set_viewport_size({"width": 320, "height": 640})
+    pg.wait_for_timeout(300)
+    assert pg.evaluate("() => { const d = document.querySelector('#conto-d'); return d.scrollWidth <= d.clientWidth && document.documentElement.scrollWidth <= 320; }")
+    ctx.close()
+
+
+def test_sul_computer_si_entra_con_il_codice(browser, base):
+    ctx, pg = pagina(browser, base)
+    pg.goto(base + "/index.html")
+    apri_menu(pg)
+    pg.get_by_role("button", name="Entra con un codice").click()
+    foglio = pg.locator("#conto-d")
+    campo = foglio.get_by_label("Il codice")
+    # sta nello schermo anche sul telefono più stretto
+    pg.set_viewport_size({"width": 320, "height": 640})
+    pg.wait_for_timeout(300)
+    assert pg.evaluate("() => { const d = document.querySelector('#conto-d'); return d.scrollWidth <= d.clientWidth && document.documentElement.scrollWidth <= 320; }")
+    # un codice sbagliato: l'errore si legge, il campo resta
+    campo.fill("zzzz-zzzz")
+    foglio.get_by_role("button", name="Entra", exact=True).click()
+    expect(foglio.locator(".conto-err")).to_contain_text("scaduto")
+    campo.fill("abcd ef23")
+    foglio.get_by_role("button", name="Entra", exact=True).click()
+    expect(pg.locator(".toast").filter(has_text="Riccardo")).to_be_visible()
+    assert ("codice/usa", {"codice": "abcd ef23"}) in pg.chiamate
+    ctx.close()
+
+
+def test_entra_con_un_codice_c_e_anche_senza_passkey(browser, base):
+    # il computer aziendale può avere un browser che non sa usare le passkey: il codice serve proprio lì
+    ctx, pg = pagina(browser, base)
+    pg.add_init_script("try{delete window.PublicKeyCredential; window.PublicKeyCredential = undefined;}catch(e){}")
+    pg.goto(base + "/index.html")
+    apri_menu(pg)
+    expect(pg.get_by_role("button", name="Entra con un codice")).to_be_visible()
     ctx.close()

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "asOf": "2026-12-09T07:26:00+01:00",
+ "asOf": "2026-12-09T12:13:00+01:00",
  "items": [
   {"time": "02:00", "country": "NZ", "currency": "NZD", "event": "Decisione sui tassi della Reserve Bank of New Zealand", "expected": "3,00%", "previous": "2,75%", "actual": "", "impact": "alto"},
   {"time": "03:00", "country": "NZ", "currency": "NZD", "event": "Conferenza stampa della Reserve Bank of New Zealand", "expected": "", "previous": "", "actual": "", "impact": "alto"},
@@ -10,6 +10,7 @@
   {"time": "15:45", "country": "CA", "currency": "CAD", "event": "Decisione sui tassi della Bank of Canada", "expected": "2,75%", "previous": "2,50%", "actual": "", "impact": "alto"},
   {"time": "16:30", "country": "CA", "currency": "CAD", "event": "Conferenza stampa della Bank of Canada", "expected": "", "previous": "", "actual": "", "impact": "alto"},
   {"time": "16:00", "country": "US", "currency": "USD", "event": "Vendite di case esistenti", "expected": "3,65 mln", "previous": "3,75 mln", "actual": "", "impact": "basso"},
+  {"time": "16:00", "country": "US", "currency": "USD", "event": "Scorte all'ingrosso, dato definitivo, su base mensile", "expected": "0,8%", "previous": "0,9%", "actual": "", "impact": "basso"},
   {"time": "16:30", "country": "US", "currency": "USD", "event": "Scorte settimanali di petrolio greggio", "expected": "1,5 mln", "previous": "3,3 mln", "actual": "", "impact": "medio"},
   {"time": "20:00", "country": "US", "currency": "USD", "event": "Decisione sui tassi della Federal Reserve", "expected": "4,00-4,25%", "previous": "3,75-4,00%", "actual": "", "impact": "alto"},
   {"time": "20:00", "country": "US", "currency": "USD", "event": "Proiezioni economiche della Fed", "expected": "", "previous": "", "actual": "", "impact": "alto"},

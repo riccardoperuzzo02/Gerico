@@ -33,7 +33,7 @@ QUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, QUI)
 import traduci  # noqa: E402  la stessa via verso Gemini del job «Traduzione»
 
-UA = "Mozilla/5.0 (compatible; GERICO/1.0; +https://gerico.financialnews.workers.dev/come-funziona.html)"
+UA = "Mozilla/5.0 (compatible; GERICO/1.0; +https://gericonews.com/come-funziona)"
 MAX_VOCI, MAX_TESTATA, ORE, SILENZIO = 15, 6, 24, 48
 ADESSO = datetime.now(timezone.utc)
 

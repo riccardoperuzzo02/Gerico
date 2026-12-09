@@ -1,7 +1,7 @@
 name: Prova delle voci
 
 # Legge i primi due temi del riepilogo di oggi con più voci di Gemini e le pubblica in site/audio/prove/, per scegliere
-# la voce ascoltandole dal telefono (gerico.financialnews.workers.dev/audio/prove/<voce>.m4a). Si avvia a mano:
+# la voce ascoltandole dal telefono (gericonews.com/audio/prove/<voce>.m4a). Si avvia a mano:
 # Actions › Prova delle voci › Run workflow. Serve il segreto GEMINI_API_KEY. La voce scelta va nella variabile
 # GERICO_VOCE (Settings › Secrets and variables › Actions › Variables); poi la cartella delle prove si può cancellare.
 on:

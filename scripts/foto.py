@@ -36,7 +36,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = "GericoFoto/1.0 (https://gerico.financialnews.workers.dev/come-funziona.html; foto dei luoghi delle notizie) python-urllib"
+UA = "GericoFoto/1.0 (https://gericonews.com/come-funziona; foto dei luoghi delle notizie) python-urllib"
 LIBERE = re.compile(r"^(cc[ -]?by(-sa)?([ -]\d(\.\d)?)?([ -][a-z]{2,3})?([ -]migrated)?|cc[ -]?0( 1\.0)?|cc0|public domain( mark)?|pd([ -].*)?"
                     r"|attribution|copyrighted free use|no restrictions|ogl( v?\d(\.\d)?)?)$", re.I)
 LINGUA = re.compile(r"^[a-z]{2,3}$")

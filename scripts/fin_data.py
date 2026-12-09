@@ -419,7 +419,7 @@ def sec_what(form, items):
 
 
 SEC_UAS = ["GERICO Terminal gerico@users.noreply.github.com", "GERICO gerico@users.noreply.github.com",
-           "Mozilla/5.0 (compatible; GERICO/1.0; +https://gerico.financialnews.workers.dev) gerico@users.noreply.github.com"]
+           "Mozilla/5.0 (compatible; GERICO/1.0; +https://gericonews.com) gerico@users.noreply.github.com"]
 sec_ua = [None]
 
 

@@ -41,7 +41,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from traduci import impronta  # noqa: E402  la stessa impronta delle traduzioni (G.hash nel sito)
 
 SAFE_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,150}$")
-FALLBACK = "https://gerico.financialnews.workers.dev"
+FALLBACK = "https://gericonews.com"
 PAGES = ["", "terminal", "come-funziona", "glossario", "collabora"]
 SEZIONI = {"mondo": "Mondo", "italia": "Italia", "economia": "Economia", "mercati": "Mercati", "tecnologia": "Tecnologia"}
 SEZIONI_EN = {"mondo": "World", "italia": "Italy", "economia": "Economy", "mercati": "Markets", "tecnologia": "Technology"}

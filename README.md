@@ -128,7 +128,7 @@ Add, tipo Secret): `ADMIN_TOKEN`, il codice che l'amministratore scrive una volt
 passkey (poi si può togliere), e `STATS_SALT`, una stringa casuale lunga da cui nasce il sale di ogni giorno per contare i
 visitatori unici. Le tabelle le crea il Worker alla prima richiesta (`worker/schema.sql`).
 In alternativa funziona anche Cloudflare Pages: Framework preset `None`, Build command `exit 0`, Build output directory `site`.
-Quando il sito ha il suo indirizzo: `python3 scripts/set_site_url.py https://<indirizzo>` e push. Lo script cambia l'indirizzo vecchio anche nelle pagine scritte dalla pipeline (storie, temi, archivio, pensieri), nella sitemap, nel feed e in llms.txt. Poi: aggiungere il dominio in Search Console e in Bing Webmaster Tools, mandare la sitemap nuova e avviare a mano il workflow «Motori di ricerca». In `site/_headers` una regola con l'indirizzo intero (`https://gerico.financialnews.workers.dev/*`) vale solo per il vecchio indirizzo, se un giorno servisse.
+L'indirizzo del sito è https://gericonews.com dal 9 dicembre 2026 (Cloudflare Registrar, collegato al Worker in `wrangler.toml`). Il vecchio https://gerico.financialnews.workers.dev resta acceso: serve le stesse pagine, che indicano gericonews.com come indirizzo canonico. Per cambiare di nuovo indirizzo: `python3 scripts/set_site_url.py https://<indirizzo>` e push; lo script cambia l'indirizzo vecchio anche nelle pagine scritte dalla pipeline (storie, temi, archivio, pensieri), nella sitemap, nel feed e in llms.txt. Poi: il dominio in Search Console e in Bing Webmaster Tools, la sitemap nuova e il workflow «Motori di ricerca» avviato a mano.
 
 ## Motori di ricerca
 

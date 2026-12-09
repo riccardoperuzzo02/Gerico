@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Scrive l'indirizzo pubblico del sito nelle pagine, per le anteprime di condivisione e per i motori di ricerca.
 
-Uso: python3 scripts/set_site_url.py https://gerico.financialnews.workers.dev [cartella del sito, di solito site]
+Uso: python3 scripts/set_site_url.py https://gericonews.com [cartella del sito, di solito site]
 Rende assoluto og:image e aggiunge og:url e il link canonico a ogni pagina HTML di site/.
 Si può rilanciare quando cambia l'indirizzo (per esempio con un dominio personale): allora l'indirizzo vecchio diventa quello
 nuovo anche nelle pagine scritte dalla pipeline (storie in italiano e in inglese, temi, archivio, pensieri), nella sitemap,

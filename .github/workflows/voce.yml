@@ -4,7 +4,7 @@ name: Controllo della voce
 # (rapporto nel riassunto del run). Poi legge lo stesso minuto con Gemini (tagliato dall'audio vero), Kokoro e
 # Chatterbox Multilingual, per confrontare le voci. Si avvia a mano (Actions › Controllo della voce › Run workflow) e
 # non usa segreti. Il rapporto e i tre minuti finiscono in site/audio/prove/voce/, per ascoltarli dal telefono
-# (gerico.financialnews.workers.dev/audio/prove/voce/...); poi la cartella si può cancellare.
+# (gericonews.com/audio/prove/voce/...); poi la cartella si può cancellare.
 on:
   workflow_dispatch:
     inputs:

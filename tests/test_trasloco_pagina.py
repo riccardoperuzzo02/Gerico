@@ -145,3 +145,18 @@ def test_una_passkey_in_piu_dal_menu(browser, base):
     expect(pg.locator(".toast, #toast, [role=status]").filter(has_text="passkey")).to_be_visible()
     assert any(v == "passkey/verifica" for v, _ in pg.chiamate)
     ctx.close()
+
+
+def test_l_arrivo_con_il_codice_non_e_una_visita(browser, base):
+    # una pagina normale si conta; quella dell'arrivo no: è il passaggio dell'account, prima ancora di entrare
+    ctx, pg = pagina(browser, base)
+    pg.goto(base + "/index.html")
+    pg.wait_for_timeout(800)
+    assert any(v == "visita" for v, _ in pg.chiamate)
+    ctx.close()
+    ctx, pg = pagina(browser, base)
+    pg.goto(base + "/#trasloco=" + CODICE)
+    expect(pg.locator("#conto-d")).to_contain_text("Riccardo")
+    pg.wait_for_timeout(800)
+    assert not any(v == "visita" for v, _ in pg.chiamate)
+    ctx.close()

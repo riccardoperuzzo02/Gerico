@@ -2920,12 +2920,13 @@
     // l'arrivo con #trasloco=: il codice esce subito dall'indirizzo (cronologia, segnalibri), una volta per pagina
     let arrivo = false;
     const controllaArrivo = () => {
-      if (arrivo) return;
+      if (arrivo) return false;
       arrivo = true;
       const m = /^#trasloco=([A-Za-z0-9_-]{43})$/.exec(location.hash);
-      if (!m) return;
+      if (!m) return false;
       try { history.replaceState(history.state, "", location.pathname + location.search); } catch (e) { /* niente */ }
       G.afterIntro(() => { arriva(m[1]); });
+      return true;
     };
 
     // ---------- i fogli: proposta e iscrizione, i tuoi dati ----------
@@ -3246,8 +3247,8 @@
     });
     const pagina = () => {
       if (!G.CONTI) return;
-      controllaArrivo();
-      visita();
+      // la pagina dell'arrivo non è una visita: è il passaggio dell'account, prima ancora di entrare
+      if (!controllaArrivo()) visita();
       if (G.ls.get(K, null)) { chiedi().catch(() => {}); return; }
       // senza il promemoria nel browser si chiede lo stesso al server, una volta per scheda: se il cookie dell'accesso c'è
       // ancora, si resta dentro senza rifare l'accesso

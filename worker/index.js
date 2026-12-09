@@ -466,9 +466,12 @@ const FONTI = [
   [/(^|\.)(linkedin\.com|lnkd\.in)$/, "linkedin"], [/(^|\.)(t\.me|telegram\.org)$/, "telegram"], [/(^|\.)reddit\.com$/, "reddit"],
   [/(^|\.)threads\.(net|com)$/, "threads"], [/(^|\.)(chatgpt\.com|openai\.com)$/, "chatgpt"], [/(^|\.)perplexity\.ai$/, "perplexity"], [/(^|\.)claude\.ai$/, "claude"]
 ];
+// i due indirizzi di GERICO sono lo stesso sito: chi passa dall'uno all'altro non arriva da nessuna parte
+const NOSTRI = /^(gericonews\.com|gerico\.financialnews\.workers\.dev)$/;
 const fonteDi = (r) => {
   const h = String(r || "").toLowerCase().replace(/^www\./, "");
   if (!h) return "diretto";
+  if (NOSTRI.test(h)) return "";
   if (!/^[a-z0-9.-]{1,80}$/.test(h) || !h.includes(".")) return "";
   for (const [re, k] of FONTI) if (re.test(h)) return k;
   return h.slice(0, 60);
@@ -522,12 +525,17 @@ async function dellAmministratore(c) {
   return esclusi.size > 0 && esclusi.has(await impRete(c.env, c.request));
 }
 
+// i robot che eseguono il JavaScript delle pagine (Googlebot, Bingbot, le anteprime, i browser senza finestra, Lighthouse)
+// mandano la visita come un browser: dal nome che dichiarano non si contano. Senza nome, nemmeno
+const ROBOT = /bot\b|bot\/|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|python|curl|wget|node-fetch|axios|go-http|java\//i;
+const robot = (request) => { const ua = request.headers.get("User-Agent") || ""; return !ua || ROBOT.test(ua); };
+
 let ultimaPulizia = 0;
 async function visita(c) {
   const b = await c.corpo(1000);
   const p = String(b.p || ""), paese = String(b.c || ""), lingua = String(b.l || ""), disp = String(b.d || "");
   if (!PAGINE.has(p) || !/^[A-Z]{2}$/.test(paese) || !["it", "en"].includes(lingua) || !DISPOSITIVI.has(disp)) throw new Fallito(400, "visita");
-  if (await dellAmministratore(c)) return vuota();
+  if (robot(c.request) || await dellAmministratore(c)) return vuota();
   const giorno = giornoRoma(c.ora);
   const chi = await impronta(c.request, c.env, giorno, true);
   if (!tetto("v" + chi, 60)) return vuota();

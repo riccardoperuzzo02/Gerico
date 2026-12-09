@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-09-us-aoc-senato-2028",
+  "title": "Stati Uniti: Ocasio-Cortez si candida al Senato nel 2028, non alla presidenza",
+  "figure": {"value": "16 milioni", "label": "di dollari già in cassa per la campagna di Ocasio-Cortez"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "New York", "lat": 40.71, "lon": -74.01},
+  "rank": 105,
+  "summary": "Annuncia la corsa meno di due giorni dopo l'addio di Schumer. Lascia senza una candidata di punta l'ala sinistra dei Democratici alle primarie presidenziali.",
+  "article": "Alexandria Ocasio-Cortez, deputata democratica di New York, ha annunciato martedì che nel 2028 si candiderà al Senato, per il seggio di Chuck Schumer, e non alla Casa Bianca. La decisione arriva meno di due giorni dopo che Schumer, il leader dei Democratici al Senato, ha detto che non si ricandiderà.\n\nLa scelta lascia senza una figura di riferimento l'ala progressista del partito nelle primarie presidenziali. La sezione newyorchese dei Democratic Socialists of America, secondo le fonti, sperava in una corsa alla presidenza. Ocasio-Cortez ha già in cassa più di 16 milioni di dollari, e diversi possibili avversari interni al partito si sono ritirati o hanno detto che la sosterranno.\n\nL'annuncio è arrivato con un video pubblicato sui social, girato in un ristorante di New York. Ocasio-Cortez aveva spiegato in più occasioni di valutare anche il peso della scelta su lavoro, famiglia e finanze personali.\n\nSe lascerà il seggio alla Camera, i nomi che circolano per sostituirla comprendono diversi consiglieri comunali di New York. Le fonti non indicano date per le primarie né candidature ufficiali di altri.",
+  "facts": [
+    {"text": "Ocasio-Cortez ha annunciato la candidatura al Senato per il 2028.", "who": ["Alexandria Ocasio-Cortez"]},
+    {"text": "Schumer aveva annunciato il ritiro meno di due giorni prima.", "who": ["Chuck Schumer"]},
+    {"text": "Ha più di 16 milioni di dollari in cassa per la campagna.", "who": ["Dati sui finanziamenti elettorali"]},
+    {"text": "Lascia scoperto lo spazio della sinistra nelle primarie presidenziali democratiche.", "who": ["Dirigenti democratici citati dalla stampa"]}
+  ],
+  "view": "Si può dire con certezza che Ocasio-Cortez ha scelto il Senato e che i possibili sfidanti dentro il partito si sono tirati indietro. Non si sa chi riempirà lo spazio che lascia nelle primarie presidenziali né chi correrà per il suo seggio alla Camera.\n\nLa decisione ridisegna le primarie democratiche del 2028 e la successione a Schumer. Da guardare: le prime candidature per il seggio alla Camera e la reazione dell'ala progressista.",
+  "open": [
+    "Chi sarà il candidato dell'ala sinistra alle primarie presidenziali?",
+    "Chi correrà per il seggio che lascia alla Camera?",
+    "Ci saranno sfidanti nelle primarie per il Senato?"
+  ],
+  "sources": [
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html", "angle": "La decisione arriva meno di due giorni dopo il ritiro di Schumer.", "at": "2026-12-09T02:04:06+00:00"},
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/video/alexandria-ocasio-cortez-foregoes-presidential-run-senate-spot/", "angle": "Conferma la candidatura al Senato per il 2028.", "at": "2026-12-09T00:50:13+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Europa", "url": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-democrate-alexandria-ocasio-cortez-renonce-a-l-election-presidentielle-et-vise-le-senat_6819725_3210.html", "angle": "Rinuncia alla presidenza e punta alla successione di Schumer; i candidati alle primarie potrebbero dichiararsi da gennaio.", "at": "2026-12-09T04:39:27+00:00"}
+  ],
+  "firstSeen": "2026-12-09T09:50:00+01:00",
+  "updated": "2026-12-09T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-09T09:50:00+01:00", "text": "Prima notizia: Ocasio-Cortez si candida al Senato nel 2028."}
+  ],
+  "tags": ["Stati Uniti", "Elezioni", "Democratici"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

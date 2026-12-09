@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-09-us-corte-suprema-arizona-registrazione-voto",
+  "title": "Stati Uniti: la Corte Suprema esamina le leggi elettorali dell'Arizona",
+  "figure": {"value": "30.000", "label": "elettori dell'Arizona iscritti solo per il voto federale"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "rank": 106,
+  "summary": "I giudici conservatori sembrano favorevoli all'Arizona sulle cancellazioni dalle liste. Sulla prova di cittadinanza per il modulo statale la maggioranza non è chiara.",
+  "article": "Martedì la Corte Suprema degli Stati Uniti ha ascoltato le parti nel caso RNC contro Mi Familia Vota, sulle leggi dell'Arizona che chiedono la prova della cittadinanza a chi si registra per votare. La sentenza è attesa entro la fine di giugno 2027.\n\nLe leggi, approvate dopo le elezioni del 2020, sono due. La prima impone documenti che provino la cittadinanza a chi usa il modulo statale: chi non li presenta può votare solo alle elezioni federali. La seconda prevede controlli mensili sulla cittadinanza degli elettori, anche nei 90 giorni prima del voto, con 35 giorni di tempo per dimostrarla prima della cancellazione. I tribunali inferiori hanno giudicato entrambe in contrasto con la legge federale sulla registrazione degli elettori, la NVRA. Circa 30.000 elettori dell'Arizona sarebbero iscritti solo per il voto federale.\n\nI giudici conservatori sono sembrati inclini a dare ragione al Comitato nazionale repubblicano sulle cancellazioni nei 90 giorni prima del voto. La giudice Elena Kagan ha criticato la tesi repubblicana, e il presidente John Roberts l'ha definita un'interpretazione forzata della legge. I giudici progressisti sembrano orientati a sostenere i gruppi per il diritto di voto su entrambe le norme. Nel 2013 la Corte bocciò una legge precedente dell'Arizona con un voto di 7 a 2.\n\nIl governo di Donald Trump interviene con l'avvocato Hashim Mooppan. Le fonti riferiscono che i democratici, che governeranno l'Arizona dopo le ultime elezioni, potrebbero cambiare la legge sulla prova di cittadinanza.",
+  "facts": [
+    {"text": "La Corte Suprema ha ascoltato il caso martedì 8 dicembre, la sentenza è attesa entro giugno 2027.", "who": ["Corte Suprema degli Stati Uniti"]},
+    {"text": "La seconda legge prevede controlli mensili sulla cittadinanza anche nei 90 giorni prima del voto, con 35 giorni per dimostrarla.", "who": ["Stato dell'Arizona"]},
+    {"text": "Circa 30.000 elettori sarebbero iscritti solo per il voto federale.", "who": ["Atti del caso"]},
+    {"text": "I democratici controlleranno governatore e due camere dell'Arizona e potrebbero cambiare la legge.", "who": ["Fonti politiche in Arizona"]}
+  ],
+  "view": "Si può dire con certezza che i giudici sono divisi sulla prova di cittadinanza e più inclini a concedere all'Arizona le cancellazioni vicino al voto. Non si sa come voterà la maggioranza sul modulo statale.\n\nLa sentenza fisserà quanto gli Stati possono restringere la registrazione nelle elezioni federali. Da guardare: la decisione di giugno 2027 e un'eventuale modifica della legge da parte dei democratici in Arizona.",
+  "open": [
+    "La maggioranza della Corte sosterrà la prova di cittadinanza sul modulo statale?",
+    "Cosa succederà se l'Arizona cambia la legge prima della sentenza?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/supreme-court-arizona-proof-of-citizenship-non-citizens/", "angle": "Le due leggi, le domande dei giudici, i numeri e i tempi della sentenza.", "at": "2026-12-08T19:41:12+00:00"},
+    {"name": "NPR", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law", "angle": "La maggioranza sembra orientata a indebolire un'altra legge federale sul voto.", "at": "2026-12-08T22:56:49+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-democrats-could-repeal-voting-laws-supreme-court", "angle": "I democratici dell'Arizona potrebbero cambiare le leggi al centro del caso.", "at": "2026-12-08T17:26:35+00:00"}
+  ],
+  "firstSeen": "2026-12-09T09:50:00+01:00",
+  "updated": "2026-12-09T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-09T09:50:00+01:00", "text": "Prima notizia: la Corte Suprema ascolta il caso sulle leggi dell'Arizona."}
+  ],
+  "tags": ["Stati Uniti", "Giustizia", "Elezioni"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-09-gb-universita-rischio-fallimento-nao",
+  "title": "Regno Unito: quindici università inglesi a rischio chiusura entro un anno",
+  "figure": {"value": "44.000", "label": "studenti iscritti a università inglesi a rischio chiusura"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "rank": 202,
+  "summary": "Gli studenti coinvolti sono fino a 44.000. Il numero di istituti a rischio è più che raddoppiato in due anni.",
+  "article": "Quindici università inglesi sono a rischio di chiusura entro un anno, secondo un rapporto del National Audit Office, l'ente che controlla la spesa pubblica britannica. Gli studenti iscritti a questi istituti sono fino a 44.000.\n\nIl numero di istituti di istruzione superiore a rischio è più che raddoppiato negli ultimi due anni. Il rapporto parla di «gravi preoccupazioni finanziarie». In caso di fallimento gli studenti potrebbero ritrovarsi con i debiti dei prestiti e senza titolo di studio finale.\n\nIl National Audit Office chiede alle università più trasparenza sui conti. Le fonti non indicano quali istituti siano a rischio né quale sia la risposta del governo.",
+  "facts": [
+    {"text": "Quindici istituti inglesi sono a rischio di chiusura entro un anno.", "who": ["National Audit Office"]},
+    {"text": "Fino a 44.000 studenti sono iscritti a questi istituti.", "who": ["National Audit Office"]},
+    {"text": "Gli istituti a rischio sono più che raddoppiati in due anni.", "who": ["National Audit Office"]}
+  ],
+  "view": "Si può dire con certezza che l'ente di controllo vede un rischio concreto per quindici istituti e per migliaia di studenti. Non si sa quali università siano nell'elenco né se il governo prevede un intervento.\n\nIl rischio tocca studenti con prestiti da restituire e senza titolo. Da guardare: la risposta del governo e la pubblicazione di dati più chiari sui conti.",
+  "open": [
+    "Quali istituti sono nell'elenco dei quindici?",
+    "Il governo prevede un intervento per gli studenti?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog", "angle": "Quindici istituti, 44.000 studenti e invito alla trasparenza sui conti.", "at": "2026-12-09T00:01:52+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/dozens-of-universities-at-risk-of-closure-leaving-students-with-debts-and-no-qualifications-report-warns-13621765", "angle": "Il rischio di restare senza titolo e con debiti da restituire.", "at": "2026-12-09T02:03:00+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o", "angle": "Conferma i 44.000 studenti negli istituti che potrebbero fallire.", "at": "2026-12-09T01:14:35+00:00"}
+  ],
+  "firstSeen": "2026-12-09T09:50:00+01:00",
+  "updated": "2026-12-09T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-09T09:50:00+01:00", "text": "Prima notizia: quindici università inglesi a rischio chiusura."}
+  ],
+  "tags": ["Regno Unito", "Scuola", "Conti pubblici"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

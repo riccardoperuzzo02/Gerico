@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-09-fr-nucleare-otto-reattori-macron",
+  "title": "Francia: Macron annuncia otto nuovi reattori nucleari",
+  "figure": {"value": "8 reattori", "label": "nucleari annunciati da Macron, più la ricerca di siti per altri 6"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "rank": 303,
+  "summary": "Il presidente chiede a EDF di cercare i siti per altri sei. Dice di aver ottenuto il via libera della Commissione europea al finanziamento.",
+  "article": "Il presidente francese Emmanuel Macron ha annunciato martedì la costruzione di otto nuovi reattori nucleari e ha chiesto a EDF, l'azienda elettrica pubblica, di cercare i siti per altri sei. L'annuncio è arrivato a conclusione di un Consiglio di politica nucleare all'Eliseo.\n\nSecondo una fonte gli otto reattori si aggiungono a sei già in costruzione. Un'altra parla di un programma EPR2 di sei reattori, il tipo di impianto di nuova generazione scelto dalla Francia. Sui tempi le versioni differiscono: Macron calcola l'apertura di un reattore all'anno tra il 2038 e il 2050, mentre un'altra ricostruzione dice che i nuovi impianti entreranno in rete dal 2050. Il presidente ha detto di aver ottenuto il via libera della Commissione europea al finanziamento del programma nucleare. Le fonti non danno cifre sul costo complessivo.\n\nLa scelta conferma l'abbandono del piano del 2017 di chiudere dei reattori. Macron lascia l'incarico tra pochi mesi, dopo le presidenziali del 2027. Le fonti non indicano la posizione delle opposizioni.",
+  "facts": [
+    {"text": "Otto nuovi reattori nucleari saranno costruiti, e EDF cerca siti per altri sei.", "who": ["Emmanuel Macron"]},
+    {"text": "Un nuovo reattore all'anno sarà inaugurato tra il 2038 e il 2050, secondo i calcoli di Macron.", "who": ["Emmanuel Macron"]},
+    {"text": "La Commissione europea ha dato il via libera al finanziamento.", "who": ["Emmanuel Macron"]}
+  ],
+  "view": "Si può dire con certezza che Macron ha annunciato otto reattori e un via libera europeo al finanziamento. Non sono chiari i costi totali, i siti scelti né il conteggio esatto con i reattori già previsti.\n\nIl programma impegna il paese per i prossimi decenni, oltre la fine del mandato. Da guardare: le indicazioni sui siti e le posizioni dei candidati alle presidenziali.",
+  "open": [
+    "Quanto costerà il programma e chi lo pagherà?",
+    "Quali siti saranno scelti per i nuovi reattori?",
+    "Come si conciliano i sei reattori citati da una fonte e gli otto dell'altra?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/macron-anuncia-construccion-ocho-reactores-nucleares-francia-pide-edf-buscar-emplazamiento-para-otros-seis_7070822_0.html", "angle": "Otto reattori annunciati e sei siti da cercare, uno nuovo all'anno dal 2038 al 2050.", "at": "2026-12-08T15:47:08+00:00"},
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261208-co%C3%BBt-financement-prix-ce-que-contient-nouveau-programme-nucl%C3%A9aire-epr2-france", "angle": "Il via libera della Commissione europea al finanziamento del programma EPR2.", "at": "2026-12-08T09:23:08+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Europa", "url": "https://www.zeit.de/politik/ausland/2026-12/atomkraft-frankreich-emmanuel-macron-edf-reaktoren", "angle": "Conferma gli otto reattori e indica l'entrata in rete dal 2050.", "at": "2026-12-09T03:09:54+00:00"}
+  ],
+  "firstSeen": "2026-12-09T09:50:00+01:00",
+  "updated": "2026-12-09T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-09T09:50:00+01:00", "text": "Prima notizia: Macron annuncia otto nuovi reattori nucleari."}
+  ],
+  "tags": ["Francia", "Energia", "Governo"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

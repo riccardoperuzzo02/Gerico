@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-09-fr-lecornu-49-3-censura-venerdi",
+  "title": "Francia: Lecornu usa il 49.3, la sinistra deposita la censura",
+  "figure": {"value": "0,5%", "label": "crescita 2027 prevista dal governo francese, contro lo 0,2% del 2026"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.31},
+  "prev": "2026-12-08-fr-budget-secu-49-3-lecornu",
+  "rank": 301,
+  "summary": "Le mozioni saranno discusse venerdì. Marine Le Pen decide se votarle a seconda delle concessioni sulle pensioni.",
+  "article": "Il primo ministro francese Sébastien Lecornu ha impegnato martedì la responsabilità del governo sul bilancio della Sécurité sociale, la previdenza sociale, con l'articolo 49.3 della Costituzione, che fa adottare un testo senza voto dell'Assemblea nazionale. La sinistra ha depositato subito due mozioni di censura: una di socialisti, La France insoumise ed ecologisti, una separata dei comunisti. Saranno discusse venerdì.\n\nLecornu non ha una maggioranza e gli serve che almeno un gruppo di opposizione non voti la censura. Il governo ha rinunciato alla desindicizzazione parziale: tutte le pensioni saranno indicizzate sull'inflazione nel 2027. L'abbattimento fiscale del 10% per i pensionati sarà limitato a 1.000 euro. Il ministro dell'Economia, Roland Lescure, ha detto che nessun nuovo pensionato pagherà l'imposta sul reddito se il testo sarà adottato.\n\nMarine Le Pen, leader del Rassemblement national, condiziona la decisione sulla censura a nuove concessioni. Il partito presenterà due emendamenti al bilancio dello Stato, uno per «ripristinare totalmente» l'abbattimento fiscale dei pensionati. Jordan Bardella, presidente del partito, aveva detto che il Rassemblement national voterà contro il bilancio ma «non farà la scelta del disordine». Gabriel Attal, ex primo ministro, risponde di no al governo e denuncia una «gerontocrazia» nelle scelte.\n\nLescure ha anche detto mercoledì che il governo abbassa la previsione di crescita allo 0,2% nel 2026 e allo 0,5% nel 2027. Al Senato sono stati esaminati più di 6.000 emendamenti sul bilancio dello Stato, che andrà anch'esso al 49.3.",
+  "facts": [
+    {"text": "Lecornu ha usato il 49.3 martedì sul bilancio della Sécurité sociale.", "who": ["Sébastien Lecornu"]},
+    {"text": "La sinistra ha depositato due mozioni di censura, da discutere venerdì.", "who": ["Socialisti", "La France insoumise", "Ecologisti", "Comunisti"]},
+    {"text": "Tutte le pensioni saranno indicizzate sull'inflazione nel 2027 e l'abbattimento fiscale sarà limitato a 1.000 euro.", "who": ["Governo francese"]},
+    {"text": "La crescita prevista scende allo 0,2% nel 2026 e allo 0,5% nel 2027.", "who": ["Roland Lescure"]},
+    {"text": "Le Pen decide sulla censura in base a nuove concessioni ai pensionati.", "who": ["Marine Le Pen"]}
+  ],
+  "view": "Si può dire con certezza che il 49.3 è stato usato e che le mozioni di censura sono depositate. Non si sa se il Rassemblement national le voterà, né cosa chiederà in cambio.\n\nLa sopravvivenza del governo dipende da un partito che dice di non voler votare il bilancio. Da guardare: il voto di venerdì sulle mozioni e le altre procedure con il 49.3 sul bilancio dello Stato.",
+  "open": [
+    "Il Rassemblement national voterà le mozioni di venerdì?",
+    "Il governo accetterà l'emendamento sull'abbattimento fiscale dei pensionati?",
+    "Quanti altri 49.3 userà Lecornu sul bilancio dello Stato?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html", "angle": "Le mozioni di censura, le concessioni sulle pensioni e le condizioni di Le Pen; la previsione di crescita data da Lescure.", "at": "2026-12-09T05:47:07+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html", "angle": "Una serie di 49.3 con il sostegno tacito del Rassemblement national.", "at": "2026-12-08T04:30:01+00:00"}
+  ],
+  "firstSeen": "2026-12-09T09:52:00+01:00",
+  "updated": "2026-12-09T09:52:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-09T09:52:00+01:00", "text": "Prima notizia: Lecornu usa il 49.3 e la sinistra deposita le mozioni di censura."}
+  ],
+  "tags": ["Francia", "Conti pubblici", "Parlamento"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

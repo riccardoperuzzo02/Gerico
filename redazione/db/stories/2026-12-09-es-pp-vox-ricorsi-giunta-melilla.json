@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-09-es-pp-vox-ricorsi-giunta-melilla",
+  "title": "Spagna: Pp e Vox presentano i ricorsi sul voto di Melilla",
+  "figure": {"value": "2 ricorsi", "label": "presentati da Pp e Vox alla Giunta elettorale centrale"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Melilla", "lat": 35.29, "lon": -2.94},
+  "prev": "2026-12-08-es-pp-vox-sistema-elettorale-melilla",
+  "rank": 501,
+  "summary": "I due partiti contestano le presunte anomalie del 29 novembre. Il deputato eletto del Psoe per Melilla nega irregolarità.",
+  "article": "Il Partito popolare e Vox hanno presentato martedì i loro ricorsi alla Giunta elettorale centrale contro la decisione che aveva respinto i reclami su presunte anomalie nel voto del 29 novembre a Melilla.\n\nVox dice che, se la Giunta non annulla il risultato, si rivolgerà alla giustizia ordinaria «in modo coordinato» con il Pp.\n\nRiduan Moh, deputato eletto del Psoe per Melilla, nega irregolarità: dice che l'aumento dei voti viene dalla fiducia dei cittadini nel progetto e che «non sono voti di marocchini». Le fonti non indicano quando la Giunta deciderà sui ricorsi.",
+  "facts": [
+    {"text": "Pp e Vox hanno presentato i ricorsi alla Giunta elettorale centrale sul voto di Melilla.", "who": ["Partito popolare", "Vox"]},
+    {"text": "Vox andrà alla giustizia ordinaria se la Giunta non annulla il risultato.", "who": ["Vox"]},
+    {"text": "Il deputato eletto del Psoe nega irregolarità nel voto.", "who": ["Riduan Moh"]}
+  ],
+  "view": "Si può dire con certezza che i ricorsi sono stati presentati e che l'eletto del Psoe nega le irregolarità. Non sono note le prove dei ricorrenti né i tempi della decisione.\n\nIl caso rafforza il fronte comune tra Pp e Vox mentre trattano sul governo. Da guardare: la decisione della Giunta e un eventuale ricorso ai tribunali ordinari.",
+  "open": [
+    "Su quali prove si basano i ricorsi?",
+    "Quando deciderà la Giunta elettorale centrale?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/pp-vox-presentan-sus-recursos-junta-electoral-para-impugnar-las-elecciones-melilla-por-supuestas-anomalias_7070814_0.html", "angle": "Pp e Vox ricorrono contro la decisione che respingeva i reclami.", "at": "2026-12-08T14:50:05+00:00"},
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html", "angle": "Il contesto: l'accordo Pp-Vox sulla commissione d'inchiesta.", "at": "2026-12-07T18:58:03+00:00"}
+  ],
+  "firstSeen": "2026-12-09T09:52:00+01:00",
+  "updated": "2026-12-09T09:52:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-09T09:52:00+01:00", "text": "Prima notizia: Pp e Vox presentano i ricorsi sul voto di Melilla."}
+  ],
+  "tags": ["Spagna", "Elezioni", "Giustizia"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

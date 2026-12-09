@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-09-es-vox-programma-prima-dei-ministeri",
+  "title": "Spagna: Vox dice che l'accordo di programma con il Pp viene prima dei ministeri",
+  "photo": {"wiki": "es", "title": "Congreso de los Diputados"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "prev": "2026-12-07-es-feijoo-vox-negoziato-governo",
+  "rank": 502,
+  "summary": "Per il Pp Feijóo cerca ministri tecnici senza chiedere la tessera. Vox dice che entrare nel governo è «secondario».",
+  "article": "Vox, il partito di estrema destra, sostiene che l'obiettivo «fondamentale» nella trattativa con il Partito popolare è un accordo di programma e che entrare o no nel governo è «secondario». Lo ha detto martedì un dirigente del partito, secondo cui «gli spagnoli meritano un governo stabile e che si invertano le politiche che tanto danno hanno fatto».\n\nAlberto Núñez Feijóo, il leader del Pp, cerca per il suo esecutivo profili tecnici con esperienza di gestione, ai quali non chiederà la tessera del partito. Dalla sede del Pp, a Madrid, dicono che bisogna chiudere anni di «settarismo politico» e di «amici sistemati al posto di persone esperte».\n\nLe fonti non danno nomi dei possibili ministri né una data per l'investitura.",
+  "facts": [
+    {"text": "Vox mette al primo posto l'accordo di programma con il Pp.", "who": ["Vox"]},
+    {"text": "Entrare nel governo è «secondario» per Vox.", "who": ["Vox"]},
+    {"text": "Feijóo cerca ministri tecnici senza chiedere la tessera del Pp.", "who": ["Partito popolare"]}
+  ],
+  "view": "Si può dire con certezza che Vox ha spostato l'accento dal governo al programma. Non si sa se alla fine chiederà ministeri né quando ci sarà l'investitura.\n\nLa formula decide il peso di Vox nel prossimo esecutivo. Da guardare: il testo dell'accordo di programma e i nomi dei ministri.",
+  "open": [
+    "Vox entrerà nel governo o lo sosterrà dall'esterno?",
+    "Quando si voterà l'investitura?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/vox-sostiene-que-fundamental-es-pactar-un-programa-con-pp-es-secundario-si-entra-gobierno_7070785_0.html", "angle": "Vox mette il programma prima dei ministeri.", "at": "2026-12-08T12:43:22+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html", "angle": "Il contesto della trattativa Pp-Vox e il passaggio di poteri con il governo uscente.", "at": "2026-12-06T21:30:40+00:00"}
+  ],
+  "firstSeen": "2026-12-09T09:50:00+01:00",
+  "updated": "2026-12-09T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-09T09:50:00+01:00", "text": "Prima notizia: Vox mette il programma prima dei ministeri."}
+  ],
+  "tags": ["Spagna", "Governo", "Vox"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

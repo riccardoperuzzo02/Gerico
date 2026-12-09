@@ -1,27 +1,174 @@
 {
  "code": "US",
- "asOf": "2026-12-09T19:17:35+00:00",
+ "asOf": "2026-12-09T21:17:36+00:00",
  "items": [
   {
-   "source": "CBS News",
-   "title": "AI agents could soon work, earn money and operate without a boss",
-   "desc": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
-   "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/",
-   "at": "2026-12-09T19:15:10+00:00"
+   "source": "CNBC",
+   "title": "Broadcom's earnings are out — here are the results",
+   "desc": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "at": "2026-12-09T21:17:05+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "desc": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+   "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "at": "2026-12-09T21:02:07+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
+   "desc": "A majority of the justices questioned whether migrants were provided enough notice before the Trump administration sent them to third countries.",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+   "at": "2026-12-09T21:00:08+00:00"
   },
   {
    "source": "CBS News",
    "title": "Fed raises rates despite Trump's push for cuts",
    "desc": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
    "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-   "at": "2026-12-09T19:10:32+00:00"
+   "at": "2026-12-09T20:56:12+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls",
+   "desc": "Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.",
+   "url": "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html",
+   "at": "2026-12-09T20:55:48+00:00"
   },
   {
    "source": "CNBC",
-   "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
-   "desc": "The Club name has gotten its mojo back after previous highs in May gave way to a tough slide into mid-September.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/09/these-two-metrics-will-be-key-to-the-costcos-next-move.html",
-   "at": "2026-12-09T19:06:18+00:00"
+   "title": "How Lowe's plans to gain more market share in a slow housing market",
+   "desc": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
+   "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+   "at": "2026-12-09T20:48:20+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+   "desc": "For example trades in the S&P 500, Adobe, Nvidia, and other tech names, watch today's Options Action LIVE at 1:30 P.M. CT.",
+   "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+   "at": "2026-12-09T20:29:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress",
+   "desc": "Making her farewell rounds on Capitol Hill, the former speaker said Congress had failed to serve as a check on President Trump but could renew its role as Democrats assume power next month.",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/nancy-pelosi-farewell-congress-trump.html",
+   "at": "2026-12-09T20:28:41+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+   "desc": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
+   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+   "at": "2026-12-09T20:26:38+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide",
+   "desc": "People walked across the Brooklyn Bridge in protest after Liang Jiecai, a 42-year-old chef, was fatally beaten by a group of teenagers during his commute home on a New York City subway train.",
+   "url": "https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html",
+   "at": "2026-12-09T20:16:46+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+   "desc": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+   "at": "2026-12-09T20:15:16+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+   "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+   "at": "2026-12-09T20:11:45+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+   "desc": "In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+   "at": "2026-12-09T20:10:58+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+   "desc": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
+   "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+   "at": "2026-12-09T20:10:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+   "desc": "Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
+   "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+   "at": "2026-12-09T20:08:15+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+   "desc": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
+   "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+   "at": "2026-12-09T20:08:08+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+   "desc": "OpenAI developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence.",
+   "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+   "at": "2026-12-09T20:04:11+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "desc": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+   "at": "2026-12-09T19:51:39+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+   "desc": "The Fed's December rate hike will impact a range of consumer borrowing and savings costs, including mortgages, credit cards, car loans and deposit rates.",
+   "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+   "at": "2026-12-09T19:41:29+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "desc": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "at": "2026-12-09T19:38:02+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "These Documents Are Missing From the Epstein Files",
+   "desc": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
+   "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+   "at": "2026-12-09T19:34:56+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
+   "desc": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
+   "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+   "at": "2026-12-09T19:33:05+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House",
+   "desc": "Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
+   "at": "2026-12-09T19:27:53+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "AI agents could soon work, earn money and operate without a boss",
+   "desc": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
+   "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/",
+   "at": "2026-12-09T19:15:10+00:00"
   },
   {
    "source": "NPR",
@@ -36,27 +183,6 @@
    "desc": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
    "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
    "at": "2026-12-09T19:05:14+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-   "desc": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
-   "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-   "at": "2026-12-09T19:04:42+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "These Documents Are Missing From the Epstein Files",
-   "desc": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
-   "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-   "at": "2026-12-09T19:03:50+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-   "desc": "The Fed's December rate hike will impact a range of consumer borrowing and savings costs, including mortgages, credit cards, car loans and deposit rates.",
-   "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-   "at": "2026-12-09T19:01:25+00:00"
   },
   {
    "source": "New York Times",
@@ -115,20 +241,6 @@
    "at": "2026-12-09T18:34:12+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-   "desc": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-   "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "at": "2026-12-09T18:31:49+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
-   "desc": "Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
-   "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-   "at": "2026-12-09T18:30:50+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "How ChatGPT allegedly helped fuel a school shooter's violent fantasies",
    "desc": "Leading up to the killings, the shooter's interactions with ChatGPT ranged from assisting with the 3D-printing of a high-capacity magazine, to the generation of elaborate mass shooting scenarios, according to an amended lawsuit.",
@@ -136,25 +248,11 @@
    "at": "2026-12-09T18:29:38+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
-   "desc": "Baseball agent Scott Boras told CNBC Sport the economic realities of MLB should lead to a league where the best players gravitate to the big-market teams.",
-   "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-   "at": "2026-12-09T18:22:10+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
    "desc": "Congress is once again staring down a shutdown deadline, with Republican leaders in both chambers forging ahead with different plans to fund the government.",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
    "at": "2026-12-09T18:20:36+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Not Fit to Print: What Steven Cheung’s Attack Dog Style Revealed About the White House",
-   "desc": "Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard.",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
-   "at": "2026-12-09T18:19:47+00:00"
   },
   {
    "source": "CBS News",
@@ -169,20 +267,6 @@
    "desc": "The College Board's CSS Profile is still down after a cyberattack, leaving some students who need college grants and scholarships unsure what college will cost.",
    "url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
    "at": "2026-12-09T18:09:22+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia prioritized growth over governance. Now it's paying the price",
-   "desc": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
-   "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
-   "at": "2026-12-09T18:00:35+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Supreme Court Justices Appear Skeptical of Trump’s Third-Country Deportation Process",
-   "desc": "A majority of the justices questioned whether migrants were provided enough notice before the Trump administration sent them to third countries.",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
-   "at": "2026-12-09T17:51:50+00:00"
   },
   {
    "source": "CNBC",
@@ -220,32 +304,11 @@
    "at": "2026-12-09T17:22:45+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-   "desc": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
-   "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-   "at": "2026-12-09T17:13:41+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
-   "desc": "Broadcom's earnings report comes as AI buildout concerns continue to spark an extended selloff.",
-   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "at": "2026-12-09T17:10:11+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Berry crunch cereals sold nationwide recalled due to choking risk",
    "desc": "Post Consumer Brands is recalling a dozen cereal products after receiving several consumer reports of choking and dental injuries.",
    "url": "https://www.cbsnews.com/news/post-berry-crunch-cereal-recall-choking-hazard/",
    "at": "2026-12-09T17:03:57+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-   "desc": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
-   "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-   "at": "2026-12-09T16:34:23+00:00"
   },
   {
    "source": "New York Times",
@@ -315,7 +378,7 @@
    "title": "Families of Trans Children and Teens Adrift Amid Shifting Landscape",
    "desc": "Major pediatric hospitals have halted gender treatments, citing pressure from the Trump administration. Some parents say the clear guidance they once got from doctors feels murkier now.",
    "url": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
-   "at": "2026-12-09T15:42:02+00:00"
+   "at": "2026-12-09T15:42:03+00:00"
   },
   {
    "source": "CBS News",
@@ -339,13 +402,6 @@
    "at": "2026-12-09T15:32:41+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-   "desc": "Oracle options are implying an historically large move when it reports next week",
-   "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-   "at": "2026-12-09T15:31:37+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Is the Federal Reserve likely to raise interest rates today?",
    "desc": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
@@ -353,18 +409,18 @@
    "at": "2026-12-09T15:30:39+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Trump urges Fed to cut borrowing costs as rate hike looms",
-   "desc": "President Trump is pressing the Federal Reserve to lower borrowing costs as policymakers are widely expected to hike their benchmark interest rate on Wednesday.",
-   "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/",
-   "at": "2026-12-09T15:25:29+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "The justices have already weighed in on third-country deportations in temporary rulings.",
    "desc": "The issue of third-country deportations first landed before the Supreme Court last year.",
    "url": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/the-justices-have-already-weighed-in-on-third-country-deportations-in-temporary-rulings",
    "at": "2026-12-09T15:25:28+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Trump urges Fed to cut borrowing costs as rate hike looms",
+   "desc": "President Trump is pressing the Federal Reserve to lower borrowing costs as policymakers are widely expected to hike their benchmark interest rate on Wednesday.",
+   "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/",
+   "at": "2026-12-09T15:25:00+00:00"
   },
   {
    "source": "CBS News",
@@ -501,13 +557,6 @@
   },
   {
    "source": "CNBC",
-   "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-   "desc": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
-   "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-   "at": "2026-12-09T13:25:39+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Why this investment could be a 'safe harbor'",
    "desc": "Healthcare real estate is seeing a new wave of investment, as vacancies drop and demand rises.",
    "url": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
@@ -526,20 +575,6 @@
    "desc": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
    "url": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
    "at": "2026-12-09T12:52:46+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
-   "desc": "Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.",
-   "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "at": "2026-12-09T12:51:21+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-   "desc": "Inventiva delayed Phase 3 results for its liver drug lanifibranor beyond the fourth quarter after noting that biopsy readings could not be reliably interpreted.",
-   "url": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
-   "at": "2026-12-09T12:44:52+00:00"
   },
   {
    "source": "New York Times",
@@ -561,13 +596,6 @@
    "desc": "Eric Clark was one of three men charged in the death of 29-year-old Tasia Fortune, whose body was found Aug. 3 in the tree behind a vacant house.",
    "url": "https://www.cbsnews.com/news/tasia-fortune-death-judge-orders-release-man-accused-woman-hanging-tree/",
    "at": "2026-12-09T11:18:57+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
-   "desc": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
-   "url": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
-   "at": "2026-12-09T10:27:38+00:00"
   },
   {
    "source": "New York Times",
@@ -592,9 +620,9 @@
   },
   {
    "source": "NPR",
-   "title": "The best games of 2026, picked by NPR's staff",
-   "desc": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+   "title": "Are you shopping for ACA health insurance? Tell us about your experience",
+   "desc": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year.",
+   "url": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
    "at": "2026-12-09T10:00:00+00:00"
   },
   {
@@ -603,34 +631,6 @@
    "desc": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
    "at": "2026-12-09T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Are you shopping for ACA health insurance? Tell us about your experience",
-   "desc": "If you buy your own health insurance through the ACA or Obamacare marketplaces, tell us how you're managing your costs and options this year.",
-   "url": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
-   "at": "2026-12-09T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "As drug prices spiral higher, patients face sobering choices",
-   "desc": "A pancreatic cancer pill that extends patients' lives costs nearly half a million dollars a year. And that's just the latest example. Where do these eye-popping prices leave patients?",
-   "url": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
-   "at": "2026-12-09T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Legal and media coalition pushes courts for access to denaturalization records",
-   "desc": "The coalition wrote to federal chief judges this week, arguing that having to visit far-flung courthouses is a costly burden for reporters and lawyers seeking to arrange pro bono help.",
-   "url": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
-   "at": "2026-12-09T10:00:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Vietnam unveils plans for Trump Tower after new tariffs announced",
-   "desc": "The announcement of plans for a Trump Tower in Hanoi comes weeks after the U.S. said it was planning to impose 35% tariffs on Vietnamese imports.",
-   "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/",
-   "at": "2026-12-09T06:52:16+00:00"
   }
  ]
 }

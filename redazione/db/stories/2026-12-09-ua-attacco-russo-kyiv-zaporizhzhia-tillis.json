@@ -1,0 +1,39 @@
+{
+ "title": "Ucraina: Mosca dice di aver colpito Kyiv e Zaporizhzhia, sette feriti",
+ "section": "mondo",
+ "rank": 6,
+ "status": "live",
+ "summary": "Il ministero della Difesa russo parla di un attacco massiccio a siti militari e industriali. Il governatore di Zaporizhzhia dice che i feriti sono sette.",
+ "article": "Il ministero della Difesa russo ha detto che nella notte le forze di Mosca hanno condotto un attacco massiccio con armi di precisione a lungo raggio e droni contro siti dell'industria militare e metallurgica nella città di Zaporizhzhia e nella regione di Kyiv, oltre a un'infrastruttura di trasporto usata dalle forze ucraine. Non c'è ancora una risposta ucraina sui danni.\n\nSecondo il governatore regionale di Zaporizhzhia, Mykhailo Semikin, gli attacchi russi sulla città hanno ferito sette persone.\n\nL'esercito ucraino dice di aver colpito un deposito di petrolio della compagnia russa Rosneft a Dinskaya, nella regione di Krasnodar, dove sono stati segnalati esplosioni e un grande incendio. Lo Stato maggiore ucraino afferma che un drone intercettore guidato dall'intelligenza artificiale ha abbattuto un drone russo a reazione Geran-5 e che sono stati sostituiti circa 50 comandanti dopo una verifica interna.\n\nIntanto a Washington continuano le reazioni alla minaccia di Trump di tagliare gli aiuti all'Ucraina e ritirare truppe dall'Europa, se i democratici provocheranno la chiusura delle attività federali. Il senatore repubblicano Thom Tillis ha definito le minacce «disgustose, pericolose e letali» e ha scritto che sono «un bel regalo di Natale» per Vladimir Putin. Il termine per evitare lo shutdown è l'11 dicembre. Il presidente della Camera, Mike Johnson, ha difeso Trump, dicendo che voleva sottolineare l'urgenza di un accordo sui fondi.\n\nIl presidente ucraino Volodymyr Zelensky, in un'intervista, ha detto di temere per il morale della popolazione durante un inverno difficile, e ha chiesto a Washington di non interrompere il sostegno.",
+ "facts": [
+  {"text": "Il ministero della Difesa russo dice di aver colpito siti militari e industriali a Zaporizhzhia e nella regione di Kyiv.", "who": ["Ministero della Difesa russo"]},
+  {"text": "Il governatore Semikin dice che gli attacchi a Zaporizhzhia hanno ferito sette persone.", "who": ["Mykhailo Semikin"]},
+  {"text": "Tillis definisce «disgustose, pericolose e letali» le minacce di Trump di tagliare gli aiuti.", "who": ["Thom Tillis"]},
+  {"text": "Il termine per evitare lo shutdown negli Stati Uniti è l'11 dicembre.", "who": ["Kyiv Independent"]}
+ ],
+ "view": "Le versioni sui danni non coincidono perché una parte soltanto, Mosca, ha dato dettagli, e sono dichiarazioni non verificate. Il bilancio dei feriti è l'unico dato di fonte ucraina.\n\nLa discussione sugli aiuti americani si intreccia con i raid sull'inverno ucraino. Da guardare: il voto sui fondi federali dell'11 dicembre e un eventuale bilancio ucraino ufficiale dei danni.",
+ "open": [
+  "Quali danni ha subito la regione di Kyiv?",
+  "Il Congresso eviterà lo shutdown entro l'11 dicembre?",
+  "Il Pentagono sospenderà davvero gli aiuti se ci sarà lo shutdown?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/mosca-lanciato-massiccio-attacco-nelle-regioni-di-kiev-e-zaporizhzhia_7b23873b-3405-44f1-88fb-ccdab6de595a.html", "angle": "La versione del ministero della Difesa russo.", "date": "2026-12-09"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/russian-strikes-injure-seven-people-in-ukraine-s-zaporizhzhia-official-says", "angle": "Il bilancio di sette feriti dato dal governatore.", "date": "2026-12-09"},
+  {"name": "Kyiv Independent", "kind": "quotidiano online", "country": "Ucraina", "area": "Ucraina e Russia", "url": "https://kyivindependent.com/christmas-gift-for-putin-republican-senator-slams-trumps-threat-to-cut-ukraine-aid-withdraw-us-troops/", "angle": "Le reazioni americane alla minaccia sugli aiuti e il termine dell'11 dicembre.", "date": "2026-12-09"}
+ ],
+ "firstSeen": "2026-12-09T07:22:00+01:00",
+ "updated": "2026-12-09T07:22:00+01:00",
+ "change": "",
+ "tags": ["Ucraina", "Russia", "Stati Uniti"],
+ "themes": ["ucraina"],
+ "places": ["UA", "RU", "US"],
+ "city": {"name": "Zaporizhzhia", "lat": 47.84, "lon": 35.14},
+ "figure": {"value": "7", "label": "i feriti a Zaporizhzhia, dice il governatore"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-09T07:22:00+01:00", "text": "Prima notizia: Mosca dice di aver colpito Kyiv e Zaporizhzhia, sette feriti."}
+ ],
+ "prev": "2026-12-07-ua-cremlino-niente-negoziati-zelensky-londra"
+}

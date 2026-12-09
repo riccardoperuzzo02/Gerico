@@ -1,0 +1,38 @@
+{
+ "title": "Fed: una collaboratrice di Trump scrive al board per chiedere tagli dei tassi",
+ "section": "economia",
+ "rank": 5,
+ "status": "live",
+ "summary": "La mail è partita nel fine settimana, alla vigilia di una riunione in cui i mercati scontano un rialzo di un quarto di punto. La decisione è attesa alle 20 italiane.",
+ "article": "Natalie Harp, collaboratrice del presidente Donald Trump, ha scritto nel fine settimana ai membri del consiglio dei governatori della Federal Reserve per trasmettere la richiesta di tagliare i tassi di interesse. Lo dicono due persone informate dei fatti. La decisione della banca centrale americana è attesa mercoledì alle 20 italiane.\n\nI mercati si aspettano il contrario di quello che chiede Trump: un aumento di un quarto di punto. I tassi sono oggi nella fascia tra 3,75 e 4 per cento e l'inflazione resta sopra l'obiettivo del 2 per cento. Il presidente della Fed, Kevin Warsh, è dato da tutti per favorevole al rialzo; secondo i contratti futures la probabilità è di circa il 95 per cento.\n\nIl contenuto della mail non è stato verificato. Secondo una delle fonti somiglia a un messaggio pubblicato da Trump sui social, rivolto ai «membri del consiglio della Federal Reserve», in cui il presidente sostiene che gli Stati Uniti dovrebbero avere i tassi più bassi del mondo e che la crescita, ferma all'ultima lettura al 4,3 per cento, potrebbe salire al 20-25 per cento con tassi più bassi. Una fonte dice che il testo includeva un grafico con il confronto tra i tassi americani e quelli di altri paesi.\n\nUn funzionario della Casa Bianca, che ha chiesto l'anonimato, ha detto: «La Fed è totalmente politica. Dovrebbero conoscere i fatti». Un portavoce della Fed non ha commentato. I funzionari della banca centrale sono nel periodo di silenzio che precede la riunione.\n\nI contatti tra il presidente e i membri del consiglio non sono illegali, ma finora erano rari. Trump ha nominato quattro dei sette governatori, tra cui Warsh e l'ex presidente Jerome Powell, che resta nel consiglio. Il consiglio ha sette dei dodici voti del comitato che decide sui tassi. Trump ha accusato il consiglio di ostilità ma ha in genere difeso Warsh: ha detto che gli ha telefonato di recente solo «per salutarlo».\n\nIl ministro dell'Economia italiano, Giancarlo Giorgetti, ha detto lunedì che un aumento dei tassi «non è indolore» e che l'Italia pagherà già quest'anno 14 miliardi in più di interessi.",
+ "facts": [
+  {"text": "Natalie Harp, collaboratrice di Trump, ha scritto ai governatori della Fed per chiedere tagli dei tassi.", "who": ["CNBC"]},
+  {"text": "I tassi Fed sono nella fascia 3,75-4% e i mercati scontano un rialzo di 0,25 punti.", "who": ["CNBC", "Il Sole 24 Ore"]},
+  {"text": "La decisione della Fed è attesa mercoledì alle 20 italiane.", "who": ["Il Sole 24 Ore"]},
+  {"text": "Un funzionario della Casa Bianca dice che la Fed è totalmente politica; la Fed non commenta.", "who": ["CNBC"]},
+  {"text": "Giorgetti dice che l'aumento dei tassi costerà all'Italia 14 miliardi in più quest'anno.", "who": ["Giancarlo Giorgetti"]}
+ ],
+ "view": "È certo che un'assistente di Trump ha scritto ai governatori e che la Fed decide oggi; il contenuto della mail e l'esito della riunione non sono noti. Che le pressioni cambino il voto non risulta dalle fonti.\n\nLa riunione dirà quanto pesa l'indipendenza della banca centrale in una fase di inflazione alta. Da guardare: l'eventuale dissenso di qualche governatore, le nuove proiezioni e la conferenza stampa di Warsh alle 20:30.",
+ "open": [
+  "Che cosa diceva esattamente la mail?",
+  "Qualche governatore voterà contro il rialzo?",
+  "Come risponderà Trump a un aumento dei tassi?"
+ ],
+ "sources": [
+  {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html", "angle": "Il contenuto della mail, le reazioni e il quadro del consiglio.", "date": "2026-12-08"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/cnbc-assistente-trump-ha-scritto-al-board-della-fed-per-chiedere-taglio_24fa481f-6c58-4412-bb15-d1d6648250b7.html", "angle": "La notizia della mail al board.", "date": "2026-12-09"},
+  {"name": "Il Sole 24 Ore", "kind": "quotidiano", "country": "Italia", "area": "Italia", "url": "https://www.ilsole24ore.com/radiocor/nRC_08.12.2026_15.38_41410414", "angle": "La probabilità di rialzo scontata dai future e l'ora della decisione.", "date": "2026-12-08"}
+ ],
+ "firstSeen": "2026-12-09T07:22:00+01:00",
+ "updated": "2026-12-09T07:22:00+01:00",
+ "change": "",
+ "tags": ["Fed", "Stati Uniti", "Tassi"],
+ "themes": ["borse-ia"],
+ "places": ["US"],
+ "figure": {"value": "0,25 punti", "label": "il rialzo dei tassi Fed atteso dai mercati"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-09T07:22:00+01:00", "text": "Prima notizia: una collaboratrice di Trump scrive al board della Fed per chiedere tagli dei tassi."}
+ ]
+}

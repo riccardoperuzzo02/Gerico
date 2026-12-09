@@ -1,0 +1,37 @@
+{
+ "title": "Usa: tre incriminati per aver dirottato server con chip Nvidia verso la Cina",
+ "section": "tecnologia",
+ "rank": 16,
+ "status": "live",
+ "summary": "Il Dipartimento della Giustizia accusa tre persone di aver fatto arrivare in Cina server con chip soggetti a controllo sulle esportazioni. Il capo di Nvidia sarà sentito giovedì dalla commissione Intelligence della Camera.",
+ "article": "Il Dipartimento della Giustizia americano ha reso pubblica martedì l'incriminazione di tre persone accusate di aver cospirato per dirottare verso la Cina server ad alte prestazioni con tecnologia Nvidia. Tra loro c'è il cittadino cinese Shuwei «Sam» Shao, amministratore delegato di una società elettronica cinese non nominata.\n\nSecondo l'accusa, Shao ha lavorato per Megaspeed, azienda con sede a Singapore, per finanziare server con processori grafici soggetti a controllo sulle esportazioni e coordinarne la spedizione in Cina. Un'incriminazione aggiornata dice che un produttore americano di server ha messo Megaspeed in sospensione per verifiche di conformità nel febbraio 2025 e che Nvidia l'ha inserita nell'elenco dei clienti a cui non vende nel giugno 2025. Le fonti lette non indicano l'entità economica delle accuse.\n\nUn articolo del New York Times, citato dalle cronache, scrive che secondo funzionari americani diversi dirigenti di Megaspeed avrebbero avuto contatti con il ministero cinese della Sicurezza di Stato e alcuni potrebbero essere stati suoi collaboratori. I funzionari non hanno fatto nomi né descritto i contatti. Megaspeed non ha risposto, e non risulta una replica di Nvidia sulle accuse.\n\nIl caso si intreccia con la posizione del capo di Nvidia, Jensen Huang. Alice Huang, ex dirigente di Megaspeed, ha avuto una relazione con lui. Huang ha detto di «non dover rivelare Alice», dopo il parere dei suoi avvocati, mentre aveva un nulla osta di sicurezza. Il direttore legale di Nvidia, Tim Teter, ha detto di aver saputo della relazione solo quando è diventata pubblica. Huang sarà sentito a porte chiuse dalla commissione Intelligence della Camera giovedì. Singapore ha detto di non avere novità sulle indagini aperte il 12 novembre su Alice Huang e altre sei persone.",
+ "facts": [
+  {"text": "Il Dipartimento della Giustizia ha incriminato tre persone per aver dirottato in Cina server con tecnologia Nvidia.", "who": ["Dipartimento della Giustizia Usa"]},
+  {"text": "Megaspeed, con sede a Singapore, era in sospensione da febbraio 2025 e Nvidia non le vendeva più da giugno 2025.", "who": ["Dipartimento della Giustizia Usa"]},
+  {"text": "Funzionari Usa dicono che dirigenti di Megaspeed avrebbero avuto contatti con la Sicurezza di Stato cinese.", "who": ["Funzionari Usa"]},
+  {"text": "Jensen Huang sarà sentito giovedì a porte chiuse dalla commissione Intelligence della Camera.", "who": ["CNBC"]}
+ ],
+ "view": "Le accuse sono quelle del Dipartimento della Giustizia e non sono state provate in tribunale; i legami con i servizi cinesi sono attribuiti a funzionari anonimi. Non si sa quanti server siano arrivati in Cina.\n\nIl caso mette sotto esame i controlli sulle esportazioni di chip. Da guardare: l'audizione di Huang e le eventuali risposte di Nvidia e Megaspeed.",
+ "open": [
+  "Quanti server con chip Nvidia sono arrivati in Cina?",
+  "Che cosa dirà Jensen Huang alla commissione Intelligence?",
+  "Megaspeed risponderà alle accuse?"
+ ],
+ "sources": [
+  {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html", "angle": "Le accuse, i legami con la Cina e l'audizione di Huang.", "date": "2026-12-09"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says", "angle": "L'incriminazione annunciata dal Dipartimento della Giustizia.", "date": "2026-12-09"},
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/08/contrabbando-chip-nvidia-cina-incriminati-usa-megaspeed/", "angle": "Tre indagati per il contrabbando di chip.", "date": "2026-12-08"}
+ ],
+ "firstSeen": "2026-12-09T07:22:00+01:00",
+ "updated": "2026-12-09T07:22:00+01:00",
+ "change": "",
+ "tags": ["Nvidia", "Cina", "Chip"],
+ "themes": ["borse-ia"],
+ "places": ["US", "CN", "SG"],
+ "figure": {"value": "3", "label": "le persone incriminate negli Stati Uniti"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-09T07:22:00+01:00", "text": "Prima notizia: tre incriminati per aver dirottato server Nvidia verso la Cina."}
+ ]
+}

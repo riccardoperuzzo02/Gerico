@@ -1,0 +1,87 @@
+{
+ "title": "Usa: la Cia condivide informazioni riservate con le aziende di IA",
+ "section": "tecnologia",
+ "rank": 20,
+ "status": "live",
+ "summary": "Secondo fonti anonime citate dalla stampa americana, l'agenzia passa analisi segrete ai grandi gruppi per mantenere il vantaggio sulla Cina. La Nsa dice di collaborare con le aziende contro lo spionaggio straniero.",
+ "article": "La Cia sta condividendo informazioni e analisi riservate con le principali aziende americane di intelligenza artificiale. Lo scrivono i giornali americani citando fonti anonime: lo scopo sarebbe aiutare i gruppi a mantenere un vantaggio sulla Cina. Le fonti lette non nominano le aziende e non riportano commenti della Cia né delle società.\n\nSecondo la ricostruzione, la pratica rompe con una tradizione dell'agenzia, che finora non aveva dato a imprese private segreti commerciali stranieri, anche per evitare di favorire qualcuno sul piano economico.\n\nLa National Security Agency, l'agenzia americana per la sicurezza informatica e le intercettazioni, dice di collaborare con le aziende di intelligenza artificiale per difendersi dallo spionaggio straniero. Nello stesso giorno Anthropic ha annunciato che bloccherà i clienti che usano i suoi modelli per creare metodi nuovi o migliori di violazione della crittografia.\n\nNon è noto quali informazioni siano state condivise, con quali garanzie di riservatezza e in base a quali regole.",
+ "facts": [
+  {
+   "text": "Secondo fonti anonime citate dalla stampa americana, la Cia condivide intelligence riservata con le grandi aziende americane di IA.",
+   "who": [
+    "ANSA"
+   ]
+  },
+  {
+   "text": "Lo scopo sarebbe mantenere il vantaggio sulla Cina.",
+   "who": [
+    "ANSA"
+   ]
+  },
+  {
+   "text": "La Nsa dice di collaborare con le aziende di IA contro lo spionaggio straniero.",
+   "who": [
+    "Reuters"
+   ]
+  },
+  {
+   "text": "Anthropic bloccherà i clienti che usano i suoi modelli per violare la crittografia.",
+   "who": [
+    "Reuters"
+   ]
+  }
+ ],
+ "view": "Sulla Cia c'è una sola ricostruzione giornalistica con fonti anonime, senza conferme né smentite delle parti. La collaborazione della Nsa è dichiarata dall'agenzia stessa.\n\nIl punto è con quali regole e controlli lo Stato condivide informazioni riservate con aziende private. Da guardare: eventuali commenti del Congresso e delle società.",
+ "open": [
+  "Quali aziende ricevono le informazioni della Cia?",
+  "Che tipo di informazioni sono condivise?",
+  "Il Congresso chiederà chiarimenti?"
+ ],
+ "sources": [
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/wp-cia-sta-condividendo-informazioni-intelligence-con-colossi-ia-usa_fadd9da9-ea88-415a-8cfb-e8ccaca8f23a.html",
+   "angle": "La notizia sulla Cia e le aziende di IA.",
+   "date": "2026-12-09"
+  },
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/08/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies",
+   "angle": "La Nsa collabora con le aziende di IA e la mossa di Anthropic sulla crittografia.",
+   "date": "2026-12-08"
+  }
+ ],
+ "firstSeen": "2026-12-09T07:27:20+01:00",
+ "updated": "2026-12-09T07:27:20+01:00",
+ "change": "",
+ "tags": [
+  "Intelligenza artificiale",
+  "Stati Uniti",
+  "Cia"
+ ],
+ "themes": [
+  "borse-ia"
+ ],
+ "places": [
+  "US",
+  "CN"
+ ],
+ "figure": {
+  "value": "2",
+  "label": "le agenzie Usa, Cia e Nsa, che collaborano con le aziende di IA"
+ },
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {
+   "at": "2026-12-09T07:27:20+01:00",
+   "text": "Prima notizia: la Cia condivide informazioni riservate con le aziende di IA."
+  }
+ ]
+}

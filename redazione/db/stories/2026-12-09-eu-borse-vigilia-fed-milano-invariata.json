@@ -1,0 +1,37 @@
+{
+ "title": "Borse: Milano chiude invariata alla vigilia della Fed, Stellantis cede il 5,6%",
+ "section": "mercati",
+ "rank": 19,
+ "status": "live",
+ "summary": "Le Borse europee hanno chiuso deboli in attesa della decisione americana sui tassi. Wall Street ha chiuso in moderato rialzo e Tokyo apre in calo.",
+ "article": "Le Borse europee hanno chiuso martedì in lieve calo, in attesa della decisione della Federal Reserve sui tassi di mercoledì sera. Piazza Affari è finita invariata a 49.765 punti, Parigi ha perso lo 0,43 per cento.\n\nA Milano sono saliti Amplifon (più 4,2 per cento) e Saipem (più 2,3), mentre Stellantis ha ceduto il 5,6 per cento. Lo spread tra Btp e Bund a dieci anni è sceso a 98 punti base, un punto in meno del giorno prima, con il rendimento del decennale italiano al 4,16 per cento.\n\nWall Street ha chiuso con moderati guadagni dopo una seduta di scambi cauti: nel pomeriggio italiano il Dow Jones era stabile intorno ai 50.370 punti e l'S&P 500 sui 7.210. Il giorno prima i tre indici principali avevano perso tra lo 0,7 e l'1,5 per cento, con Tesla e Nvidia in calo.\n\nStamattina Tokyo perde circa l'uno per cento. Secondo i future, la probabilità che la Fed alzi i tassi di un quarto di punto è intorno al 95 per cento.",
+ "facts": [
+  {"text": "Il Ftse Mib ha chiuso invariato a 49.765 punti e il Cac 40 ha perso lo 0,43%.", "who": ["ANSA"]},
+  {"text": "Lo spread Btp-Bund è sceso a 98 punti base.", "who": ["ANSA"]},
+  {"text": "Wall Street ha chiuso in moderato rialzo, con il Dow Jones a circa 50.370 punti nel pomeriggio.", "who": ["Teleborsa"]},
+  {"text": "I future danno circa il 95% di probabilità a un rialzo dei tassi Fed di 0,25 punti.", "who": ["Il Sole 24 Ore"]}
+ ],
+ "view": "I dati dicono che i mercati hanno ridotto gli scambi in attesa della Fed. Non c'è un dato di chiusura verificato per gli indici americani di martedì.\n\nLa decisione delle 20 italiane e le proiezioni dei membri della Fed daranno la direzione. Da guardare: il tono della conferenza stampa e il rendimento dei Treasury.",
+ "open": [
+  "Come hanno chiuso esattamente Dow Jones, S&P 500 e Nasdaq martedì?",
+  "La Fed alzerà i tassi o lascerà invariato?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/borsa-leuropa-chiude-debole-alla-vigilia-della-fed_eecd07d8-77c2-47cf-8142-39b86185aa29.html", "angle": "La chiusura delle Borse europee.", "date": "2026-12-08"},
+  {"name": "Teleborsa", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/commenti/moderati-guadagni-alla-borsa-di-new-york-1_2026-12-09_TLB-AUTO.html", "angle": "La chiusura moderatamente positiva di New York.", "date": "2026-12-09"},
+  {"name": "Il Sole 24 Ore", "kind": "quotidiano", "country": "Italia", "area": "Italia", "url": "https://www.ilsole24ore.com/radiocor/nRC_08.12.2026_15.38_41410414", "angle": "La probabilità di rialzo scontata dai future.", "date": "2026-12-08"}
+ ],
+ "firstSeen": "2026-12-09T07:22:00+01:00",
+ "updated": "2026-12-09T07:22:00+01:00",
+ "change": "",
+ "tags": ["Borse", "Fed", "Piazza Affari"],
+ "themes": ["borse-ia"],
+ "places": ["IT", "US"],
+ "figure": {"value": "98 punti", "label": "lo spread Btp-Bund in chiusura"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-09T07:22:00+01:00", "text": "Prima notizia: Borse deboli alla vigilia della Fed, Milano invariata."}
+ ],
+ "prev": "2026-12-08-us-wall-street-calo-tesla-nvidia"
+}

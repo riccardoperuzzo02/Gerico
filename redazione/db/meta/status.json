@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: produzione industriale tedesca e bilancia commerciale Usa cercate, dato di oggi non trovato. Agenda già completa con il calendario."
   },
   "lastPublish": {
-    "at": "2026-12-08T18:46:59+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (240 parole); titoli.py: nessun titolo nel database; controlla: 2 cose da sistemare."
+    "at": "2026-12-09T07:31:34+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
   },
-  "lastRun": "2026-12-08T13:20:19+01:00",
+  "lastRun": "2026-12-09T07:27:30+01:00",
   "marketsRun": {
     "at": "2026-12-08T18:46:45+01:00",
     "esito": "Aggiornati Ftse Mib (invariato, 49.765), Cac 40 (-0,43%), spread Btp-Bund (98) e Btp 10 anni (4,16%), chiusura dell'8 dicembre da ANSA. Dax e Ftse 100 lasciati com'erano: ANSA dà cifre contrastanti. Aex, Smi, euro/dollaro, Brent e gas non trovati; agenda: nessun dato nuovo trovato."
@@ -22,7 +22,7 @@
     "Euronews",
     "Teleborsa",
     "CNBC",
-    "Avvenire",
+    "Times of Israel",
     "Il Sole 24 Ore"
   ],
   "paesiRun": {
@@ -30,13 +30,13 @@
     "esito": "US 2 nuove (fondi TikTok per i progetti di Trump, capo della polizia ucciso in Minnesota)/0/2 archiviate; GB 2 nuove (divieto social sotto i 16 anni, pacchi sospetti a Didcot)/0/2 archiviate; FR 2 nuove (49.3 sul bilancio della Sécu, misure per i giovani)/0/2 archiviate; DE 2 nuove (voto in Sassonia-Anhalt, pensioni rinviate)/0/1 archiviata; ES 1 nuova (Pp e Vox sul sistema elettorale)/0/1 archiviata. Letti 4 articoli, gli altri scritti dai feed con almeno due testate; alcuni articoli non si aprono."
   },
   "quality": {
-    "articlesDiscarded": 0,
-    "articlesRead": 25,
-    "at": "2026-12-08T13:20:19+01:00",
-    "factsChecked": 4,
-    "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 2,
+    "articlesDiscarded": 3,
+    "articlesRead": 30,
+    "at": "2026-12-09T07:27:30+01:00",
+    "factsChecked": 5,
+    "factsCorrected": 1,
+    "storiesArchived": 9,
+    "storiesNew": 11,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -44,5 +44,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 18
+  "storiesLive": 20
 }

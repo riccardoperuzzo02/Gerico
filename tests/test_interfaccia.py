@@ -95,3 +95,14 @@ def test_il_nome_non_si_traduce():
         html = open(f, encoding="utf-8").read()
         for m in re.finditer(r'<a class="brand"[^>]*>|<div class="intro-word"[^>]*>', html):
             assert 'translate="no"' in m.group(0), (os.path.basename(f), m.group(0))
+
+
+def test_il_contatto_del_sito_e_redazione_non_l_email_personale():
+    # il repository è pubblico: nelle pagine c'è l'indirizzo del sito, che inoltra all'email di Riccardo
+    radice = Path(__file__).resolve().parent.parent / "site"
+    for f in radice.rglob("*.html"):
+        if "data" in f.relative_to(radice).parts:
+            continue
+        assert "@gmail.com" not in f.read_text(encoding="utf-8"), f
+    for f in ("come-funziona.html", "collabora.html", "privacy.html"):
+        assert "mailto:redazione@gericonews.com" in (radice / f).read_text(encoding="utf-8"), f

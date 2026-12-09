@@ -88,7 +88,7 @@ PAGINA = """<!doctype html>
 <script type="application/ld+json">{jsonld}</script>
 </head>
 <body class="pagina-s">
-<header class="top no-line"><div class="wrap top-row"><a class="brand" href="{home}" aria-label="{brand}">GERICO</a></div></header>
+<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="{home}" aria-label="{brand}">GERICO</a></div></header>
 <main id="main" class="wrap">
 <article class="story-main s-art">
 <p class="s-occhiello"><a href="{home}#{sec_id}">{section}</a> · <time datetime="{modified}">{quando}</time></p>
@@ -142,7 +142,7 @@ LISTA = """<!doctype html>
 <script type="application/ld+json">{jsonld}</script>
 </head>
 <body class="pagina-s pagina-lista">
-<header class="top no-line"><div class="wrap top-row"><a class="brand" href="/" aria-label="GERICO, prima pagina">GERICO</a></div></header>
+<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="/" aria-label="GERICO, prima pagina">GERICO</a></div></header>
 <main id="main" class="wrap">
 <div class="lista-in">
 <nav class="briciole" aria-label="Dove sei">{briciole}</nav>
@@ -652,8 +652,10 @@ TESTI = {
            "piede": '<a href="/?lang=en">Front page</a><a href="/glossario?lang=en">Glossary</a><a href="/come-funziona?lang=en">How it works</a>'
                     '<a href="/privacy?lang=en">Privacy</a><span>Not investment advice</span><span>Articles written with artificial intelligence, synthetic voice</span>'},
 }
-# i link vecchi che passano da un rimando di Cloudflare (/privacy.html → /privacy): nelle pagine scritte prima del 9 dicembre
-LINK_VECCHI = (('href="/come-funziona.html"', 'href="/come-funziona"'), ('href="/privacy.html"', 'href="/privacy"'), ('href="/storia.html?id=', 'href="/storia?id='))
+# nelle pagine scritte prima del 9 dicembre: i link che passano da un rimando di Cloudflare (/privacy.html → /privacy) e il
+# nome GERICO che il traduttore del browser cambiava in «Jericho»
+LINK_VECCHI = (('href="/come-funziona.html"', 'href="/come-funziona"'), ('href="/privacy.html"', 'href="/privacy"'), ('href="/storia.html?id=', 'href="/storia?id='),
+               ('<a class="brand" href=', '<a class="brand" translate="no" href='))
 
 
 def aggiorna_vecchia(t, x, temi, base):

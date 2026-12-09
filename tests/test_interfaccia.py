@@ -1,0 +1,95 @@
+"""Prove dell'interfaccia (Web Interface Guidelines): il colore della barra del browser e il nome che i traduttori non toccano.
+
+    python3 -m pytest -q tests/test_interfaccia.py -p no:cacheprovider
+
+Chrome con Playwright sul sito statico in locale, come tests/test_ricerca_pagina.py."""
+import glob
+import json
+import os
+import re
+import socket
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import pytest
+from playwright.sync_api import sync_playwright
+
+SITO = Path(__file__).resolve().parent.parent / "site"
+CHROME = "/usr/bin/google-chrome"
+CHIARO, SCURO = "#FFFFFF", "#0A1428"
+
+
+def porta_libera():
+    s = socket.socket()
+    s.bind(("127.0.0.1", 0))
+    p = s.getsockname()[1]
+    s.close()
+    return p
+
+
+@pytest.fixture(scope="module")
+def base():
+    p = porta_libera()
+    srv = subprocess.Popen([sys.executable, "-m", "http.server", str(p), "-d", str(SITO), "--bind", "127.0.0.1"],
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for _ in range(50):
+        try:
+            socket.create_connection(("127.0.0.1", p), timeout=0.2).close()
+            break
+        except OSError:
+            time.sleep(0.1)
+    yield f"http://127.0.0.1:{p}"
+    srv.terminate()
+
+
+@pytest.fixture(scope="module")
+def browser():
+    with sync_playwright() as pw:
+        b = pw.chromium.launch(executable_path=CHROME, args=["--no-sandbox"])
+        yield b
+        b.close()
+
+
+def barra(browser, base, schema, tema, pagina="/index.html"):
+    """i colori delle meta theme-color con il sistema in «schema» e il tema scelto nel menu «tema» (None: quello del sistema)"""
+    ctx = browser.new_context(color_scheme=schema, viewport={"width": 390, "height": 800})
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')" + (f";localStorage.setItem('gerico.theme',{json.dumps(json.dumps(tema))})" if tema else "") + "}catch(e){}")
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.goto(base + pagina)
+    pg.wait_for_timeout(400)
+    colori = pg.evaluate("() => [...document.querySelectorAll('meta[name=theme-color]')].map(m => m.content.toUpperCase())")
+    sfondo = pg.evaluate("() => getComputedStyle(document.body).backgroundColor")
+    ctx.close()
+    return colori, sfondo
+
+
+def test_barra_chiara_uguale_alla_pagina():
+    for f in ("index.html", "storia.html", "come-funziona.html", "privacy.html", "collabora.html", "glossario.html"):
+        html = open(SITO / f, encoding="utf-8").read()
+        assert f'<meta name="theme-color" content="{CHIARO}" media="(prefers-color-scheme: light)">' in html, f
+    man = json.load(open(SITO / "manifest.webmanifest", encoding="utf-8"))
+    assert man["theme_color"].upper() == CHIARO and man["background_color"].upper() == CHIARO
+
+
+def test_barra_segue_il_tema_scelto(browser, base):
+    colori, sfondo = barra(browser, base, "light", "dark")
+    assert colori and all(c == SCURO for c in colori) and sfondo == "rgb(10, 20, 40)"
+    colori, sfondo = barra(browser, base, "dark", "light")
+    assert colori and all(c == CHIARO for c in colori) and sfondo == "rgb(255, 255, 255)"
+
+
+def test_barra_senza_scelta_segue_il_sistema(browser, base):
+    colori, _ = barra(browser, base, "light", None)
+    assert sorted(colori) == sorted([CHIARO, SCURO])
+
+
+def test_il_nome_non_si_traduce():
+    # «Gerico» in italiano è la città di Jericho: il traduttore del browser non deve cambiare il marchio
+    pagine = glob.glob(str(SITO / "*.html")) + [str(SITO.parent / "worker" / "admin.html")]
+    for f in pagine:
+        html = open(f, encoding="utf-8").read()
+        for m in re.finditer(r'<a class="brand"[^>]*>|<div class="intro-word"[^>]*>', html):
+            assert 'translate="no"' in m.group(0), (os.path.basename(f), m.group(0))

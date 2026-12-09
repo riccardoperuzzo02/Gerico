@@ -47,7 +47,7 @@ TESTA = """<!doctype html>
 {jsonld}
 </head>
 <body class="pagina-s">
-<header class="top no-line"><div class="wrap top-row"><a class="brand" href="/" aria-label="GERICO, prima pagina">GERICO</a></div></header>
+<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="/" aria-label="GERICO, prima pagina">GERICO</a></div></header>
 <main id="main" class="wrap">
 """
 PIEDE = """</main>

@@ -2773,6 +2773,10 @@ html.nuova body:not(.term) .listen { border-bottom-color: transparent; margin-bo
 .pagina-s .blk, .pagina-s .altre { max-width: 720px; margin-left: auto; margin-right: auto; }
 .s-occhiello { margin-bottom: 12px; font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
 .s-occhiello a { color: var(--accent, var(--palm)); text-decoration: none; }
+/* il link della sezione si riconosce anche senza il colore (WCAG 1.4.1): una sottolineatura leggera, piena al passaggio */
+.s-occhiello a { text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.s-occhiello a { text-decoration-color: color-mix(in oklch, currentColor 40%, transparent); }
+@media (hover: hover) { .s-occhiello a:hover { text-decoration-color: currentColor; } }
 .pagina-s .sum { margin-top: 16px; }
 .pagina-s .st-media { margin-top: 22px; }
 .s-testo { margin-top: 22px; }

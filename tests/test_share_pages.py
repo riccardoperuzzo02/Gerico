@@ -219,10 +219,12 @@ def test_pagine_vecchie_prendono_i_link_nuovi(sito):
     vecchia = sito / "s" / "2026-11-01-vecchia.html"
     vecchia.write_text('<html><head><link rel="stylesheet" href="/assets/css/gerico.css?v=1"></head><body>'
                        '<p class="s-apri"><a class="conto-b primario" href="/storia.html?id=2026-11-01-vecchia">Apri</a></p>'
-                       '<p class="foot-line"><a href="/come-funziona.html">Come funziona</a><a href="/privacy.html">Privacy</a></p></body></html>',
+                       '<p class="foot-line"><a href="/come-funziona.html">Come funziona</a><a href="/privacy.html">Privacy</a></p>'
+                       '<a class="brand" href="/" aria-label="GERICO, prima pagina">GERICO</a></body></html>',
                        encoding="utf-8")
     share_pages.main(str(sito))
     html = leggi(vecchia)
+    assert '<a class="brand" translate="no" href="/"' in html
     assert 'href="/storia?id=2026-11-01-vecchia"' in html
     assert 'href="/come-funziona"' in html and 'href="/privacy"' in html
 

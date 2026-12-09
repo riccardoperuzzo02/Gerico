@@ -201,7 +201,7 @@
     const metti = () => {
       if (mq.matches) { if (form.parentElement !== riga1) riga1.insertBefore(form, riga1.querySelector(".mode")); }
       else if (riga2 && form.parentElement !== riga2) riga2.appendChild(form);
-      q.placeholder = mq.matches ? L("Cerca un titolo, una valuta, un evento", "Search a stock, a currency, an event") : L("Cerca un titolo", "Search a stock");
+      q.placeholder = mq.matches ? L("Cerca un titolo, una valuta, un evento…", "Search a stock, a currency, an event…") : L("Cerca un titolo…", "Search a stock…");
       form.classList.add("a-posto");
     };
 

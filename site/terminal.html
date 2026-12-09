@@ -21,21 +21,21 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="assets/fonts/atkinson-next-zero-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/gerico.css?v=20261209-1">
+<link rel="stylesheet" href="assets/css/gerico.css?v=20261209-2">
 <script>try{var l=/[?&]lang=(en|it)\b/.exec(location.search);l=l?l[1]:JSON.parse(localStorage.getItem("gerico.lang"));if(l==="en")document.documentElement.lang="en"}catch(e){}try{var s=JSON.parse(localStorage.getItem("gerico.size"));if(s)document.documentElement.classList.add("size-"+s);if(!sessionStorage.getItem("gerico.intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro-run")}catch(e){}</script>
 </head>
 <body class="term">
-<div class="intro-screen" aria-hidden="true"></div><div class="intro-word" aria-hidden="true">GERICO</div>
+<div class="intro-screen" aria-hidden="true"></div><div class="intro-word" translate="no" aria-hidden="true">GERICO</div>
 <a class="skip" href="#map-panel">Vai alla mappa</a>
 
 <header class="top no-line">
 <div class="wrap top-row">
-<a class="brand" href="./" data-reveal aria-label="GERICO, prima pagina">GERICO</a>
+<a class="brand" translate="no" href="./" data-reveal aria-label="GERICO, prima pagina">GERICO</a>
 <p class="edition" id="clock"></p>
 <form class="t-cerca" id="t-cerca" role="search" action="#" novalidate>
 <label class="sr-only" for="tq">Cerca nel Terminal</label>
 <svg class="t-cerca-i" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-<input id="tq" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tq-l" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Cerca un titolo, una valuta, un evento">
+<input id="tq" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tq-l" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Cerca un titolo, una valuta, un evento…">
 <kbd class="t-cerca-k" aria-hidden="true">/</kbd>
 <div class="t-res" id="tq-p" hidden><p class="t-res-n" id="tq-n" role="status"></p><div class="t-res-l" id="tq-l" role="listbox" aria-label="Risultati della ricerca"></div><p class="t-res-y" id="tq-y" hidden></p></div>
 </form>
@@ -111,9 +111,9 @@
 </footer>
 
 <noscript><p class="t-stale">Il Terminal ha bisogno di JavaScript attivo.</p></noscript>
-<script src="assets/js/common.js?v=20261209-1"></script>
-<script src="assets/js/eventi.js?v=20261209-1"></script>
-<script src="assets/js/ricerca.js?v=20261209-1"></script>
-<script src="assets/js/terminal.js?v=20261209-1"></script>
+<script src="assets/js/common.js?v=20261209-2"></script>
+<script src="assets/js/eventi.js?v=20261209-2"></script>
+<script src="assets/js/ricerca.js?v=20261209-2"></script>
+<script src="assets/js/terminal.js?v=20261209-2"></script>
 </body>
 </html>

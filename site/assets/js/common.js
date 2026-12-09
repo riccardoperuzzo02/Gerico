@@ -633,6 +633,15 @@
     return window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches;
   };
   G.reduced = () => !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+  // il colore della barra del browser (meta theme-color) segue il tema scelto nel menu; senza una scelta, quello del sistema
+  // (le due meta con media nella pagina). Chiaro e scuro sono i fondi delle pagine
+  G.barra = () => {
+    const t = document.documentElement.getAttribute("data-theme");
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
+      if (m.dataset.c0 === undefined) m.dataset.c0 = m.getAttribute("content") || "";
+      m.setAttribute("content", t === "dark" ? "#0A1428" : t === "light" ? "#FFFFFF" : m.dataset.c0);
+    });
+  };
 
   // righe che scorrono di lato: sfumatura a destra solo se c'è altro da vedere
   G.watchRow = (row) => {
@@ -1342,6 +1351,7 @@
     // come farebbe lo script nell'head della pagina nuova: il Terminal è sempre scuro, le altre pagine seguono il tema scelto
     const theme = name === "terminal" ? null : G.ls.get("gerico.theme", null);
     if (theme) htmlEl.setAttribute("data-theme", theme); else htmlEl.removeAttribute("data-theme");
+    G.barra();
     htmlEl.classList.remove("intro-run", "intro-open", "intro-go", "menu-open", "scrolled");
     const b = document.body, keep = [document.getElementById("gp"), document.getElementById("pb")].filter(Boolean);
     Array.from(b.attributes).forEach((at) => b.removeAttribute(at.name));
@@ -1804,6 +1814,7 @@
     const applyTheme = () => {
       const dark = G.isDark();
       document.querySelectorAll("[data-theme-set]").forEach((b) => b.setAttribute("aria-pressed", String((b.dataset.themeSet === "dark") === dark)));
+      G.barra();
     };
     applySize(G.ls.get("gerico.size", 0));
     applyTheme();
@@ -2471,7 +2482,7 @@
       '<div class="menu-head"><h2 class="menu-t" id="paesi-t">' + G.L("Il tuo paese", "Your country") + '</h2><button class="menu-x" type="button" data-close aria-label="' + G.L("Chiudi", "Close") + '">' +
       '<svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="15" fill="currentColor" opacity=".1"/><path d="M10.5 10.5l9 9m0-9-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>' +
       '<p class="paesi-sub">' + G.L("In prima pagina la scheda del tuo paese prende il posto di Italia, con le sue notizie principali. La lingua segue il paese: italiano per l'Italia, inglese per gli altri.", "On the front page your country's tab takes the place of Italy, with its main news. The language follows the country: Italian for Italy, English for the others.") + "</p>" +
-      '<input class="paesi-q" type="search" autocomplete="off" spellcheck="false" placeholder="' + G.L("Cerca un paese", "Search for a country") + '" aria-label="' + G.L("Cerca un paese", "Search for a country") + '">' +
+      '<input class="paesi-q" type="search" autocomplete="off" spellcheck="false" placeholder="' + G.L("Cerca un paese…", "Search for a country…") + '" aria-label="' + G.L("Cerca un paese", "Search for a country") + '">' +
       '<p class="opt-l paesi-g">' + G.L("Articoli e brevi ogni giorno", "Articles and briefs every day") + '</p><ul class="paesi-l">' + primi.map(riga).join("") + "</ul>" +
       '<p class="opt-l paesi-g">' + G.L("Le brevi delle testate del paese", "Briefs from the country's outlets") + '</p><ul class="paesi-l">' + altri.map(riga).join("") + "</ul>" +
       '<p class="paesi-none" hidden>' + G.L("Nessun paese con questo nome.", "No country with this name.") + "</p></div>";
@@ -3257,7 +3268,7 @@
     const apri = () => {
       const f = G.conto.foglio(L("Cerca", "Search"),
         '<form class="cerca-f" role="search" action="#" novalidate><input class="paesi-q cerca-q" type="search" name="q" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="' +
-        L("Parole, persone, paesi o temi", "Words, people, countries or topics") + '" aria-label="' + L("Cerca tra le notizie", "Search the news") + '" aria-describedby="cerca-n"></form>' +
+        L("Parole, persone, paesi o temi…", "Words, people, countries or topics…") + '" aria-label="' + L("Cerca tra le notizie", "Search the news") + '" aria-describedby="cerca-n"></form>' +
         '<p class="cerca-n" id="cerca-n" role="status">' + L("Cerca tra tutte le storie di GERICO, anche quelle dei giorni scorsi.", "Search every GERICO story, including those from past days.") + "</p>" +
         '<div class="cerca-r"></div><p class="cerca-a"><a href="/archivio">' + L("Tutto l'archivio, giorno per giorno", "The whole archive, day by day") + "</a></p>");
       const d = f.d, q = d.querySelector(".cerca-q"), nota = d.querySelector(".cerca-n"), box = d.querySelector(".cerca-r");
@@ -3511,7 +3522,7 @@
       const primi = G.PAESI.filter((p) => p.level === 1), altri = G.PAESI.filter((p) => p.level !== 1).sort((a, b) => coll.compare(G.paeseNome(a.code), G.paeseNome(b.code)));
       const riga = (p) => '<li><button type="button" class="pc-opz" data-paese="' + p.code + '" aria-pressed="' + (p.code === scelto) + '" data-q="' + G.esc(senzaAcc(p.it + " " + p.en)) + '">' +
         G.flag(p.code) + "<span>" + G.esc(G.paeseNome(p.code)) + "</span></button></li>";
-      return '<input class="pc-q" type="search" autocomplete="off" spellcheck="false" placeholder="' + L("Cerca un paese", "Search for a country") + '" aria-label="' + L("Cerca un paese", "Search for a country") + '">' +
+      return '<input class="pc-q" type="search" autocomplete="off" spellcheck="false" placeholder="' + L("Cerca un paese…", "Search for a country…") + '" aria-label="' + L("Cerca un paese", "Search for a country") + '">' +
         '<p class="pc-g">' + L("Articoli e brevi ogni giorno", "Articles and briefs every day") + '</p><ul class="pc-l">' + primi.map(riga).join("") + "</ul>" +
         '<p class="pc-g">' + L("Le brevi delle testate del paese", "Briefs from the country's outlets") + '</p><ul class="pc-l">' + altri.map(riga).join("") + "</ul>" +
         '<p class="pc-none" hidden>' + L("Nessun paese con questo nome.", "No country with this name.") + "</p>";

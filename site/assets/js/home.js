@@ -516,7 +516,7 @@ G.page("home", async function (P) {
   function aggiungiHTML() {
     const sug = suggestions(), vis = folAltri ? sug : sug.slice(0, 8), cerca = G.L("Cerca un tema o scrivine uno", "Search for a topic or type one");
     return '<div class="fol-agg" id="fol-agg"><label class="sr-only" for="fol-q">' + cerca + "</label>" +
-      '<input class="paesi-q fol-q" id="fol-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" maxlength="40" placeholder="' + cerca + '" value="' + esc(folQ) + '">' +
+      '<input class="paesi-q fol-q" id="fol-q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" maxlength="40" placeholder="' + cerca + '…" value="' + esc(folQ) + '">' +
       '<div class="tags fol-ris" id="fol-ris" role="group" aria-live="polite" aria-label="' + G.L("Temi trovati", "Topics found") + '">' + trovatiHTML() + "</div>" +
       (sug.length ? '<p class="fol-l" id="fol-sug-l">' + G.L("Da seguire", "Suggested") + '</p><div class="tags fol-sug" role="group" aria-labelledby="fol-sug-l">' +
         vis.map(([t, , n]) => tagBtn(t, false, n)).join("") +

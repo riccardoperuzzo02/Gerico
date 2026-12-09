@@ -270,32 +270,101 @@ TESTATE = ["ANSA", "Adnkronos", "AGI", "LaPresse", "Reuters", "Associated Press"
            "Ynet", "Haaretz", "Arab News", "Kyiv Independent", "CNBC", "Axios", "CNN", "Cnn", "BBC", "Bbc", "Guardian", "Financial Times",
            "Wall Street Journal", "New York Times", "Washington Post", "Politico", "South China Morning Post", "Nikkei", "Japan Times",
            "Times of India", "CBS", "CBS News", "The Hill", "Sky News", "Independent", "franceinfo", "France 24", "20 Minutes",
-           "Tagesschau", "Spiegel", "Der Spiegel", "Zeit", "Die Zeit", "RTVE", "El Mundo", "20minutos", "El País", "Le Monde"]
-# «secondo Reuters», «riferisce l'Ansa», «scrive il Post», «citando la Cnn», «per Times of Israel», «(Reuters)»
+           "Tagesschau", "Spiegel", "Der Spiegel", "Zeit", "Die Zeit", "RTVE", "El Mundo", "20minutos", "El País", "Le Monde",
+           # le agenzie (anche quelle di Stato, che si attribuiscono ai media statali) e altre testate che tornano nelle fonti
+           "Interfax", "Tass", "TASS", "Ria Novosti", "RIA Novosti", "Xinhua", "Irna", "IRNA", "Kcna", "KCNA", "Yonhap", "Kyodo", "Jiji",
+           "EFE", "Europa Press", "Dpa", "DPA", "Anadolu", "Wafa", "WAFA", "Tasnim", "Fars", "Mehr", "Isna", "ISNA", "Ukrinform", "Unian",
+           "UNIAN", "Il Messaggero", "Il Giornale", "Libero", "La Verità", "Il Foglio", "Il Manifesto", "Il Mattino", "Il Gazzettino",
+           "Sky Tg24", "SkyTg24", "Tgcom24", "Rainews", "RaiNews", "Tg1", "La7", "Fanpage", "Le Figaro", "Libération", "Les Echos",
+           "Mediapart", "Le Parisien", "BFMTV", "Frankfurter Allgemeine", "Süddeutsche Zeitung", "Handelsblatt", "Bild", "Die Welt",
+           "El Confidencial", "La Vanguardia", "The Times", "Telegraph", "Daily Mail", "Economist", "Forbes", "Business Insider",
+           "MarketWatch", "Fox News", "NBC", "NBC News", "ABC News", "MSNBC", "NPR", "Semafor", "The Information", "TechCrunch",
+           "The Verge", "Kommersant", "Izvestia", "Vedomosti", "Meduza", "Novaya Gazeta", "Al Arabiya", "Asharq Al-Awsat", "Hurriyet",
+           "Daily Sabah", "Hindustan Times", "Straits Times", "Global Times", "Caixin", "Yomiuri", "Asahi", "Maariv", "Jerusalem Post"]
+# nomi di testata che sono anche parole italiane: si cercano solo con la maiuscola
+PAROLE_COMUNI = {"Libero", "Domani", "Open", "Fars", "Mehr"}
+# «secondo Reuters», «riferisce l'Ansa», «scrive il Post», «citando la Cnn», «per Times of Israel», «(Reuters)», «stime raccolte
+# da Bloomberg», «immagini diffuse da Al Jazeera». Chi parla a un giornale («ha detto alla Bbc», «sentito dal Corriere») no
 VERBI_FONTE = (r"(?:secondo|riferisce|riferiscono|riferito|riporta|riportano|riportato|riportata|scrive|scrivono|scritto|"
-               r"citando|cita|citato|citata|citati|citate|rilanciat[aoie]|ripres[aoie]|riprende|rivela|rivelato|annuncia|"
+               r"citando|cita|citato|citata|citati|citate|rilanciat[aoie]|ripres[aoie]|riprende|rivela|rivelat[aoie]|annuncia|"
+               r"raccolt[aoie]|raccoglie|elaborat[aoie]|calcolat[aoie]|compilat[aoie]|ottenut[aoie]|visionat[aoie]|consultat[aoie]|"
+               r"anticipat[aoie]|anticipa|pubblicat[aoie]|diffus[aoie]|trasmess[aoie]|sostiene|sostengono|spiega|spiegano|aggiunge|"
+               r"aggiungono|afferma|affermano|nota|osserva|segnala|segnalano|segnalat[aoie]|racconta|raccontano|"
                r"per|fonte|fonti|stando a|come (?:scrive|riporta|riferisce))")
+# «dall'agenzia russa Interfax», «il quotidiano israeliano Maariv»: il tipo di testata e i suoi aggettivi tra l'articolo e il
+# nome. Fuori le agenzie di rating e spaziali e le istituzioni («agenzia delle Entrate»): sono fonti primarie
+TIPO_TESTATA = (r"(?:agenzia|agenzie|quotidiano|quotidiani|giornale|giornali|emittente|emittenti|tv|televisione|rete|sito|radio|"
+                r"settimanale|testata|testate|canale|network)")
+AGGETTIVO = (r"(?:\s+(?:di\s+stampa|di\s+[Ss]tato|(?!(?:di|del|della|delle|dei|degli|dello|dell|per|con|che|e|ed|o|a|al|alla|in|nel|"
+             r"nella|su|sul|sulla|da|dal|dalla|tra|fra|il|la|lo|le|gli|i|un|una|uno|rating|spaziale|spaziali)\b)[a-zà-ù]+)){0,3}")
+ARTICOLO_FONTE = r"(?:da\s+|dal\s+|dalla\s+|dall'|dall’)?(?:l'|l’|il\s+|la\s+|lo\s+|i\s+|le\s+|gli\s+|the\s+)?"
 
 
 def testate_nel_testo(testo, nomi):
-    """I nomi di testata usati come attribuzione nel testo («secondo Reuters», «riferisce l'Ansa», «(Reuters)»)."""
+    """I nomi di testata usati come attribuzione nel testo («secondo Reuters», «riferisce l'Ansa», «(Reuters)», «citato
+    dall'agenzia russa Interfax»), anche di testate che non sono nella lista quando il testo dice che sono un giornale o un'agenzia."""
     trovate = []
-    # chi parla a un giornale («in un'intervista alla Cnn», «ha detto all'Ansa») fa una dichiarazione: non è una fonte
-    testo = re.sub(r"\b(?:intervist\w*|ha detto|ha dichiarato|ha spiegato|ha raccontato|ha confermato)\s+(?:concessa\s+)?(?:a|al|alla|allo|all'|all’)\s*",
-                   "", testo, flags=re.I)
+    # chi parla a un giornale («in un'intervista alla Cnn», «ha detto all'Ansa», «sentito dal Corriere») fa una dichiarazione:
+    # non è una fonte
+    testo = re.sub(r"\b(?:intervist\w*|ha detto|ha dichiarato|ha spiegato|ha raccontato|ha confermato|sentit[aoie]|interpellat[aoie]|contattat[aoie])"
+                   r"\s+(?:concessa\s+)?(?:a|al|alla|allo|all'|all’|da|dal|dalla|dall'|dall’)\s*", "", testo, flags=re.I)
+    prima = r"\b" + VERBI_FONTE + r"\s+" + ARTICOLO_FONTE + r"(?:" + TIPO_TESTATA + AGGETTIVO + r"\s+)?"
     for n in sorted({x for x in nomi if x and len(x) >= 2}, key=len, reverse=True):
         nome = re.escape(n)
-        rx = re.compile(r"(?:\b" + VERBI_FONTE + r"\s+(?:da\s+|dal\s+|dalla\s+|dall'|dall’)?(?:l'|l’|il\s+|la\s+|lo\s+|i\s+|le\s+|gli\s+|the\s+)?"
-                        + nome + r"\b|\(" + nome + r"\)|\b(?:dall'|dall’|dalla\s+|dal\s+)" + nome + r"\b)", re.I if len(n) > 3 else 0)
+        rx = re.compile(r"(?:" + prima + nome + r"\b|\(" + nome + r"\)|\b(?:dall'|dall’|dalla\s+|dal\s+)" + nome + r"\b)",
+                        re.I if len(n) > 3 and n not in PAROLE_COMUNI else 0)
         if rx.search(testo):
             trovate.append(n)
+    # una testata che non è nella lista: il testo dice che è un giornale o un'agenzia, e dopo c'è un nome con la maiuscola
+    if not trovate:
+        rx = re.compile(r"\b" + VERBI_FONTE + r"\s+" + ARTICOLO_FONTE + TIPO_TESTATA + AGGETTIVO + r"\s+([A-Z][\w'’-]*(?:\s+[A-Z][\w'’-]*){0,3})")
+        trovate += [m.group(1) for m in rx.finditer(testo)]
     return trovate
+
+
+# le formule da assistente e da articolo fatto in serie (redazione/stile.md, LINGUA): si cercano fuori dalle citazioni «»
+FRASI_FATTE = [
+    (r"\bnon solo\b[^.!?;«»]{0,160}?\bma anche\b", "«non solo… ma anche»"),
+    (r"\bnon (?:è|era|sarà|si tratta|si trattava) (?:solo|soltanto|semplicemente)\b", "«non è solo…»"),
+    (r"\bin un contesto di\b", "«in un contesto di»"), (r"\bsi inserisc(?:e|ono) in\b", "«si inserisce in»"),
+    (r"\bsegna(?:no)? una svolta\b", "«segna una svolta»"), (r"\ba testimonianza di\b", "«a testimonianza di»"),
+    (r"\bsullo sfondo di\b", "«sullo sfondo di»"), (r"\bin un momento in cui\b", "«in un momento in cui»"),
+    (r"\bè importante notare\b", "«è importante notare»"), (r"\bva sottolineat[oa]\b", "«va sottolineato»"),
+    (r"\bresta da vedere\b", "«resta da vedere»"), (r"\bun mix di\b", "«un mix di»"), (r"\ba 360 gradi\b", "«a 360 gradi»"),
+    (r"\buna mossa che\b", "«una mossa che»"), (r"\bgetta(?:no)? un['’]ombra\b", "«getta un'ombra»"),
+    (r"\bla posta in gioco\b", "«la posta in gioco»"), (r"\bnon è un caso\b", "«non è un caso»"),
+    (r"\buna cosa è certa\b", "«una cosa è certa»"), (r"\bma c['’]è di più\b", "«ma c'è di più»"),
+    (r"\bin definitiva\b", "«in definitiva»"), (r"(?:^|[.!?]\s+)in conclusione\b", "«in conclusione»"),
+    (r"\bcrucial[ei]\b", "«cruciale»"), (r"\bil vero (?:nodo|tema|punto|problema|banco di prova)\b", None),
+]
+
+
+def frasi_fatte(testo):
+    """Le frasi fatte di FRASI_FATTE nel testo, una volta ciascuna; le citazioni «» restano come le hanno dette"""
+    testo = re.sub(r"«[^»]*»", " ", str(testo or ""))
+    out = []
+    for rx, nome in FRASI_FATTE:
+        m = re.search(rx, testo, re.I)
+        if m:
+            out.append(nome or "«" + " ".join(m.group(0).lower().split()) + "»")
+    return out
+
+
+def titolo_gia_usato(sid, titolo, altri):
+    """L'id di un'altra storia con lo stesso titolo (altri: {id: titolo}), o None. Due titoli uguali confondono chi legge
+    l'archivio e Google, che mostra due risultati identici"""
+    norma = lambda x: " ".join(str(x or "").casefold().split()).rstrip(".")
+    t = norma(titolo)
+    return next((i for i, x in altri.items() if i != sid and t and norma(x) == t), None)
 
 
 def cmd_controlla(db=DB, quiet=False):
     problems = []
     today = now_rome().date().isoformat()
     live = []
+    # i titoli già usati: le storie del database e quelle dell'archivio del sito
+    titoli_altri = {x.get("id"): x.get("t") for x in (load(os.path.join(SITE, "data", "archivio.json"), {}) or {}).get("storie") or [] if isinstance(x, dict)}
+    titoli_altri.update({sid: s.get("title") for sid, s in stories(db)})
     for sid, s in stories(db):
         where = f"stories/{sid}"
         if s.get("status") not in ("live", "archived"):
@@ -334,6 +403,13 @@ def cmd_controlla(db=DB, quiet=False):
             if tt:
                 problems.append(f"{where}.{k}: nomina come fonte {', '.join(tt)} (le testate stanno solo nel piè di pagina: "
                                 "attribuisci alla fonte primaria, vedi STILE DI GERICO)")
+        for k in ("title", "summary", "article", "view"):
+            ff = frasi_fatte(s.get(k))
+            if ff:
+                problems.append(f"{where}.{k}: frase fatta {', '.join(ff)}: scrivi il fatto direttamente (LINGUA in STILE DI GERICO)")
+        doppio = titolo_gia_usato(sid, title, titoli_altri)
+        if doppio:
+            problems.append(f"{where}: lo stesso titolo di {doppio}: aggiungi quello che è cambiato (due storie non hanno mai lo stesso titolo)")
         # le formule da schema che si notano subito (redazione/stile.md, LINGUA)
         formule = re.findall(r"(?:^|\n\n|\. )(Conta perch[eé]|[ÈE] importante perch[eé]|La notizia è rilevante perch[eé]|Questo significa che)", str(s.get("article") or ""))
         if formule:

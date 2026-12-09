@@ -1,0 +1,39 @@
+{
+ "title": "Usa: la Camera vota la proroga dei fondi, il Senato cerca un'altra strada",
+ "section": "mondo",
+ "rank": 2,
+ "status": "live",
+ "summary": "I fondi federali scadono a mezzanotte di venerdì 11 dicembre. Camera e Senato propongono due testi diversi, entrambi fino al 19 marzo 2027, e i democratici chiedono limiti ai fondi per la guerra in Iran.",
+ "article": "La Camera degli Stati Uniti dovrebbe votare mercoledì una legge di spesa che proroga i finanziamenti federali fino al 19 marzo 2027, mentre il Senato lavora a un testo diverso. I fondi attuali scadono a mezzanotte di venerdì 11 dicembre: senza un accordo il governo federale andrebbe in shutdown, il quarto del secondo mandato di Donald Trump.\n\nIl testo della Camera mantiene in gran parte i livelli di spesa attuali e aggiunge fondi per la costruzione navale della Marina e per i programmi militari di cybersicurezza e intelligenza artificiale. Dovrebbe avere un sostegno bipartisan. Il Senato ha presentato nella notte di martedì una proroga propria, con la stessa scadenza di marzo e 12,5 miliardi di dollari per l'agenzia federale dell'aviazione, dopo il blocco nazionale dei voli del mese scorso.\n\nIl leader della maggioranza al Senato, John Thune, ha fissato per mercoledì un primo voto procedurale su un pacchetto più ampio. I negoziati sono fermi sulla richiesta dei democratici di limitare i fondi per la guerra in Iran. Un accordo al Senato richiede 60 voti su 100, e i repubblicani ne hanno 53.\n\nTrump ha detto che, se i democratici provocano lo shutdown, sposterà truppe americane dall'Asia, dall'Europa e dall'Africa e non potrà dare altri aiuti all'estero, compresi quelli all'Ucraina. Alcuni analisti sentiti da Al Jazeera lo leggono come una mossa negoziale.\n\nTra i democratici le posizioni sono divise. I deputati Yassamin Ansari e Ro Khanna dicono che si opporranno a qualsiasi pacchetto che non vieti esplicitamente di usare i fondi per operazioni offensive in Iran; il deputato Scott Peters dice di preferire di non chiudere il governo. A gennaio 2027 cambia la composizione del Congresso dopo le elezioni di metà mandato.",
+ "facts": [
+  {"text": "I finanziamenti federali scadono a mezzanotte di venerdì 11 dicembre.", "who": ["Reuters", "Axios"]},
+  {"text": "Camera e Senato propongono due testi di proroga diversi, entrambi fino al 19 marzo 2027.", "who": ["Reuters"]},
+  {"text": "Il testo del Senato include 12,5 miliardi di dollari per l'agenzia federale dell'aviazione.", "who": ["Reuters"]},
+  {"text": "I negoziati sono fermi sulla richiesta dei democratici di limitare i fondi per la guerra in Iran.", "who": ["Reuters", "Axios"]},
+  {"text": "Trump minaccia di spostare truppe e tagliare gli aiuti, compresi quelli all'Ucraina, in caso di shutdown.", "who": ["Al Jazeera", "Axios"]}
+ ],
+ "view": "È certo il calendario: voto della Camera, voto procedurale al Senato e scadenza di venerdì. Non si sa ancora quale dei due testi arriverà alla firma, né se i democratici accetteranno una proroga senza limiti sull'Iran.\n\nLa minaccia sulle truppe e sull'Ucraina è una dichiarazione di Trump, non un atto; il Pentagono, secondo le fonti, ha indicato altro. Da guardare: il voto procedurale di oggi e la posizione dei democratici contrari alla proroga pulita.",
+ "open": [
+  "Il Senato troverà 60 voti per un testo che limita i fondi per l'Iran?",
+  "Quale delle due proroghe sarà firmata da Trump?",
+  "Trump darà seguito alle minacce su truppe e aiuti in caso di shutdown?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/us-house-tees-up-vote-to-avert-shutdown-but-senate-pursues-a-different-approach", "angle": "I due testi, le date dei voti, i fondi per l'aviazione e lo stallo sull'Iran.", "date": "2026-12-09"},
+  {"name": "Axios", "kind": "sito di notizie", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline", "angle": "La scadenza di venerdì, le minacce di Trump e le indicazioni del Pentagono.", "date": "2026-12-07"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid", "angle": "Se Trump può ritirare truppe e tagliare gli aiuti all'Ucraina, e come lo leggono gli analisti.", "date": "2026-12-08"}
+ ],
+ "firstSeen": "2026-12-09T13:22:00+01:00",
+ "updated": "2026-12-09T13:22:00+01:00",
+ "change": "",
+ "tags": ["Stati Uniti", "Conti pubblici", "Iran"],
+ "themes": [],
+ "places": ["US"],
+ "city": {"name": "Washington", "lat": 38.9, "lon": -77.04},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-09T13:22:00+01:00", "text": "Prima notizia: la Camera vota la proroga dei fondi, il Senato lavora a un altro testo."}
+ ],
+ "prev": "2026-12-08-us-shutdown-pentagono-aiuti-ucraina"
+}

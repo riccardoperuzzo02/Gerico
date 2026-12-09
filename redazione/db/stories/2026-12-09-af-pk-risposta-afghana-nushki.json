@@ -1,0 +1,39 @@
+{
+ "title": "Afghanistan e Pakistan si accusano di nuovi attacchi dopo l'assalto alla miniera",
+ "section": "mondo",
+ "rank": 18,
+ "status": "live",
+ "summary": "Kabul dice di aver colpito una struttura dell'intelligence pakistana a Nushki, in Belucistan, e di aver ferito o ucciso 24 persone. Islamabad nega: parla di due droni neutralizzati e di nessun danno.",
+ "article": "Il ministero della Difesa afghano dice di aver colpito martedì sera una struttura legata ai servizi di intelligence pakistani nell'area di Nushki, in Belucistan, e di aver ucciso o ferito 24 militari e agenti. Il Pakistan nega: secondo Islamabad due droni sono arrivati a Nushki e sono stati neutralizzati con contromisure elettroniche, e uno è caduto in un complesso residenziale senza fare vittime né danni. Nessuno dei due bilanci è stato verificato in modo indipendente.\n\nLo scambio segue i raid pakistani dell'inizio della settimana nella provincia afghana di Nimroz. Il Pakistan afferma di aver ucciso più di trenta militanti legati all'attacco di sabato alla miniera di rame e oro di Reko Diq, gestita dalla canadese Barrick Mining, in cui sono morte otto persone, tra cui due sudafricani e un australiano. Tra i morti, dice Islamabad, ci sarebbe Sudais Baloch, indicato come intermediario tra l'intelligence indiana e i talebani.\n\nIl governo di Kabul respinge le accuse e sostiene che gli attentatori non siano stati addestrati né armati in Afghanistan. Afferma invece che nella struttura colpita a Nushki venivano addestrati militanti dello Stato Islamico, e che il Pakistan li ospita: Islamabad rigetta l'accusa. Il ministero afghano avverte che a una nuova violazione del suo territorio seguirà una risposta «ancora più forte». L'India nega di aver collaborato con i talebani, come sostiene il Pakistan, e condanna gli attacchi aerei pakistani.\n\nI due paesi si scontrano ripetutamente dall'ottobre 2025. Un cessate il fuoco mediato dalla Cina a marzo ha ridotto i combattimenti senza risolvere le dispute di fondo. Il Pakistan ha un'aviazione moderna, l'Afghanistan no, ma i talebani hanno usato droni contro il territorio pakistano nei mesi scorsi.",
+ "facts": [
+  {"text": "Il ministero della Difesa afghano dice di aver colpito a Nushki una struttura legata all'intelligence pakistana e di aver ucciso o ferito 24 persone.", "who": ["Ministero della Difesa afghano"]},
+  {"text": "Il Pakistan dice che due droni sono stati neutralizzati a Nushki, senza vittime né danni, e definisce infondata la versione afghana.", "who": ["Governo pakistano"]},
+  {"text": "L'attacco alla miniera di Reko Diq di sabato ha causato otto morti, tra cui due sudafricani e un australiano.", "who": ["Governo pakistano", "Barrick Mining"]},
+  {"text": "Il Pakistan afferma di aver ucciso più di trenta militanti nei raid dell'inizio della settimana in Afghanistan.", "who": ["Governo pakistano"]},
+  {"text": "L'India nega di aver collaborato con i talebani e condanna gli attacchi aerei pakistani.", "who": ["Governo indiano"]}
+ ],
+ "view": "Sono certi lo scambio di attacchi e le accuse incrociate. I bilanci di entrambe le parti restano senza verifica indipendente, e finora le cifre di un governo sono sempre state contestate dall'altro.\n\nDa guardare: se Kabul farà seguire alle parole una nuova azione, la risposta del Pakistan e il ruolo della Cina, che ha già mediato a marzo. Pesa anche la sicurezza della miniera, un progetto con investitori stranieri.",
+ "open": [
+  "Che cosa è stato davvero colpito a Nushki e con quali perdite?",
+  "Quali prove collegano l'attacco a Reko Diq al territorio afghano?",
+  "Ci sarà una nuova mediazione, e da chi?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/afghanistan-says-it-struck-targets-in-pakistan-s-balochistan-in-retaliation-for-airstrikes", "angle": "Le versioni contrapposte su Nushki, i morti della miniera, la posizione dell'India e il contesto.", "date": "2026-12-09"},
+  {"name": "Arab News", "kind": "quotidiano", "country": "Arabia Saudita", "area": "Medio Oriente", "url": "https://www.arabnews.com/world/afghanistan-says-retaliatory-strikes-on-pakistan-intelligence-site-killed-or-wounded-24-3015724", "angle": "La dichiarazione del ministero della Difesa afghano, il bilancio di 24 tra morti e feriti e l'avvertimento a Islamabad.", "date": "2026-12-09"}
+ ],
+ "firstSeen": "2026-12-09T13:21:00+01:00",
+ "updated": "2026-12-09T13:21:00+01:00",
+ "change": "",
+ "tags": ["Pakistan", "Afghanistan", "Terrorismo"],
+ "themes": [],
+ "places": ["PK", "AF", "IN"],
+ "city": {"name": "Nushki", "lat": 29.55, "lon": 66.02},
+ "photo": {"wiki": "en", "title": "Reko Diq"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-09T13:21:00+01:00", "text": "Prima notizia: Kabul dice di aver colpito una struttura dell'intelligence pakistana a Nushki, Islamabad nega."}
+ ],
+ "prev": "2026-12-08-pk-raid-afghanistan-nimroz-reko-diq"
+}

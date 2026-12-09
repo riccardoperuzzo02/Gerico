@@ -1,21 +1,97 @@
 {
  "date": "2026-12-09",
- "asOf": "2026-12-09T07:27:00+01:00",
+ "asOf": "2026-12-09T13:21:42+01:00",
  "items": [
-  {"title": "Il premier iracheno Zaidi accetta che la milizia filoiraniana resti per ora nel paese", "section": "mondo", "source": "Reuters", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/exclusive-iraqi-leader-zaidi-agrees-to-let-iran-backed-militia-sit-tight-for-now", "at": "2026-12-09T07:08:00+01:00"},
-  {"title": "Alexandria Ocasio-Cortez si candida al Senato degli Stati Uniti", "section": "mondo", "source": "Reuters", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/ocasio-cortez-to-run-for-us-senate-reshaping-democrats-2028-presidential-field", "at": "2026-12-09T03:32:00+01:00"},
-  {"title": "Nel sud dell'India oltre 300 persone in quarantena per il virus Nipah", "section": "mondo", "source": "Reuters", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/authorities-race-to-contain-spread-of-nipah-in-southern-india", "at": "2026-12-09T05:25:00+01:00"},
-  {"title": "Tokyo schiera missili nell'Hokkaido per la difesa e sfida Mosca", "section": "mondo", "source": "ANSA", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/tokyo-sfida-mosca-missili-nellhokkaido-per-la-difesa_ec588549-170d-4043-9319-2520820e8db2.html", "at": "2026-12-09T04:01:00+01:00"},
-  {"title": "La Svezia manda un sistema Patriot in Polonia per proteggere il polo logistico per l'Ucraina", "section": "mondo", "source": "Kyiv Independent", "url": "https://kyivindependent.com/sweden-deploys-patriot-system-to-poland-to-protect-ukrainian-logistics-hub/", "at": "2026-12-09T00:16:00+01:00"},
-  {"title": "L'Ue prepara uno strumento di risposta rapida in caso di guerra commerciale con la Cina", "section": "economia", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china", "at": ""},
-  {"title": "Intesa alza a 1,55 euro il corrispettivo in contanti dell'offerta su Mps, se le adesioni superano il 90%", "section": "economia", "source": "ANSA", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/intesa-alza-corrispettivo-cash-a-1550-dellopas-su-mps-se-adesioni-oltre-90_4b8a1c02-8ff6-4b69-b658-26ffe2f3916c.html", "at": "2026-12-08T17:50:00+01:00"},
-  {"title": "La produzione industriale tedesca cala del 2,8% a ottobre", "section": "economia", "source": "ANSA", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/produzione-industriale-tedesca-28-ad-ottobre_6e188755-eed1-445b-824e-b404b6e4a754.html", "at": ""},
-  {"title": "Amazon e Microsoft devono rispettare le regole Ue per i grandi gestori di piattaforme", "section": "tecnologia", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html", "at": ""},
-  {"title": "Samsung compra Modexus per 14,5 miliardi di dollari per crescere nel raffreddamento dei data center", "section": "tecnologia", "source": "CNBC", "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html", "at": ""},
-  {"title": "Il Nuovo Galles del Sud vieta gli occhiali intelligenti nelle scuole pubbliche", "section": "tecnologia", "source": "Reuters", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/australia-s-most-populous-state-bans-smart-glasses-in-public-schools", "at": "2026-12-09T04:58:00+01:00"},
-  {"title": "Vevo, servizio di distribuzione di video musicali, annuncia che chiuderà", "section": "tecnologia", "source": "Il Post", "url": "https://www.ilpost.it/2026/12/09/vevo-chiusura/", "at": "2026-12-09T00:44:00+01:00"},
-  {"title": "Cena di esponenti sovranisti a Bruxelles con Salvini, il racconto dei presenti", "section": "italia", "source": "Open", "url": "https://www.open.online/2026/12/09/cena-patrioti-bruxelles-salvini-ristorante-camerieri/", "at": ""},
-  {"title": "Liliana Segre contestata alla prima della Scala da un uomo identificato come Elio Lupoli", "section": "italia", "source": "Open", "url": "https://www.open.online/2026/12/08/liliana-segre-contestazione-scala-elio-lupoli/", "at": ""},
-  {"title": "Il gas sale del 6,3% sul mercato di Amsterdam nella serata di martedì", "section": "mercati", "source": "ANSA", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/il-gas-prosegue-in-forte-rialzo-sul-mercato-di-amsterdam-63_5a64cf24-c4e5-4091-9f81-c7f05a975ddd.html", "at": "2026-12-08T20:10:00+01:00"}
+  {
+   "title": "Mattarella riceve i sopravvissuti e i familiari delle vittime della tragedia di Crans-Montana",
+   "section": "italia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/mattarella-riceve-sopravvissuti-a-tragedia-crans-montana-e-familiari-vittime_92d9fc23-8d4b-4ac7-8b19-16414403cfbf.html",
+   "at": "2026-12-09T12:53:00+01:00"
+  },
+  {
+   "title": "Il Parlamento europeo verso il rinvio del voto in plenaria sulla revisione del sistema Ets",
+   "section": "economia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/leurocamera-verso-rinvio-del-voto-in-plenaria-sulla-revisione-ets_74635959-c14b-41db-b5c0-13d221139e6f.html",
+   "at": "2026-12-09T12:40:00+01:00"
+  },
+  {
+   "title": "L'Australia multa TikTok per la prima volta per la violazione del divieto dei social ai minori di 16 anni",
+   "section": "tecnologia",
+   "source": "Reuters",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/australia-hits-tiktok-with-first-fine-over-social-media-ban",
+   "at": "2026-12-09T12:56:00+01:00"
+  },
+  {
+   "title": "Spotify annuncia circa 400 licenziamenti e un piano di ristrutturazione",
+   "section": "tecnologia",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/09/spotify-licenziamenti/",
+   "at": "2026-12-09T12:40:00+01:00"
+  },
+  {
+   "title": "Il governo britannico dice che l'Iran è molto probabilmente dietro un attacco informatico a un'azienda del Regno Unito",
+   "section": "mondo",
+   "source": "Reuters",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/uk-security-minister-says-iran-highly-likely-behind-a-cyberattack-in-july",
+   "at": "2026-12-09T12:37:00+01:00"
+  },
+  {
+   "title": "Weidel dice che l'AfD taglierebbe i fondi alla Ue e non finanzierebbe i debiti di altri Stati",
+   "section": "mondo",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/weidel-taglieremo-fondi-alla-ue-e-non-finanzieremo-i-debiti-degli-altri-stati_6e2cc0a1-4962-4314-b92d-261d4a909794.html",
+   "at": "2026-12-09T12:37:00+01:00"
+  },
+  {
+   "title": "La Corte costituzionale dice che i detenuti che lavorano devono essere pagati come i lavoratori liberi",
+   "section": "italia",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/09/lavoro-carcere-stipendio-corte-costituzionale/",
+   "at": ""
+  },
+  {
+   "title": "Il premier iracheno Zaidi accetta che la milizia filoiraniana resti per ora nel paese",
+   "section": "mondo",
+   "source": "Reuters",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/09/exclusive-iraqi-leader-zaidi-agrees-to-let-iran-backed-militia-sit-tight-for-now",
+   "at": "2026-12-09T07:08:00+01:00"
+  },
+  {
+   "title": "L'Ue prepara uno strumento di risposta rapida in caso di guerra commerciale con la Cina",
+   "section": "economia",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+   "at": ""
+  },
+  {
+   "title": "Intesa alza a 1,55 euro il corrispettivo in contanti dell'offerta su Mps, se le adesioni superano il 90%",
+   "section": "economia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/intesa-alza-corrispettivo-cash-a-1550-dellopas-su-mps-se-adesioni-oltre-90_4b8a1c02-8ff6-4b69-b658-26ffe2f3916c.html",
+   "at": "2026-12-08T17:50:00+01:00"
+  },
+  {
+   "title": "Samsung compra Modexus per 14,5 miliardi di dollari per crescere nel raffreddamento dei data center",
+   "section": "tecnologia",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "at": ""
+  },
+  {
+   "title": "La produzione industriale tedesca cala del 2,8% a ottobre",
+   "section": "economia",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/produzione-industriale-tedesca-28-ad-ottobre_6e188755-eed1-445b-824e-b404b6e4a754.html",
+   "at": ""
+  },
+  {
+   "title": "Il gas sale del 6,3% sul mercato di Amsterdam nella serata di martedì",
+   "section": "mercati",
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/08/il-gas-prosegue-in-forte-rialzo-sul-mercato-di-amsterdam-63_5a64cf24-c4e5-4091-9f81-c7f05a975ddd.html",
+   "at": "2026-12-08T20:10:00+01:00"
+  }
  ]
 }

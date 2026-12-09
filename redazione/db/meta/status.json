@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: tassi della Nuova Zelanda, bilancia commerciale tedesca e prezzi al consumo cinesi cercati, dato di oggi non trovato. Aggiunte le scorte all'ingrosso Usa dal calendario."
   },
   "lastPublish": {
-    "at": "2026-12-09T12:11:16+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 2 cose da sistemare."
+    "at": "2026-12-09T13:22:13+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 13 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 3 cose da sistemare."
   },
-  "lastRun": "2026-12-09T07:27:30+01:00",
+  "lastRun": "2026-12-09T13:21:36+01:00",
   "marketsRun": {
     "at": "2026-12-08T18:46:45+01:00",
     "esito": "Aggiornati Ftse Mib (invariato, 49.765), Cac 40 (-0,43%), spread Btp-Bund (98) e Btp 10 anni (4,16%), chiusura dell'8 dicembre da ANSA. Dax e Ftse 100 lasciati com'erano: ANSA dà cifre contrastanti. Aex, Smi, euro/dollaro, Brent e gas non trovati; agenda: nessun dato nuovo trovato."
@@ -30,14 +30,14 @@
     "esito": "US 2 nuove (Ocasio-Cortez al Senato, Corte Suprema sull'Arizona)/0/1 archiviata; GB 2 nuove (università a rischio, rapporto Casey)/0/2 archiviate; FR 2 nuove (49.3 e censura, otto reattori nucleari)/0/2 archiviate; DE 1 nuova (Merz e il divieto dell'AfD)/0/1 archiviata; ES 2 nuove (ricorsi su Melilla, Vox e programma)/0/2 archiviate. Letti 2 articoli, gli altri scritti dai feed con almeno due testate; molte testate non si aprono."
   },
   "quality": {
-    "articlesDiscarded": 3,
-    "articlesRead": 30,
-    "at": "2026-12-09T07:27:30+01:00",
-    "factsChecked": 5,
+    "articlesDiscarded": 0,
+    "articlesRead": 12,
+    "at": "2026-12-09T13:21:36+01:00",
+    "factsChecked": 4,
     "factsCorrected": 1,
-    "storiesArchived": 9,
-    "storiesNew": 11,
-    "storiesUpdated": 0
+    "storiesArchived": 2,
+    "storiesNew": 2,
+    "storiesUpdated": 1
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",

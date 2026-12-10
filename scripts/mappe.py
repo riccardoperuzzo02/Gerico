@@ -28,7 +28,7 @@ UE = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "H
       "NL", "PL", "PT", "RO", "SE", "SI", "SK"]
 # colori: notte blu navy come il marchio, il paese della notizia in crema, quelli coinvolti in azzurro, il luogo in rosso.
 # Una sola versione per il tema chiaro e scuro: sulla pagina sta come una foto
-MARE_C, MARE_B = "#21376A", "#13244A"
+MARE_C, MARE_B = "#1A3A9E", "#0D216A"  # il blu reale del marchio (10 dicembre)
 TERRA, CONFINE = "#2C4477", "#4A659E"
 ALTRI, ALTRI_B = "#6C86BC", "#9DB1DA"
 PRIMO, PRIMO_B = "#F2E9D8", "#FFFFFF"

@@ -19,7 +19,7 @@ Un'app di quotidiano: per ogni notizia un articolo scritto su tutte le fonti, ti
 | Riquadri (`--group`) | #FFFFFF con un'ombra appena | #111E38 con un filo bianco al 6% |
 | Testo (`--ink`) | #121D36, nero con un fondo di navy | #EEF2F8 |
 | Testo secondario (`--muted`) | #5F6780 | #95A1B9 |
-| Navy (`--accent`): nome, etichette, pulsanti, link | #1B2F5B | bianco (#FFFFFF) |
+| Blu reale (`--accent`): nome, etichette, pulsanti, link | oklch(0.35 0.16 266), di riserva #132D8C (dal 10 dicembre 2026; prima il navy #1B2F5B) | bianco (#FFFFFF) |
 | Su e giù (`--up`, `--down`) | #0B7A3B, #B42318 | i verdi e rossi del tema scuro |
 | Parere (`--palm-weak`) | #EDF1F8 | #13213D |
 | Stati del Terminal (`--t-accent`) | | #A9BDEB, azzurro tenue |

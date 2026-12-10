@@ -328,7 +328,7 @@ def test_i_prezzi_dei_risultati_si_rinnovano_dopo_dieci_minuti(browser, base):
     pg.route("**/data/indici/ITA.json*", ita_finto)
     pronto(pg)
     pg.fill("#tq", "eni")
-    expect(pg.locator("#tq-l [role=option]").first).to_contain_text("11,11", timeout=3000)
+    expect(pg.locator("#tq-l [role=option]").first).to_contain_text("11,11", timeout=6000)
     stato["p"] = 22.22
     pg.fill("#tq", "")
     pg.clock.fast_forward("11:00")

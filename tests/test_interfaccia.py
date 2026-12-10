@@ -106,3 +106,28 @@ def test_il_contatto_del_sito_e_redazione_non_l_email_personale():
         assert "@gmail.com" not in f.read_text(encoding="utf-8"), f
     for f in ("come-funziona.html", "collabora.html", "privacy.html"):
         assert "mailto:redazione@gericonews.com" in (radice / f).read_text(encoding="utf-8"), f
+
+
+def test_prima_pagina_piu_pulita(browser, base):
+    # 10 dicembre: il blu reale, le etichette in parole normali (il maiuscoletto resta solo all'occhiello della sezione),
+    # più spazio fra le storie
+    ctx = browser.new_context(color_scheme="light", viewport={"width": 390, "height": 800})
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.goto(base + "/index.html")
+    pg.wait_for_function("() => window.G && document.readyState === 'complete' && document.querySelector('.list .item .k-sec')", timeout=8000)
+    v = pg.evaluate("""() => {
+      const cs = (s) => { const e = document.querySelector(s); return e ? getComputedStyle(e) : null; };
+      const brand = getComputedStyle(document.querySelector('.brand')).color;
+      return {
+        brand, ultim: cs('.ultim-l')?.textTransform, edizione: cs('.home .edition-sub')?.textTransform,
+        occhiello: cs('.list .item .k-sec')?.textTransform,
+        spazio: parseFloat(cs('.list .item').paddingTop),
+      };
+    }""")
+    ctx.close()
+    assert v["brand"] in ("rgb(19, 45, 140)", "oklch(0.35 0.16 266)"), v["brand"]
+    assert v["ultim"] == "none" and v["edizione"] == "none", v
+    assert v["occhiello"] == "uppercase", v
+    assert v["spazio"] >= 30, v

@@ -21,16 +21,23 @@ export function d1() {
       return { success: true, meta: { changes: Number(info.changes), last_row_id: Number(info.lastInsertRowid) } };
     }
   });
+  const esegui = async (lista) => {
+    db.exec("BEGIN");
+    try {
+      const out = [];
+      for (const s of lista) out.push(await s.run());
+      db.exec("COMMIT");
+      return out;
+    } catch (e) { db.exec("ROLLBACK"); throw e; }
+  };
+  // come su D1, i batch vanno uno alla volta: uno che arriva mentre un altro è in corso aspetta il suo turno
+  let coda = Promise.resolve();
   return {
     prepare: (sql) => istruzione(sql),
-    async batch(lista) {
-      db.exec("BEGIN");
-      try {
-        const out = [];
-        for (const s of lista) out.push(await s.run());
-        db.exec("COMMIT");
-        return out;
-      } catch (e) { db.exec("ROLLBACK"); throw e; }
+    batch(lista) {
+      const turno = coda.then(() => esegui(lista));
+      coda = turno.catch(() => {});
+      return turno;
     },
     sqlite: db
   };

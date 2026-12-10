@@ -104,16 +104,26 @@ const MIGRAZIONI = (() => {
   }
   return out.map((x) => ({ n: x.n, istruzioni: x.sql.split(/;\s*\n/).map((s) => s.trim()).filter(Boolean) }));
 })();
-let pronto = null;
-const prepara = (db) => pronto || (pronto = (async () => {
+// Si ricorda solo che è fatto (un sì, non una promessa): su Cloudflare una promessa nata in una richiesta non si risolve
+// più se quella richiesta finisce prima (chi legge chiude la pagina mentre parte la visita), e le altre richieste che la
+// aspettassero resterebbero appese. Così ogni richiesta, finché non è fatto, prepara per conto suo; se due lo fanno
+// insieme, quella che arriva seconda trova la migrazione già applicata e va avanti
+let schemaPronto = false;
+const versioneDi = async (db) => { const r = await db.prepare("SELECT MAX(n) AS n FROM versione").first(); return (r && r.n) || 0; };
+async function prepara(db) {
+  if (schemaPronto) return;
   await db.prepare("CREATE TABLE IF NOT EXISTS versione (n INTEGER PRIMARY KEY, applicata INTEGER NOT NULL)").run();
-  const r = await db.prepare("SELECT MAX(n) AS n FROM versione").first();
-  const at = (r && r.n) || 0;
+  const at = await versioneDi(db);
   for (const m of MIGRAZIONI) {
     if (m.n <= at) continue;
-    await db.batch([...m.istruzioni.map((s) => db.prepare(s)), db.prepare("INSERT OR IGNORE INTO versione (n, applicata) VALUES (?1, ?2)").bind(m.n, Date.now())]);
+    try {
+      await db.batch([...m.istruzioni.map((s) => db.prepare(s)), db.prepare("INSERT OR IGNORE INTO versione (n, applicata) VALUES (?1, ?2)").bind(m.n, Date.now())]);
+    } catch (e) {
+      if (await versioneDi(db) < m.n) throw e;
+    }
   }
-})().catch((e) => { pronto = null; throw e; }));
+  schemaPronto = true;
+}
 
 // ---------- contesto di una richiesta ----------
 function contesto(request, env, ctx) {

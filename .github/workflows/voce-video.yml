@@ -1,7 +1,7 @@
 name: Voce per un video
 
-# Legge un testo con la voce di GERICO (Gemini, la stessa del riepilogo, un po' più energica) e lo lascia come file da
-# scaricare nella pagina del job (Artifacts › voce-video): non tocca il sito. Si avvia a mano:
+# Legge un testo con la voce di GERICO (Gemini, la stessa del riepilogo, un po' più energica) e mette il file sul ramo
+# voce-video (voce/ULTIMA.wav e una copia con data e ora): il ramo non va sul sito e main non cambia. Si avvia a mano:
 # Actions › Voce per un video › Run workflow. Serve il segreto GEMINI_API_KEY; usa la quota gratuita del riepilogo.
 on:
   workflow_dispatch:
@@ -15,7 +15,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   voce:
@@ -37,8 +37,13 @@ jobs:
           GERICO_TESTO: ${{ inputs.testo }}
           GERICO_STILE_VIDEO: ${{ inputs.stile }}
         run: python scripts/audio.py --video "$RUNNER_TEMP/voce-video.wav"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: voce-video
-          path: ${{ runner.temp }}/voce-video.wav
-          retention-days: 7
+      - name: Mette la voce sul ramo voce-video
+        run: |
+          set -e
+          quando=$(TZ=Europe/Rome date '+%Y%m%d-%H%M')
+          cd "$RUNNER_TEMP" && rm -rf ramo && mkdir ramo && cd ramo
+          git init -q && git config user.name "GERICO" && git config user.email "gerico@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git fetch -q --depth 1 origin voce-video; then git checkout -q -b voce-video FETCH_HEAD; else git checkout -q --orphan voce-video; fi
+          mkdir -p voce && cp "$RUNNER_TEMP/voce-video.wav" voce/ULTIMA.wav && cp "$RUNNER_TEMP/voce-video.wav" "voce/$quando.wav"
+          git add voce && git commit -q -m "Voce per un video del $quando" && git push -q origin HEAD:voce-video

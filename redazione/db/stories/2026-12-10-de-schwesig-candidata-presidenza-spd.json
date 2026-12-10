@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-10-de-schwesig-candidata-presidenza-spd",
+  "title": "Germania: Schwesig si candida alla guida della Spd, congresso a metà gennaio",
+  "figure": {"value": "Metà gennaio", "label": "il congresso federale della Spd che rinnova tutta la direzione"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Schwerin", "lat": 53.63, "lon": 11.41},
+  "rank": 404,
+  "summary": "La presidente del Meclemburgo-Pomerania Anteriore non dice chi vorrebbe al suo fianco. Un sondaggio indica lei e Pistorius come preferiti dai tedeschi.",
+  "article": "Manuela Schwesig, la presidente del Land Meclemburgo-Pomerania Anteriore, ha annunciato che si candida alla presidenza della Spd, il partito socialdemocratico, in coalizione di governo con la Cdu di Friedrich Merz. A metà gennaio un congresso federale rinnoverà l'intera direzione del partito.\n\nSchwesig si presenta come parte di una doppia guida, ma lascia aperto il nome del secondo. Ha detto in televisione che la Spd deve «essere il partito che mostra una posizione» e fermare l'avanzata dell'AfD. Ha anche definito la sua candidatura un segnale alle donne, dopo che il governo dell'AfD in Sassonia-Anhalt è formato da soli uomini. Prima di lei si era candidato Heil, ex ministro del Lavoro.\n\nUn sondaggio indica Schwesig e il ministro della Difesa Boris Pistorius come i preferiti dai tedeschi per guidare il partito. Per l'attuale presidente, Klingbeil, le prospettive sono più deboli. Lies, presidente della Bassa Sassonia, ha detto di non volere interferenze del cancelliere.",
+  "facts": [
+    {"text": "Schwesig si candida alla presidenza della Spd; un congresso eleggerà la nuova direzione a metà gennaio.", "who": ["Manuela Schwesig"]},
+    {"text": "Schwesig non dice chi vorrebbe come co-presidente.", "who": ["Manuela Schwesig"]},
+    {"text": "In un sondaggio gli intervistati preferiscono Schwesig e Pistorius come guida della Spd.", "who": ["Sondaggio Spiegel-Ipsos"]}
+  ],
+  "view": "Si può dire con certezza che Schwesig si è candidata e che il congresso è a metà gennaio. Non si sa chi sarà il suo eventuale co-presidente né se Pistorius si candiderà.\n\nLa Spd sceglie una nuova guida mentre la coalizione con la Cdu è sotto pressione per la Sassonia-Anhalt. Da guardare: le altre candidature e la posizione di Klingbeil.",
+  "open": [
+    "Chi sarà il co-presidente con cui Schwesig correrà?",
+    "Pistorius si candiderà?",
+    "Klingbeil cercherà una conferma?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html", "angle": "La candidatura e il congresso federale di metà gennaio.", "at": "2026-12-09T19:39:49+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/spd-manuela-schwesig-laesst-partner-fuer-doppelspitze-offen-a-f158c4f2-5902-458d-8950-3b048abf42d9", "angle": "Il co-presidente lasciato aperto e la posizione di Lies.", "at": "2026-12-10T05:41:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/manuela-schwesig-spd-vorsitz-doppelspitze-frauenrechte-afd-gxe", "angle": "La candidatura come segnale alle donne.", "at": "2026-12-10T07:06:13+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: Schwesig si candida alla guida della Spd."}
+  ],
+  "tags": ["Germania", "Partiti", "Spd"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

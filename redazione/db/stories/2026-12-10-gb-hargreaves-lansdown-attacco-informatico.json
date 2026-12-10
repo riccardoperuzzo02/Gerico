@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-10-gb-hargreaves-lansdown-attacco-informatico",
+  "title": "Regno Unito: attacco informatico a Hargreaves Lansdown, dati clienti esposti",
+  "figure": {"value": "Milioni", "label": "di clienti potenzialmente coinvolti, secondo una stima non confermata"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Bristol", "lat": 51.45, "lon": -2.59},
+  "rank": 201,
+  "summary": "Gli aggressori hanno visto i saldi dei conti e i numeri di previdenza. L'azienda ha cominciato mercoledì ad avvisare i clienti.",
+  "article": "Hargreaves Lansdown, una delle maggiori piattaforme britanniche di investimento online, ha confermato mercoledì di avere subito un attacco informatico. L'azienda ha scritto ai clienti che una «terza parte non autorizzata» ha avuto accesso ad alcuni dati personali.\n\nI dati coinvolti comprendono i saldi dei conti, i numeri di previdenza sociale (National Insurance), i nomi e le date di nascita. L'azienda non ha indicato quanti clienti siano interessati. Secondo una ricostruzione che non ha avuto conferma, potrebbero essere milioni.\n\nLa piattaforma ha cominciato a contattare i clienti mercoledì, per informarli della violazione. È la seconda segnalazione di un attacco informatico a un'organizzazione britannica in poche ore: nella stessa giornata il Labour ha confermato un incidente nei propri sistemi.\n\nLe fonti non dicono chi sia l'autore dell'attacco né se siano stati toccati soldi dei clienti.",
+  "facts": [
+    {"text": "L'azienda ha confermato che una terza parte non autorizzata ha avuto accesso ad alcuni dati dei clienti.", "who": ["Hargreaves Lansdown"]},
+    {"text": "Tra i dati ci sono saldi dei conti, numeri di previdenza, nomi e date di nascita.", "who": ["Hargreaves Lansdown"]},
+    {"text": "Il numero dei clienti interessati non è stato comunicato; una stima non confermata parla di milioni.", "who": ["Fonti citate dalla stampa"]}
+  ],
+  "view": "Si può dire con certezza che l'azienda ha subito un accesso non autorizzato e che sono stati toccati dati personali sensibili. Non si sa quanti clienti siano coinvolti, né chi abbia attaccato.\n\nCon numeri di previdenza e date di nascita il rischio principale è la frode d'identità. Da guardare: la cifra ufficiale dei clienti colpiti e le indicazioni dell'azienda su come proteggersi.",
+  "open": [
+    "Quanti clienti sono stati colpiti?",
+    "Chi ha compiuto l'attacco?",
+    "Sono stati toccati fondi dei clienti?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack", "angle": "Saldi e numeri di previdenza visibili, potenzialmente milioni di clienti.", "at": "2026-12-09T17:48:31+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo", "angle": "Rubati numeri di previdenza e dati dei conti, con nomi e date di nascita.", "at": "2026-12-09T19:19:54+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973", "angle": "L'azienda conferma che informazioni personali sono state sottratte.", "at": "2026-12-09T15:56:00+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: attacco informatico a Hargreaves Lansdown, dati dei clienti esposti."}
+  ],
+  "tags": ["Regno Unito", "Sicurezza informatica", "Economia"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

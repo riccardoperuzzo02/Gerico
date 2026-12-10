@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-10-gb-labour-incidente-informatico",
+  "title": "Regno Unito: il Labour indaga su un incidente informatico nei suoi sistemi",
+  "figure": {"value": "2", "label": "attacchi informatici a organizzazioni britanniche confermati nello stesso giorno"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.12},
+  "rank": 203,
+  "summary": "Alcuni sistemi per gli iscritti e per la campagna elettorale sono stati spenti. Il partito verifica se siano stati toccati dati personali.",
+  "article": "Il Labour, il partito del governo britannico, ha confermato mercoledì di avere subito un «incidente informatico» che ha colpito alcuni dei suoi sistemi interni e degli strumenti usati per le campagne elettorali. Un portavoce del partito ha detto che sono state prese misure per contenerlo.\n\nAlcuni sistemi degli iscritti e strumenti di campagna sono stati messi fuori linea. Il partito sta verificando se siano state coinvolte informazioni personali. Ha anche segnalato il caso alle autorità, ha detto il portavoce.\n\nIl partito non ha detto quando sia iniziato l'incidente, quanti iscritti siano interessati né chi l'abbia provocato. Il caso arriva nello stesso giorno in cui un'altra azienda britannica, la piattaforma di investimento Hargreaves Lansdown, ha ammesso di avere subito un attacco con accesso a dati dei clienti.\n\nLe fonti non danno altri dettagli sulla natura dell'incidente.",
+  "facts": [
+    {"text": "Il Labour ha confermato un incidente informatico che ha colpito sistemi interni e strumenti di campagna.", "who": ["Portavoce del Labour"]},
+    {"text": "Alcuni sistemi per gli iscritti e per la campagna sono stati messi fuori linea.", "who": ["Portavoce del Labour"]},
+    {"text": "Il partito ha segnalato il caso alle autorità e verifica se siano stati toccati dati personali.", "who": ["Portavoce del Labour"]}
+  ],
+  "view": "Si può dire con certezza che il partito ha confermato l'incidente e ha spento una parte dei sistemi. Non si sa se siano stati sottratti dati degli iscritti né chi sia responsabile.\n\nUn partito di governo con dati di iscritti e volontari è un bersaglio con valore politico. Da guardare: gli esiti della verifica sui dati e le comunicazioni del partito agli iscritti.",
+  "open": [
+    "Sono stati sottratti dati personali degli iscritti?",
+    "Quando è cominciato l'incidente e chi lo ha provocato?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems", "angle": "Il portavoce conferma l'incidente e i sistemi spenti.", "at": "2026-12-10T01:10:36+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo", "angle": "Verifica su un possibile furto di dati degli iscritti e segnalazione alle autorità.", "at": "2026-12-10T01:10:17+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: il Labour indaga su un incidente informatico."}
+  ],
+  "tags": ["Regno Unito", "Sicurezza informatica", "Partiti"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

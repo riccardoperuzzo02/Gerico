@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-10-es-pedraz-cloacas-separate-caso-sepi",
+  "title": "Spagna: il giudice Pedraz separa l'inchiesta sulle «cloacas» dal caso Sepi",
+  "figure": {"value": "3", "label": "interrogatori da fissare: Cerdán, Leire Díez e Pérez Dolset"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "rank": 504,
+  "summary": "Giovedì il giudice fissa le date degli interrogatori di Cerdán, Leire Díez e Pérez Dolset. Poi deciderà se indagare Sánchez, come chiede la Uco.",
+  "article": "Il giudice istruttore Pedraz ha separato dal caso Sepi, sui presunti accordi truccati negli appalti della holding pubblica, l'indagine sulle cosiddette «cloacas». Il magistrato ritiene che gli indizi raccolti formino «un blocco di fatti distinto» dall'inchiesta iniziale e vi vede «autonomia».\n\nGiovedì Pedraz fisserà le date degli interrogatori di Cerdán, Leire Díez e Pérez Dolset. Dopo gli interrogatori deciderà se aprire un'indagine su Pedro Sánchez, il capo del governo in carica, come chiede l'Unità centrale operativa della Guardia civile, la Uco.\n\nLa separazione potrebbe consentire al Tribunale Supremo di indagare sulle «cloacas» senza assumere anche il caso Sepi. Le fonti non indicano se il giudice abbia già inviato gli atti al Supremo.\n\nResta aperta la richiesta della Uco: le fonti non dicono quali elementi indichi contro Sánchez né quando Pedraz deciderà.",
+  "facts": [
+    {"text": "Pedraz separa l'inchiesta sulle «cloacas» dal caso Sepi.", "who": ["Giudice Pedraz"]},
+    {"text": "Giovedì il giudice fisserà le date degli interrogatori di Cerdán, Leire Díez e Pérez Dolset.", "who": ["Giudice Pedraz"]},
+    {"text": "La Uco chiede di indagare Sánchez; il giudice deciderà dopo gli interrogatori.", "who": ["Uco", "Giudice Pedraz"]}
+  ],
+  "view": "Si può dire con certezza che l'inchiesta è stata separata e che gli interrogatori sono vicini. Non si sa se Sánchez sarà indagato né quali elementi la Uco abbia presentato.\n\nLa decisione di Pedraz arriva mentre Sánchez prepara il passaggio di poteri. Da guardare: il calendario degli interrogatori e la decisione sulla richiesta della Uco.",
+  "open": [
+    "Quando saranno gli interrogatori di Cerdán, Leire Díez e Pérez Dolset?",
+    "Pedraz aprirà un'indagine su Sánchez?",
+    "Il caso passerà al Supremo?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/juez-allana-camino-ante-una-posible-imputacion-sanchez-supremo-podria-investigar-las-cloacas-sin-asumir-caso-sepi_7071312_0.html", "angle": "Date degli interrogatori e possibile indagine su Sánchez chiesta dalla Uco.", "at": "2026-12-10T04:00:00+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/09/6b19a1a421efa020468b4579.html", "angle": "Pedraz vede «autonomia» e separa l'inchiesta dal caso Sepi.", "at": "2026-12-09T21:46:03+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: Pedraz separa l'inchiesta sulle cloacas dal caso Sepi."}
+  ],
+  "tags": ["Spagna", "Giustizia", "Corruzione"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

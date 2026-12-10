@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-10-es-sanchez-feijoo-incontro-passaggio-poteri",
+  "title": "Spagna: lunedì Sánchez e Feijóo si incontrano per il passaggio di poteri",
+  "figure": {"value": "93", "label": "richieste del Pp al governo in carica per il passaggio di poteri"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "rank": 503,
+  "summary": "Il Pp porta 93 richieste, tra cui lo stop agli indulti. Il governo le ha respinte e accusa il partito di voler governare in anticipo.",
+  "article": "Il capo del governo in carica, Pedro Sánchez, e Alberto Núñez Feijóo, leader del Partido Popular, si incontreranno lunedì alla Moncloa, la sede del governo, per il passaggio di poteri dopo le elezioni del 29 novembre. Dopo l'incontro ci sarà una riunione tra le squadre negoziali del governo e del Pp.\n\nFeijóo porterà all'incontro le 93 richieste che la sede nazionale del partito ha inviato alla Moncloa, tra cui la richiesta di non approvare indulti. Il governo le ha respinte e accusa il Pp di voler governare «in anticipo». Sull'indulto al procuratore generale García Ortiz, la Moncloa ha risposto con un «vedremo», che ha acceso la tensione.\n\nIl Pp accusa il governo in carica di «slealtà assoluta». Il governo chiede trasparenza sugli accordi con Vox e vuole sapere «quali diritti verranno tagliati». Il Partito socialista, ora guidato da una gestora, accusa Feijóo di mettere in dubbio il sistema democratico. Le trattative tra il Pp e Vox per formare il governo continuano.\n\nLe fonti non dicono quando si insedierà il nuovo governo.",
+  "facts": [
+    {"text": "Sánchez e Feijóo si incontrano lunedì alla Moncloa per il passaggio di poteri.", "who": ["Governo spagnolo", "Partido Popular"]},
+    {"text": "Il Pp porta 93 richieste, tra cui lo stop agli indulti.", "who": ["Partido Popular"]},
+    {"text": "Il governo ha respinto le richieste e accusa il Pp di voler governare in anticipo.", "who": ["Governo spagnolo"]},
+    {"text": "Il governo chiede trasparenza sugli accordi con Vox.", "who": ["Governo spagnolo"]}
+  ],
+  "view": "Si può dire con certezza che l'incontro è fissato e che le due parti arrivano in tensione sulle richieste del Pp. Non si sa se il governo accoglierà una parte delle 93 proposte né quando comincerà il nuovo esecutivo.\n\nIl passaggio di poteri si svolge mentre il Pp e Vox trattano la formazione del governo. Da guardare: l'esito dell'incontro, la decisione sull'indulto e il calendario dell'insediamento.",
+  "open": [
+    "Il governo accoglierà una parte delle 93 richieste?",
+    "L'indulto a García Ortiz sarà concesso prima dell'insediamento?",
+    "Quando si insedierà il nuovo governo?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-09/el-pp-acusa-al-gobierno-en-funciones-de-deslealtad-absoluta-antes-del-traspaso-de-poderes.html", "angle": "L'incontro di lunedì e le accuse reciproche di slealtà e di trasparenza.", "at": "2026-12-09T11:13:30+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/veremos-moncloa-sobre-indulto-garcia-ortiz-tensa-reunion-entre-sanchez-feijoo-para-traspaso-poderes_7071394_0.html", "angle": "Le 93 richieste del Pp e il «vedremo» sull'indulto.", "at": "2026-12-10T04:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: Sánchez e Feijóo si incontrano lunedì alla Moncloa."}
+  ],
+  "tags": ["Spagna", "Governo", "Partiti"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

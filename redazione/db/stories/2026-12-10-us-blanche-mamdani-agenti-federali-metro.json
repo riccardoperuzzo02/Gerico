@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-10-us-blanche-mamdani-agenti-federali-metro",
+  "title": "Stati Uniti: Blanche chiede agenti federali nella metropolitana di New York",
+  "figure": {"value": "1 su 3", "label": "minorenni arrestati a New York per reati gravi che vengono arrestati di nuovo entro un anno"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "New York", "lat": 40.71, "lon": -74.01},
+  "rank": 101,
+  "summary": "La richiesta arriva dopo l'uccisione di un cuoco di 42 anni picchiato da un gruppo di adolescenti su un treno. In città si discute di sicurezza e di precedenti dei sospettati.",
+  "article": "Todd Blanche, il ministro della Giustizia degli Stati Uniti, ha scritto a Zohran Mamdani, il sindaco di New York, per chiedere che la città accetti un aumento degli agenti federali nella metropolitana. Nella lettera Blanche definisce un'ondata di forze federali «l'unica strada possibile». Ripete così un'offerta già fatta al sindaco dal presidente Donald Trump.\n\nLa richiesta segue l'uccisione di Liang Jiecai, un cuoco di 42 anni, picchiato a morte da un gruppo di adolescenti mentre tornava a casa su un treno della metropolitana. Dopo il fatto un corteo ha attraversato il ponte di Brooklyn. Nella comunità asiatica americana di tutto il paese è nato un dibattito sulla sicurezza e sulla risposta delle autorità.\n\nUna sola ricostruzione, che le autorità non hanno confermato, dice che uno dei sospettati avesse già arresti per aggressione, possesso di armi e furto con scasso. Un'analisi delle agenzie cittadine indica che circa un terzo dei minorenni arrestati a New York per reati gravi viene arrestato di nuovo entro un anno.\n\nLe fonti lette non riportano una risposta di Mamdani alla lettera. Non risulta che la città abbia accettato l'offerta del governo federale.",
+  "facts": [
+    {"text": "Il ministro della Giustizia ha scritto al sindaco di New York per chiedere più agenti federali nella metropolitana.", "who": ["Todd Blanche"]},
+    {"text": "Un cuoco di 42 anni è stato picchiato a morte da un gruppo di adolescenti su un treno della metropolitana.", "who": ["Polizia di New York"]},
+    {"text": "Circa un terzo dei minorenni arrestati per reati gravi in città viene arrestato di nuovo entro un anno.", "who": ["Agenzie della città di New York"]},
+    {"text": "Uno dei sospettati avrebbe precedenti per aggressione, armi e furto con scasso (informazione non confermata).", "who": ["Fonti giudiziarie citate dalla stampa"]}
+  ],
+  "view": "Si può dire con certezza che il governo federale chiede alla città di accettare più agenti e che un uomo è stato ucciso su un treno. Non si sa come risponderà il sindaco né quali accuse saranno formulate contro i sospettati.\n\nLa richiesta apre un confronto sui poteri tra governo federale e città. Da guardare: la risposta di Mamdani, le decisioni della procura sui minorenni coinvolti e le misure della polizia cittadina nella metropolitana.",
+  "open": [
+    "Come risponderà Mamdani alla lettera di Blanche?",
+    "Quali accuse saranno formulate contro i sospettati?",
+    "Quanti agenti federali verrebbero inviati e con quali compiti?"
+  ],
+  "sources": [
+    {"name": "The New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html", "angle": "La lettera del ministro della Giustizia al sindaco e l'offerta di Trump.", "at": "2026-12-10T03:35:32+00:00"},
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/jacky-liang-subway-suspect-prior-arrests/", "angle": "I precedenti di un sospettato e l'analisi sui minorenni arrestati di nuovo.", "at": "2026-12-10T02:51:00+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: Blanche chiede a Mamdani agenti federali nella metropolitana."}
+  ],
+  "tags": ["Stati Uniti", "Sicurezza", "Giustizia"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

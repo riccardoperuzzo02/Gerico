@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-10-de-siegmund-conferenza-ministri-presidenti",
+  "title": "Germania: il premier regionale dell'AfD Siegmund alla conferenza dei Länder",
+  "figure": {"value": "5", "label": "voti in più dei seggi dell'AfD nell'elezione di Siegmund"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Magdeburgo", "lat": 52.12, "lon": 11.63},
+  "rank": 402,
+  "summary": "Il governo della Sassonia-Anhalt ha otto ministri, tutti uomini. Resta aperta la domanda su chi, fuori dall'AfD, abbia votato per Siegmund.",
+  "article": "Ulrich Siegmund, eletto presidente della Sassonia-Anhalt con l'AfD, partecipa giovedì per la prima volta alla conferenza dei presidenti dei Länder, la riunione dei capi dei governi regionali con il cancelliere Friedrich Merz. È il primo esponente dell'AfD a sedere a quel tavolo.\n\nSiegmund è stato eletto con cinque voti in più dei seggi del suo gruppo. Merz respinge il sospetto che a votarlo siano stati deputati della Cdu, il partito del cancelliere. La Cdu e il partito di Sahra Wagenknecht, il Bsw, negano di avere votato per lui. L'ex cancelliera Angela Merkel ha detto di non poterlo escludere.\n\nIl governo ha otto ministri, tutti uomini, e poca esperienza di governo: gli esperti stanno in seconda fila, tra i sottosegretari. Il Deutscher Richterbund, l'associazione dei magistrati, teme un'azione penale orientata dalla politica e chiede più garanzie per la giustizia. Il ministro federale della Cultura, Wolfram Weimer, vuole proteggere i teatri e i musei della regione.\n\nL'AfD vuole fare «cambiamenti incisivi» prima nel Land, poi a livello federale.",
+  "facts": [
+    {"text": "Siegmund partecipa giovedì alla conferenza dei presidenti dei Länder insieme a Merz.", "who": ["Governo federale"]},
+    {"text": "Siegmund è stato eletto con cinque voti in più dei seggi dell'AfD.", "who": ["Parlamento della Sassonia-Anhalt"]},
+    {"text": "Il governo regionale ha otto ministri, tutti uomini.", "who": ["Governo della Sassonia-Anhalt"]},
+    {"text": "I magistrati chiedono garanzie contro un'azione penale orientata dalla politica.", "who": ["Deutscher Richterbund"]}
+  ],
+  "view": "Si può dire con certezza che il governo dell'AfD è in carica e che la sua elezione è passata con più voti dei seggi del suo gruppo. Non si sa chi abbia votato in più, né come i colleghi si comporteranno alla conferenza.\n\nI presidenti dei Länder devono trattare con un governo regionale dell'AfD senza averlo mai fatto. Da guardare: l'esito della riunione e le prime decisioni del governo della Sassonia-Anhalt su giustizia e cultura.",
+  "open": [
+    "Chi ha votato per Siegmund fuori dall'AfD?",
+    "Come si comporteranno gli altri capi dei Länder alla conferenza?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html", "angle": "La prima conferenza dei presidenti dei Länder con un esponente dell'AfD.", "at": "2026-12-10T03:05:10+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8", "angle": "Cinque voti in più dei seggi dell'AfD e la posizione di Merz e Merkel.", "at": "2026-12-09T17:48:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-ulrich-siegmund-ministerpraesident-sachsen-anhalt-kultur-justiz", "angle": "Le richieste dei magistrati e la protezione dei luoghi di cultura.", "at": "2026-12-10T02:12:13+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: Siegmund alla conferenza dei presidenti dei Länder."}
+  ],
+  "tags": ["Germania", "Partiti", "Governo"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

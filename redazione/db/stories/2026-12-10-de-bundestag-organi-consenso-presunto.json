@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-10-de-bundestag-organi-consenso-presunto",
+  "title": "Germania: il Bundestag approva il consenso presunto alla donazione di organi",
+  "photo": {"wiki": "de", "title": "Marie-Elisabeth-Lüders-Haus"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "rank": 403,
+  "summary": "Chi non si oppone espressamente diventa donatore. I medici parlano di una scelta importante, le associazioni dei pazienti di effetti limitati.",
+  "article": "Il Bundestag, il parlamento federale tedesco, ha approvato mercoledì la cosiddetta «Widerspruchslösung», la regola del consenso presunto per la donazione di organi: in Germania ogni persona sarà un potenziale donatore, a meno che in vita non si sia opposta in modo esplicito.\n\nI medici hanno accolto la decisione come un passo importante. Brysch, un difensore dei diritti dei pazienti, la critica: la chiama una «vittoria apparente» e si aspetta effetti solo marginali sul numero di donazioni. Anche tra gli esperti era discusso se la sola regola potesse migliorare la situazione.\n\nLa soluzione del consenso presunto era la proposta con più sostenitori tra le diverse ipotesi sul tavolo. Fino ad ora in Germania vale una regola diversa: la donazione richiede il consenso espresso della persona o dei familiari.\n\nLe fonti lette non dicono quanti deputati abbiano votato a favore né da quando la regola sarà in vigore.",
+  "facts": [
+    {"text": "Il Bundestag ha approvato il consenso presunto alla donazione di organi.", "who": ["Bundestag"]},
+    {"text": "Ogni persona è potenziale donatore se in vita non si oppone espressamente.", "who": ["Bundestag"]},
+    {"text": "Un'associazione per la protezione dei pazienti prevede effetti marginali sulle donazioni.", "who": ["Brysch, difensore dei pazienti"]}
+  ],
+  "view": "Si può dire con certezza che la regola è stata approvata dal Bundestag e che i pareri sugli effetti sono divisi. Non si sa quando entrerà in vigore né se farà crescere le donazioni.\n\nIl numero di organi disponibili non dipende solo dalla regola sul consenso, ma anche dall'organizzazione degli ospedali. Da guardare: l'attuazione della legge e i dati sulle donazioni dei prossimi anni.",
+  "open": [
+    "Con quanti voti è passata la legge?",
+    "Da quando sarà in vigore la nuova regola?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html", "angle": "La decisione e le reazioni di medici e associazioni dei pazienti.", "at": "2026-12-10T07:04:36+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/organspende-patientenschuetzer-nennen-widerspruchs-beschluss-pseudosieg-a-33c31851-6fa6-41d7-a550-3c4853c4ead8", "angle": "La critica della fondazione per i pazienti, che prevede effetti marginali.", "at": "2026-12-10T06:29:00+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: il Bundestag approva il consenso presunto alla donazione di organi."}
+  ],
+  "tags": ["Germania", "Sanità", "Parlamento"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

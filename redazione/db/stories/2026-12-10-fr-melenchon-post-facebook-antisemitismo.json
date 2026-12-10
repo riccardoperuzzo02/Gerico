@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-10-fr-melenchon-post-facebook-antisemitismo",
+  "title": "Francia: messaggi accusati di antisemitismo sui profili Facebook di Mélenchon",
+  "figure": {"value": "6", "label": "messaggi almeno, secondo l'inchiesta, condivisi sui due profili Facebook di Mélenchon"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.31},
+  "rank": 302,
+  "summary": "Lo staff del candidato di La France insoumise parla di errori di moderazione e dice di avere rafforzato i controlli.",
+  "article": "Almeno sei messaggi antisemiti o complottisti sono stati condivisi sui due profili Facebook di Jean-Luc Mélenchon, candidato di La France insoumise alla presidenziale del 2027. Lo scrive un'inchiesta giornalistica pubblicata mercoledì. Lo staff del candidato parla di «errori».\n\nSecondo il partito, i membri incaricati della moderazione dei contenuti possono avere condiviso i post per sbaglio, «copiando il link senza volontà di condividerlo». La squadra di Mélenchon dice che sono state prese misure interne per più vigilanza e più controlli.\n\nIl caso arriva a quattro mesi dal voto presidenziale, in una fase in cui il partito discute con gli ecologisti un accordo di coalizione. Gli iscritti ecologisti votano fino a domenica sull'intesa con La France insoumise, che prevede ministri ecologisti in caso di vittoria di Mélenchon.\n\nLe fonti non dicono se i messaggi siano stati rimossi né se il candidato abbia commentato di persona.",
+  "facts": [
+    {"text": "Almeno sei messaggi antisemiti o complottisti sarebbero stati condivisi sui due profili Facebook di Mélenchon.", "who": ["Inchiesta giornalistica"]},
+    {"text": "Lo staff del candidato parla di errori di moderazione.", "who": ["Staff di Jean-Luc Mélenchon"]},
+    {"text": "Sono state prese misure interne per più vigilanza.", "who": ["Staff di Jean-Luc Mélenchon"]}
+  ],
+  "view": "Si può dire con certezza che l'inchiesta contesta i messaggi e che lo staff ammette errori nella moderazione. Non si sa chi abbia condiviso i post né se i contenuti siano stati rimossi.\n\nIl tema pesa su un candidato che sta costruendo un'alleanza a sinistra. Da guardare: la risposta diretta di Mélenchon e il voto degli ecologisti sull'accordo.",
+  "open": [
+    "Chi ha condiviso i messaggi e quando?",
+    "Mélenchon commenterà il caso di persona?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html", "angle": "La spiegazione del partito: link copiati senza volontà di condividerli.", "at": "2026-12-10T05:03:55+00:00"},
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs", "angle": "Almeno sei messaggi su due profili e la risposta dello staff.", "at": "2026-12-10T00:29:02+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/article/2026/12/09/mediapart-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook-son-equipe-evoque-des-erreurs_6819853_823448.html", "angle": "Misure interne per più vigilanza e controllo.", "at": "2026-12-09T22:42:29+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: messaggi accusati di antisemitismo sui profili Facebook di Mélenchon."}
+  ],
+  "tags": ["Francia", "Presidenziali 2027", "Partiti"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

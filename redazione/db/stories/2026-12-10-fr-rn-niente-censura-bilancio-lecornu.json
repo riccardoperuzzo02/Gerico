@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-10-fr-rn-niente-censura-bilancio-lecornu",
+  "title": "Francia: il Rn non voterà la censura, verso il 49.3 sul bilancio dello Stato",
+  "figure": {"value": "5%", "label": "deficit sul Pil che il governo vuole contenere nel 2027"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.31},
+  "prev": "2026-12-09-fr-lecornu-49-3-censura-venerdi",
+  "rank": 301,
+  "summary": "Il Senato ha approvato il bilancio dello Stato e Lecornu vuole altri 3-4 miliardi di risparmi. Il governo punta a un deficit del 5% del Pil con una crescita dimezzata.",
+  "article": "Il Rassemblement national, il partito di estrema destra di Marine Le Pen, non presenterà una mozione di censura contro il governo sul bilancio della Sécurité sociale, la previdenza sociale, e non voterà quelle depositate dalla sinistra. Le due mozioni, di socialisti e di La France insoumise, saranno esaminate venerdì mattina all'Assemblea nazionale.\n\nMercoledì il Senato ha approvato il progetto di legge di bilancio dello Stato dopo averlo modificato. Il primo ministro Sébastien Lecornu ha detto ai senatori che intende riprendere alcuni dei loro emendamenti, per trovare tra 3 e 4 miliardi di euro di risparmi in più. Tra le idee del governo c'è l'uso dei fondi dimenticati dai cittadini.\n\nVenerdì Lecornu dovrebbe impegnare la responsabilità del governo con l'articolo 49.3 anche sul bilancio dello Stato, a condizione di superare le due mozioni. Il governo punta a contenere il deficit al 5% del Pil, con una previsione di crescita dimezzata.\n\nI deputati dei Républicains, il partito della destra tradizionale, chiedono come il Rassemblement national di rinunciare al limite dell'abbattimento fiscale per i pensionati. Il governo ha già rinunciato a non indicizzare due terzi delle pensioni, ma mantiene il tetto di 1.000 euro votato dal Senato.",
+  "facts": [
+    {"text": "Il Rassemblement national non depositerà una mozione di censura sul bilancio della Sécurité sociale e non voterà quelle della sinistra.", "who": ["Rassemblement national"]},
+    {"text": "Il Senato ha approvato il bilancio dello Stato mercoledì dopo averlo modificato.", "who": ["Senato francese"]},
+    {"text": "Lecornu vuole riprendere emendamenti del Senato per 3-4 miliardi di euro di risparmi in più.", "who": ["Sébastien Lecornu"]},
+    {"text": "Il governo tiene il tetto di 1.000 euro all'abbattimento fiscale dei pensionati.", "who": ["Governo francese"]}
+  ],
+  "view": "Si può dire con certezza che le mozioni di venerdì non hanno l'appoggio del Rassemblement national e che il Senato ha votato il suo testo. Non si sa se il governo cederà sul tetto per i pensionati né quale testo finale userà con il 49.3.\n\nIl governo sembra avere i numeri per superare venerdì, ma il bilancio dello Stato resta da approvare con altri passaggi. Da guardare: l'esito delle mozioni, il testo finale e un'eventuale nuova concessione ai pensionati.",
+  "open": [
+    "Il governo cederà sul tetto di 1.000 euro per i pensionati?",
+    "Quali emendamenti del Senato entreranno nel testo finale?",
+    "Il Rassemblement national voterà contro il governo sul bilancio dello Stato?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-sur-lequel-le-premier-ministre-devrait-avoir-recours-au-49-3-a-l-assemblee_8322426.html", "angle": "Il Senato approva il bilancio e Lecornu prepara il 49.3 di venerdì.", "at": "2026-12-09T23:51:28+00:00"},
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261209-motions-de-censure-le-rassemblement-national-laisse-planer-la-menace", "angle": "Le mozioni di LFI e Ps e le condizioni del Rassemblement national.", "at": "2026-12-09T15:05:38+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/article/2026/12/10/budget-2027-sebastien-lecornu-refait-ses-comptes-avant-le-49-3-entre-compromis-et-passage-en-force-sous-la-pression-des-marches-et-du-rn_6820218_823448.html", "angle": "Previsione di crescita dimezzata e deficit al 5% del Pil.", "at": "2026-12-10T05:00:18+00:00"}
+  ],
+  "firstSeen": "2026-12-10T09:49:00+01:00",
+  "updated": "2026-12-10T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-10T09:49:00+01:00", "text": "Prima notizia: il Rassemblement national non voterà la censura, Lecornu verso il 49.3 sul bilancio dello Stato."}
+  ],
+  "tags": ["Francia", "Conti pubblici", "Parlamento"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

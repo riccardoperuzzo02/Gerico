@@ -88,7 +88,7 @@ PAGINA = """<!doctype html>
 <script type="application/ld+json">{jsonld}</script>
 </head>
 <body class="pagina-s">
-<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="{home}" aria-label="{brand}">GERICO</a></div></header>
+<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="{home}" aria-label="{brand}">GERICO</a>{menu}</div></header>
 <main id="main" class="wrap">
 <article class="story-main s-art">
 <p class="s-occhiello"><a href="{home}#{sec_id}">{section}</a> · <time datetime="{modified}">{quando}</time></p>
@@ -142,7 +142,7 @@ LISTA = """<!doctype html>
 <script type="application/ld+json">{jsonld}</script>
 </head>
 <body class="pagina-s pagina-lista">
-<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="/" aria-label="GERICO, prima pagina">GERICO</a></div></header>
+<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="/" aria-label="GERICO, prima pagina">GERICO</a>{menu}</div></header>
 <main id="main" class="wrap">
 <div class="lista-in">
 <nav class="briciole" aria-label="Dove sei">{briciole}</nav>
@@ -427,7 +427,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
                          desc=E(short(s.get("summary"), DESC_MAX)), og_desc=E(short(s.get("summary"))), summary=E(" ".join(str(s.get("summary") or "").split())),
                          url=url, alternative=alternative(base, sid) if traduzione else "", id=sid, image=E(immagine),
                          image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',
-                         published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"],
+                         published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"], menu=menu_statico(lingua),
                          quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
                          temi=temi_storia(s, temi or {}) if lingua == "it" else "", byline=L["byline"], seguito=seguito_html, puntate=puntate_html,
                          apri=L["apri"], apri_s=L["apri_s"], apri_q=L["apri_q"], piede=L["piede"],
@@ -576,7 +576,7 @@ def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco)
           "mainEntity": {"@type": "ItemList", "numberOfItems": len(elenco),
                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{base}/s/{x['id']}"} for i, x in enumerate(elenco[:100])]}}
     bric = "".join(f'<a href="{E(u)}">{E(n)}</a>' if u else f'<span aria-current="page">{E(n)}</span>' for n, u in briciole)
-    return LISTA.format(title=E(title), desc=E(desc), base=base, path=path, v=v, h1=E(h1), intro=E(intro), corpo=corpo, briciole=bric,
+    return LISTA.format(menu=menu_statico("it"), title=E(title), desc=E(desc), base=base, path=path, v=v, h1=E(h1), intro=E(intro), corpo=corpo, briciole=bric,
                         piede=TESTI["it"]["piede"], jsonld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"))
 
 
@@ -637,6 +637,25 @@ BYLINE = '<p class="byline">A cura di <span class="by">R.P.</span></p>'
 BYLINE_IA = '<p class="byline">A cura di <span class="by">R.P.</span><span class="sep" aria-hidden="true">·</span><span class="ia">Scritto con l\'intelligenza artificiale</span></p>'
 PIEDE_IA = "<span>Articoli scritti con l'intelligenza artificiale</span>"
 PIEDE = "<span>Articoli scritti con l'intelligenza artificiale, voce sintetica</span>"
+# il menu delle pagine statiche (storie, archivio, temi, pensiero, 404): senza script, con <details>, così si apre anche
+# dove il JavaScript non c'è; le stesse pagine del menu del sito, con in cima la prima pagina e il Terminal
+VOCI_MENU = {
+    "it": [("/", "Prima pagina"), ("/terminal", "Terminal"), ("/archivio", "Archivio"), ("/pensiero", "Il pensiero del giorno"), ("/glossario", "Glossario"),
+           ("/come-funziona", "Come funziona"), ("/collabora", "Collabora"), ("/privacy", "Privacy")],
+    "en": [("/?lang=en", "Front page"), ("/terminal?lang=en", "Terminal"), ("/archivio", "Archive (in Italian)"), ("/glossario?lang=en", "Glossary"),
+           ("/come-funziona?lang=en", "How it works"), ("/collabora?lang=en", "Collaborate"), ("/privacy?lang=en", "Privacy")],
+}
+
+
+def menu_statico(lingua="it"):
+    voci = VOCI_MENU["en" if lingua == "en" else "it"]
+    nome = "Menu"
+    pagine = "Pages" if lingua == "en" else "Pagine"
+    return ('<details class="menu-s"><summary class="menu-s-btn"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            'stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>' + nome + '</span></summary>'
+            '<nav class="menu-s-in" aria-label="' + pagine + '">' + "".join('<a href="' + h + '">' + E(x) + "</a>" for h, x in voci) + "</nav></details>")
+
+
 TESTI = {
     "it": {"dir": "/s/", "locale": "it_IT", "home": "/", "brand": "GERICO, prima pagina", "sezioni": SEZIONI, "notizie": "Notizie",
            "aperte": "Cosa non si sa ancora", "parere": "Il parere di GERICO", "fonti": "Fonti", "puntate": "Le puntate precedenti",
@@ -656,6 +675,14 @@ TESTI = {
 # nome GERICO che il traduttore del browser cambiava in «Jericho»
 LINK_VECCHI = (('href="/come-funziona.html"', 'href="/come-funziona"'), ('href="/privacy.html"', 'href="/privacy"'), ('href="/storia.html?id=', 'href="/storia?id='),
                ('<a class="brand" href=', '<a class="brand" translate="no" href='))
+
+
+def con_menu(t):
+    """il menu nell'intestazione delle pagine scritte prima che ci fosse (dal 10 dicembre 2026)"""
+    if 'class="menu-s"' in t:
+        return t
+    en = '<html lang="en"' in t
+    return re.sub(r'(<div class="wrap top-row"><a class="brand"[^>]*>GERICO</a>)(</div></header>)', lambda m: m.group(1) + menu_statico("en" if en else "it") + m.group(2), t, count=1)
 
 
 def aggiorna_vecchia(t, x, temi, base):
@@ -721,6 +748,7 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None):
             t2 = t2.replace(vecchio, nuovo)
         if fatte is in_edizione:
             t2 = aggiorna_vecchia(t2, (indice or {}).get(f[:-5]), temi, base)
+        t2 = con_menu(t2)
         if 'rel="manifest"' not in t2 and "noindex" not in t2:
             t2 = t2.replace('<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">\n',
                             '<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">\n<link rel="manifest" href="/manifest.webmanifest">\n', 1)

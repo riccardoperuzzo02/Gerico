@@ -3644,3 +3644,32 @@ html.nuova body:not(.term) .mk-box { padding-top: 20px; padding-bottom: 12px; }
   html.nuova .list > .item:nth-child(odd):not(:last-child), html.nuova .list > .item:nth-child(odd):last-child:not(.has-img) { padding-right: 30px; }
   html.nuova .list > .item:nth-child(even) { padding-left: 30px; }
 }
+
+/* ---------- il menu delle pagine statiche (storie, archivio, temi, pensiero, 404): <details>, senza script ---------- */
+html.nuova .menu-s { grid-column: -2; justify-self: end; position: relative; }
+html.nuova .menu-s-btn {
+  display: inline-flex; align-items: center; gap: 8px; min-width: 44px; height: 44px; margin-right: -10px; padding: 0 10px;
+  border-radius: 12px; color: var(--ink); font-weight: 700; cursor: pointer; list-style: none;
+}
+html.nuova .menu-s-btn::-webkit-details-marker { display: none; }
+html.nuova .menu-s-btn span { display: none; }
+@media (min-width: 600px) { html.nuova .menu-s-btn span { display: inline; } }
+@media (hover: hover) { html.nuova .menu-s-btn:hover { background: var(--press); } }
+html.nuova .menu-s-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+html.nuova .menu-s-in {
+  position: absolute; right: -10px; top: calc(100% + 6px); z-index: 60; display: flex; flex-direction: column;
+  width: max-content; min-width: 220px; max-width: calc(100vw - 32px); padding: 8px; border-radius: 16px;
+  background: var(--raised, #FFFFFF); border: 1px solid rgb(0 0 0 / 0.12); box-shadow: 0 12px 32px rgb(15 34 94 / 0.14);
+}
+html.nuova .menu-s-in a {
+  display: flex; align-items: center; min-height: 44px; padding: 0 12px; border-radius: 8px;
+  color: var(--ink); font-weight: 600; text-decoration: none;
+}
+@media (hover: hover) { html.nuova .menu-s-in a:hover { background: var(--press); } }
+html.nuova .menu-s-in a:first-child { color: var(--accent); font-weight: 700; }
+/* al buio la profondità viene dalla superficie più chiara, non dall'ombra */
+@media (prefers-color-scheme: dark) {
+  html.nuova:not([data-theme="light"]) .menu-s-in { background: var(--cell); border-color: rgb(255 255 255 / 0.12); box-shadow: none; }
+}
+html.nuova[data-theme="dark"] .menu-s-in { background: var(--cell); border-color: rgb(255 255 255 / 0.12); box-shadow: none; }
+

@@ -149,3 +149,47 @@ def test_terminal_senza_filo_sopra_i_primi_riquadri(browser, base):
     tel, pc = fili(390), fili(1280)
     assert tel["map-panel"] == "none" and tel["p-agenda"] != "none", tel
     assert pc["map-panel"] == "none" and pc["p-agenda"] == "none" and pc["p-grafici"] != "none", pc
+
+
+def test_il_menu_c_e_ovunque_e_porta_alla_prima_pagina(browser, base):
+    from playwright.sync_api import expect
+    # nelle pagine del sito il menu ha in cima Prima pagina e Terminal
+    ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.goto(base + "/glossario.html")
+    pg.wait_for_function("() => window.G && document.readyState === 'complete'", timeout=5000)
+    pg.locator(".menu-btn:visible").first.click()
+    voci = pg.locator("#menu .menu-links a").all_inner_texts()
+    assert voci[:2] == ["Prima pagina", "Terminal"], voci
+    ctx.close()
+    # nelle pagine statiche (archivio, storie, pensiero) c'è un menu che funziona anche senza script
+    radice = Path(__file__).resolve().parent.parent / "site"
+    storia = sorted((radice / "s").glob("*.html"))[0].relative_to(radice).as_posix()
+    for pagina in ("archivio.html", storia, "pensiero.html", "404.html"):
+        for larg in (390, 1280):
+            ctx = browser.new_context(viewport={"width": larg, "height": 800}, java_script_enabled=False)
+            pg = ctx.new_page()
+            pg.goto(base + "/" + pagina)
+            m = pg.locator("details.menu-s > summary")
+            expect(m).to_be_visible()
+            m.click()
+            prima = pg.locator("details.menu-s nav a", has_text="Prima pagina")
+            expect(prima).to_be_visible()
+            assert prima.get_attribute("href") == "/"
+            assert pg.evaluate("() => document.documentElement.scrollWidth") <= larg, (pagina, larg)
+            ctx.close()
+
+
+def test_le_sezioni_del_terminal_seguono_la_pagina():
+    # le voci di «Sezioni» e i tasti F nell'ordine in cui i riquadri si incontrano scorrendo
+    radice = Path(__file__).resolve().parent.parent / "site"
+    html = (radice / "terminal.html").read_text(encoding="utf-8")
+    voci = re.findall(r'<button type="button" data-cmd="([^"]+)"(?: hidden)?>(?:<span class="fk">(F\d+)</span>)?', html)
+    attese = ["MAPPA", "AGENDA", "INDICI", "VALUTE", "MATERIE PRIME", "NOTIZIE", "TASSI", "SENTIMENT", "MACRO", "TRIMESTRALI", "TITOLI", "SEC"]
+    assert [v for v, _ in voci] == attese, voci
+    assert [f for _, f in voci if f] == ["F" + str(i) for i in range(1, 11)], voci
+    js = (radice / "assets" / "js" / "terminal.js").read_text(encoding="utf-8")
+    fk = dict(re.findall(r'(F\d+): "([A-Z ]+)"', re.search(r"const FKEYS = \{([^}]*)\}", js).group(1)))
+    assert [fk["F" + str(i)] for i in range(1, 11)] == attese[:10], fk

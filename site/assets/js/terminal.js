@@ -1529,7 +1529,8 @@ G.page("terminal", async function (P) {
   document.querySelectorAll("[data-cmd]").forEach((b) => b.addEventListener("click", () => run(b.dataset.cmd)));
   G.adatta($("keys"), { gradi: ["compatta"], classe: "tendina-nav", invito: G.L("Sezioni", "Sections"),
     etichetta: G.L("Sezioni del Terminal", "Terminal sections") });
-  const FKEYS = { F1: "MAPPA", F2: "INDICI", F3: "VALUTE", F4: "TASSI", F5: "MATERIE PRIME", F6: "AGENDA", F7: "NOTIZIE", F8: "MACRO", F9: "SENTIMENT", F10: "TRIMESTRALI" };
+  // nell'ordine in cui i riquadri si incontrano scorrendo (come le voci di «Sezioni»)
+  const FKEYS = { F1: "MAPPA", F2: "AGENDA", F3: "INDICI", F4: "VALUTE", F5: "MATERIE PRIME", F6: "NOTIZIE", F7: "TASSI", F8: "SENTIMENT", F9: "MACRO", F10: "TRIMESTRALI" };
   P.on(document, "keydown", (e) => {
     const t = e.target;
     if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;

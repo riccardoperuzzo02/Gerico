@@ -1917,7 +1917,9 @@
         a.href = "./#seguiti";
         a.dataset.seguiti = "1";
         a.textContent = G.L("Seguiti", "Following");
-        links.prepend(a);
+        // dopo Prima pagina e Terminal, che stanno sempre in cima
+        const dopo = links.querySelector('a[href="terminal"]');
+        if (dopo) dopo.after(a); else links.prepend(a);
         a.addEventListener("click", () => {
           try { sessionStorage.removeItem("gerico.seguitiFiltro"); sessionStorage.removeItem("gerico.seguitiGest"); sessionStorage.setItem("gerico.seguitiVai", "1"); } catch (err) { /* niente */ }
           document.dispatchEvent(new CustomEvent("gerico:seguiti-tema", { detail: { tema: "", gest: false, vai: true } }));
@@ -1963,7 +1965,9 @@
           };
           const nl = document.createElement("nav");
           nl.className = "menu-links";
-          [links.querySelector("[data-seguiti]"), links.querySelector('a[href="archivio"]'), links.querySelector('a[href="glossario"]')].forEach((x) => { if (x) nl.appendChild(x); });
+          // in cima la prima pagina e il Terminal: da qualunque pagina si torna lì dal menu, non solo dal nome
+          [links.querySelector('a[href="./"]'), links.querySelector('a[href="terminal"]'), links.querySelector("[data-seguiti]"), links.querySelector('a[href="archivio"]'), links.querySelector('a[href="glossario"]')]
+            .forEach((x) => { if (x) nl.appendChild(x); });
           const leggi = gruppo("menu-leggi", "opt-leggi", G.L("Leggi", "Read"), nl);
           [links.querySelector('a[href="come-funziona.html"]'), links.querySelector('a[href="collabora"]'), links.querySelector('a[href="privacy.html"]'), links.querySelector("[data-app]")]
             .forEach((x) => { if (x) links.appendChild(x); });

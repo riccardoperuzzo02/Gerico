@@ -16,7 +16,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from share_pages import site_base, versione, short, giorno_lungo, scrivi_se_cambia, titolo_pagina, DESC_MAX  # noqa: E402
+from share_pages import site_base, versione, short, giorno_lungo, scrivi_se_cambia, titolo_pagina, DESC_MAX, menu_statico  # noqa: E402
 
 E = html.escape
 DATA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -47,7 +47,7 @@ TESTA = """<!doctype html>
 {jsonld}
 </head>
 <body class="pagina-s">
-<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="/" aria-label="GERICO, prima pagina">GERICO</a></div></header>
+<header class="top no-line"><div class="wrap top-row"><a class="brand" translate="no" href="/" aria-label="GERICO, prima pagina">GERICO</a>{menu}</div></header>
 <main id="main" class="wrap">
 """
 PIEDE = """</main>
@@ -109,14 +109,14 @@ def pagina(p, base, v, storie, prima, dopo):
     if nav:
         corpo.append('<nav class="next pz-nav" aria-label="Altri pensieri">' + "".join(nav) + "</nav>")
     corpo.append("</article>")
-    return TESTA.format(title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), desc=E(short(desc, DESC_MAX)), og_desc=E(desc), url=url, base=base, v=v, ogtype="article",
+    return TESTA.format(menu=menu_statico("it"), title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), desc=E(short(desc, DESC_MAX)), og_desc=E(desc), url=url, base=base, v=v, ogtype="article",
                         jsonld='<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>") + "\n".join(x for x in corpo if x) + "\n" + PIEDE
 
 
 def elenco(pensieri, base, v):
     righe = "".join(f'<li><a href="/pensiero/{E(p["date"])}"><time datetime="{E(p["date"])}">{E(giorno_lungo(p["date"]))}</time>'
                     f'<span>{E(" ".join(str(p["title"]).split()))}</span></a></li>' for p in pensieri)
-    return TESTA.format(title_tag="Il pensiero del giorno · GERICO", title="Il pensiero del giorno", desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
+    return TESTA.format(menu=menu_statico("it"), title_tag="Il pensiero del giorno · GERICO", title="Il pensiero del giorno", desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
                         og_desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
                         url=f"{base}/pensiero", base=base, v=v, ogtype="website", jsonld="") + \
         ('<article class="story-main s-art pensiero"><h1>Il pensiero del giorno</h1><p class="sum">Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa. '

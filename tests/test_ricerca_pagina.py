@@ -55,7 +55,7 @@ def browser():
         b.close()
 
 
-def apri(browser, base, larghezza, yahoo=200, lingua="", rotte=None, orologio=False):
+def apri(browser, base, larghezza, yahoo=200, lingua="", rotte=None, orologio=False, gestori=None):
     telefono = larghezza < 760
     ctx = browser.new_context(viewport={"width": larghezza, "height": 720 if telefono else 820},
                               has_touch=telefono, is_mobile=telefono, device_scale_factor=2 if telefono else 1)
@@ -77,6 +77,9 @@ def apri(browser, base, larghezza, yahoo=200, lingua="", rotte=None, orologio=Fa
         return lambda route: route.fulfill(status=stato, content_type="application/json", body=json.dumps(corpo))
     for schema, (stato, corpo) in (rotte or {}).items():
         pg.route(schema, risponde(stato, corpo))
+    # risposte che cambiano durante la prova: si mettono prima di aprire la pagina, che può scaricare i dati in anticipo
+    for schema, gestore in (gestori or {}).items():
+        pg.route(schema, gestore)
     richieste = []
     pg.on("request", lambda r: richieste.append(r.url))
     pg.goto(base + "/terminal.html" + lingua, wait_until="networkidle")
@@ -324,8 +327,7 @@ def test_i_prezzi_dei_risultati_si_rinnovano_dopo_dieci_minuti(browser, base):
                 x["p"] = stato["p"]
         route.fulfill(status=200, content_type="application/json", body=json.dumps(d))
 
-    pg = apri(browser, base, 1280, rotte=ROTTE, orologio=True)
-    pg.route("**/data/indici/ITA.json*", ita_finto)
+    pg = apri(browser, base, 1280, rotte=ROTTE, orologio=True, gestori={"**/data/indici/ITA.json*": ita_finto})
     pronto(pg)
     pg.fill("#tq", "eni")
     expect(pg.locator("#tq-l [role=option]").first).to_contain_text("11,11", timeout=6000)

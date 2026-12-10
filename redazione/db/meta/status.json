@@ -4,10 +4,10 @@
     "esito": "Trovato 1 risultato: tasso guida della Banca nazionale svizzera invariato allo 0,00% (comunicato BNS). Prezzi al consumo tedeschi definitivi non trovati. Aggiunte scorte di gas naturale e saldo del bilancio federale USA dal calendario."
   },
   "lastPublish": {
-    "at": "2026-12-10T12:11:26+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 14 brevi copiate; riepilogo.py: riepilogo copiato (246 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-10T13:21:21+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (246 parole); titoli.py: nessun titolo nel database; cancellate 1 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-10T07:25:00+01:00",
+  "lastRun": "2026-12-10T13:21:00+01:00",
   "marketsRun": {
     "at": "2026-12-09T18:48:00+01:00",
     "esito": "Aggiornati Ftse Mib (+1,38%, 50.452), Dax (+0,84%), Cac 40 (+0,79%), Ftse 100 (+0,24%), spread Btp-Bund (99) e gas TTF (76,5), chiusura del 9 dicembre da ANSA. Aex, Smi, Btp e Bund a 10 anni, euro/dollaro e Brent non trovati; agenda: nessun dato uscito trovato."
@@ -31,12 +31,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 32,
-    "at": "2026-12-10T07:25:00+01:00",
-    "factsChecked": 4,
-    "factsCorrected": 2,
-    "storiesArchived": 10,
-    "storiesNew": 7,
+    "articlesRead": 8,
+    "at": "2026-12-10T13:21:00+01:00",
+    "factsChecked": 2,
+    "factsCorrected": 0,
+    "storiesArchived": 0,
+    "storiesNew": 1,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -44,5 +44,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 17
+  "storiesLive": 18
 }

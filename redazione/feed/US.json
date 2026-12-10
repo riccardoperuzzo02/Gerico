@@ -1,20 +1,90 @@
 {
  "code": "US",
- "asOf": "2026-12-10T11:17:40+00:00",
+ "asOf": "2026-12-10T13:17:55+00:00",
  "items": [
   {
    "source": "CNBC",
-   "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
-   "desc": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
-   "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-   "at": "2026-12-10T11:15:20+00:00"
+   "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+   "desc": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+   "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+   "at": "2026-12-10T13:08:42+00:00"
   },
   {
    "source": "CNBC",
-   "title": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-   "desc": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+   "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+   "desc": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
+   "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
+   "at": "2026-12-10T12:55:37+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+   "desc": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
+   "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+   "at": "2026-12-10T12:52:50+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
+   "desc": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
+   "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+   "at": "2026-12-10T12:46:25+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+   "desc": "\"That machines have no say in these contexts is not a victory, it's a bare minimum of decency,\" Antonio Aloisi, assistant professor at IE University Law School said.",
+   "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+   "at": "2026-12-10T12:35:02+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Won These House Districts in Louisiana by 30 Points. Could Republicans Lose?",
+   "desc": "Two runoff elections — the final House races of the year — will take place on Saturday, when thousands of Louisianans will be watching the state’s high school football championships.",
+   "url": "https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html",
+   "at": "2026-12-10T12:34:35+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+   "desc": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+   "at": "2026-12-10T12:23:25+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+   "desc": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+   "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+   "at": "2026-12-10T12:19:15+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+   "desc": "\"Assassin's Creed\" maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
    "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-   "at": "2026-12-10T11:09:20+00:00"
+   "at": "2026-12-10T12:12:44+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "desc": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "at": "2026-12-10T12:02:22+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "desc": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "at": "2026-12-10T12:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
+   "desc": "I created a family organizer with calendars, reminders, voice notes and security checks. It's been a game changer, unexpectedly.",
+   "url": "https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html",
+   "at": "2026-12-10T12:00:01+00:00"
   },
   {
    "source": "New York Times",
@@ -39,13 +109,6 @@
   },
   {
    "source": "New York Times",
-   "title": "Trump Won These House Districts in Louisiana by 30 Points. Could Republicans Lose?",
-   "desc": "Two runoff elections — the final House races of the year — will take place on Saturday, when thousands of Louisianans will be watching the state’s high school football championships.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html",
-   "at": "2026-12-10T10:02:50+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Newly Powerful, State Democrats Collide With Fresh Challenges",
    "desc": "Newly Democratic statehouses could be forced to take up issues that a divided federal government has been unable to tackle, like regulating artificial intelligence and subsidizing health care.",
    "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html",
@@ -59,18 +122,18 @@
    "at": "2026-12-10T10:00:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-   "desc": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
-   "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "at": "2026-12-10T09:51:53+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Morning news brief",
    "desc": "Lawmakers race to avoid government shutdown, Labor Department cost-of-living report expected to show prices are still climbing, Israeli parliament to vote on opposition leader Gadi Eisenkot.",
    "url": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief",
    "at": "2026-12-10T09:47:41+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "DOJ wants to used new permitting reform law to advance DC golf course plan",
+   "desc": "BAAJA aims to make it easier for the government to build energy and infrastructure projects. The Trump administration hopes it will also pave the way for its Washington, D.C., golf course.",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6069629/doj-wants-to-used-new-permitting-reform-law-to-advance-dc-golf-course-plan",
+   "at": "2026-12-10T09:46:36+00:00"
   },
   {
    "source": "New York Times",
@@ -148,13 +211,6 @@
    "desc": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
    "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
    "at": "2026-12-10T05:47:09+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-   "desc": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
-   "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-   "at": "2026-12-10T05:41:52+00:00"
   },
   {
    "source": "CNBC",
@@ -339,13 +395,6 @@
    "at": "2026-12-10T00:23:22+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-   "desc": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
-   "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-   "at": "2026-12-10T00:19:35+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery",
    "desc": "Shane Winnings wrote on social media that he was “saddened and ashamed” to confess he had been unfaithful to his wife and had used pornography.",
@@ -358,13 +407,6 @@
    "desc": "The suit against the federal government was filed by Defending Education, a group that has helped fuel the Trump administration’s bid to force cultural change in K-12 schools and college.",
    "url": "https://www.nytimes.com/2026/12/09/us/politics/disabled-students-exam-time-trump-lawsuit.html",
    "at": "2026-12-10T00:11:09+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Senate stumbles on funding proposal, as shutdown looms",
-   "desc": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
-   "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-   "at": "2026-12-10T00:08:43+00:00"
   },
   {
    "source": "CNBC",
@@ -487,13 +529,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Principal outage: What to know as some customers can't access funds",
-   "desc": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-   "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-   "at": "2026-12-09T22:06:30+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "How Lowe's plans to gain more market share in a slow housing market",
    "desc": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
    "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
@@ -535,13 +570,6 @@
    "at": "2026-12-09T20:28:41+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-   "desc": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
-   "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-   "at": "2026-12-09T20:26:38+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide",
    "desc": "People walked across the Brooklyn Bridge in protest after Liang Jiecai, a 42-year-old chef, was fatally beaten by a group of teenagers during his commute home on a New York City subway train.",
@@ -554,13 +582,6 @@
    "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
    "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
    "at": "2026-12-09T20:11:45+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-   "desc": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-   "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-   "at": "2026-12-09T20:11:16+00:00"
   },
   {
    "source": "New York Times",
@@ -610,27 +631,6 @@
    "desc": "With a shutdown deadline fast approaching, the House on Wednesday passed a narrowly-tailored stopgap plan to keep the government open, while the Senate struggled to make progress on a broader bill.",
    "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
    "at": "2026-12-09T18:20:36+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Supreme Court grapples with Trump's third-country deportation policy",
-   "desc": "The Supreme Court heard arguments Wednesday over the legality of the Trump administration's policy of sending deportees to so-called \"third countries.\"",
-   "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/",
-   "at": "2026-12-09T18:12:33+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Nvidia \"core strategic partner\" has links to Chinese military",
-   "desc": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
-   "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
-   "at": "2026-12-09T17:38:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "McConnell speaks on Senate floor for first time since hospitalization",
-   "desc": "GOP Sen. Mitch McConnell of Kentucky delivered remarks on the Senate floor on Wednesday for the first time since he was hospitalized over the summer.",
-   "url": "https://www.cbsnews.com/news/mitch-mcconnell-senate-floor-speech/",
-   "at": "2026-12-09T17:37:51+00:00"
   }
  ]
 }

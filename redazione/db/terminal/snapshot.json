@@ -1,17 +1,72 @@
 {
- "asOf": "2026-12-10T07:24:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
+ "asOf": "2026-12-10T18:46:38+01:00",
+ "label": "Chiusura delle Borse europee",
  "indices": [
-  {"code": "ITA", "index": "FTSE MIB", "chg": 1.38, "time": "chiusura", "note": "", "story": "2026-12-10-eu-borse-tokyo-fed-petrolio-82-dollari"},
-  {"code": "DEU", "index": "DAX", "chg": 0.84, "time": "chiusura", "note": "", "story": ""},
-  {"code": "FRA", "index": "CAC 40", "chg": 0.79, "time": "chiusura", "note": "", "story": ""},
-  {"code": "GBR", "index": "FTSE 100", "chg": 0.24, "time": "chiusura", "note": "", "story": ""},
-  {"code": "JPN", "index": "Nikkei 225", "chg": 0.47, "time": "03:50", "note": "Dato di metà seduta, alle 03:50", "story": ""},
-  {"code": "CHN", "index": "Shanghai Composite", "chg": 0.92, "time": "06:08", "note": "Dato di metà seduta, apertura pomeridiana", "story": ""}
+  {
+   "code": "ITA",
+   "index": "FTSE MIB",
+   "chg": -1.32,
+   "time": "chiusura",
+   "note": "",
+   "story": "2026-12-10-eu-borse-tokyo-fed-petrolio-82-dollari"
+  },
+  {
+   "code": "DEU",
+   "index": "DAX",
+   "chg": -1.5,
+   "time": "chiusura",
+   "note": "",
+   "story": ""
+  },
+  {
+   "code": "FRA",
+   "index": "CAC 40",
+   "chg": -1.3,
+   "time": "chiusura",
+   "note": "",
+   "story": ""
+  },
+  {
+   "code": "GBR",
+   "index": "FTSE 100",
+   "chg": -1,
+   "time": "chiusura",
+   "note": "Calo di circa l'1%",
+   "story": ""
+  },
+  {
+   "code": "NLD",
+   "index": "AEX",
+   "chg": -1.1,
+   "time": "chiusura",
+   "note": "",
+   "story": ""
+  },
+  {
+   "code": "JPN",
+   "index": "Nikkei 225",
+   "chg": 0.47,
+   "time": "03:50",
+   "note": "Dato di metà seduta, alle 03:50",
+   "story": ""
+  },
+  {
+   "code": "CHN",
+   "index": "Shanghai Composite",
+   "chg": 0.92,
+   "time": "06:08",
+   "note": "Dato di metà seduta, apertura pomeridiana",
+   "story": ""
+  }
  ],
  "sources": [
-  {"name": "Teleborsa, Borsa: Piccolo spunto rialzista per Tokyo (10 dicembre)", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/borsa-piccolo-spunto-rialzista-per-tokyo-in-progresso-dello-047-alle-0350-7_2026-12-10_TLB-1LINER.html?lang=it"},
-  {"name": "Teleborsa, Borsa: Shanghai, apertura pomeridiana +0,92% (10 dicembre)", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/borsa-shanghai-apertura-pomeridiana-092-11_2026-12-10_TLB-1LINER.html?lang=it"},
-  {"name": "ANSA, Borsa: l'Europa chiude positiva in attesa della Fed (9 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/borsa-leuropa-chiude-positiva-in-attesa-della-fed_7fc9baa5-ba28-426e-81fa-a310b4e97b5e.html"}
+  {
+   "name": "ANSA, Borsa: l'Europa conclude in ampio ribasso, Francoforte -1,5% (10 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-leuropa-conclude-in-ampio-ribasso-francoforte-15_5a5faeb2-ffa7-4653-8b1e-ec575ca1c34c.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude in forte calo, Ftse Mib -1,32% (10 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-milano-chiude-in-forte-calo-ftse-mib-132_9e008a78-a0d5-4c0d-9f9d-65b541608962.html"
+  }
  ]
 }

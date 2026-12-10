@@ -1,0 +1,44 @@
+name: Voce per un video
+
+# Legge un testo con la voce di GERICO (Gemini, la stessa del riepilogo, un po' più energica) e lo lascia come file da
+# scaricare nella pagina del job (Artifacts › voce-video): non tocca il sito. Si avvia a mano:
+# Actions › Voce per un video › Run workflow. Serve il segreto GEMINI_API_KEY; usa la quota gratuita del riepilogo.
+on:
+  workflow_dispatch:
+    inputs:
+      testo:
+        description: "Il testo da leggere (al massimo 1.650 lettere)"
+        required: true
+      stile:
+        description: "Come leggerlo (vuoto: promo energico, ritmo veloce)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  voce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Librerie
+        run: pip install -q numpy soundfile imageio-ffmpeg==0.6.0
+      - name: Legge il testo
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GERICO_VOCE: ${{ vars.GERICO_VOCE }}
+          GERICO_TESTO: ${{ inputs.testo }}
+          GERICO_STILE_VIDEO: ${{ inputs.stile }}
+        run: python scripts/audio.py --video "$RUNNER_TEMP/voce-video.wav"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voce-video
+          path: ${{ runner.temp }}/voce-video.wav
+          retention-days: 7

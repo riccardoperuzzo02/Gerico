@@ -835,7 +835,33 @@ def prove(site):
         sys.exit(1)
 
 
+# la voce per i video (presentazioni, reel): la stessa voce del riepilogo, un po' più energica, in una richiesta sola
+STILE_VIDEO = os.environ.get("GERICO_STILE_VIDEO", "").strip() or "Voce di un promo televisivo: energica, sicura e calda, dizione chiara, ritmo veloce, brevi pause tra le frasi."
+
+
+def video(dest):
+    """Legge GERICO_TESTO con la voce di GERICO e lo scrive in dest (wav, senza musica né filtri: il montaggio è del video).
+    Una richiesta sola, così il timbro resta uguale dall'inizio alla fine; il testo passa dalle regole di pronuncia."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    testo = os.environ.get("GERICO_TESTO", "").strip()
+    if not key:
+        sys.exit("Manca GEMINI_API_KEY: la voce dei video usa l'API Gemini.")
+    if not testo:
+        sys.exit("Manca il testo da leggere (GERICO_TESTO).")
+    if len(testo) > INTERO_LETTERE:
+        sys.exit(f"Il testo è lungo {len(testo)} lettere: oltre {INTERO_LETTERE} Gemini cambia voce a metà.")
+    import numpy as np
+    import soundfile as sf
+    y, rate = gemini_read(per_voce(testo), key, GEMINI_VOICE, np, sf, STILE_VIDEO)
+    os.makedirs(os.path.dirname(os.path.abspath(dest)), exist_ok=True)
+    sf.write(dest, y, rate)
+    print(f"::notice::voce del video: {len(y) / rate:.1f} s in {dest}")
+
+
 if __name__ == "__main__":
+    if "--video" in sys.argv:
+        video(next((a for a in sys.argv[1:] if not a.startswith("--")), "voce-video.wav"))
+        sys.exit(0)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 1:
         sys.exit(__doc__)

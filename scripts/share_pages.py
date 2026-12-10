@@ -148,6 +148,7 @@ LISTA = """<!doctype html>
 <nav class="briciole" aria-label="Dove sei">{briciole}</nav>
 <h1>{h1}</h1>
 <p class="sum">{intro}</p>
+<form class="arch-cerca" role="search" action="/" method="get"><label class="sr-only" for="arch-q">Cerca nell'archivio</label><input id="arch-q" name="cerca" type="search" maxlength="100" enterkeyhint="search" autocomplete="off" placeholder="Cerca tra tutte le storie…"><button type="submit">Cerca</button></form>
 {corpo}
 </div>
 </main>

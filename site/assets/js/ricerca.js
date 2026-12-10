@@ -309,9 +309,19 @@
       const mio = ++giro, testo = q.value.trim();
       clearTimeout(tIn);
       if (!testo) { chiudi(); lista.innerHTML = ""; opzioni = []; mostrato = null; return; }
-      const [ix, storie] = await Promise.all([carica(), notizie(testo)]);
+      const ix = await carica();
       if (mio !== giro) return;
-      disegna(G.ricercaTrova(ix, testo), storie, testo);
+      const r = G.ricercaTrova(ix, testo);
+      // le notizie con quello che si è scritto e, se in cima c'è un titolo o uno strumento, anche con il suo nome:
+      // «tsla» porta le notizie su Tesla, «nvda» quelle su Nvidia
+      const primo = r.titoli.concat(r.strumenti).sort((a, b) => b.p - a.p)[0];
+      const nome = primo && primo.p >= 150 && G.nomeBreve ? G.nomeBreve(primo.nome) : "";
+      const chiavi = [testo].concat(nome && norm(nome) !== norm(testo) ? [nome] : []);
+      const trovate = await Promise.all(chiavi.map(notizie));
+      if (mio !== giro) return;
+      const viste = new Set(), storie = [];
+      trovate.flat().forEach((h) => { const id = h && h.r && h.r.x && h.r.x.id; if (id && !viste.has(id)) { viste.add(id); storie.push(h); } });
+      disegna(r, storie.slice(0, 3), testo);
       if (document.activeElement === q) apri();
       chiediYahoo(testo);
     };

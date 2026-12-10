@@ -3325,7 +3325,7 @@
       return '<li><a href="' + url + '"><span class="cr-k">' + G.esc(G.secLabel(x.sec)) + (x.d ? " · " + G.esc(quando(x.d)) : "") +
         '</span><span class="cr-t">' + segna(x.t, ws) + "</span></a></li>";
     };
-    const apri = () => {
+    const apri = (iniziale) => {
       const f = G.conto.foglio(L("Cerca", "Search"),
         '<form class="cerca-f" role="search" action="#" novalidate><input class="paesi-q cerca-q" type="search" name="q" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="' +
         L("Parole, persone, paesi o temi…", "Words, people, countries or topics…") + '" aria-label="' + L("Cerca tra le notizie", "Search the news") + '" aria-describedby="cerca-n"></form>' +
@@ -3353,9 +3353,21 @@
       // un risultato chiude il foglio: la storia di oggi si apre nel sito, le altre nella loro pagina
       box.addEventListener("click", (e) => { if (e.target.closest("a[href]")) f.chiudi("vai"); });
       carica();
+      // già scritto (la lente con un testo, o ?cerca= dal campo dell'archivio): cerca subito
+      if (typeof iniziale === "string" && iniziale.trim()) { q.value = iniziale.trim().slice(0, 100); mostra(); }
       requestAnimationFrame(() => q.focus());
       return f;
     };
+    // ?cerca= nell'indirizzo (il campo dell'archivio porta qui): la ricerca si apre già scritta e l'indirizzo torna pulito
+    try {
+      const u = new URL(location.href), v = u.searchParams.get("cerca");
+      if (v != null) {
+        u.searchParams.delete("cerca");
+        history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+        const via = () => apri(v);
+        if (G.afterIntro) G.afterIntro(via); else window.addEventListener("load", via, { once: true });
+      }
+    } catch (e) { /* niente */ }
     // «/» apre la ricerca dalla tastiera, fuori dai campi di testo
     document.addEventListener("keydown", (e) => {
       if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;

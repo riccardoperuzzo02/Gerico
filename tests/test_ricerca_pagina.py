@@ -338,3 +338,21 @@ def test_i_prezzi_dei_risultati_si_rinnovano_dopo_dieci_minuti(browser, base):
     pg.fill("#tq", "eni")
     expect(pg.locator("#tq-l [role=option]").first).to_contain_text("22,22", timeout=5000)
     pg.context.close()
+
+
+def test_cercando_il_ticker_escono_anche_le_notizie_del_titolo(browser, base):
+    # «tsla» trova Tesla tra i titoli; le notizie si cercano anche con il nome del titolo, non solo con le lettere scritte
+    archivio = {"temi": {}, "aggiornato": "2026-12-10T15:00:00+01:00", "storie": [
+        {"id": "2026-12-08-us-tesla-prova", "t": "Tesla e SpaceX interrompono le trattative per la fusione", "s": "Prova.", "sec": "economia",
+         "d": "2026-12-08T10:00:00+01:00", "tags": ["Tesla"]},
+        {"id": "2026-12-08-it-altro", "t": "Un'altra notizia", "s": "Niente a che vedere.", "sec": "italia", "d": "2026-12-08T09:00:00+01:00"}]}
+    rotte = dict(ROTTE)
+    rotte["**/data/archivio.json*"] = (200, archivio)
+    pg = apri(browser, base, 1280, rotte=rotte)
+    pronto(pg)
+    pg.fill("#tq", "tsla")
+    expect(pg.locator("#tq-l [role=option]").first).to_contain_text("Tesla", timeout=6000)
+    notizie = pg.locator("#tq-l [role=option]").filter(has_text="SpaceX")
+    expect(notizie).to_have_count(1, timeout=4000)
+    expect(pg.locator("#tq-l [role=option]").filter(has_text="Un'altra notizia")).to_have_count(0)
+    pg.context.close()

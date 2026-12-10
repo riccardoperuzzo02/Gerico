@@ -193,3 +193,38 @@ def test_le_sezioni_del_terminal_seguono_la_pagina():
     js = (radice / "assets" / "js" / "terminal.js").read_text(encoding="utf-8")
     fk = dict(re.findall(r'(F\d+): "([A-Z ]+)"', re.search(r"const FKEYS = \{([^}]*)\}", js).group(1)))
     assert [fk["F" + str(i)] for i in range(1, 11)] == attese[:10], fk
+
+
+def test_cerca_accanto_a_tutte_e_nell_archivio(browser, base):
+    from playwright.sync_api import expect
+    def apri(url, larg=390):
+        ctx = browser.new_context(viewport={"width": larg, "height": 800})
+        pg = ctx.new_page()
+        pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+        pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+        pg.goto(base + url)
+        return ctx, pg
+    # in prima pagina: la lente subito prima di «Tutte» apre la ricerca tra le notizie
+    ctx, pg = apri("/index.html")
+    btn = pg.locator(".sec-nav .sn-cerca")
+    expect(btn).to_be_visible(timeout=8000)
+    assert btn.get_attribute("aria-label") == "Cerca tra le notizie"
+    expect(pg.locator("#sections a").first).to_have_text("Tutte", timeout=8000)
+    assert pg.evaluate("() => document.querySelector('.sec-nav .sn-cerca').getBoundingClientRect().right <= document.querySelector('#sections a').getBoundingClientRect().left + 1")
+    btn.click()
+    expect(pg.locator(".cerca-q")).to_be_focused(timeout=3000)
+    ctx.close()
+    # con ?cerca= (dal campo dell'archivio) la ricerca si apre già scritta, e l'indirizzo torna pulito
+    ctx, pg = apri("/index.html?cerca=tesla")
+    expect(pg.locator(".cerca-q")).to_have_value("tesla", timeout=8000)
+    assert "cerca=" not in pg.url
+    ctx.close()
+    # nell'archivio (anche senza script): un campo di ricerca che porta lì
+    ctx = browser.new_context(viewport={"width": 390, "height": 800}, java_script_enabled=False)
+    pg = ctx.new_page()
+    pg.goto(base + "/archivio.html")
+    form = pg.locator("form.arch-cerca[role=search]")
+    expect(form).to_be_visible()
+    assert form.get_attribute("action") == "/" and form.locator("input[name=cerca]").count() == 1
+    assert pg.evaluate("() => document.documentElement.scrollWidth") <= 390
+    ctx.close()

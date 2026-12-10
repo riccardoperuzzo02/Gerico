@@ -3673,3 +3673,28 @@ html.nuova .menu-s-in a:first-child { color: var(--accent); font-weight: 700; }
 }
 html.nuova[data-theme="dark"] .menu-s-in { background: var(--cell); border-color: rgb(255 255 255 / 0.12); box-shadow: none; }
 
+/* ---------- la ricerca: la lente prima di «Tutte» (prima pagina) e il campo dell'archivio (10 dicembre) ---------- */
+html.nuova .home .sec-nav { display: flex; align-items: center; gap: 4px; }
+html.nuova .home .sec-nav .seg { flex: 1 1 auto; min-width: 0; }
+html.nuova .sn-cerca {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; margin-left: -8px;
+  border: 0; border-radius: 12px; background: none; color: var(--ink); cursor: pointer;
+}
+@media (hover: hover) { html.nuova .sn-cerca:hover { background: var(--press); } }
+html.nuova .sn-cerca:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* il velo di sinistra comincia dopo la lente, sopra le sezioni */
+html.nuova .home .sec-nav .sn-velo.sx { left: 52px; }
+@media (min-width: 760px) { html.nuova .home .sec-nav .sn-velo.sx { left: 60px; } }
+html.nuova .arch-cerca { display: flex; gap: 8px; margin: 20px 0 4px; max-width: 560px; }
+html.nuova .arch-cerca input {
+  flex: 1 1 auto; min-width: 0; height: 48px; padding: 0 14px; border-radius: 12px; font: inherit; font-size: 1rem;
+  color: var(--ink); background: var(--cell); border: 1px solid rgb(0 0 0 / 0.14);
+}
+html.nuova .arch-cerca input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+html.nuova .arch-cerca button {
+  flex: none; height: 48px; padding: 0 18px; border: 0; border-radius: 12px; font: inherit; font-weight: 700;
+  color: var(--on-accent, #FFFFFF); background: var(--accent); cursor: pointer;
+}
+@media (prefers-color-scheme: dark) { html.nuova:not([data-theme="light"]) .arch-cerca input { border-color: rgb(255 255 255 / 0.14); } }
+html.nuova[data-theme="dark"] .arch-cerca input { border-color: rgb(255 255 255 / 0.14); }
+

@@ -228,6 +228,16 @@ G.page("home", async function (P) {
   (() => {
     const nav = document.querySelector(".home .sec-nav"), row = $("sections");
     if (!nav || !row) return;
+    // la ricerca tra le notizie, subito prima di «Tutte»: apre lo stesso foglio del menu
+    if (!nav.querySelector(".sn-cerca")) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "sn-cerca";
+      b.setAttribute("aria-label", G.L("Cerca tra le notizie", "Search the news"));
+      b.innerHTML = '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>';
+      b.addEventListener("click", () => { if (G.cerca) G.cerca.apri(); });
+      nav.insertBefore(b, row);
+    }
     if (!nav.querySelector(".sn-velo")) {
       nav.insertAdjacentHTML("beforeend", '<span class="sn-velo sx" aria-hidden="true"></span><span class="sn-velo dx" aria-hidden="true"></span>');
     }

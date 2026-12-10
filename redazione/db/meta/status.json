@@ -1,11 +1,11 @@
 {
   "agendaRun": {
-    "at": "2026-12-10T12:11:08+01:00",
-    "esito": "Trovato 1 risultato: tasso guida della Banca nazionale svizzera invariato allo 0,00% (comunicato BNS). Prezzi al consumo tedeschi definitivi non trovati. Aggiunte scorte di gas naturale e saldo del bilancio federale USA dal calendario."
+    "at": "2026-12-10T15:41:09+01:00",
+    "esito": "Nessun nuovo risultato: due ricerche sui prezzi al consumo USA (14:30) hanno dato solo dati di anni passati, quindi actual resta vuoto. Agenda già completa dal calendario."
   },
   "lastPublish": {
-    "at": "2026-12-10T13:21:21+01:00",
-    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (246 parole); titoli.py: nessun titolo nel database; cancellate 1 storie archiviate da più di 7 giorni."
+    "at": "2026-12-10T15:41:26+01:00",
+    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (246 parole); titoli.py: nessun titolo nel database."
   },
   "lastRun": "2026-12-10T13:21:00+01:00",
   "marketsRun": {

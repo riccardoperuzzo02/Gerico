@@ -1,7 +1,140 @@
 {
  "code": "FR",
- "asOf": "2026-12-10T05:17:34+00:00",
+ "asOf": "2026-12-10T07:17:36+00:00",
  "items": [
+  {
+   "source": "franceinfo",
+   "title": "Pour l'élection présidentielle, 42% des Français envisagent de consulter un outil d’intelligence artificielle pour les aider à faire leur choix",
+   "desc": "Cette étude souligne que l'IA ne remplace pas les sources traditionnelles d'informations pendant la campagne et se classe 13e source sur 14 pour suivre la présidentielle.",
+   "url": "https://www.franceinfo.fr/elections/pour-l-election-presidentielle-42-des-francais-envisagent-de-consulter-un-outil-d-intelligence-artificielle-pour-les-aider-a-faire-leur-choix_8322942.html",
+   "at": "2026-12-10T07:08:12+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "L'IA de Google suspecté de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+   "desc": "Selon les urgentistes interrogés par France Inter, il y a bien un lien avec l'intelligence artificielle mis en place par Google il y a quelques mois et le nombre anormal d'appels auprès de nombreux services d'aide médicale urgente.",
+   "url": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html",
+   "at": "2026-12-10T06:56:04+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Pour lutter contre la soumission chimique, les laboratoires pharmaceutiques incités à rendre certains médicaments plus détectables",
+   "desc": "L'Agence nationale de sécurité du médicament publie jeudi des recommandations pour que les victimes potentielles puissent repérer qu'une substance a été ajoutée à leur boisson.",
+   "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/pour-lutter-contre-la-soumission-chimique-les-laboratoires-pharmaceutiques-incites-a-rendre-certains-medicaments-plus-detectables_8055179.html",
+   "at": "2026-12-10T06:53:35+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Sept policiers municipaux de Villeneuve-Saint-Georges jugés pour violences aggravées",
+   "desc": "Six victimes parlent de coups et d'insultes. Un des avocats dénonce des méthodes qui ont évolué depuis la prise de fonction de la nouvelle maire.",
+   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/sept-policiers-municipaux-de-villeneuve-saint-georges-juges-pour-violences-aggravees_8322999.html",
+   "at": "2026-12-10T06:50:43+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Le patron du FBI s'est rendu à Moscou, une première depuis 2013",
+   "desc": "Le ministre de la Justice a expliqué que Kash Patel s'était rendu en Russie pour \"de la coordination, du travail et des discussions avec ses homologues\".",
+   "url": "https://www.franceinfo.fr/monde/russie/le-patron-du-fbi-s-est-rendu-a-moscou-une-premiere-depuis-2013_8323014.html",
+   "at": "2026-12-10T06:48:05+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "L’ANSM demande aux laboratoires de créer des médicaments plus facilement repérables pour lutter contre les agressions par soumission chimique",
+   "desc": "L’Agence nationale de sécurité du médicament et des produits de santé recommande de concevoir des médicaments avec des couleurs, textures ou odeurs identifiables permettant aux victimes potentielles de repérer plus facilement les tentatives d’agression.",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/10/l-ansm-demande-aux-laboratoires-de-creer-des-medicaments-plus-facilement-reperables-pour-lutter-contre-les-agressions-par-soumission-chimique_6820283_3224.html",
+   "at": "2026-12-10T06:43:14+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "L’industrie de défense en Europe connaît une croissance record mais s'inquiète des freins liés à des divisions qui perdurent sur le Vieux continent",
+   "desc": "Le secteur de la défense est soutenu par le contexte de réarmement face à la multiplication des conflits géopolitiques dans le monde. Les entreprises du secteur restent toutefois prudentes car elles sont confrontées à une série de défis d’ordre technique, industriel, et de main d’œuvre.",
+   "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/l-industrie-de-defense-en-europe-connait-une-croissance-record-mais-s-inquiete-des-freins-lies-a-des-divisions-qui-perdurent-sur-le-vieux-continent_8300511.html",
+   "at": "2026-12-10T06:37:20+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Elle était la conscience d'un siècle\" : après la mort de Ginette Kolinka, le monde politique et associatif salue une \"infatigable passeuse de mémoire\"",
+   "desc": "Rescapée des camps de la mort, Ginette Kolinka était devenue l'une des grandes figures de la transmission de la mémoire de la Shoah en France et de la lutte contre l'antisémitisme.",
+   "url": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html",
+   "at": "2026-12-10T06:25:45+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Un demi-litre d'eau est utilisé pour \"environ 40 à 75 requêtes\" sur ChatGPT, selon une étude d'OpenAI",
+   "desc": "Le géant américain a publié une étude saluée comme la plus complète à ce jour par une entreprise du secteur, sans toutefois révéler sa consommation totale.",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-demi-litre-d-eau-est-utilise-pour-environ-40-a-75-requetes-sur-chatgpt-selon-une-etude-d-openai_8322777.html",
+   "at": "2026-12-10T06:22:19+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Le policier auteur d'un livre sur l'affaire des soupçons de financement libyen de la campagne de Nicolas Sarkozy est visé par une enquête administrative",
+   "desc": "\"On attend de ce type de fonctionnaire une neutralité, une impartialité et surtout un respect des secrets qu'il est, de par ses activités, lui-même chargé de protéger. Il y va de la crédibilité de l'institution policière\", a estimé Laurent Nuñez.",
+   "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/le-policier-auteur-d-un-livre-sur-l-affaire-des-soupcons-de-financement-libyen-de-la-campagne-de-nicolas-sarkozy-est-vise-par-une-enquete-administrative_8322996.html",
+   "at": "2026-12-10T06:19:20+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Pourquoi l'Union européenne veut renouer le dialogue avec les pays du Sahel",
+   "desc": "C'est la question géopolitique de la semaine. La cheffe de la diplomatie européenne propose de rétablir le dialogue rompu avec les pays du Sahel, depuis le départ de la France notamment.",
+   "url": "https://www.franceinfo.fr/replay-radio/d-un-monde-a-l-autre/pourquoi-l-union-europeenne-veut-renouer-le-dialogue-avec-les-pays-du-sahel_8300559.html",
+   "at": "2026-12-10T06:11:13+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Sans larve de mouches, il n'y aurait pas de vin, selon une étude de l'Inrae",
+   "desc": "Deux chercheurs de l'Inrae, l'institut public français chargé de la recherche agronomique, viennent de publier une étude dans la prestigieuse revue scientifique de la Royal Society britannique. Ils sont parvenus à montrer en quoi la mouche drosophile participe au processus de vinification.",
+   "url": "https://www.franceinfo.fr/sante/alimentation/sans-larve-de-mouches-il-n-y-aurait-pas-de-vin-selon-une-etude-de-l-inrae_8322210.html",
+   "at": "2026-12-10T06:09:14+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Deux mineurs mis en examen à Rouen pour violences aggravées après des agressions devant la Foire Saint-Romain de Rouen",
+   "desc": "Les deux mineurs ont notamment été mis en examen pour violences aggravées, en raison de la race, l'ethnie, la nation ou la religion, rapporte ICI Normandie.",
+   "url": "https://www.franceinfo.fr/faits-divers/deux-mineurs-mis-en-examen-a-rouen-pour-violences-aggravees-apres-des-agressions-devant-la-foire-saint-romain-de-rouen_8322933.html",
+   "at": "2026-12-10T06:05:25+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Présidentielle 2027 : les adhérents des Ecologistes votent jusqu'à dimanche sur l'accord de coalition avec LFI",
+   "desc": "Marine Tondelier appelle à voter pour l'accord conclu avec LFI, qui prévoit que des Ecologistes pourraient entrer au gouvernement en cas de victoire de Jean-Luc Mélenchon.",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html",
+   "at": "2026-12-10T05:53:50+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Pour améliorer son budget, le gouvernement veut piocher dans l'argent oublié des Français",
+   "desc": "Mercredi, le Sénat a voté le projet de loi de finances, après l'avoir modifié. Le Premier ministre Sébastien Lecornu a redit aux sénateurs qu'il comptait reprendre certains de leurs amendements et ainsi trouver entre 3 et 4 milliards d'euros d'économies supplémentaires.",
+   "url": "https://www.franceinfo.fr/economie/budget/pour-ameliorer-son-budget-le-gouvernement-veut-piocher-dans-l-argent-oublie-des-francais_8322276.html",
+   "at": "2026-12-10T05:41:09+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Cinq militants d'ultradroite en garde à vue après les violences du 24 octobre à Rouen",
+   "desc": "Parmi les cinq personnes, figure le militant d'ultradroite normand surnommé \"Gros lardon\" qui sera jugé jeudi en comparution immédiate, rapporte ICI Normandie.",
+   "url": "https://www.franceinfo.fr/faits-divers/cinq-militants-d-ultradroite-en-garde-a-vue-apres-les-violences-du-24-octobre-a-rouen_8322891.html",
+   "at": "2026-12-10T05:35:18+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Pas plus de 10 euros\", applications dédiées et rayons spécialisés… Et si le \"Secret Santa\" était devenu un allié des Français pour dépenser moins à Noël ?",
+   "desc": "Porté par la volonté de maîtriser son budget, ce système d'échange de cadeaux par tirage au sort séduit particulièrement les jeunes générations et dans les entreprises. Une tendance dont profitent, aussi, les grandes marques.",
+   "url": "https://www.franceinfo.fr/decouverte/noel/pas-plus-de-10-euros-applications-dediees-et-rayons-specialises-et-si-le-secret-santa-etait-devenu-un-allie-des-francais-pour-depenser-moins-a-noel_8320359.html",
+   "at": "2026-12-10T05:33:13+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Jensen Huang réduit son salaire à 1 dollar par an après son retour chez Nvidia",
+   "desc": "Le patrimoine de Jensen Huang, au cœur d'une affaire d'adultère et d'espionnage et récemment réintégré à l'entreprise, est évalué à 116 milliards de dollars par le site du magazine Forbes, ce qui en fait la 16e fortune mondiale.",
+   "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html",
+   "at": "2026-12-10T05:28:13+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Le panier de Noël ICI 2026 s'établit à 153,74 euros, en légère baisse pour la 3e année consécutive",
+   "desc": "Après une forte période d'inflation, les prix baissent légèrement pour la troisième année consécutive, malgré une hausse du prix de la volaille et des chocolats.",
+   "url": "https://www.franceinfo.fr/economie/le-panier-de-noel-ici-2026-s-etablit-a-153-74-euros-en-legere-baisse-pour-la-3e-annee-consecutive_8322846.html",
+   "at": "2026-12-10T05:23:39+00:00"
+  },
   {
    "source": "franceinfo",
    "title": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
@@ -28,21 +161,7 @@
    "title": "Budget 2027 : Sébastien Lecornu refait ses comptes avant le 49.3, entre compromis et passage en force, sous la pression des marchés et du RN",
    "desc": "Le premier ministre peaufine la version finale du projet de loi de finances, qu’il veut faire adopter en engageant la responsabilité du gouvernement. Avec une prévision de croissance divisée par deux et des gestes promis aux uns et aux autres, contenir le déficit à 5 % du PIB s’annonce ardu.",
    "url": "https://www.lemonde.fr/politique/article/2026/12/10/budget-2027-sebastien-lecornu-refait-ses-comptes-avant-le-49-3-entre-compromis-et-passage-en-force-sous-la-pression-des-marches-et-du-rn_6820218_823448.html",
-   "at": "2026-12-10T05:00:32+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Taïwan : la Kuma Academy forme les civils face à une potentielle invasion chinoise",
-   "desc": "Depuis 2021, la Kuma Acamedy propose des stages de défense civile aux citoyens taïwanais pour se préparer face une éventuelle invasion chinoise. Communiquer sans réseau, lutter contre la désinformation, prodiguer les premiers secours, s’abriter en cas de guerre… ces cours invitent les Taïwanais à se former de manière non violente à la survie en temps de crise.",
-   "url": "https://www.franceinfo.fr/monde/asie/taiwan/taiwan-la-kuma-academy-forme-les-civils-face-a-une-potentielle-invasion-chinoise_8321799.html",
-   "at": "2026-12-10T05:00:07+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Prix Nobel de littérature 2026 : Anne Carson, une poétesse helléniste qui réinterprète les mythes grecs, en vers et en toute liberté",
-   "desc": "L'écrivaine canadienne installée en Islande reçoit officiellement, jeudi, à Stockholm, la très prestigieuse récompense.",
-   "url": "https://www.franceinfo.fr/culture/livres/prix-nobel-de-litterature-2026-anne-carson-une-poetesse-helleniste-qui-reinterprete-les-mythes-grecs-en-vers-et-en-toute-liberte_8264729.html",
-   "at": "2026-12-10T05:00:01+00:00"
+   "at": "2026-12-10T05:00:18+00:00"
   },
   {
    "source": "franceinfo",
@@ -68,9 +187,9 @@
   {
    "source": "Le Monde",
    "title": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe",
-   "desc": "La guerre en Ukraine devrait faire partie des thèmes abordés, à partir de 10 heures (heure de Paris), par le président russe lors de ce marathon médiatique organisé chaque année. D’autre part, la rencontre entre Volodymyr Zelensky et Emmanuel Macron, initialement prévue jeudi à Paris, a été reportée « d’un commun accord », a annoncé l’Elysée.",
+   "desc": "La guerre en Ukraine devrait faire partie des thèmes abordés, à partir de 10 heures (heure de Paris), par le président russe lors de ce marathon médiatique organisé chaque année. D’autre part, la rencontre entre Volodymyr Zelensky et Emmanuel Macron prévue jeudi à Paris a été reportée « d’un commun accord », a annoncé l’Elysée.",
    "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee_6818765_3210.html",
-   "at": "2026-12-10T04:33:45+00:00"
+   "at": "2026-12-10T04:33:41+00:00"
   },
   {
    "source": "Le Monde",
@@ -84,7 +203,7 @@
    "title": "A son procès pour atteinte à la vie privée, Kamel Daoud défend le droit de l’écrivain « à puiser dans la réalité »",
    "desc": "L’auteur, couronné du prix Goncourt en 2024 pour son roman « Houris », est poursuivi par une jeune femme algérienne, Saâda Arbane, qui s’est reconnue dans le personnage principal et dénonce le pillage de sa vie. Le romancier comparaissait avec son éditeur, mercredi, devant le tribunal de Paris.",
    "url": "https://www.lemonde.fr/societe/article/2026/12/10/a-son-proces-pour-atteinte-a-la-vie-privee-kamel-daoud-defend-le-droit-de-l-ecrivain-a-puiser-dans-la-realite_6820147_3224.html",
-   "at": "2026-12-10T04:15:13+00:00"
+   "at": "2026-12-10T04:15:08+00:00"
   },
   {
    "source": "Le Monde",
@@ -95,17 +214,17 @@
   },
   {
    "source": "Le Monde",
-   "title": "En Allemagne, les pudiques Mémoires du discret « monsieur Merkel »",
-   "desc": "Deux ans après la parution des Mémoires d’Angela Merkel, le livre de son époux s’est, lui aussi, hissé en tête des ventes dans un pays qui reste nostalgique de l’ancienne chancelière. Il y dresse un portrait nuancé de sa vie dans l’ex-RDA.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/10/en-allemagne-les-pudiques-memoires-du-discret-monsieur-merkel_6820048_3210.html",
-   "at": "2026-12-10T02:30:07+00:00"
+   "title": "Notre sélection de livres cette semaine : « L’Expédition d’Egypte », « Histoires de nuages », « Hôtel Balkan »…",
+   "desc": "Chaque jeudi, la rédaction du « Monde des livres » vous propose ses choix littéraires. Aujourd’hui, notamment, un vol dans les cieux nuageux, entre photographie et météorologie.",
+   "url": "https://www.lemonde.fr/livres/article/2026/12/10/notre-selection-de-livres-cette-semaine-l-expedition-d-egypte-histoires-de-nuages-hotel-balkan_6820081_3260.html",
+   "at": "2026-12-10T03:30:09+00:00"
   },
   {
    "source": "Le Monde",
-   "title": "Un « Penseur » inédit d’Auguste Rodin vendu 7,2 millions d’euros aux enchères en Suisse",
-   "desc": "La vente de cette œuvre haute de 71,6 cm, qui n’avait pas été présentée aux enchères auparavant, est « la meilleure jamais enregistrée » par la maison Piguet, à Genève. Par ailleurs, un éléphant Fabergé de 11,5 kilos a été adjugé à 730 000 euros.",
-   "url": "https://www.lemonde.fr/culture/article/2026/12/10/un-penseur-inedit-d-auguste-rodin-vendu-7-2-millions-d-euros-aux-encheres-en-suisse_6820015_3246.html",
-   "at": "2026-12-10T02:06:35+00:00"
+   "title": "En Allemagne, les pudiques Mémoires du discret « Monsieur Merkel »",
+   "desc": "Deux ans après la parution des Mémoires d’Angela Merkel, le livre de son époux s’est, lui aussi, hissé en tête des ventes dans un pays qui reste nostalgique de l’ancienne chancelière. Il y dresse un portrait nuancé de sa vie dans l’ex-RDA.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/10/en-allemagne-les-pudiques-memoires-du-discret-monsieur-merkel_6820048_3210.html",
+   "at": "2026-12-10T02:30:03+00:00"
   },
   {
    "source": "Le Monde",
@@ -133,7 +252,7 @@
    "title": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine",
    "desc": "Malgré les pressions du président des Etats-Unis, la Réserve fédérale a augmenté ses taux directeurs d’un quart de point, mercredi, et précisé que d’autres hausses risquaient d’intervenir en 2027 pour enrayer la hausse des prix.",
    "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html",
-   "at": "2026-12-09T23:36:24+00:00"
+   "at": "2026-12-09T23:36:19+00:00"
   },
   {
    "source": "franceinfo",
@@ -141,13 +260,6 @@
    "desc": "Le gouvernement a renoncé mardi à ne plus indexer sur l'inflation les deux tiers des pensions, mais entend en contrepartie retenir le plafond de 1 000 euros voté par les sénateurs.",
    "url": "https://www.franceinfo.fr/economie/budget/direct-budget-marine-le-pen-conditionne-sa-decision-de-censurer-ou-non-le-gouvernement-a-de-nouvelles-concessions_8321046.html",
    "at": "2026-12-09T23:35:52+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Le groupe TF1 lance un projet d'acquisition de M6, quatre ans après une première tentative avortée de rapprochement",
-   "desc": "En juin 2026, le PDG de TF1 avait fait renaître les spéculations en affirmant sur France Inter que son groupe était toujours intéressé par son concurrent.",
-   "url": "https://www.franceinfo.fr/economie/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement_8322423.html",
-   "at": "2026-12-09T23:25:56+00:00"
   },
   {
    "source": "Le Monde",
@@ -158,17 +270,17 @@
   },
   {
    "source": "franceinfo",
-   "title": "\"Elle était la conscience d'un siècle\" : après la mort de Ginette Kolinka, le monde politique et associatif salue une \"infatigable passeuse de mémoire\"",
-   "desc": "Rescapée des camps de la mort, Ginette Kolinka était devenue l'une des grandes figures de la transmission de la mémoire de la Shoah en France et de la lutte contre l'antisémitisme.",
-   "url": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html",
-   "at": "2026-12-09T23:07:12+00:00"
-  },
-  {
-   "source": "franceinfo",
    "title": "Ginette Kolinka : de rescapée de la Shoah à passeuse de mémoire",
    "desc": "Elle est morte à 101 ans, a annoncé sa famille mercredi 9 décembre. La centenaire était devenue une témoin de la mémoire de la Shoah, accompagnant de nombreux groupes, notamment scolaires, à Auschwitz. Elle se rendait régulièrement dans les écoles françaises pour partager son histoire et lutter contre l’oubli et la haine.",
    "url": "https://www.franceinfo.fr/societe/seconde-guerre-mondiale/ginette-kolinka-de-rescapee-de-la-shoah-a-passeuse-de-memoire_8322414.html",
    "at": "2026-12-09T23:01:36+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "« Mediapart » accuse Jean-Luc Mélenchon d’avoir relayé des messages antisémites sur Facebook, son équipe évoque des « erreurs »",
+   "desc": "L’équipe du candidat de La France insoumise à la présidentielle assure que « des mesures ont été prises en interne pour plus de vigilance et de contrôle ».",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/09/mediapart-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook-son-equipe-evoque-des-erreurs_6819853_823448.html",
+   "at": "2026-12-09T22:42:29+00:00"
   },
   {
    "source": "franceinfo",
@@ -178,53 +290,11 @@
    "at": "2026-12-09T22:24:17+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "Creux bleutés, champ magnétique, glaces aux pôles... Les mystères de Mercure bientôt révélés par la sonde BepiColombo",
-   "desc": "Après un lancement en 2018, la mission des agences spatiales européenne et japonaise arrive enfin dans les environs de la première planète du système solaire.",
-   "url": "https://www.franceinfo.fr/sciences/astronomie/creux-bleutes-champ-magnetique-glaces-aux-poles-les-mysteres-de-mercure-bientot-reveles-par-la-sonde-bepicolombo_8321295.html",
-   "at": "2026-12-09T22:12:56+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "La maire de Grenoble demande l'interdiction du banquet du Canon français prévu la veille du premier tour de l'élection présidentielle",
-   "desc": "L'élue écrit à la préfecture pour \"envisager son interdiction au regard des risques qu'il est susceptible de faire peser sur les principes républicains, la tranquillité publique et le bon déroulement de la période électorale\".",
-   "url": "https://www.franceinfo.fr/societe/le-canon-francais/la-maire-de-grenoble-demande-l-interdiction-du-banquet-du-canon-francais-prevu-la-veille-du-premier-tour-de-l-election-presidentielle_8322390.html",
-   "at": "2026-12-09T22:09:21+00:00"
-  },
-  {
    "source": "Le Monde",
    "title": "« Il m’a ruiné et ma famille en a souffert pendant des années » : Michel Bosio revient sur les raisons qui l’ont poussé à gifler Vincent Bolloré",
    "desc": "Interrogé par « Le Monde », l’expert ferroviaire assure que la gifle envoyée au milliardaire breton, qui comparaît devant le tribunal de Paris pour corruption dans l’obtention de concessions portuaires en Afrique, « n’était pas préméditée ».",
    "url": "https://www.lemonde.fr/afrique/article/2026/12/09/il-m-a-ruine-et-ma-famille-en-a-souffert-pendant-des-annees-michel-bosio-revient-sur-les-raisons-qui-l-ont-pousse-a-gifler-vincent-bollore_6819852_3212.html",
    "at": "2026-12-09T22:05:41+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Grossesse \"à haut risque\", suspect sous contrôle judiciaire, patrouilles de surveillance… Une semaine après l'agression de Julie Martinez à Clichy, où en est l'affaire ?",
-   "desc": "Le ministre de l'Intérieur a dénoncé mardi \"une agression extrêmement violente\". Un rassemblement de soutien à la conseillère municipale des Hauts-de-Seine est organisé mercredi à Clichy-la-Garenne. Le suspect de l'agression de l'élue d'opposition socialiste sera jugé en mars 2027.",
-   "url": "https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html",
-   "at": "2026-12-09T21:22:12+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Aux Etats-Unis, la Cour suprême se penche sur la légalité des expulsions de migrants vers des pays tiers",
-   "desc": "Sans rendre de décision sur le fond, la plus haute juridiction du pays a examiné le recours massif de l’administration Trump aux expulsions d’immigrés en situation irrégulière vers des pays avec lesquels ils n’ont aucun lien, souvent des Etats autoritaires où les droits humains sont bafoués.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-cour-supreme-se-penche-sur-la-legalite-des-expulsions-de-migrants-vers-des-pays-tiers_6819848_3210.html",
-   "at": "2026-12-09T21:01:46+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Plusieurs centaines de personnes réunies à Clichy en soutien à Julie Martinez, une semaine après l'agression de l'élue",
-   "desc": "De nombreuses personnalités politiques étaient présentes, dont Xavier Bertrand, Boris Vallaud, Jérôme Guedj ou encore la présidente de l'Assemblée nationale, Yaël Braun-Pivet, qui a pris la parole.",
-   "url": "https://www.franceinfo.fr/faits-divers/plusieurs-centaines-de-personnes-reunies-a-clichy-en-soutien-a-julie-martinez-une-semaine-apres-l-agression-de-l-elue_8322339.html",
-   "at": "2026-12-09T20:45:53+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Une \"attaque massive\" ukrainienne fait au moins huit morts et 77 blessés dans le sud de la Russie",
-   "desc": "Le sud de la Russie est régulièrement pris pour cible par l'Ukraine, où les forces russes mènent une offensive militaire de grande ampleur depuis février 2022.",
-   "url": "https://www.franceinfo.fr/monde/russie/une-attaque-massive-ukrainienne-fait-au-moins-huit-morts-et-77-blesses-dans-le-sud-de-la-russie_8322315.html",
-   "at": "2026-12-09T20:32:54+00:00"
   },
   {
    "source": "Le Monde",
@@ -235,24 +305,10 @@
   },
   {
    "source": "franceinfo",
-   "title": "\"On a vraiment peur que tout s'effondre sur nous\" : les Gazaouis se réfugient dans les ruines de l'enclave au péril de leur vie pour échapper aux inondations",
-   "desc": "A Gaza, l'hiver aggrave encore un peu plus la situation déjà dramatique : de fortes pluies et des vents violents ont inondé ou endommagé plus de 100 000 tentes ces derniers jours. Des familles entières vivent au milieu de la boue et de l'eau. Certaines ont trouvé refuge dans des bâtiments en ruine, au péril de leur vie.",
-   "url": "https://www.franceinfo.fr/monde/palestine/gaza/on-a-vraiment-peur-que-tout-s-effondre-sur-nous-les-gazaouis-se-refugient-dans-les-ruines-de-l-enclave-au-peril-de-leur-vie-pour-echapper-aux-inondations_8322294.html",
-   "at": "2026-12-09T20:17:04+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Violemment attaqué, le chancelier Friedrich Merz se défend d’avoir contribué à la victoire du dirigeant d’extrême droite en Saxe-Anhalt",
-   "desc": "Alors que l’élection d’Ulrich Siegmund s’est faite avec les voix de cinq élus non issus de l’AfD, les regards se tournent vers le parti chrétien-démocrate du chancelier allemand. Celui-ci se retranche derrière le secret du vote.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/09/violemment-attaque-le-chancelier-friedrich-merz-se-defend-d-avoir-contribue-a-la-victoire-du-dirigeant-d-extreme-droite-en-saxe-anhalt_6819843_3210.html",
-   "at": "2026-12-09T20:02:21+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "\"Il ne s'est jamais justifié\" : au moins trois Français combattant pour la Russie sont morts en Ukraine depuis 2022, la mère de l'un d'eux témoigne",
-   "desc": "Julien, un homme de 25 ans, a été tué en septembre 2024 près du front en Ukraine. A sa mère, il avait affirmé s'être engagé pour obtenir la nationalité russe.",
-   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/enquete-francetv-il-ne-s-est-jamais-justifie-au-moins-trois-francais-combattant-pour-la-russie-sont-morts-en-ukraine-depuis-2022-la-mere-de-l-un-d-eux-temoigne_8322015.html",
-   "at": "2026-12-09T19:54:01+00:00"
+   "title": "Cannes : une septuagénaire retrouvée morte sur son balcon, ses enfants mis en examen",
+   "desc": "À Cannes (Alpes-Maritimes), une femme de 76 ans a été retrouvée morte sur le balcon de son appartement. Son fils et sa fille, qui vivaient avec elle, sont soupçonnés de l’y avoir enfermée à répétition depuis des semaines. Tous deux ont été mis en examen et placés en détention provisoire.",
+   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/une-septuagenaire-retrouvee-morte-sur-son-balcon-ses-enfants-mis-en-examen_8322285.html",
+   "at": "2026-12-09T19:56:43+00:00"
   },
   {
    "source": "Le Monde",
@@ -270,45 +326,10 @@
   },
   {
    "source": "franceinfo",
-   "title": "Suicide ou féminicide ? Les parents de Margaux Tinel veulent la vérité",
-   "desc": "Comment Margaux Tinel a-t-elle perdu la vie à la gendarmerie de Soissons (Aisne) le 21 août dernier ? La jeune femme y est morte d’une balle dans le thorax. Son compagnon gendarme parle d’un suicide, les parents de Margaux n’y croient pas.",
-   "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/suicide-ou-feminicide-les-parents-de-margaux-tinel-veulent-la-verite_8322273.html",
-   "at": "2026-12-09T19:33:03+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Fusillade mortelle à Saint-Nazaire. Un jeune homme de 16 ans tué, un deuxième blessé dans le quartier de la Bouletterie",
-   "desc": "Drame dans le quartier de la Bouletterie à Saint-Nazaire ce mercredi 9 décembre. Un jeune homme de 16 ans a été tué par balles, un second a été blessé lors d'une fusillade qui a éclaté dans l'après-midi.",
-   "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/saint-nazaire/fusillade-a-saint-nazaire-un-jeune-homme-de-16-ans-tue-un-deuxieme-blesse-dans-le-quartier-de-la-bouletterie-3463721.html",
-   "at": "2026-12-09T19:09:59+00:00"
-  },
-  {
-   "source": "franceinfo",
    "title": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
    "desc": "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.",
    "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html",
    "at": "2026-12-09T18:31:27+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
-   "desc": "Après les différentes polémiques autour du candidat à la présidentielle sur l'éventuelle utilisation massive de bots ou une possible ingérence étrangère, l'agence d'analyse Agoratlas publie une étude sur le \"buzz Lisnard\" et l'organisation de sa campagne numérique.",
-   "url": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html",
-   "at": "2026-12-09T18:16:42+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "\"Il faut aussi que les retraites reflètent l'évolution des salaires\" : faut-il désindexer les retraites au nom du \"contrat entre les générations\" ?",
-   "desc": "Sylvain Catherine, économiste et professeur de finance à la Wharton School (Université de Pennsylvanie) répondait aux questions de franceinfo.",
-   "url": "https://www.franceinfo.fr/replay-radio/la-question-des-informes/il-faut-aussi-que-les-retraites-refletent-l-evolution-des-salaires-faut-il-desindexer-les-retraites-au-nom-du-contrat-entre-les-generations_8298555.html",
-   "at": "2026-12-09T17:46:05+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Présidentielle : comment Radio France enquête sur les ingérences étrangères sans donner de visibilité aux infox",
-   "desc": "Plus de 200 fausses informations ont ciblé depuis l'été trois candidats à la présidentielle, dans le cadre de campagnes de désinformation sur les réseaux sociaux, selon un rapport de l'entreprise spécialisée Newsguard. Comment traiter de ces fausses informations sans contribuer à leur propagation ? Explications.",
-   "url": "https://www.franceinfo.fr/vrai-ou-fake/presidentielle-comment-franceinfo-enquete-sur-les-ingerences-etrangeres-sans-donner-de-visibilite-aux-infox_8322009.html",
-   "at": "2026-12-09T17:08:52+00:00"
   },
   {
    "source": "France 24",
@@ -316,13 +337,6 @@
    "desc": "Le ministre de l'Éducation nationale Édouard Geffray a déclaré mercredi que 1 000 élèves ont été exclus définitivement de leur établissement en raison d'actes de violences dans le cadre de la mobilisation lycéenne . Plus de 1 000 plaintes ont par ailleurs été déposées depuis le début de la contestation en septembre.",
    "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
    "at": "2026-12-09T17:05:41+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Des candidats à la présidentielle ciblés par une campagne de désinformation russe sur leur soutien à l'Ukraine, selon une étude",
-   "desc": "Raphaël Glucksmann, Gabriel Attal et Edouard Philippe ont été les cibles de 230 fausses informations depuis juillet, affirme un rapport de NewsGuard, une organisation américaine de surveillance de la désinformation.",
-   "url": "https://www.franceinfo.fr/elections/des-candidats-a-la-presidentielle-cibles-par-une-campagne-de-desinformation-russe-sur-leur-soutien-a-l-ukraine-selon-une-etude_8320119.html",
-   "at": "2026-12-09T15:32:38+00:00"
   },
   {
    "source": "France 24",
@@ -400,13 +414,6 @@
    "desc": "L'écrivain Kamel Daoud a rendez-vous avec la justice française mercredi. Il est accusé par l'Algérienne Saâda Arbane, rescapée d'un massacre pendant la décennie noire, d'avoir volé son histoire personnelle pour écrire le roman \"Houris\", récompensé du prix Goncourt en 2024. Son éditeur Gallimard évoque des \"campagnes diffamatoires\" orchestrées selon lui par des médias proches du pouvoir algérien.",
    "url": "https://www.france24.com/fr/france/20261209-%C3%A9crivain-kamel-daoud-face-justice-pour-avoir-pill%C3%A9-vie-priv%C3%A9e-alg%C3%A9rienne",
    "at": "2026-12-09T07:34:15+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "Explosion des contenus pédocriminels générés par IA : les enquêteurs submergés en France",
-   "desc": "Les contenus pédocriminels générés par intelligence artificielle connaissent une explosion sans précédent, au point de submerger les enquêteurs, confrontés à des vidéos toujours plus réalistes et difficiles à identifier. Selon un rapport de la Fondation pour l’enfance, la France est désormais le cinquième pays au monde hébergeant le plus de ces contenus, avec 7 % des images recensées.",
-   "url": "https://www.france24.com/fr/france/20261209-contenus-p%C3%A9docriminels-g%C3%A9n%C3%A9r%C3%A9s-par-ia-ces-images-ne-sont-pas-inoffensives-parce-que-synth%C3%A9tiques",
-   "at": "2026-12-09T06:15:04+00:00"
   }
  ]
 }

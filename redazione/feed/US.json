@@ -1,13 +1,202 @@
 {
  "code": "US",
- "asOf": "2026-12-10T19:17:35+00:00",
+ "asOf": "2026-12-10T21:17:36+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+   "desc": "Lawmakers on the House Intelligence Committee are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+   "at": "2026-12-10T21:15:52+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+   "desc": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
+   "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+   "at": "2026-12-10T21:14:53+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "desc": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "at": "2026-12-10T21:12:47+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution",
+   "desc": "Democrats, who have grown increasingly critical of Israel in recent years, voiced measured optimism about the ascent of Gadi Eisenkot. But some were more circumspect.",
+   "url": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
+   "at": "2026-12-10T21:08:37+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Trump orders White House lawyers to review pardon industry",
+   "desc": "The White House Counsel's Office has begun drafting a form to require clemency seekers to disclose if they paid anyone to get their cases before Mr. Trump, sources said.",
+   "url": "https://www.cbsnews.com/news/trump-pardon-industry-review/",
+   "at": "2026-12-10T21:04:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Michigan auto industry under pressure from China, Southern states",
+   "desc": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+   "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+   "at": "2026-12-10T21:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+   "desc": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
+   "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+   "at": "2026-12-10T20:59:16+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "AI hurts the economy by taking over entry-level jobs, analysis finds",
+   "desc": "For every two entry-level jobs lost in AI-exposed fields, roughly one additional job is lost in other sectors, according to economic forecaster Implan.",
+   "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
+   "at": "2026-12-10T20:58:42+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "desc": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+   "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+   "at": "2026-12-10T20:48:22+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Defense act containing chip export controls fails to advance in House vote",
+   "desc": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "at": "2026-12-10T20:42:26+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+   "desc": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
+   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+   "at": "2026-12-10T20:37:02+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "AI agents could soon work, earn money and operate without a boss",
+   "desc": "Computer scientist Dawn Song thinks autonomous, self-replicating AI agents could soon be earning money without human oversight. \"We are in uncharted territory,\" she said.",
+   "url": "https://www.cbsnews.com/news/dawn-song-self-sovereign-agents-earn-money/",
+   "at": "2026-12-10T20:27:45+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+   "desc": "The chipmaking giant said it was making a \"significant change\" in how it does business overseas, amid mounting scrutiny of its security and compliance with U.S. export laws.",
+   "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+   "at": "2026-12-10T20:19:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+   "desc": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
+   "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+   "at": "2026-12-10T20:17:50+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Judge won't disqualify himself in Kohberger's bid to withdraw guilty plea",
+   "desc": "Bryan Kohberger is serving four consecutive life sentences for the murders of Ethan Chapin, Kaylee Goncalves, Xana Kernodle and Madison Mogen",
+   "url": "https://www.cbsnews.com/news/bryan-kohberger-judge-wont-disqualify-himself-bid-withdraw-guilty-plea-idaho-murders/",
+   "at": "2026-12-10T20:05:03+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Art Basel Miami Beach sales signal a top-heavy art market",
+   "desc": "Sales at Art Basel Miami Beach highlight an increasingly bifurcated art market, with soaring prices at the top and weaker demand at the bottom.",
+   "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+   "at": "2026-12-10T20:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "desc": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+   "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "at": "2026-12-10T19:51:51+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’",
+   "desc": "The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.",
+   "url": "https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html",
+   "at": "2026-12-10T19:49:19+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+   "desc": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+   "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+   "at": "2026-12-10T19:47:19+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+   "desc": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
+   "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+   "at": "2026-12-10T19:45:39+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Senators Vent Frustration With the Iran War and Those Running It",
+   "desc": "The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.",
+   "url": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
+   "at": "2026-12-10T19:40:08+00:00"
+  },
   {
    "source": "CBS News",
    "title": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
    "desc": "Hertz customers report being hit with big repair bills and other charges for minor damage detected by an AI scanning system. Sen. Richard Blumenthal wants answers.",
    "url": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
-   "at": "2026-12-10T19:12:53+00:00"
+   "at": "2026-12-10T19:39:05+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Former Aide to Newsom and Becerra Is Sentenced to 2 Years in Prison",
+   "desc": "Dana Williamson, a Democratic political strategist, has been influential in shaping state policy.",
+   "url": "https://www.nytimes.com/2026/12/10/us/dana-williamson-aide-newsom-becerra-sentence.html",
+   "at": "2026-12-10T19:37:36+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Stocks tumble as investors fret over inflation and interest rates",
+   "desc": "Dow dives more than 1,300 points and other stock indexes slide as new economic data shows inflation remains hot.",
+   "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+   "at": "2026-12-10T19:36:28+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+   "desc": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
+   "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+   "at": "2026-12-10T19:35:59+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
+   "desc": "Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
+   "at": "2026-12-10T19:32:21+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
+   "desc": "“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.",
+   "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
+   "at": "2026-12-10T19:32:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "We're making two buys into Thursday's ugly tape — an AI name and a self-help story",
+   "desc": "We're putting our sizable cash position to work.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/were-making-two-buys-into-thursdays-ugly-tape-an-ai-name-and-a-self-help-story.html",
+   "at": "2026-12-10T19:18:03+00:00"
   },
   {
    "source": "New York Times",
@@ -31,39 +220,11 @@
    "at": "2026-12-10T19:01:50+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
-   "desc": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-   "at": "2026-12-10T19:00:41+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-   "desc": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
-   "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-   "at": "2026-12-10T19:00:10+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-   "desc": "Lawmakers on the House Select Committee on Intelligence are expected to grill Nvidia's Jensen Huang on his relationship with a suspected Chinese spy.",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "at": "2026-12-10T18:59:09+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Gary Orfield Has Died. He Was a Relentless Advocate for School Integration.",
    "desc": "His research factored into Supreme Court cases and shaped desegregation strategies in many major cities. He was 85.",
    "url": "https://www.nytimes.com/2026/12/10/us/gary-orfield-dead.html",
    "at": "2026-12-10T18:52:34+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "desc": "Anthropic CEO Dario Amodei had just 1% chance of receiving the honor. New York City Zohran Mamdani had more than 90% odds.",
-   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "at": "2026-12-10T18:48:36+00:00"
   },
   {
    "source": "CBS News",
@@ -77,7 +238,7 @@
    "title": "Millions of Nutribullet blenders recalled after hundreds of injuries",
    "desc": "Product safety regulators said the blenders, which were sold at major retailers such as Amazon and Walmart, can overpressurize.",
    "url": "https://www.cbsnews.com/news/nutribullet-blender-recall-amazon-walmart/",
-   "at": "2026-12-10T18:46:50+00:00"
+   "at": "2026-12-10T18:46:00+00:00"
   },
   {
    "source": "New York Times",
@@ -88,31 +249,10 @@
   },
   {
    "source": "CNBC",
-   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "desc": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-   "at": "2026-12-10T18:25:01+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Stocks tumble as investors fret over inflation and interest rates",
-   "desc": "Dow dives more than 1,000 points and other stock indexes slide as new economic data shows inflation remains hot.",
-   "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
-   "at": "2026-12-10T18:22:40+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
    "desc": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
    "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
    "at": "2026-12-10T18:22:39+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "My biggest investing mistake of 2026 — and what I learned from it",
-   "desc": "You must mitigate mistakes to control risk, and controlling risk can be the most important part of trading and investing.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html",
-   "at": "2026-12-10T18:07:20+00:00"
   },
   {
    "source": "CNBC",
@@ -134,20 +274,6 @@
    "desc": "Many - including some on Wall Street - disagree with my $60 oil theory.",
    "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
    "at": "2026-12-10T17:43:33+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-   "desc": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
-   "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
-   "at": "2026-12-10T17:39:54+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
-   "desc": "Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
-   "at": "2026-12-10T17:38:25+00:00"
   },
   {
    "source": "CNBC",
@@ -185,13 +311,6 @@
    "at": "2026-12-10T17:02:31+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-   "desc": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
-   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-   "at": "2026-12-10T17:01:28+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "U.S. inflation eased in November, new CPI data shows",
    "desc": "Gasoline prices fell nearly 9% last month, while the cost of apparel, health care services and used vehicles also dipped.",
@@ -213,20 +332,6 @@
    "at": "2026-12-10T16:55:06+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Congress tries to squeeze chip export controls through year-end logjam",
-   "desc": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
-   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-   "at": "2026-12-10T16:53:07+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-   "desc": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
-   "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-   "at": "2026-12-10T16:52:13+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Thune says Senate will vote on House bill to avoid shutdown",
    "desc": "Senate Majority Leader John Thune said the chamber plans to move forward with a House-passed measure to keep the government funded.",
@@ -246,13 +351,6 @@
    "desc": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
    "at": "2026-12-10T16:34:49+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-   "desc": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy “ungrateful” for questioning the Trump administration’s support for Kyiv.",
-   "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
-   "at": "2026-12-10T16:30:19+00:00"
   },
   {
    "source": "NPR",
@@ -302,13 +400,6 @@
    "desc": "Officials in Concord, Mass., approved a system in which people can report incidents of bias or hate, even ones that break no law. One resident said it was “flatly unconstitutional.”",
    "url": "https://www.nytimes.com/2026/12/10/us/concord-hate-speech-bias-reporting.html",
    "at": "2026-12-10T15:08:06+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-   "desc": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
-   "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-   "at": "2026-12-10T15:00:01+00:00"
   },
   {
    "source": "NPR",
@@ -431,13 +522,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-   "desc": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
-   "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
-   "at": "2026-12-10T12:55:37+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
    "desc": "U.S. retail sales rose 0.2% in November and 3.4% from a year earlier as holiday shopping began, according to the CNBC/NRF Retail Monitor.",
    "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
@@ -458,13 +542,6 @@
    "at": "2026-12-10T12:19:15+00:00"
   },
   {
-   "source": "NPR",
-   "title": "This California city already had a soda tax. Voters just agreed to double it",
-   "desc": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks.",
-   "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-   "at": "2026-12-10T10:00:00+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
    "desc": "Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused the F.B.I. of exhibiting “extreme negligence” with its cybersecurity.",
@@ -479,13 +556,6 @@
    "at": "2026-12-10T04:23:52+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
-   "desc": "“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
-   "at": "2026-12-10T03:35:33+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "NYC subway attack suspect had previous assault, gun, burglary arrests",
    "desc": "About a third of minors who are arrested for felonies in New York City are re-arrested within a year, according to an analysis by city agencies.",
@@ -498,13 +568,6 @@
    "desc": "The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act. The White House defended cabinet secretaries’ actions as nothing out of the ordinary.",
    "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html",
    "at": "2026-12-10T02:25:53+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls",
-   "desc": "Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.",
-   "url": "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html",
-   "at": "2026-12-10T02:05:05+00:00"
   },
   {
    "source": "CBS News",
@@ -568,69 +631,6 @@
    "desc": "A massive cargo ship slammed into a docked river boat last month on the Mississippi River in New Orleans, crushing the hull and capsizing it. The National Transportation Safety Board said in its preliminary report Wednesday that an electrical equipment issue, and not human error, was likely to blame. Mark Strassmann has more details.",
    "url": "https://www.cbsnews.com/video/equipment-failure-likely-caused-tankers-collision-river-boat-mississippi-ntsb-says/",
    "at": "2026-12-10T01:09:28+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Monster waves hit Oahu, Hawaii",
-   "desc": "Hawaii saw the biggest waves in years, some as tall as four-story buildings. A major surf competition was delayed amid dozens of rescues and reports of people pinned deep underwater. Carter Evans has more.",
-   "url": "https://www.cbsnews.com/video/monster-waves-hit-oahu-hawaii/",
-   "at": "2026-12-10T01:03:27+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Video shows assault suspect hurling firebomb at Texas deputies",
-   "desc": "A man in Texas last week threw a firebomb at sheriff's deputies and then fled out of a bedroom window as the house burned, triggering a manhunt that ended the next day. Jason Allen reports.",
-   "url": "https://www.cbsnews.com/video/video-shows-assault-suspect-hurling-firebomb-texas-deputies/",
-   "at": "2026-12-10T01:01:22+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Why the Fed increased interest rates despite Trump's protests",
-   "desc": "The economy is growing, according to the Federal Reserve, but inflation remains too high. Despite protests from President Trump, the nation's central bank on Wednesday raised its benchmark interest rate by 0.25 percentage points. Ed O'Keefe has more details.",
-   "url": "https://www.cbsnews.com/video/why-fed-increased-interest-rates-despite-trumps-protests/",
-   "at": "2026-12-10T00:59:44+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
-   "desc": "Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
-   "at": "2026-12-10T00:35:17+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.",
-   "desc": "Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session.",
-   "url": "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html",
-   "at": "2026-12-10T00:26:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Lawsuit Challenges Extra Testing Time for Disabled Students in Law School",
-   "desc": "The suit against the federal government was filed by Defending Education, a group that has helped fuel the Trump administration’s bid to force cultural change in K-12 schools and college.",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/disabled-students-exam-time-trump-lawsuit.html",
-   "at": "2026-12-10T00:11:09+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Ex-NBA player Malik Beasley pleads guilty in gambling scheme",
-   "desc": "He is one of the latest big names caught up in a sweeping federal gambling investigation that has netted more than three dozen arrests.",
-   "url": "https://www.cbsnews.com/news/ex-nba-star-malik-beasley-pleads-guilty-gambling-scheme/",
-   "at": "2026-12-09T23:42:24+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "12/9: CBS Evening News",
-   "desc": "Federal Reserve raises interest rates due to inflation; video shows an assault suspect hurling a firebomb at Texas deputies.",
-   "url": "https://www.cbsnews.com/video/120926-cbs-evening-news/",
-   "at": "2026-12-09T23:30:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-   "desc": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
-   "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-   "at": "2026-12-09T23:24:09+00:00"
   }
  ]
 }

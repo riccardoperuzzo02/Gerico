@@ -16,7 +16,8 @@ export function d1() {
     },
     async run() {
       const s = db.prepare(sql);
-      if (/\breturning\b/i.test(sql)) return { success: true, results: s.all(...valori(args)).map(riga), meta: {} };
+      // come su D1: anche run() e batch() restituiscono le righe di una SELECT (o di un RETURNING)
+      if (/\breturning\b/i.test(sql) || /^\s*(select|with)\b/i.test(sql)) return { success: true, results: s.all(...valori(args)).map(riga), meta: {} };
       const info = s.run(...valori(args));
       return { success: true, meta: { changes: Number(info.changes), last_row_id: Number(info.lastInsertRowid) } };
     }

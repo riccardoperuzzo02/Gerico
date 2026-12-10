@@ -42,12 +42,17 @@ export function daAvviare(ms) {
   return ROMA.filter((r) => tocca(r, roma)).concat(UTC.filter((r) => tocca(r, utc))).map((r) => ({ wf: r.wf, inputs: r.inputs || {} }));
 }
 
+// le pause prima del secondo e del terzo tentativo: un 502 o un 503 di GitHub di solito passa in pochi secondi
+export const PAUSE = [2000, 6000];
+const dorme = (ms) => new Promise((ok) => setTimeout(ok, ms));
+
 export async function avvia(env, ms, annota) {
   if (!env.GITHUB_AVVIO) return [];
   const fatti = [];
   for (const a of daAvviare(ms)) {
     let esito = "";
     for (let prova = 0; prova < 3 && esito !== "ok"; prova++) {
+      if (prova > 0) await dorme(PAUSE[prova - 1] || 0);
       try {
         const r = await fetch("https://api.github.com/repos/" + REPO + "/actions/workflows/" + a.wf + "/dispatches", {
           method: "POST",

@@ -597,6 +597,16 @@ async function adminSegnalazione(c) {
   return json({ fatto: true });
 }
 
+// un errore già sistemato si toglie dall'elenco; se si ripresenta torna, contato da capo
+async function adminErrore(c) {
+  await c.serveAdmin();
+  const b = await c.corpo(500);
+  const firma = typeof b.firma === "string" ? b.firma : "";
+  if (!/^[0-9a-f]{32}$/.test(firma) || b.azione !== "risolto") throw new Fallito(400, "errore");
+  await c.db.prepare("DELETE FROM errori WHERE firma = ?1").bind(firma).run();
+  return json({ fatto: true });
+}
+
 // ---------- gestionale ----------
 async function adminAttiva(c) {
   const s = await c.serveAccesso();
@@ -632,7 +642,7 @@ async function adminDati(c) {
     q("SELECT dispositivo AS k, SUM(n) AS n FROM visite WHERE giorno >= ?1 GROUP BY dispositivo ORDER BY n DESC", dalV),
     q("SELECT giorno, unici FROM giorni WHERE giorno >= ?1", dalV),
     q("SELECT COUNT(*) AS n FROM unici WHERE giorno = ?1 AND giorno >= ?2", oggi, dalV),
-    q("SELECT tipo, messaggio, file, riga, pagina, n, primo, ultimo FROM errori ORDER BY ultimo DESC LIMIT 200"),
+    q("SELECT firma, tipo, messaggio, file, riga, pagina, n, primo, ultimo FROM errori ORDER BY ultimo DESC LIMIT 200"),
     q("SELECT fonte AS k, SUM(n) AS n FROM provenienze WHERE giorno >= ?1 GROUP BY fonte ORDER BY n DESC LIMIT 40", dalV),
     q("SELECT storia AS k, SUM(n) AS n FROM letture WHERE giorno >= ?1 GROUP BY storia ORDER BY n DESC LIMIT 25", dalV),
     q("SELECT id, storia, testo, lingua, creata, letta FROM segnalazioni ORDER BY letta, creata DESC LIMIT 200"),
@@ -770,6 +780,7 @@ const ROTTE = {
   "POST /api/errore": errore,
   "POST /api/segnala": segnala,
   "POST /api/admin/segnalazione": adminSegnalazione,
+  "POST /api/admin/errore": adminErrore,
   "POST /api/admin/attiva": adminAttiva,
   "GET /api/admin/dati": adminDati,
   "POST /api/admin/visite": adminVisite

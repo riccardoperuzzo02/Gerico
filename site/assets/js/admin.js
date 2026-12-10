@@ -162,6 +162,12 @@ G.page("admin", async function (P) {
       try { await G.conto.api("admin/segnalazione", { id: Number(li.dataset.sid), azione: b.dataset.segn }); await aggiorna(); }
       catch (e) { b.disabled = false; G.toast(messaggio(e)); }
     }));
+    corpo.querySelectorAll("[data-risolto]").forEach((b) => b.addEventListener("click", async () => {
+      const li = b.closest("[data-firma]");
+      b.disabled = true;
+      try { await G.conto.api("admin/errore", { firma: li.dataset.firma, azione: "risolto" }); await aggiorna(); G.toast(L("Tolto dall'elenco: se si ripresenta, torna.", "Removed from the list: if it happens again, it comes back.")); }
+      catch (e) { b.disabled = false; G.toast(messaggio(e)); }
+    }));
     const copia = $("ad-copia");
     if (copia) copia.addEventListener("click", async () => {
       const t = $("ad-didascalia");
@@ -283,9 +289,11 @@ G.page("admin", async function (P) {
     if (none) none.hidden = k > 0;
   };
 
-  const errori = (lista, vuoto) => (lista.length ? '<ul class="ad-errs">' + lista.map((e) => '<li><p class="ad-e-m">' + esc(e.messaggio) + "</p>" +
+  // «Risolto» toglie l'errore dall'elenco; se si ripresenta torna, contato da capo
+  const errori = (lista, vuoto) => (lista.length ? '<ul class="ad-errs">' + lista.map((e) => '<li data-firma="' + esc(e.firma || "") + '"><p class="ad-e-m">' + esc(e.messaggio) + "</p>" +
     '<p class="ad-e-w">' + (e.file ? esc(e.file) + (e.riga ? ":" + e.riga : "") + " · " : "") + (e.pagina ? esc(PAGINA[e.pagina] || e.pagina) + " · " : "") +
-    "<b>" + n(e.n) + (e.n === 1 ? L(" volta", " time") : L(" volte", " times")) + "</b> · " + L("l'ultima ", "last ") + esc(quando(e.ultimo)) + (e.n > 1 ? L(", la prima ", ", first ") + esc(quando(e.primo)) : "") + "</p></li>").join("") + "</ul>"
+    "<b>" + n(e.n) + (e.n === 1 ? L(" volta", " time") : L(" volte", " times")) + "</b> · " + L("l'ultima ", "last ") + esc(quando(e.ultimo)) + (e.n > 1 ? L(", la prima ", ", first ") + esc(quando(e.primo)) : "") + "</p>" +
+    (e.firma ? '<p class="ad-segn-az"><button type="button" class="btn-text" data-risolto>' + L("Risolto", "Resolved") + "</button></p>" : "") + "</li>").join("") + "</ul>"
     : '<p class="ad-nota">' + esc(vuoto) + "</p>");
 
   // le segnalazioni di errori nelle storie: prima quelle da leggere

@@ -1,0 +1,40 @@
+{
+ "title": "Fed: alza i tassi di un quarto di punto al 4-4,25% e prevede altri due rialzi",
+ "section": "economia",
+ "rank": 5,
+ "status": "live",
+ "summary": "È il secondo aumento del 2026, deciso all'unanimità, nonostante le pressioni di Trump per un taglio. Oggi escono i dati americani sull'inflazione.",
+ "article": "La Federal Reserve, la banca centrale americana, ha alzato mercoledì i tassi di interesse di 0,25 punti percentuali, portandoli in un intervallo tra il 4 e il 4,25 per cento. È il secondo rialzo del 2026 dopo quello di settembre, quando i tassi erano passati dal 3,75-4 per cento. Secondo le previsioni diffuse con la decisione, i rialzi nel 2027 sarebbero altri due.\n\nLa decisione è stata presa dai dodici membri del Consiglio dei governatori, tutti a favore. Il presidente della Fed, Kevin Warsh, ha detto in conferenza stampa che l'inflazione resta elevata e che la banca centrale garantirà la stabilità dei prezzi. Ha aggiunto che le condizioni finanziarie si sono irrigidite per alcune imprese e famiglie dopo settembre e che la Fed segue i rischi per il sistema finanziario legati alla tecnologia: «Siamo vigilanti».\n\nL'inflazione americana è al 3,7 per cento, il livello più alto in tre anni, secondo il dato di settembre citato dalle ricostruzioni. La crescita dei prezzi dipende in buona parte dalla crisi energetica legata alla guerra in Medio Oriente. Il prossimo dato sui prezzi al consumo esce oggi, giovedì, alle 14:30 italiane.\n\nIl presidente Donald Trump ha criticato la decisione sul suo social network. «La Federal Reserve sta facendo tutto il possibile per uccidere l'economia potenzialmente più grande della storia d'America», ha scritto, aggiungendo che «non è il successo che causa l'inflazione, ma la stupidità». Pochi giorni prima aveva chiesto un taglio forte dei tassi, e una collaboratrice della Casa Bianca, Natalie Harp, aveva scritto una email ai governatori per sollecitare la riduzione. Un funzionario della Casa Bianca ha detto che «la Fed è totalmente politica».\n\nWarsh ha risposto che la Fed ha condotto la politica monetaria in modo indipendente.",
+ "facts": [
+  {"text": "La Fed ha alzato i tassi di 0,25 punti, al 4-4,25%, con il voto favorevole di tutti i dodici governatori.", "who": ["Federal Reserve"]},
+  {"text": "È il secondo rialzo del 2026 dopo quello di settembre, e la Fed prevede altri due rialzi nel 2027.", "who": ["Federal Reserve"]},
+  {"text": "Warsh ha detto che l'inflazione resta elevata e che la Fed garantirà la stabilità dei prezzi.", "who": ["Kevin Warsh"]},
+  {"text": "Trump ha criticato la decisione e aveva chiesto un taglio dei tassi.", "who": ["Donald Trump"]},
+  {"text": "L'inflazione americana è al 3,7%, il livello più alto in tre anni.", "who": ["Dipartimento del Lavoro"]}
+ ],
+ "view": "Si può dire con certezza che la Fed ha scelto la stretta contro le richieste della Casa Bianca e che la decisione è stata unanime. Resta aperto quanto pesino i prezzi dell'energia e quanto la politica monetaria possa farci.\n\nIl dato sui prezzi di oggi dirà se la Fed ha ragione di insistere. Da guardare: la reazione dei Treasury, l'apertura di Wall Street e le prossime mosse di Trump contro la banca centrale.",
+ "open": [
+  "Cosa dirà il dato sui prezzi al consumo di oggi?",
+  "Trump userà altri strumenti per spingere la Fed a tagliare?"
+ ],
+ "sources": [
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/09/federal-reserve-tassi-dinteresse-inflazione-dicembre-2026/", "angle": "La decisione, l'unanimità, l'inflazione al 3,7% e le parole di Trump.", "date": "2026-12-09"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year", "angle": "Le dichiarazioni di Warsh, la mail di Harp e il commento della Casa Bianca.", "date": "2026-12-09"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/warsh-linflazione-rimane-elevata-garantiremo-la-stabilita-dei-prezzi_5d83fb2e-1de9-492b-8f5a-6520c8cd4ded.html", "angle": "La conferenza stampa di Warsh sulla stabilità dei prezzi.", "date": "2026-12-09"},
+  {"name": "Teleborsa", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/la-fed-approva-il-secondo-rialzo-dei-tassi-del-2026-previsti-altri-due-nel-2027-249_2026-12-09_TLB.html?lang=it", "angle": "Le previsioni sui due rialzi del 2027.", "date": "2026-12-09"}
+ ],
+ "firstSeen": "2026-12-10T07:22:01+01:00",
+ "updated": "2026-12-10T07:22:01+01:00",
+ "change": "",
+ "tags": ["Fed", "Stati Uniti", "Tassi"],
+ "themes": ["borse-ia"],
+ "places": ["US"],
+ "city": {"name": "Washington", "lat": 38.89, "lon": -77.04},
+ "figure": {"value": "4-4,25%", "label": "il nuovo intervallo dei tassi della Fed"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-10T07:22:01+01:00", "text": "Prima notizia: la Fed alza i tassi di un quarto di punto."}
+ ],
+ "prev": "2026-12-09-us-fed-trump-email-board-rialzo-tassi"
+}

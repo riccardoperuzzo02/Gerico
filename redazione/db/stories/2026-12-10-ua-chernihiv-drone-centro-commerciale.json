@@ -1,0 +1,39 @@
+{
+ "title": "Ucraina: un drone russo colpisce un centro commerciale a Chernihiv, 33 feriti",
+ "section": "mondo",
+ "rank": 6,
+ "figure": {"value": "33 feriti", "label": "il bilancio dell'attacco a Chernihiv secondo il governatore"},
+ "status": "live",
+ "summary": "Il governatore dice che una donna è morta e che i feriti sono 33, tra cui sette bambini. Nella notte un altro attacco ha lasciato senza luce e acqua parte di Ternopil.",
+ "article": "Un drone russo ha colpito mercoledì sera un centro commerciale nel centro di Chernihiv, nel nord dell'Ucraina. Una donna è morta e 33 persone sono rimaste ferite, tra cui sette bambini, ha detto il governatore regionale Dmytro Bryzhynskyi. Il corpo della vittima è stato trovato poco dopo mezzanotte.\n\nDieci feriti sono stati ricoverati, due dei quali bambini. Tre adulti e un bambino sono in condizioni gravi, secondo il governatore. Il drone ha provocato un incendio e i soccorritori hanno estratto almeno dieci persone dalle macerie. La polizia nazionale dice che altri droni hanno colpito una zona residenziale, ferendo due persone, e hanno danneggiato un deposito di legname e un asilo.\n\nIl presidente ucraino Volodymyr Zelensky ha parlato di un «vile crimine di guerra russo» e ha detto che il centro commerciale è stato colpito da un drone Shahed mentre c'erano persone all'interno. Il ministro dell'Interno, Ivan Vyhivskyi, ha detto che l'attacco era diretto «solo contro i civili, contro i bambini». Mosca non ha commentato l'episodio nelle informazioni disponibili.\n\nNella notte un attacco russo ha danneggiato infrastrutture critiche a Ternopil, nell'ovest del paese, provocando interruzioni parziali di luce e acqua, hanno detto le autorità locali. Mercoledì l'esercito russo ha dichiarato di aver preso Orikhiv, nella regione di Zaporizhzhia. Lo stato maggiore ucraino ha respinto l'annuncio, e il capo facente funzioni dell'amministrazione militare regionale, Mikhail Semikin, ha detto che «Orikhiv non è stata presa. I nostri difensori tengono la difesa».\n\nIntanto Ucraina, Stati Uniti e alleati europei valutano possibili colloqui di pace con la Russia.",
+ "facts": [
+  {"text": "Un drone russo ha colpito mercoledì sera un centro commerciale a Chernihiv, uccidendo una donna.", "who": ["Dmytro Bryzhynskyi", "Volodymyr Zelensky"]},
+  {"text": "Il governatore dice che i feriti sono 33, sette dei quali bambini.", "who": ["Dmytro Bryzhynskyi"]},
+  {"text": "Un attacco russo ha lasciato parti di Ternopil senza luce e acqua.", "who": ["Autorità locali di Ternopil"]},
+  {"text": "L'esercito russo dice di aver preso Orikhiv, l'esercito ucraino smentisce.", "who": ["Mikhail Semikin", "Stato maggiore ucraino"]}
+ ],
+ "view": "Si può dire con certezza che l'attacco ha ucciso una persona e ne ha ferite decine, e che le cifre vengono dal governatore. Il dato sui feriti è corretto più volte nelle prime ore, e resta da verificare.\n\nL'attacco cade mentre si parla di colloqui di pace, e Mosca non ha spiegato il bersaglio. Da guardare: il bilancio definitivo, la risposta russa e l'esito di Orikhiv.",
+ "open": [
+  "Qual è il bilancio definitivo di morti e feriti a Chernihiv?",
+  "Cosa risponde Mosca sul bersaglio dell'attacco?",
+  "Orikhiv è davvero sotto controllo russo?"
+ ],
+ "sources": [
+  {"name": "Kyiv Independent", "kind": "quotidiano online", "country": "Ucraina", "area": "Ucraina e Russia", "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/", "angle": "Il bilancio dato dal governatore, le parole di Zelensky e di Vyhivskyi.", "date": "2026-12-10"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/drone-russo-su-centro-commerciale-a-chernihiv-morta-una-donna_2131699e-ddbb-45e7-8ab6-06ec13ea5c71.html", "angle": "Una donna morta e 33 feriti.", "date": "2026-12-10"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia", "angle": "La valutazione di possibili colloqui di pace.", "date": "2026-12-10"}
+ ],
+ "firstSeen": "2026-12-10T07:22:01+01:00",
+ "updated": "2026-12-10T07:22:01+01:00",
+ "change": "",
+ "tags": ["Ucraina", "Russia", "Guerra"],
+ "themes": ["ucraina"],
+ "places": ["UA", "RU"],
+ "city": {"name": "Chernihiv", "lat": 51.5, "lon": 31.29},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-10T07:22:01+01:00", "text": "Prima notizia: drone russo su un centro commerciale a Chernihiv."}
+ ],
+ "prev": "2026-12-09-ua-attacco-russo-kyiv-zaporizhzhia-tillis"
+}

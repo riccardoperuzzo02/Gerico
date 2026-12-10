@@ -1,0 +1,36 @@
+{
+ "title": "Ue: accordo sull'euro digitale, il contante resta obbligatorio nei negozi",
+ "section": "economia",
+ "rank": 17,
+ "status": "live",
+ "summary": "L'intesa vieta ai negozi di rifiutare banconote e monete, con poche eccezioni. L'avvio dell'euro digitale lo decide la Bce, e un progetto pilota è atteso nel 2027.",
+ "article": "Il Parlamento europeo e il Consiglio dell'Unione europea hanno raggiunto un accordo politico sul regolamento dell'euro digitale, la versione elettronica della moneta pensata per i pagamenti in tutta l'area euro. I testi vanno ancora messi a punto e approvati formalmente dai due colegislatori.\n\nL'accordo tiene insieme il nuovo strumento e il contante. I commercianti devono accettare banconote e monete, salvo limitate eccezioni, e i cartelli «solo carte» nei negozi saranno vietati. Gli Stati membri devono garantire che il contante sia disponibile in tutto il territorio e predisporre piani per mantenere l'accesso in caso di gravi interruzioni dei pagamenti elettronici.\n\nIl limite di euro digitali che ogni portafoglio può contenere lo fissa la Banca centrale europea, dentro un massimo stabilito da una decisione del Consiglio su sua raccomandazione, e può essere rivisto ogni due anni. L'accordo non indica una cifra. I servizi di base, cioè tenere, inviare e ricevere euro digitali, sono gratuiti per i consumatori. I fornitori di pagamento possono far pagare i servizi aggiuntivi. In una fase di transizione le commissioni tra banche e quelle a carico dei commercianti avranno un tetto legato a strumenti digitali comparabili, poi legato ai costi effettivi.\n\nI commercianti avranno 18 mesi dalla prima introduzione per accettare l'euro digitale nei negozi fisici. La Bce decide quando partirà l'emissione, e un progetto pilota è atteso nel 2027. Simon Harris, ministro delle Finanze irlandese, che parla a nome della presidenza di turno del Consiglio, ha definito l'accordo «davvero storico» e «un passo fondamentale» verso un sistema di pagamenti europeo più resiliente, competitivo e autonomo.",
+ "facts": [
+  {"text": "Parlamento e Consiglio hanno raggiunto un accordo politico sull'euro digitale, da approvare formalmente.", "who": ["Presidenza di turno del Consiglio Ue"]},
+  {"text": "I negozi devono accettare il contante, salvo limitate eccezioni.", "who": ["Presidenza di turno del Consiglio Ue"]},
+  {"text": "I servizi di base in euro digitali sono gratuiti per i consumatori.", "who": ["Presidenza di turno del Consiglio Ue"]},
+  {"text": "I commercianti hanno 18 mesi per accettare l'euro digitale e un progetto pilota è atteso nel 2027.", "who": ["Presidenza di turno del Consiglio Ue"]}
+ ],
+ "view": "Si può dire con certezza che esiste un accordo politico e che il contante resta obbligatorio per i commercianti. Mancano il limite di detenzione, le cifre delle commissioni e i dettagli sulla privacy.\n\nLa data di emissione dipende dalla Bce, non dall'accordo. Da guardare: il voto formale del Parlamento e del Consiglio, le decisioni della Bce sul limite e la data del progetto pilota.",
+ "open": [
+  "Quale sarà il limite di euro digitali per ogni portafoglio?",
+  "Quando la Bce deciderà di avviare l'emissione?",
+  "Quali garanzie sulla privacy prevede il testo finale?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_78f9b521-524b-4c43-a6b9-104b4639cdfe.html", "angle": "Contante, commissioni, tempi e le parole del ministro Harris.", "date": "2026-12-10"}
+ ],
+ "firstSeen": "2026-12-10T07:22:01+01:00",
+ "updated": "2026-12-10T07:22:01+01:00",
+ "change": "",
+ "tags": ["Euro digitale", "Bce", "Unione europea"],
+ "themes": [],
+ "places": ["EU"],
+ "city": {"name": "Bruxelles", "lat": 50.85, "lon": 4.35},
+ "figure": {"value": "18 mesi", "label": "il tempo dei commercianti per accettare l'euro digitale"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-10T07:22:01+01:00", "text": "Prima notizia: accordo Ue sull'euro digitale, con il contante obbligatorio."}
+ ]
+}

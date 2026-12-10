@@ -1,0 +1,37 @@
+{
+ "title": "Colombia: un drone cade vicino all'elicottero del presidente a Pasto, una morta",
+ "section": "mondo",
+ "rank": 15,
+ "figure": {"value": "1 morta", "label": "la vittima del drone caduto a Pasto"},
+ "status": "live",
+ "summary": "Il presidente Abelardo de la Espriella dice che il drone era diretto contro il suo elicottero. Nessun gruppo ha rivendicato e le autorità non hanno indicato un responsabile.",
+ "article": "Un drone è caduto mercoledì a pochi isolati dall'eliporto di Pasto, capoluogo del dipartimento di Nariño, nel sud-ovest della Colombia, e ha ucciso una donna. Un uomo è rimasto ferito in modo grave ed è in condizioni critiche. Il presidente Abelardo de la Espriella dice che l'obiettivo era il suo elicottero.\n\nSecondo il presidente, il drone ha mancato il velivolo ed è precipitato poco lontano dall'eliporto, dove si trovavano l'elicottero e la scorta. Le prime indagini, ha detto, indicano che l'attacco mirava alla sua sicurezza e agli aerei di trasporto. De la Espriella lo ha definito un «attacco terroristico» e ha mandato truppe a Pasto per trovare e arrestare i responsabili.\n\nIl presidente non ha indicato un gruppo. Si è rivolto in generale a «criminali, banditi e narcoterroristi» e ha detto che il terrorismo non indebolirà la sua determinazione a «riprendersi la Colombia». Nelle informazioni disponibili l'esercito, la polizia e la procura non hanno diffuso dichiarazioni proprie, e non c'è una conferma indipendente sul bersaglio del drone.\n\nLa zona è vicina al confine con l'Ecuador e ci operano più gruppi armati, tra cui dissidenze delle ex Farc. De la Espriella è in carica da agosto, dopo una campagna contro le trattative con i gruppi armati e per un approccio militare. Un rapporto del difensore civico di novembre indica che il 36 per cento dei comuni ha allerte per violenza armata e gruppi criminali. I critici dicono che finora il presidente non ha fermato la violenza.",
+ "facts": [
+  {"text": "Mercoledì un drone è caduto vicino all'eliporto di Pasto, nel dipartimento di Nariño, uccidendo una donna.", "who": ["Abelardo de la Espriella"]},
+  {"text": "Il presidente dice che il drone era diretto contro il suo elicottero e lo ha mancato.", "who": ["Abelardo de la Espriella"]},
+  {"text": "Un uomo è ferito in modo grave.", "who": ["Abelardo de la Espriella"]},
+  {"text": "Nessun responsabile è stato indicato e non c'è conferma indipendente sul bersaglio.", "who": ["Euronews", "Al Jazeera"]}
+ ],
+ "view": "Si può dire con certezza che un drone è caduto vicino all'eliporto e che una persona è morta. Il bersaglio e i responsabili si conoscono solo dalle parole del presidente.\n\nSe verrà confermato che il bersaglio era il capo dello Stato, sarebbe un salto nella violenza tra governo e gruppi armati. Da guardare: le indagini della procura, un'eventuale rivendicazione e le misure di sicurezza a Nariño.",
+ "open": [
+  "Chi ha lanciato il drone?",
+  "Il bersaglio era davvero l'elicottero del presidente?",
+  "Che condizioni ha il ferito?"
+ ],
+ "sources": [
+  {"name": "Euronews", "kind": "emittente", "country": "Francia", "area": "Europa", "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one", "angle": "La versione del presidente, l'invio di truppe e il contesto dei gruppi armati a Nariño.", "date": "2026-12-10"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him", "angle": "Le parole del presidente sul bersaglio e il quadro politico dopo Petro.", "date": "2026-12-09"}
+ ],
+ "firstSeen": "2026-12-10T07:22:01+01:00",
+ "updated": "2026-12-10T07:22:01+01:00",
+ "change": "",
+ "tags": ["Colombia", "Sicurezza", "America Latina"],
+ "themes": [],
+ "places": ["CO"],
+ "city": {"name": "Pasto", "lat": 1.21, "lon": -77.28},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-10T07:22:01+01:00", "text": "Prima notizia: un drone cade vicino all'elicottero del presidente colombiano."}
+ ]
+}

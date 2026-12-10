@@ -1,0 +1,40 @@
+{
+ "title": "Nvidia: Huang scende a uno stipendio di un dollaro, rischio sanzioni",
+ "section": "tecnologia",
+ "rank": 16,
+ "status": "live",
+ "summary": "Nei documenti presentati in ritardo, Nvidia dice di aver ricevuto un mandato di comparizione su Megaspeed già un anno fa. L'azienda ritiene «ragionevolmente possibile» multe per violazione dei controlli sull'export.",
+ "article": "Nvidia ha ridotto a un dollaro lo stipendio dell'amministratore delegato Jensen Huang, tornato alla guida dell'azienda il mese scorso. Lo si legge nei documenti presentati alla Sec, l'autorità di Borsa americana, insieme all'elenco dei rischi legali che il gruppo affronta.\n\nLo stipendio base precedente era di 1,5 milioni di dollari, dentro un pacchetto da più di 36 milioni. Huang ha rinunciato anche ad azioni non ancora maturate per circa 189 milioni e a nuovi incentivi in contanti o in titoli fino a gennaio 2028. La direttrice finanziaria Colette Kress, che ha guidato l'azienda come amministratore delegato ad interim, ha ricevuto 250.000 dollari in contanti e azioni con valore obiettivo di 20 milioni.\n\nNvidia scrive che è «ragionevolmente possibile» che subisca sanzioni per violazioni dei controlli americani sull'export di chip verso la Cina, e che le multe potrebbero essere rilevanti. Il gruppo sta verificando alcune consegne a Taiwan di prodotti controllati che riguardano un cliente non nominato, e dice che segnalerà le violazioni che troverà. Un giurì americano ha inviato a Nvidia a dicembre 2025 un mandato di comparizione per Megaspeed, società di data center di Singapore al centro delle inchieste sul contrabbando di chip. Nvidia dice di aver fornito le informazioni e di collaborare.\n\nL'azienda ha rinviato il rapporto trimestrale dopo aver trovato «debolezze rilevanti» nei controlli interni sui conti. Per i tre mesi chiusi il 25 ottobre ha riportato un utile netto di 65,3 miliardi di dollari su ricavi di 115,8 miliardi. Le azioni sono scese di oltre il 40 per cento dal massimo, e mercoledì hanno guadagnato il 2,3 per cento.",
+ "facts": [
+  {"text": "Lo stipendio base di Huang passa da 1,5 milioni di dollari a un dollaro.", "who": ["Nvidia"]},
+  {"text": "Nvidia dice che sono ragionevolmente possibili sanzioni per violazioni dei controlli sull'export verso la Cina.", "who": ["Nvidia"]},
+  {"text": "Un giurì americano ha inviato a Nvidia un mandato di comparizione su Megaspeed a dicembre 2025.", "who": ["Nvidia"]},
+  {"text": "Per i tre mesi al 25 ottobre Nvidia ha riportato 65,3 miliardi di utile su 115,8 miliardi di ricavi.", "who": ["Nvidia"]}
+ ],
+ "view": "Si può dire con certezza che Nvidia ha messo per iscritto un rischio di sanzioni e che sapeva dell'inchiesta su Megaspeed da un anno. Non si sa quale sia la portata delle eventuali violazioni, né la cifra delle multe.\n\nLa vicenda tocca il gruppo più importante dell'intelligenza artificiale e i controlli americani sull'export verso la Cina. Da guardare: il rapporto trimestrale rinviato, le udienze al Congresso e la verifica sulle consegne a Taiwan.",
+ "open": [
+  "Quando Nvidia presenterà il rapporto trimestrale rinviato?",
+  "Quali consegne a Taiwan sono sotto verifica e per quale cliente?",
+  "A quanto potrebbero ammontare le sanzioni?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk", "angle": "Lo stipendio, i rischi legali, il mandato su Megaspeed e i conti.", "date": "2026-12-10"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/nvidia-slashes-huang-s-salary-to-1-as-chipmaker-details-mounting-legal-woes", "angle": "Il taglio dello stipendio e i rischi legali in aumento.", "date": "2026-12-10"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/nvidia-ricevuto-mandato-di-comparizione-su-megaspeed-prima-dello-scandalo-huang_3d41699e-7a46-425c-a101-b87e8bb47ae4.html", "angle": "Il mandato di comparizione su Megaspeed precedente allo scandalo.", "date": "2026-12-10"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/10/nvidia-rapporti-megaspeed/", "angle": "La convocazione davanti al giurì un anno fa.", "date": "2026-12-10"}
+ ],
+ "firstSeen": "2026-12-10T07:22:01+01:00",
+ "updated": "2026-12-10T07:22:01+01:00",
+ "change": "",
+ "tags": ["Nvidia", "Intelligenza artificiale", "Stati Uniti"],
+ "themes": ["borse-ia"],
+ "places": ["US", "CN"],
+ "city": {"name": "Santa Clara", "lat": 37.35, "lon": -121.96},
+ "figure": {"value": "1 $", "label": "il nuovo stipendio base di Huang"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-10T07:22:01+01:00", "text": "Prima notizia: Nvidia riduce lo stipendio di Huang a un dollaro e segnala rischi di sanzioni."}
+ ],
+ "prev": "2026-12-09-us-nvidia-megaspeed-accuse-chip-cina"
+}

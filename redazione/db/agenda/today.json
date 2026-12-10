@@ -1,150 +1,20 @@
 {
- "date": "2026-12-09",
- "asOf": "2026-12-09T15:41:11+01:00",
+ "date": "2026-12-10",
+ "asOf": "2026-12-10T07:24:00+01:00",
  "items": [
-  {
-   "time": "02:00",
-   "country": "NZ",
-   "currency": "NZD",
-   "event": "Decisione sui tassi della Reserve Bank of New Zealand",
-   "expected": "3,00%",
-   "previous": "2,75%",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "03:00",
-   "country": "NZ",
-   "currency": "NZD",
-   "event": "Conferenza stampa della Reserve Bank of New Zealand",
-   "expected": "",
-   "previous": "",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "02:30",
-   "country": "CN",
-   "currency": "CNY",
-   "event": "Prezzi al consumo della Cina, novembre, su base annua",
-   "expected": "0,6%",
-   "previous": "0,7%",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "08:00",
-   "country": "DE",
-   "currency": "EUR",
-   "event": "Bilancia commerciale della Germania",
-   "expected": "16,7 mld",
-   "previous": "15,6 mld",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "10:10",
-   "country": "EU",
-   "currency": "EUR",
-   "event": "Intervento della presidente della Bce Christine Lagarde",
-   "expected": "",
-   "previous": "",
-   "actual": "",
-   "impact": "medio"
-  },
-  {
-   "time": "15:45",
-   "country": "CA",
-   "currency": "CAD",
-   "event": "Decisione sui tassi della Bank of Canada",
-   "expected": "2,75%",
-   "previous": "2,50%",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "16:30",
-   "country": "CA",
-   "currency": "CAD",
-   "event": "Conferenza stampa della Bank of Canada",
-   "expected": "",
-   "previous": "",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "16:00",
-   "country": "US",
-   "currency": "USD",
-   "event": "Vendite di case esistenti",
-   "expected": "3,65 mln",
-   "previous": "3,75 mln",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "16:00",
-   "country": "US",
-   "currency": "USD",
-   "event": "Scorte all'ingrosso, dato definitivo, su base mensile",
-   "expected": "0,8%",
-   "previous": "0,9%",
-   "actual": "",
-   "impact": "basso"
-  },
-  {
-   "time": "16:30",
-   "country": "US",
-   "currency": "USD",
-   "event": "Scorte settimanali di petrolio greggio",
-   "expected": "1,5 mln",
-   "previous": "3,3 mln",
-   "actual": "",
-   "impact": "medio"
-  },
-  {
-   "time": "20:00",
-   "country": "US",
-   "currency": "USD",
-   "event": "Decisione sui tassi della Federal Reserve",
-   "expected": "4,00-4,25%",
-   "previous": "3,75-4,00%",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "20:00",
-   "country": "US",
-   "currency": "USD",
-   "event": "Proiezioni economiche della Fed",
-   "expected": "",
-   "previous": "",
-   "actual": "",
-   "impact": "alto"
-  },
-  {
-   "time": "20:30",
-   "country": "US",
-   "currency": "USD",
-   "event": "Conferenza stampa del presidente della Fed Kevin Warsh",
-   "expected": "",
-   "previous": "",
-   "actual": "",
-   "impact": "alto"
-  }
+  {"time": "08:00", "country": "DE", "currency": "EUR", "event": "Prezzi al consumo della Germania, su base mensile", "expected": "-0,5%", "previous": "-0,5%", "actual": "", "impact": "basso"},
+  {"time": "09:30", "country": "CH", "currency": "CHF", "event": "Decisione sui tassi della Banca nazionale svizzera", "expected": "0,00%", "previous": "0,00%", "actual": "", "impact": "alto"},
+  {"time": "10:00", "country": "CH", "currency": "CHF", "event": "Conferenza stampa della Banca nazionale svizzera", "expected": "", "previous": "", "actual": "", "impact": "alto"},
+  {"time": "11:15", "country": "EU", "currency": "EUR", "event": "Riunione dell'Eurogruppo", "expected": "", "previous": "", "actual": "", "impact": "basso"},
+  {"time": "14:30", "country": "US", "currency": "USD", "event": "Prezzi al consumo, su base annua", "expected": "3,7%", "previous": "3,7%", "actual": "", "impact": "alto"},
+  {"time": "14:30", "country": "US", "currency": "USD", "event": "Prezzi al consumo, su base mensile", "expected": "-0,1%", "previous": "0,4%", "actual": "", "impact": "alto"},
+  {"time": "14:30", "country": "US", "currency": "USD", "event": "Prezzi al consumo core, su base annua", "expected": "2,9%", "previous": "2,6%", "actual": "", "impact": "alto"},
+  {"time": "14:30", "country": "US", "currency": "USD", "event": "Prezzi al consumo core, su base mensile", "expected": "0,2%", "previous": "0,3%", "actual": "", "impact": "alto"},
+  {"time": "14:30", "country": "US", "currency": "USD", "event": "Richieste settimanali di sussidi di disoccupazione", "expected": "192 mila", "previous": "181 mila", "actual": "", "impact": "basso"},
+  {"time": "19:01", "country": "US", "currency": "USD", "event": "Asta dei Treasury a 30 anni", "expected": "", "previous": "", "actual": "", "impact": "basso"}
  ],
  "sources": [
-  {
-   "name": "Forex Factory, calendario della settimana",
-   "url": "https://www.forexfactory.com/calendar"
-  },
-  {
-   "name": "CNBC, Trump aide Natalie Harp emailed Fed board members (8 dicembre)",
-   "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
-  },
-  {
-   "name": "Teleborsa, Agenda del 9 dicembre 2026",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-9-dicembre-2026-1_2026-12-09_TLB-BIT.html"
-  }
+  {"name": "Forex Factory, calendario della settimana", "url": "https://www.forexfactory.com/calendar"},
+  {"name": "Teleborsa, Agenda del 10 dicembre 2026", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-10-dicembre-2026-1_2026-12-10_TLB-BIT.html"}
  ]
 }

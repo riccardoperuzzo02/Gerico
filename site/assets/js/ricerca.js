@@ -50,6 +50,19 @@
   ];
 
   // l'indice di tutto quello che si può cercare, fatto una volta quando arrivano i dati
+  // i nomi con cui la gente chiama i titoli, oltre a quello ufficiale dei dati: «mps» trova Banca Monte dei Paschi,
+  // «google» Alphabet, «facebook» Meta. Per simbolo di Yahoo Finance; quelli fino a quattro lettere valgono come sigle
+  const DETTI = {
+    "BMPS.MI": "mps monte paschi", "ISP.MI": "intesa", "G.MI": "assicurazioni generali", "PST.MI": "poste", "TIT.MI": "tim telecom",
+    "STLAM.MI": "fiat", "STMMI.MI": "stm st micro", "BAMI.MI": "bpm", "INW.MI": "inwit", "FBK.MI": "fineco", "BMED.MI": "mediolanum",
+    "GOOGL": "google", "GOOG": "google", "META": "facebook instagram whatsapp", "BRK-B": "berkshire buffett", "JPM": "jp morgan",
+    "XOM": "exxon esso", "JNJ": "johnson", "PG": "procter", "KO": "coca cola cocacola", "PM": "philip morris marlboro", "LLY": "lilly",
+    "BAC": "bofa", "MBG.DE": "mercedes daimler", "VOW3.DE": "vw volkswagen", "DTE.DE": "telekom", "MUV2.DE": "munich re monaco",
+    "DHL.DE": "dhl poste tedesche", "EOAN.DE": "eon", "MC.PA": "louis vuitton moet lvmh", "OR.PA": "loreal oreal", "EL.PA": "luxottica essilor",
+    "RMS.PA": "hermes", "GLE.PA": "socgen", "KER.PA": "gucci", "HSBA.L": "hsbc", "BATS.L": "bat", "BA.L": "bae", "LSEG.L": "borsa di londra",
+    "IAG.L": "iag british airways", "HEIA.AS": "heineken", "PHIA.AS": "philips"
+  };
+
   G.ricercaIndice = (d) => {
     const L = G.L, ix = { titoli: [], strumenti: [], societa: [], agenda: [], glossario: [], sezioni: [] };
     const indici = (d && d.indici) || {};
@@ -58,7 +71,8 @@
       if (!x || !Array.isArray(x.items)) return;
       x.items.forEach((s) => {
         if (!s || !s.s || !s.n) return;
-        ix.titoli.push({ testo: norm(s.n), sigle: sigle(s.t, s.s), w: +s.w || 0,
+        const detti = DETTI[s.s] || "";
+        ix.titoli.push({ testo: norm(s.n + " " + detti), sigle: sigle(s.t, s.s, ...detti.split(" ").filter((w) => /^[a-z]{2,4}$/.test(w))), w: +s.w || 0,
           riga: { tipo: "titolo", id: code + ":" + s.s, nome: s.n, sotto: (s.t || s.s) + " · " + (x.index || code), valore: numero(s.p), cambio: numero(s.c), cur: x.cur || "", rif: { code, sym: s.s } } });
       });
     });

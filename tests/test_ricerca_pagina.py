@@ -356,3 +356,15 @@ def test_cercando_il_ticker_escono_anche_le_notizie_del_titolo(browser, base):
     expect(notizie).to_have_count(1, timeout=4000)
     expect(pg.locator("#tq-l [role=option]").filter(has_text="Un'altra notizia")).to_have_count(0)
     pg.context.close()
+
+
+def test_i_titoli_si_trovano_anche_con_il_nome_di_tutti_i_giorni(browser, base):
+    # MPS, Google, Facebook, JP Morgan, Louis Vuitton: i nomi con cui la gente chiama i titoli, non solo quelli ufficiali
+    pg = apri(browser, base, 1280, rotte=ROTTE)
+    pronto(pg)
+    for scritto, atteso in (("mps", "Monte dei Paschi"), ("google", "Alphabet"), ("facebook", "Meta Platforms"),
+                            ("jp morgan", "JPMorgan"), ("louis vuitton", "LVMH"), ("intesa", "Intesa Sanpaolo"), ("mercedes", "Mercedes-Benz")):
+        pg.fill("#tq", "")
+        pg.fill("#tq", scritto)
+        expect(pg.locator("#tq-l [role=option]").first).to_contain_text(atteso, timeout=5000)
+    pg.context.close()

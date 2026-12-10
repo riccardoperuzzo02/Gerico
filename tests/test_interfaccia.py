@@ -109,7 +109,7 @@ def test_il_contatto_del_sito_e_redazione_non_l_email_personale():
 
 
 def test_prima_pagina_piu_pulita(browser, base):
-    # 10 dicembre: il blu reale, le etichette in parole normali (il maiuscoletto resta solo all'occhiello della sezione),
+    # 10 dicembre: il navy profondo, le etichette in parole normali (il maiuscoletto resta solo all'occhiello della sezione),
     # più spazio fra le storie
     ctx = browser.new_context(color_scheme="light", viewport={"width": 390, "height": 800})
     pg = ctx.new_page()
@@ -127,7 +127,25 @@ def test_prima_pagina_piu_pulita(browser, base):
       };
     }""")
     ctx.close()
-    assert v["brand"] in ("rgb(19, 45, 140)", "oklch(0.35 0.16 266)"), v["brand"]
+    assert v["brand"] in ("rgb(15, 34, 94)", "oklch(0.28 0.11 266)"), v["brand"]
     assert v["ultim"] == "none" and v["edizione"] == "none", v
     assert v["occhiello"] == "uppercase", v
     assert v["spazio"] >= 30, v
+
+
+def test_terminal_senza_filo_sopra_i_primi_riquadri(browser, base):
+    # il filo chiaro sta sopra ogni riquadro del Terminal, ma non sopra il primo (al telefono) o i primi due affiancati
+    # (al computer): lì sopra c'è già il riquadro dei prezzi in diretta
+    def fili(larg):
+        ctx = browser.new_context(viewport={"width": larg, "height": 900})
+        pg = ctx.new_page()
+        pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+        pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+        pg.goto(base + "/terminal.html")
+        pg.wait_for_function("() => window.G && document.readyState === 'complete'", timeout=5000)
+        v = pg.evaluate("() => Object.fromEntries(['map-panel', 'p-agenda', 'p-grafici'].map(id => [id, getComputedStyle(document.getElementById(id), '::before').display]))")
+        ctx.close()
+        return v
+    tel, pc = fili(390), fili(1280)
+    assert tel["map-panel"] == "none" and tel["p-agenda"] != "none", tel
+    assert pc["map-panel"] == "none" and pc["p-agenda"] == "none" and pc["p-grafici"] != "none", pc

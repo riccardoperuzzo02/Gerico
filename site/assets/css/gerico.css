@@ -1410,8 +1410,8 @@ html[data-vt]::view-transition-old(root), html[data-vt]::view-transition-new(roo
 }
 html.nuova {
   --serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --navy: #132D8C;
-  --accent: var(--navy); --accent-2: #0D216A; --on-accent: #FFFFFF;
+  --navy: #0F225E;
+  --accent: var(--navy); --accent-2: #0A1846; --on-accent: #FFFFFF;
   --group: #FFFFFF; --cell: #FFFFFF; --fill: #E7E8EC; --raised: #FFFFFF;
   --ink: #121D36; --ink-2: #26314A; --ink-3: #3A4560; --muted: #5F6780;
   --hair: rgba(16, 24, 44, 0.09); --press: rgba(16, 24, 44, 0.06);
@@ -1810,7 +1810,7 @@ html:not([lang="en"]) [data-only="en"], html[lang="en"] [data-only="it"] { displ
    Come nelle prime pagine dei quotidiani: sopra l'immagine (la mappa del luogo della notizia, disegnata da GERICO),
    poi l'occhiello, il titolo e la firma della redazione con «IA». Sul telefono l'apertura ha l'immagine larga e le altre
    storie una miniatura accanto al titolo; sul computer ogni scheda ha l'immagine in alto */
-.media { position: relative; margin: 0; background: var(--navy, #132D8C); }
+.media { position: relative; margin: 0; background: var(--navy, #0F225E); }
 .media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 @media (prefers-reduced-motion: no-preference) {
   .media img { opacity: 0; transition: opacity 420ms cubic-bezier(0.32, 0.72, 0, 1); }
@@ -2695,7 +2695,7 @@ html.nuova .fonti-t, .fonti-t { margin-bottom: 16px; font-size: 0.8125rem; lette
 html.nuova .fonti { border-radius: 0 !important; }
 
 /* ---------- il numero della notizia al posto della mappa (economia, mercati, tecnologia) ---------- */
-.media.cifra { display: grid; place-items: center; aspect-ratio: 16 / 9; margin: 0; background: var(--accent, #132D8C); color: var(--on-accent, #FFFFFF); container-type: size; overflow: hidden; }
+.media.cifra { display: grid; place-items: center; aspect-ratio: 16 / 9; margin: 0; background: var(--accent, #0F225E); color: var(--on-accent, #FFFFFF); container-type: size; overflow: hidden; }
 .cf-in { display: grid; gap: 3cqh; justify-items: center; padding: 6cqh 6cqw; text-align: center; }
 .cf-v { font-family: var(--serif, inherit); font-size: 34cqh; font-weight: 600; line-height: 0.95; letter-spacing: -0.03em; white-space: nowrap; font-variant-numeric: lining-nums; }
 .cf-v.lungo { font-size: 26cqh; }
@@ -2949,7 +2949,7 @@ html[lang="en"] .gl-v { order: var(--en, 0); }
   background: linear-gradient(var(--gl-hl), var(--gl-hl)) no-repeat 0 92% / 0% 0.42em;
   transition: background-size 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
-:root { --gl-hl: rgba(19, 45, 140, 0.14); }
+:root { --gl-hl: rgba(15, 34, 94, 0.15); }
 html[data-theme="dark"], body.term { --gl-hl: rgba(160, 190, 255, 0.24); }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) { --gl-hl: rgba(160, 190, 255, 0.24); } }
 .gl-w.gl-su, .gl-w:focus-visible, .gl-a:focus-visible { background-size: 100% 0.42em; }
@@ -2959,7 +2959,7 @@ html[data-theme="dark"], body.term { --gl-hl: rgba(160, 190, 255, 0.24); }
 .gl-nota {
   --freccia: 50%;
   position: absolute; z-index: 70; box-sizing: border-box; padding: 13px 16px 12px; border-radius: 14px;
-  background: var(--navy, #132D8C); color: #FFFFFF; box-shadow: 0 14px 36px rgba(10, 20, 40, 0.24), 0 2px 6px rgba(10, 20, 40, 0.12);
+  background: var(--navy, #0F225E); color: #FFFFFF; box-shadow: 0 14px 36px rgba(10, 20, 40, 0.24), 0 2px 6px rgba(10, 20, 40, 0.12);
   font-family: var(--sans); text-align: left; cursor: pointer;
   opacity: 0; transform: translateY(8px) scale(0.96); transform-origin: var(--freccia) calc(100% + 8px);
   transition: opacity 150ms ease, transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -2990,7 +2990,7 @@ html[data-theme="dark"] .gl-nota, body.term .gl-nota { background: #E9EEF7; colo
 @media (hover: hover) {
   .pagina-s .gl-a::after {
     content: attr(data-d); position: absolute; left: -10px; right: -10px; z-index: 5; margin-top: -10px; padding: 12px 15px;
-    border-radius: 14px; background: var(--navy, #132D8C); color: #FFFFFF; box-shadow: 0 14px 36px rgba(10, 20, 40, 0.24);
+    border-radius: 14px; background: var(--navy, #0F225E); color: #FFFFFF; box-shadow: 0 14px 36px rgba(10, 20, 40, 0.24);
     font-family: var(--sans); font-size: 0.9375rem; font-weight: 400; line-height: 1.5; text-align: left; white-space: normal;
     opacity: 0; transform: translateY(calc(-100% + 8px)) scale(0.98); transform-origin: 50% 100%; pointer-events: none;
     transition: opacity 150ms ease, transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -3390,8 +3390,8 @@ body.term .art-fonti-l { color: var(--t-ink); }
   border: 1px solid rgb(0 0 0 / 0.1); border-radius: 14px; background: var(--group, #fff); color: var(--ink); text-decoration: none;
   transition: background-color var(--t-2, 160ms) var(--ease, ease), transform var(--t-2, 160ms) var(--ease, ease);
 }
-.pz-card::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 3px; border-radius: 0 3px 3px 0; background: var(--accent, #132D8C); }
-.pz-k { font-family: var(--sans); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent, #132D8C); }
+.pz-card::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 3px; border-radius: 0 3px 3px 0; background: var(--accent, #0F225E); }
+.pz-k { font-family: var(--sans); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent, #0F225E); }
 .pz-t { font-family: var(--serif, Georgia, serif); font-size: 1.375rem; font-weight: 600; line-height: 1.22; letter-spacing: -0.005em; }
 .pz-s { font-family: var(--serif, Georgia, serif); font-size: 1rem; line-height: 1.45; color: var(--muted); }
 .pz-m { margin-top: 2px; font-family: var(--sans); font-size: 0.75rem; color: var(--muted); }
@@ -3610,10 +3610,16 @@ html.nuova .ad-mie-l li { border-radius: 0 !important; }
 .sk-n:not(:empty) { margin: 0 0 6px; }
 .sk-fonte { margin: 12px 0 0; font-size: 0.8125rem; color: var(--t-ink-3, var(--muted)); }
 
-/* ---------- più pulito (10 dicembre): il blu reale, meno maiuscolo, più aria ---------- */
-/* il blu: più profondo e più saturo del navy di prima, sul bianco 11,8:1 (riserva in esadecimale sopra, in --navy) */
+/* ---------- più pulito (10 dicembre): un navy profondo, meno maiuscolo, più aria ---------- */
+/* il blu: navy più profondo e un filo più ricco del primo (#1B2F5B), sul bianco 14,9:1 (riserva in esadecimale sopra, in --navy) */
 @supports (color: oklch(0 0 0)) {
-  html.nuova { --navy: oklch(0.35 0.16 266); --accent-2: oklch(0.29 0.13 266); }
+  html.nuova { --navy: oklch(0.28 0.11 266); --accent-2: oklch(0.23 0.09 266); }
+}
+/* Terminal: niente filo sopra il primo riquadro (al computer, il primo di ogni colonna): sopra c'è già il riquadro dei prezzi */
+html.nuova body.term .t-board > .t-panel:nth-child(1 of .t-panel:not([hidden]))::before { display: none; }
+@media (min-width: 1000px) {
+  html.nuova body.term .t-board > .t-l:nth-child(1 of .t-l:not([hidden]))::before,
+  html.nuova body.term .t-board > .t-r:nth-child(1 of .t-r:not([hidden]))::before { display: none; }
 }
 /* le etichette in parole normali: il maiuscoletto spaziato resta solo all'occhiello della sezione (.k-sec, .s-occhiello) */
 html.nuova .ultim-l, html.nuova .home .edition-sub, html.nuova .mk-tabs > button, html.nuova .tk-h, html.nuova .tk-h b, html.nuova .tk-ev-l,

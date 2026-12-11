@@ -1,7 +1,56 @@
 {
  "code": "DE",
- "asOf": "2026-12-11T17:17:42+00:00",
+ "asOf": "2026-12-11T19:17:36+00:00",
  "items": [
+  {
+   "source": "Tagesschau",
+   "title": "\"Freedom Day\": Initiative kauft deutschlandweit Schwarzfahrer frei",
+   "desc": "Die Initiative \"Freiheitsfonds\" hat die Geldstrafen von bundesweit etwa 100 Menschen bezahlt, die wegen Schwarzfahrens in Haft sitzen. Jedes Jahr landen deshalb etwa 9.000 Menschen im Gefängnis. Von Steven Hartig.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/schwarzfahren-haftstrafe-100.html",
+   "at": "2026-12-11T18:55:34+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Klingbeil kandidiert nicht wieder als SPD-Chef",
+   "desc": "SPD-Chef Lars Klingbeil will künftig nicht mehr an der Spitze der Partei stehen. Er werde auf dem Parteitag im Januar nicht erneut für den Vorsitz kandidieren und habe sich das \"gründlich überlegt\", sagte der Vizekanzler.",
+   "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html",
+   "at": "2026-12-11T18:45:03+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Krieg gegen die Ukraine: Putin stimmt laut Trump zwei Feuerpausen über den Jahreswechsel zu",
+   "desc": "Wladimir Putin stimmt laut Donald Trump Feuerpausen über den Jahreswechsel zu. Bei einem russischen Angriff in Saporischschja sterben 25 Menschen. Das Liveblog",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "at": "2026-12-11T18:31:12+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Matthias Büttner: AfD in Sachsen-Anhalt fordert Verfassungsschutz-Unterlagen an",
+   "desc": "Die AfD in Sachsen-Anhalt gilt als gesichert rechtsextrem. Nun will sich der neue Innenminister Michael Büttner die Akten zur Einstufung seiner Partei genau ansehen.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/matthias-buettner-afd-innenminister-sachsen-anhalt-verfassungsschutz",
+   "at": "2026-12-11T18:21:35+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Zentralrat der Juden: Präsident Schuster kritisiert antisemitische Äußerungen der AfD",
+   "desc": "Der AfD-Chef attackiert den jüdischen Publizisten Michel Friedman, andere in der AfD lästern über »Berufsjuden«. Unter Jüdinnen und Juden wächst die Sorge.",
+   "url": "https://www.spiegel.de/politik/deutschland/zentralrat-der-juden-praesident-schuster-kritisiert-antisemitische-aeusserungen-der-afd-a-8754e320-4973-4ae3-b3ce-82b4cf4307dc",
+   "at": "2026-12-11T18:15:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Beamte in Sachsen-Anhalt: »Es ist ein bisschen wie in der DDR«",
+   "desc": "Seit die AfD die Macht in Sachsen-Anhalt hat, herrsche in den Ministerien das Misstrauen, sagen Beamte. Mit wem kann man offen reden? Und wie leistet man Widerstand?",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/beamte-sachsen-anhalt-afd-machtwechsel-veraenderung",
+   "at": "2026-12-11T18:13:52+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Sachsen-Anhalt: Staatssekretärin in Siegmunds Regierung tritt Amt nicht an",
+   "desc": "Flora Höner zu Altenschildesche sollte Staatssekretärin für Landwirtschaft in Ulrich Siegmunds Kabinett werden. Doch der Posten konnte nicht wie geplant besetzt werden.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/flora-hoener-zu-altenschildesche-afd-sachsen-anhalt-ulrich-siegmund",
+   "at": "2026-12-11T17:18:42+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "EU-Gipfel: Und wieder muss Europa warten",
@@ -15,13 +64,6 @@
    "desc": "Gadi Eisenkot löst Benjamin Netanjahu als Ministerpräsident in Israel ab. Wie viel kann er verändern? Und: Wird Tanken wirklich günstiger?",
    "url": "https://www.zeit.de/politik/2026-12/gadi-eisenkot-premierminister-israel-nachrichtenpodcast",
    "at": "2026-12-11T17:15:55+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Klingbeil kandidiert nicht wieder als SPD-Chef",
-   "desc": "SPD-Chef Lars Klingbeil will künftig nicht mehr an der Spitze der Partei stehen. Er werde auf dem Parteitag im Januar nicht erneut für den Vorsitz kandidieren und habe sich das \"gründlich überlegt\", sagte der Vizekanzler.",
-   "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html",
-   "at": "2026-12-11T16:53:08+00:00"
   },
   {
    "source": "Die Zeit",
@@ -109,13 +151,6 @@
   },
   {
    "source": "Die Zeit",
-   "title": "Krieg gegen die Ukraine: 20 Tote bei russischem Angriff auf Stadtbus in Saporischschja",
-   "desc": "Ein russischer Angriff auf einen Bus hat in der ukrainischen Stadt Saporischschja 20 Menschen getötet. In Kyjiw explodiert ein Auto, vier Menschen sterben. Das Liveblog",
-   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-   "at": "2026-12-11T14:57:23+00:00"
-  },
-  {
-   "source": "Die Zeit",
    "title": "Hausausweis im Bundestag: Bundestag darf Zugang für AfD-Mitarbeiter einschränken",
    "desc": "Die Bundestagsverwaltung hatte einem Mitarbeiter wegen Russlandkontakten und rechtsextremen Positionen keinen Hausausweis ausgestellt. Ein Gericht bestätigte den Vorgang.",
    "url": "https://www.zeit.de/politik/deutschland/2026-12/hausausweis-bundestag-mitarbeiter-russland-verwaltungsgericht-gxe",
@@ -171,32 +206,11 @@
    "at": "2026-12-11T11:45:00+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Péter Magyar: Ungarns Geheimdienst soll heutigen Regierungschef ausgespäht haben",
-   "desc": "Während seines Wahlkampfs gegen Viktor Orbán soll Péter Magyar vom Inlandsgeheimdienst überwacht worden sein. Der Premier spricht von einem »Verbrechen gegen den Staat«.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/peter-magyar-ungarn-geheimdienst-ueberwachung-viktor-orban-gxe",
-   "at": "2026-12-11T11:43:56+00:00"
-  },
-  {
    "source": "Tagesschau",
    "title": "Bundestag beschließt schwarz-rote Pflegereform",
    "desc": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
    "at": "2026-12-11T11:27:09+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Ukraine-Verhandlungen: Warum alles an Russland hängt",
-   "desc": "Die Verhandlungsführer der USA und Europas sind sich so einig wie lange nicht. Und doch kommen Gespräche über einen Frieden in der Ukraine kaum voran – wegen Putin.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/ukraine-verhandlungen-frieden-russland-usa-wolodymyr-selenskyj",
-   "at": "2026-12-11T11:20:37+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Frankreich: Frankreichs Regierung übersteht erstes Misstrauensvotum",
-   "desc": "Im Streit um den Haushalt entziehen Teile der Nationalversammlung der französischen Regierung das Vertrauen. Sie stürzt nicht, aber ihr drohen weitere Misstrauensvoten.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/misstrauensvotum-frankreich-minderheitsregierung-sebastien-lecornu-gxe",
-   "at": "2026-12-11T11:07:19+00:00"
   },
   {
    "source": "Tagesschau",
@@ -267,27 +281,6 @@
    "desc": "Lars Klingbeil erwägt nach Informationen des ARD-Hauptstadtstudios einen Rückzug vom SPD-Parteivorsitz und hat Bremens Bürgermeister Bovenschulte als möglichen Nachfolger angesprochen. Von Moritz Rödle.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
    "at": "2026-12-10T19:37:24+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
-   "desc": "Aus Sicht des rheinland-pfälzischen Landeschefs Schnieder sollten Ministerpräsidentenkonferenzen mit AfD-Beteiligung nicht normal werden. Deshalb müsse \"ordentliche Politik für die Menschen\" gemacht werden, fordert er in den tagesthemen.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html",
-   "at": "2026-12-10T18:53:39+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Kann die AfD die Medienstaatsverträge kündigen?",
-   "desc": "Die AfD-Fraktion in Sachsen-Anhalt hat beantragt, mehrere Staatsverträge zum Rundfunk zu kündigen. Ein Überblick über das mögliche Verfahren, Fristen und Grenzen. Von Frank Bräutigam.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html",
-   "at": "2026-12-10T18:20:12+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Friedrich Merz: Ministerpräsidentenkonferenz mit Ulrich Siegmund war »normal und unnormal«",
-   "desc": "Ulrich Siegmund ist der erste Ministerpräsident der AfD in Deutschland. In der ersten gemeinsamen Runde mit den Ländern war der Umgang professionell, nur ein Thema sorgte für Diskussionen.",
-   "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-ministerpraesidentenkonferenz-mit-ulrich-siegmund-war-normal-und-unnormal-a-360be34e-3378-4dcc-9ec8-f3e6243a756a",
-   "at": "2026-12-10T18:11:00+00:00"
   }
  ]
 }

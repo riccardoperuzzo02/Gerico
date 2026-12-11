@@ -1,0 +1,39 @@
+{
+ "title": "Ucraina: missili russi su Kiev, due morti e sei feriti alla periferia",
+ "section": "mondo",
+ "rank": 6,
+ "status": "live",
+ "summary": "Secondo le autorità ucraine l'attacco ha distrutto due case a Buchansky. Altre notizie dicono che sarebbe stata colpita un'infrastruttura chiave della capitale.",
+ "article": "Un attacco russo alla periferia di Kiev ha ucciso due persone e ne ha ferite sei, secondo le autorità ucraine. Timur Tkachenko, capo dell'amministrazione militare della capitale, dice che nell'area di Buchansky sono state distrutte e incendiate due case private.\n\nDurante lo spegnimento dell'incendio i soccorritori hanno estratto un uomo nato nel 1990, che riceve cure mediche. Le sue condizioni sono ancora in corso di accertamento. Il bilancio di morti e feriti viene dalle autorità e dai media ucraini e non ha avuto altre conferme.\n\nGiovedì sera la capitale era stata colpita anche da missili balistici russi: un primo attacco intorno alle 20:00 e una seconda ondata verso le 20:50, ora locale. Secondo le prime notizie sarebbe stata danneggiata un'infrastruttura chiave, e altre fonti parlano del ponte Yuzhny. Non è chiaro se i due episodi siano lo stesso attacco. La notte è stato colpito anche lo stabilimento Makarov a Dnipro, secondo le prime informazioni.\n\nSul piano diplomatico, Emmanuel Macron ha concordato con Volodymyr Zelensky una riunione a Parigi della coalizione per la difesa antimissile balistica, in programma mercoledì. Zelensky dovrebbe essere a Parigi il 16 dicembre; i colloqui, inizialmente previsti per il 10, erano stati rinviati.\n\nLa centrale nucleare di Zaporizhzhia ha perso di nuovo l'alimentazione esterna, quattro giorni dopo la fine delle riparazioni. Il direttore generale dell'Aiea, Rafael Grossi, ha detto che la fornitura elettrica è «estremamente vulnerabile».",
+ "facts": [
+  {"text": "Un attacco russo a Buchansky, alla periferia di Kiev, ha ucciso due persone e ne ha ferite sei.", "who": ["Timur Tkachenko", "ANSA"]},
+  {"text": "Due case private sono state distrutte e incendiate.", "who": ["Timur Tkachenko"]},
+  {"text": "Giovedì sera missili balistici russi hanno colpito Kiev in due ondate, alle 20:00 e alle 20:50.", "who": ["Kyiv Independent"]},
+  {"text": "La riunione della coalizione sulla difesa antimissile si terrà a Parigi mercoledì.", "who": ["Reuters", "Kyiv Independent"]},
+  {"text": "La centrale di Zaporizhzhia ha perso di nuovo l'alimentazione esterna.", "who": ["Kyiv Independent"]}
+ ],
+ "view": "Si può dire con certezza che la capitale è stata colpita e che ci sono vittime. Resta incerto quale infrastruttura sia stata danneggiata e se gli attacchi della sera e della mattina siano collegati.\n\nL'attacco arriva a pochi giorni dall'incontro di Parigi sulla difesa antimissile, che è il tema su cui Kiev chiede più aiuto. Da guardare: gli esiti della riunione e le notizie sulla rete elettrica.",
+ "open": [
+  "Quale infrastruttura è stata colpita a Kiev e con quali danni?",
+  "L'attacco di Buchansky è lo stesso della sera di giovedì?",
+  "Quando sarà ripristinata la linea elettrica della centrale di Zaporizhzhia?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/attacco-russo-su-periferia-di-kiev-due-morti-e-sei-feriti_0017175d-7ef8-4516-94dd-5f12223d1750.html", "angle": "Il bilancio dell'attacco a Buchansky e la versione dell'amministrazione militare di Kiev.", "date": "2026-12-11"},
+  {"name": "Kyiv Independent", "kind": "quotidiano online", "country": "Ucraina", "area": "Ucraina e Russia", "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/", "angle": "Gli attacchi con missili balistici di giovedì sera e le notizie su Zaporizhzhia e Parigi.", "date": "2026-12-10"}
+ ],
+ "firstSeen": "2026-12-11T07:23:30+01:00",
+ "updated": "2026-12-11T07:23:30+01:00",
+ "change": "",
+ "tags": ["Ucraina", "Russia", "Difesa"],
+ "themes": ["ucraina"],
+ "places": ["UA", "RU"],
+ "city": {"name": "Kiev", "lat": 50.45, "lon": 30.52},
+ "figure": {"value": "2 morti", "label": "il bilancio dell'attacco a Buchansky secondo le autorità"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-11T07:23:30+01:00", "text": "Prima notizia: missili russi su Kiev, due morti alla periferia."}
+ ],
+ "prev": "2026-12-10-ua-chernihiv-drone-centro-commerciale"
+}

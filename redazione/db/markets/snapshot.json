@@ -1,19 +1,43 @@
 {
- "asOf": "2026-12-10T18:46:38+01:00",
- "label": "Chiusura delle Borse europee",
- "summary": "Le Borse europee chiudono in ampio ribasso, in linea con Wall Street e con i timori su intelligenza artificiale e inflazione Usa: Francoforte perde l'1,5% e Milano l'1,32%. Lo spread Btp-Bund sale a 102 punti e il gas sale del 3%, a 78 euro al megawattora.",
+ "asOf": "2026-12-11T07:27:03+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
+ "summary": "Wall Street ha chiuso giovedì in forte ribasso, con il Dow Jones a -3,1% e lo S&P 500 a -2,9%, tra timori sull'intelligenza artificiale, inflazione Usa al 3,7% e tassi più alti. I future di venerdì sono ancora in calo, il petrolio scende e le Borse europee avevano già perso oltre l'1%.",
  "classes": [
   {
    "key": "indici",
    "label": "Indici",
    "items": [
     {
+     "name": "Dow Jones",
+     "chg": -3.1,
+     "value": "n.d.",
+     "note": "New York, chiusura di giovedì 10 dicembre; il peggior giorno da inizio novembre",
+     "why": "Pesano i timori sull'intelligenza artificiale, l'inflazione al 3,7% e il rialzo dei tassi della Fed.",
+     "story": "2026-12-11-eu-wall-street-ribasso-ia-inflazione-fed"
+    },
+    {
+     "name": "S&P 500",
+     "chg": -2.9,
+     "value": "n.d.",
+     "note": "New York, chiusura di giovedì 10 dicembre",
+     "why": "Vendite diffuse sui titoli legati all'intelligenza artificiale.",
+     "story": "2026-12-11-eu-wall-street-ribasso-ia-inflazione-fed"
+    },
+    {
+     "name": "Nasdaq Composite",
+     "chg": -3,
+     "value": "n.d.",
+     "note": "New York, chiusura di giovedì 10 dicembre",
+     "why": "Nscale ha sospeso un centro dati legato ad Anthropic e Nvidia è vicina al minimo del 2026.",
+     "story": "2026-12-11-eu-wall-street-ribasso-ia-inflazione-fed"
+    },
+    {
      "name": "Ftse Mib",
      "chg": -1.32,
      "value": "n.d.",
      "note": "Milano, chiusura di giovedì 10 dicembre",
      "why": "Pesano i timori su intelligenza artificiale e inflazione Usa.",
-     "story": "2026-12-10-eu-borse-tokyo-fed-petrolio-82-dollari"
+     "story": ""
     },
     {
      "name": "Dax",
@@ -28,7 +52,7 @@
      "chg": -1.3,
      "value": "n.d.",
      "note": "Parigi, chiusura di giovedì 10 dicembre",
-     "why": "Ribasso in linea con Wall Street.",
+     "why": "",
      "story": ""
     },
     {
@@ -54,33 +78,9 @@
      "note": "Madrid, chiusura di giovedì 10 dicembre",
      "why": "",
      "story": ""
-    },
-    {
-     "name": "Nikkei 225",
-     "chg": 0.47,
-     "value": "n.d.",
-     "note": "Tokyo, alle 03:50 di giovedì 10 dicembre; in apertura +1,7%",
-     "why": "Dopo la decisione della Fed.",
-     "story": "2026-12-10-eu-borse-tokyo-fed-petrolio-82-dollari"
-    },
-    {
-     "name": "Shanghai Composite",
-     "chg": 0.92,
-     "value": "n.d.",
-     "note": "Shanghai, apertura pomeridiana di giovedì 10 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Hang Seng",
-     "chg": -0.5,
-     "value": "n.d.",
-     "note": "Hong Kong, alle 06:20 di giovedì 10 dicembre",
-     "why": "",
-     "story": ""
     }
    ],
-   "note": "Nessun dato verificato sulla chiusura di Wall Street di mercoledì."
+   "note": "In Asia stamattina la maggior parte dei mercati è in calo, con Kospi e Taiwan tra i più colpiti, ma senza le percentuali verificate."
   },
   {
    "key": "azioni",
@@ -98,30 +98,23 @@
      "note": "Chiusura di giovedì 10 dicembre",
      "why": "Era a 99 punti alla chiusura di mercoledì.",
      "story": ""
-    },
-    {
-     "name": "Btp 10 anni",
-     "value": "4,16%",
-     "note": "Rendimento, verso le 13:00 di giovedì 10 dicembre",
-     "why": "Stabile.",
-     "story": ""
     }
    ],
-   "note": "Nessun dato verificato sui rendimenti di Bund e Treasury in questo aggiornamento."
+   "note": "Nessun dato verificato sui rendimenti di Btp, Bund e Treasury in questo aggiornamento."
   },
   {
    "key": "valute",
    "label": "Valute",
    "items": [
     {
-     "name": "EUR/USD",
-     "value": "1,0863",
-     "note": "Verso le 13:00 di giovedì 10 dicembre; nel pomeriggio l'euro è sceso ancora sul dollaro",
-     "why": "Euro debole sul dollaro dopo la Fed.",
+     "name": "USD/JPY",
+     "value": "161,5",
+     "note": "Venerdì 11 dicembre mattina",
+     "why": "Le autorità giapponesi hanno avvertito contro movimenti eccessivi dello yen.",
      "story": ""
     }
    ],
-   "note": ""
+   "note": "Nessun dato verificato sul cambio euro-dollaro in questo aggiornamento."
   },
   {
    "key": "materie",
@@ -129,19 +122,17 @@
    "items": [
     {
      "name": "Brent",
-     "chg": 0.4,
-     "value": "circa 90 $",
-     "note": "Verso le 13:00 di giovedì 10 dicembre",
-     "why": "",
-     "story": ""
+     "value": "circa 88 $",
+     "note": "Venerdì 11 dicembre mattina",
+     "why": "Scende sulle attese di una distensione nel conflitto con l'Iran.",
+     "story": "2026-12-11-eu-wall-street-ribasso-ia-inflazione-fed"
     },
     {
      "name": "Wti",
-     "chg": 0.33,
-     "value": "82,3 $",
-     "note": "Verso le 13:00 di giovedì 10 dicembre",
-     "why": "Chiusura di mercoledì a 82,01 dollari.",
-     "story": "2026-12-10-eu-borse-tokyo-fed-petrolio-82-dollari"
+     "value": "circa 80 $",
+     "note": "Venerdì 11 dicembre mattina",
+     "why": "",
+     "story": ""
     },
     {
      "name": "Gas TTF",
@@ -163,6 +154,10 @@
  ],
  "sources": [
   {
+   "name": "CNBC, Stock futures dip after Thursday's broad sell-off (11 dicembre)",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
+  {
    "name": "ANSA, Borsa: l'Europa conclude in ampio ribasso, Francoforte -1,5% (10 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-leuropa-conclude-in-ampio-ribasso-francoforte-15_5a5faeb2-ffa7-4653-8b1e-ec575ca1c34c.html"
   },
@@ -177,10 +172,6 @@
   {
    "name": "ANSA, Il gas in aumento (+3%) a 78 euro al Megawattora (10 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/il-gas-in-aumento-3-a-78-euro-al-megawattora_e02eb0f3-f0b0-4458-ac1a-37c9d563ace4.html"
-  },
-  {
-   "name": "ANSA, Il petrolio chiude in calo a New York a 82,01 dollari (9 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/09/il-petrolio-chiude-in-calo-a-new-york-a-8201-dollari_666ddbc4-5862-47c9-ba7f-c7a3491e1303.html"
   }
  ]
 }

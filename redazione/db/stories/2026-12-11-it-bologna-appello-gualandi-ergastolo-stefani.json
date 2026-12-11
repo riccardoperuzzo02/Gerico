@@ -1,0 +1,36 @@
+{
+ "title": "Bologna: confermato in appello l'ergastolo all'ex comandante dei vigili Gualandi",
+ "section": "italia",
+ "rank": 10,
+ "status": "live",
+ "summary": "La Corte d'assise d'appello ha ritenuto volontario l'omicidio della collega Sofia Stefani, uccisa nel maggio 2024 con la pistola di servizio. La sentenza non è definitiva.",
+ "article": "La Corte d'assise d'appello di Bologna ha confermato l'ergastolo per Giampiero Gualandi, 65 anni, ex comandante della polizia locale di Anzola dell'Emilia, condannato per l'omicidio volontario della collega Sofia Stefani. La corte ha accolto la richiesta della procura generale e ha confermato la sentenza di primo grado.\n\nLa pena è per omicidio volontario aggravato dal legame affettivo, per la relazione che Gualandi aveva avuto con la vittima. Stefani, 33 anni, fu uccisa il 16 maggio 2024 con un colpo della pistola d'ordinanza di Gualandi nel suo ufficio, nella sede della polizia locale.\n\nGualandi sostiene che il colpo sia partito per sbaglio durante una colluttazione, mentre maneggiava o puliva l'arma. I giudici di primo grado e quelli d'appello hanno respinto questa versione e hanno riconosciuto che l'atto fu volontario. Prima della sentenza Gualandi ha fatto dichiarazioni spontanee ai giudici popolari. Ha scritto che «la responsabilità della morte di Sofia è mia», ha chiesto scusa ai genitori e ha detto di non poter accettare di essere accusato di averla uccisa volontariamente.\n\nLa sentenza è di secondo grado e non è definitiva: resta la possibilità di ricorrere in Cassazione. Le fonti non indicano se la difesa lo farà.",
+ "facts": [
+  {"text": "La Corte d'assise d'appello di Bologna ha confermato l'ergastolo per Giampiero Gualandi.", "who": ["Il Post", "Open"]},
+  {"text": "Stefani fu uccisa il 16 maggio 2024 con la pistola d'ordinanza di Gualandi nella sede della polizia locale.", "who": ["Open", "Il Post"]},
+  {"text": "Gualandi sostiene che il colpo sia partito accidentalmente durante una colluttazione.", "who": ["Il Post", "Open"]},
+  {"text": "I giudici di primo e secondo grado hanno riconosciuto che l'omicidio fu volontario.", "who": ["Open"]}
+ ],
+ "view": "È accertato che la Corte d'appello ha confermato la condanna. Resta il fatto che la sentenza non è definitiva e la ricostruzione dell'imputato è stata respinta dai giudici.\n\nDa guardare: le motivazioni della sentenza e un eventuale ricorso in Cassazione.",
+ "open": [
+  "La difesa farà ricorso in Cassazione?",
+  "Quando saranno depositate le motivazioni?"
+ ],
+ "sources": [
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/10/sofia-stefani-giampiero-gualandi-ergastolo-appello/", "angle": "La sentenza d'appello e la versione dell'imputato.", "date": "2026-12-10"},
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/10/omicidio-sofia-stefani-ergastolo-ex-comandante-giampiero-gualandi/", "angle": "Le dichiarazioni spontanee di Gualandi e la ricostruzione del delitto.", "date": "2026-12-10"}
+ ],
+ "firstSeen": "2026-12-11T07:23:30+01:00",
+ "updated": "2026-12-11T07:23:30+01:00",
+ "change": "",
+ "tags": ["Cronaca", "Processi", "Emilia-Romagna"],
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "Bologna", "lat": 44.49, "lon": 11.34},
+ "figure": {"value": "Ergastolo", "label": "la pena confermata in appello"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-11T07:23:30+01:00", "text": "Prima notizia: confermato in appello l'ergastolo a Gualandi."}
+ ]
+}

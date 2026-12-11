@@ -4,10 +4,10 @@
     "esito": "Nessun nuovo risultato: due ricerche sui prezzi al consumo USA (14:30) hanno dato solo dati di anni passati, quindi actual resta vuoto. Agenda già completa dal calendario."
   },
   "lastPublish": {
-    "at": "2026-12-10T18:46:59+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (246 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-11T07:30:22+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (245 parole); titoli.py: nessun titolo nel database; cancellate 4 storie archiviate da più di 7 giorni; controlla: 1 cose da sistemare."
   },
-  "lastRun": "2026-12-10T13:21:00+01:00",
+  "lastRun": "2026-12-11T07:28:00+01:00",
   "marketsRun": {
     "at": "2026-12-10T18:46:38+01:00",
     "esito": "Aggiornati Ftse Mib (-1,32%), Dax (-1,5%), Cac 40 (-1,3%), Ftse 100 (circa -1%), Aex (-1,1%), Ibex (-1,4%), spread Btp-Bund (102) e gas TTF (78), chiusura del 10 dicembre da ANSA. Smi, Btp e Bund a 10 anni, euro/dollaro e Brent non trovati; agenda: nessun dato nuovo da aggiungere."
@@ -31,12 +31,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 8,
-    "at": "2026-12-10T13:21:00+01:00",
-    "factsChecked": 2,
-    "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 1,
+    "articlesRead": 24,
+    "at": "2026-12-11T07:28:00+01:00",
+    "factsChecked": 6,
+    "factsCorrected": 4,
+    "storiesArchived": 16,
+    "storiesNew": 9,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -44,5 +44,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 18
+  "storiesLive": 11
 }

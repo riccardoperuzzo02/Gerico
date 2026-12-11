@@ -1,0 +1,40 @@
+{
+ "title": "Usa: a novembre l'inflazione resta al 3,7%, i prezzi calano dello 0,1% sul mese",
+ "section": "economia",
+ "rank": 2,
+ "status": "live",
+ "summary": "Il calo della benzina ha fatto scendere i prezzi su base mensile per la prima volta da giugno, ma alimentari, assicurazioni ed elettricità salgono. Trump critica la Fed, che mercoledì ha alzato i tassi.",
+ "article": "Negli Stati Uniti l'inflazione di novembre è stata del 3,7% su base annua, lo stesso valore di settembre, e i prezzi al consumo sono scesi dello 0,1% rispetto a ottobre. Lo dicono i dati diffusi giovedì. È il primo calo mensile da giugno.\n\nIl dato arriva il giorno dopo la decisione della Federal Reserve di alzare i tassi di un quarto di punto e di indicare altri rialzi nel 2027. Un calo dei prezzi sul mese non cambia la direzione annunciata dalla banca centrale, guidata da Kevin Warsh, ma è il numero che gli investitori aspettavano per misurare la pressione sui prezzi.\n\nA far scendere l'indice è stata la benzina, calata di quasi il 9% in un mese. Il Brent vale circa 90 dollari al barile, contro i circa 120 di ottobre, e il prezzo medio al gallone è sceso da 3,98 a 3,46 dollari, ma resta sopra i 2,94 di un anno fa. Altre voci hanno continuato a salire: gli alimentari dello 0,6%, il massimo mensile da aprile, l'assicurazione auto dello 0,8%, i servizi telefonici dell'1,3% e l'elettricità dello 0,7%. I pomodori sono aumentati dell'11,5%.\n\nNon c'è un dato annuo per ottobre: la chiusura del governo federale ha interrotto la raccolta dei prezzi. Per questo il confronto con il mese precedente si fa con settembre.\n\nGli economisti parlano di un sollievo, ma avvertono che i costi per le famiglie resteranno alti. Mark Zandi, economista, ha detto che «sembra che le cose vadano nella direzione giusta». Gli analisti si aspettano che la domanda di elettricità e di chip legata all'intelligenza artificiale continui a spingere i prezzi, forse per tutto il prossimo anno.\n\nDopo la decisione della Fed, Donald Trump ha criticato la banca centrale su Truth Social. Trump ha detto che la Fed «vuole distruggere l'economia». Sui mercati la giornata è stata pesante: Wall Street ha chiuso in forte ribasso, con i titoli legati all'intelligenza artificiale tra i più colpiti.",
+ "facts": [
+  {"text": "L'inflazione Usa di novembre è del 3,7% annuo, come a settembre.", "who": ["CNBC", "Il Post"]},
+  {"text": "I prezzi al consumo sono scesi dello 0,1% sul mese, il primo calo da giugno.", "who": ["CNBC", "ANSA"]},
+  {"text": "La benzina è calata di quasi il 9% in un mese.", "who": ["CNBC"]},
+  {"text": "Gli alimentari sono saliti dello 0,6%, il massimo mensile da aprile.", "who": ["CNBC"]},
+  {"text": "Mercoledì la Fed ha alzato i tassi di un quarto di punto e Trump ha criticato la decisione.", "who": ["CNBC", "Open"]}
+ ],
+ "view": "È certo che l'inflazione annua non è scesa e che a frenare i prezzi sul mese è soprattutto il petrolio, che è tornato indietro dai massimi di ottobre. Senza il dato di ottobre, il quadro dell'ultimo trimestre resta incompleto.\n\nPer la Fed il problema è che le voci più legate ai consumi delle famiglie continuano a salire mentre l'energia rallenta. Da guardare: il prezzo del petrolio nelle prossime settimane e la reazione politica di Trump alla linea di Warsh.",
+ "open": [
+  "Quanto vale l'inflazione core di novembre rispetto alle attese?",
+  "Il calo della benzina durerà se il petrolio risale?",
+  "La Fed confermerà i due rialzi previsti per il 2027?"
+ ],
+ "sources": [
+  {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html", "angle": "I dati di novembre voce per voce, i prezzi dell'energia e il parere degli economisti.", "date": "2026-12-10"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/10/novembre-stati-uniti-inflazione-prezzi/", "angle": "Il dato annuo e il rapporto con la stretta della Fed guidata da Warsh.", "date": "2026-12-10"},
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/09/fed-alza-tassi-sfida-trump-cosa-cambia-mutui-euro-bollette-europa/", "angle": "La critica di Trump alla Fed e gli effetti su mutui e bollette in Europa.", "date": "2026-12-09"}
+ ],
+ "firstSeen": "2026-12-11T07:23:30+01:00",
+ "updated": "2026-12-11T07:23:30+01:00",
+ "change": "",
+ "tags": ["Fed", "Inflazione", "Stati Uniti"],
+ "themes": ["borse-ia"],
+ "places": ["US"],
+ "city": {"name": "Washington", "lat": 38.9, "lon": -77.04},
+ "figure": {"value": "3,7%", "label": "l'inflazione Usa di novembre su base annua"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-11T07:23:30+01:00", "text": "Prima notizia: inflazione Usa al 3,7% a novembre, prezzi in calo dello 0,1% sul mese."}
+ ],
+ "prev": "2026-12-10-us-fed-rialzo-tassi-4-4-25-warsh"
+}

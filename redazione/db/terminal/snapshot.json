@@ -1,14 +1,22 @@
 {
- "asOf": "2026-12-10T18:46:38+01:00",
- "label": "Chiusura delle Borse europee",
+ "asOf": "2026-12-11T07:27:03+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
  "indices": [
+  {
+   "code": "USA",
+   "index": "S&P 500",
+   "chg": -2.9,
+   "time": "22:00",
+   "note": "",
+   "story": "2026-12-11-eu-wall-street-ribasso-ia-inflazione-fed"
+  },
   {
    "code": "ITA",
    "index": "FTSE MIB",
    "chg": -1.32,
    "time": "chiusura",
    "note": "",
-   "story": "2026-12-10-eu-borse-tokyo-fed-petrolio-82-dollari"
+   "story": ""
   },
   {
    "code": "DEU",
@@ -41,25 +49,13 @@
    "time": "chiusura",
    "note": "",
    "story": ""
-  },
-  {
-   "code": "JPN",
-   "index": "Nikkei 225",
-   "chg": 0.47,
-   "time": "03:50",
-   "note": "Dato di metà seduta, alle 03:50",
-   "story": ""
-  },
-  {
-   "code": "CHN",
-   "index": "Shanghai Composite",
-   "chg": 0.92,
-   "time": "06:08",
-   "note": "Dato di metà seduta, apertura pomeridiana",
-   "story": ""
   }
  ],
  "sources": [
+  {
+   "name": "CNBC, Stock futures dip after Thursday's broad sell-off (11 dicembre)",
+   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+  },
   {
    "name": "ANSA, Borsa: l'Europa conclude in ampio ribasso, Francoforte -1,5% (10 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-leuropa-conclude-in-ampio-ribasso-francoforte-15_5a5faeb2-ffa7-4653-8b1e-ec575ca1c34c.html"

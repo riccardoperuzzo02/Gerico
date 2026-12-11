@@ -1,0 +1,38 @@
+{
+ "title": "Nvidia: Huang si impegna davanti al Congresso a fermare il contrabbando dei chip",
+ "section": "tecnologia",
+ "rank": 7,
+ "status": "live",
+ "summary": "Nella sua terza audizione in pochi giorni il capo di Nvidia ha promesso di cambiare il modello di vendita e di dare al governo le informazioni sui casi sospetti.",
+ "article": "Jensen Huang, amministratore delegato di Nvidia, si è impegnato davanti alla commissione sull'intelligence della Camera degli Stati Uniti a cambiare il modo in cui l'azienda vende i chip, per evitare che arrivino in Cina in violazione delle leggi americane. È la terza audizione in pochi giorni. Quest'ultima si è svolta a porte chiuse e non si conosce il contenuto oltre alle dichiarazioni iniziali.\n\nSecondo la ricostruzione disponibile, Nvidia non venderà più direttamente i chip ma permetterà ai clienti solo di assemblare i supercomputer che ha progettato, mantenendo la proprietà dei sistemi per controllare chi li usa. Huang ha promesso anche di condividere con il governo le informazioni utili a scoprire contrabbando e usi illeciti. Ha ammesso che i chip venduti a Megaspeed, cliente con sede a Singapore, potrebbero essere finiti in Cina.\n\nHuang si è anche scusato per aver lasciato incustoditi in Cina i propri dispositivi elettronici, definendolo un errore e riconoscendo che potrebbero essere stati manomessi o spiati.\n\nDal 2022 gli Stati Uniti limitano l'esportazione verso la Cina dei chip più avanzati di Nvidia. Il sospetto è che aziende non cinesi li abbiano rivenduti a società cinesi, anche militari. Gli Stati Uniti ritengono che Megaspeed abbia rivenduto chip Nvidia in Cina. Huang si era dimesso sotto pressione e dopo meno di due settimane era tornato in azienda.\n\nLe richieste precise dei parlamentari e i numeri sui chip coinvolti non sono stati resi noti.",
+ "facts": [
+  {"text": "Huang ha fatto la terza audizione in pochi giorni, a porte chiuse, davanti alla commissione intelligence della Camera.", "who": ["Il Post"]},
+  {"text": "Nvidia non venderà più i chip direttamente ma lascerà ai clienti solo l'assemblaggio dei suoi supercomputer, di cui manterrà la proprietà.", "who": ["Il Post", "Al Jazeera"]},
+  {"text": "Huang ha ammesso che i chip venduti a Megaspeed potrebbero essere finiti in Cina.", "who": ["Il Post"]},
+  {"text": "Huang si è scusato per aver lasciato incustoditi in Cina i suoi dispositivi.", "who": ["Il Post"]}
+ ],
+ "view": "È certo che Huang ha promesso un cambio di modello di vendita. Quanto sarà efficace dipende da dettagli che l'audizione a porte chiuse non ha reso pubblici.\n\nPer Nvidia il controllo sull'uso dei chip diventa una condizione per continuare a vendere. Da guardare: i testi dei nuovi contratti, le richieste del Congresso e le conseguenze sulle vendite.",
+ "open": [
+  "Quali richieste ha fatto la commissione a Huang?",
+  "Quanti chip hanno raggiunto la Cina tramite Megaspeed?",
+  "Il nuovo modello di vendita avrà effetti sui ricavi?"
+ ],
+ "sources": [
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/11/jensen-huang-controlli-contrabbando-chip/", "angle": "Gli impegni di Huang sul modello di vendita e il caso Megaspeed.", "date": "2026-12-11"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china", "angle": "Le nuove garanzie annunciate contro il trasferimento di chip in Cina.", "date": "2026-12-11"}
+ ],
+ "firstSeen": "2026-12-11T07:23:30+01:00",
+ "updated": "2026-12-11T07:23:30+01:00",
+ "change": "",
+ "tags": ["Nvidia", "Intelligenza artificiale", "Cina"],
+ "themes": ["borse-ia"],
+ "places": ["US", "CN", "SG"],
+ "city": {"name": "Washington", "lat": 38.9, "lon": -77.01},
+ "figure": {"value": "3", "label": "le audizioni di Huang al Congresso in pochi giorni"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-11T07:23:30+01:00", "text": "Prima notizia: Huang si impegna davanti al Congresso contro il contrabbando di chip."}
+ ],
+ "prev": "2026-12-10-us-nvidia-huang-stipendio-un-dollaro-rischi"
+}

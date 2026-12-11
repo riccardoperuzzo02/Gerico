@@ -1,20 +1,132 @@
 {
  "code": "US",
- "asOf": "2026-12-11T09:17:36+00:00",
+ "asOf": "2026-12-11T11:17:35+00:00",
  "items": [
   {
-   "source": "CNBC",
-   "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "desc": "Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "at": "2026-12-11T08:52:24+00:00"
+   "source": "CBS News",
+   "title": "A Round w/ Fisher Stevens: Justin Timberlake & Viral Lobster Salad | Straight Up with Vlad and Kelly",
+   "desc": "Justin Timberlake is back in the headlines, and this time, he's letting the cameras in. So is his documentary an honest look at the man behind the music, or an attempt to rewrite the narrative? Vlad and Kelly are joined by Oscar-winning filmmaker Fisher Stevens, who spent years documenting Justin's life, to talk about the art of the celebrity documentary. But first, they couldn't resist chatting about this week's hottest news: a viral lobster salad.",
+   "url": "https://www.cbsnews.com/video/a-round-w-fisher-stevens-justin-timberlake-viral-lobster-salad-straight-up-with-vlad-and-kelly/",
+   "at": "2026-12-11T11:00:15+00:00"
   },
   {
    "source": "CNBC",
-   "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-   "desc": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-   "at": "2026-12-11T07:26:54+00:00"
+   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "desc": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+   "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+   "at": "2026-12-11T10:58:42+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "desc": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+   "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "at": "2026-12-11T10:43:59+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+   "desc": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+   "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "at": "2026-12-11T10:32:28+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion",
+   "desc": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+   "at": "2026-12-11T10:02:13+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Debate Over Trans Women Splits the Daughters of the American Revolution",
+   "desc": "The D.A.R. has admitted transgender members since at least 2022. But now a bitter internal battle is raging over the definition of “woman.”",
+   "url": "https://www.nytimes.com/2026/12/11/us/daughters-of-the-american-revolution-transgender-women.html",
+   "at": "2026-12-11T10:01:02+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
+   "desc": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
+   "at": "2026-12-11T10:01:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Chicago’s Finances Are a Mess. Taxpayers Could Pay the Price.",
+   "desc": "Pensions, police settlements and social programs are straining the budget. As a possible bond rating downgrade looms, city leaders remain at odds.",
+   "url": "https://www.nytimes.com/2026/12/11/us/chicago-budget-credit-brandon-johnson.html",
+   "at": "2026-12-11T10:00:53+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Can the lessons of 1929 help us avert another economic crisis?",
+   "desc": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+   "at": "2026-12-11T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Hundreds of immigrants join in detention center hunger strikes",
+   "desc": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
+   "at": "2026-12-11T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
+   "desc": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+   "at": "2026-12-11T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+   "desc": "The government will run out of funding at the end of the day on Friday if the Senate fails to pass a funding measure approved by the House earlier this week.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+   "at": "2026-12-11T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Trump administration turns to AI to screen civil rights complaints",
+   "desc": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+   "at": "2026-12-11T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Federal THC ban is a buzzkill for customers and businesses",
+   "desc": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+   "at": "2026-12-11T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
+   "desc": "Plus: AOC, John Wayne, a black sheep and a press secretary!",
+   "url": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
+   "at": "2026-12-11T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "A Kansas mayor detained by ICE faces fears of deportation",
+   "desc": "Joe Ceballos was mayor of Coldwater, Kansas, until the state charged him with voter fraud. He was later detained by ICE and now fears deportation. He spoke to his friend for StoryCorps.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6068022/a-kansas-mayor-detained-by-ice-faces-fears-of-deportation",
+   "at": "2026-12-11T09:40:42+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Morning news brief",
+   "desc": "Israel has a new government with Gadi Eisenkot as prime minister, Nvidia's CEO answers lawmakers' questions on China chip diversion; Dow and the tech-heavy NASDAQ fell more than 3% on Thursday.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6064819/morning-news-brief",
+   "at": "2026-12-11T09:37:17+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+   "desc": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+   "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+   "at": "2026-12-11T09:00:01+00:00"
   },
   {
    "source": "CNBC",
@@ -36,13 +148,6 @@
    "desc": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
    "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
    "at": "2026-12-11T06:00:01+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Can State Democrats Really Make American Life More Affordable?",
-   "desc": "Newly Democratic statehouses could be forced to take up issues that a divided federal government has been unable to tackle, like regulating A.I. and subsidizing health care.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html",
-   "at": "2026-12-11T05:10:07+00:00"
   },
   {
    "source": "New York Times",
@@ -220,13 +325,6 @@
    "at": "2026-12-10T23:45:31+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
-   "desc": "CNBC's Jim Cramer identifies the forces driving the market lower and how investors should respond.",
-   "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-   "at": "2026-12-10T23:43:37+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
    "desc": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
@@ -297,6 +395,13 @@
    "at": "2026-12-10T23:01:44+00:00"
   },
   {
+   "source": "CNBC",
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "desc": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "at": "2026-12-10T22:57:36+00:00"
+  },
+  {
    "source": "New York Times",
    "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
    "desc": "It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.",
@@ -316,13 +421,6 @@
    "desc": "The Delivery Protection Act would require Amazon to directly employ its New York City delivery drivers rather than rely on third-party delivery firms.",
    "url": "https://www.cbsnews.com/news/delivery-protection-act-mamdani-nyc-amazon-drivers-teamsters/",
    "at": "2026-12-10T22:47:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
-   "desc": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
-   "url": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
-   "at": "2026-12-10T22:40:57+00:00"
   },
   {
    "source": "New York Times",
@@ -353,25 +451,11 @@
    "at": "2026-12-10T22:10:23+00:00"
   },
   {
-   "source": "NPR",
-   "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-   "desc": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
-   "url": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-   "at": "2026-12-10T22:00:00+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "12/10: The Takeout with Major Garrett",
    "desc": "Congress continues government funding talks; Stocks falter over inflation and interest rate concerns.",
    "url": "https://www.cbsnews.com/video/121026-the-takeout-with-major-garrett/",
    "at": "2026-12-10T22:00:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
-   "desc": "Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused the F.B.I. of exhibiting “extreme negligence” with its cybersecurity.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
-   "at": "2026-12-10T21:53:46+00:00"
   },
   {
    "source": "CBS News",
@@ -445,13 +529,6 @@
   },
   {
    "source": "CNBC",
-   "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
-   "desc": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
-   "at": "2026-12-10T20:58:39+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
    "desc": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
    "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
@@ -465,18 +542,18 @@
    "at": "2026-12-10T20:27:45+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-   "desc": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.",
-   "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
-   "at": "2026-12-10T20:19:00+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Judge won't disqualify himself in Kohberger's bid to withdraw guilty plea",
    "desc": "Bryan Kohberger is serving four consecutive life sentences for the murders of Ethan Chapin, Kaylee Goncalves, Xana Kernodle and Madison Mogen",
    "url": "https://www.cbsnews.com/news/bryan-kohberger-judge-wont-disqualify-himself-bid-withdraw-guilty-plea-idaho-murders/",
    "at": "2026-12-10T20:05:03+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Art Basel Miami Beach sales signal a top-heavy art market",
+   "desc": "Sales at Art Basel Miami Beach highlight an increasingly bifurcated art market, with soaring prices at the top and weaker demand at the bottom.",
+   "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+   "at": "2026-12-10T20:00:01+00:00"
   },
   {
    "source": "CNBC",
@@ -501,24 +578,17 @@
   },
   {
    "source": "CNBC",
+   "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+   "desc": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
+   "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+   "at": "2026-12-10T19:35:59+00:00"
+  },
+  {
+   "source": "CNBC",
    "title": "Here's the inflation breakdown for November 2026 — in one chart",
    "desc": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
    "at": "2026-12-10T19:05:08+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-   "desc": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
-   "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
-   "at": "2026-12-10T19:04:09+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-   "desc": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh out loud.",
-   "url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-   "at": "2026-12-10T19:01:50+00:00"
   },
   {
    "source": "New York Times",
@@ -549,11 +619,11 @@
    "at": "2026-12-10T18:25:01+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-   "desc": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions.",
-   "url": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-   "at": "2026-12-10T18:00:11+00:00"
+   "source": "CNBC",
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "desc": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "at": "2026-12-10T18:22:39+00:00"
   },
   {
    "source": "CNBC",
@@ -561,76 +631,6 @@
    "desc": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
    "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
    "at": "2026-12-10T17:31:32+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "The once-unthinkable idea gaining traction in college sports: collective bargaining",
-   "desc": "The idea of unionizing college athletes has long been dismissed as impractical. But as Congress debates a reform bill, one men's basketball team has put collective bargaining in the spotlight.",
-   "url": "https://www.npr.org/2026/12/10/nx-s1-6071661/collective-bargaining-college-sports-ncaa",
-   "at": "2026-12-10T17:26:38+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-   "desc": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh, even as he hints at new shades of discontent.",
-   "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "at": "2026-12-10T17:06:47+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Democrats Won Big in Texas. Now Mayors Want Their Power Back.",
-   "desc": "As Democrats take the reins of state government, city leaders mostly agree on the need for more local control, but not on how — or whether — they should push for social change.",
-   "url": "https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html",
-   "at": "2026-12-10T17:04:29+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Second Thoughts on Third-Country Deportations at the Supreme Court?",
-   "desc": "Some conservative justices seemed troubled by parts of a program they had let stand for 18 months.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/the-docket-third-country-deportation.html",
-   "at": "2026-12-10T17:02:31+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "U.S. inflation eased in November, new CPI data shows",
-   "desc": "Gasoline prices fell nearly 9% last month, while the cost of apparel, health care services and used vehicles also dipped.",
-   "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/",
-   "at": "2026-12-10T17:01:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Trump administration strips ABA's authority to accredit law schools",
-   "desc": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law.",
-   "url": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
-   "at": "2026-12-10T16:24:06+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Tommy Zeigler, Who Spent 50 Years on Death Row, Has Died",
-   "desc": "Guilty of a quadruple murder, he was on Florida’s death row longer than any of its 200-plus inmates. He was 81.",
-   "url": "https://www.nytimes.com/2026/12/10/us/william-zeigler-dead.html",
-   "at": "2026-12-10T16:23:35+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
-   "desc": "Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
-   "at": "2026-12-10T16:09:04+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Debate in Massachusetts Town Over a Form to Track Hate Speech Online",
-   "desc": "Officials in Concord, Mass., approved a system in which people can report incidents of bias or hate, even ones that break no law. One resident said it was “flatly unconstitutional.”",
-   "url": "https://www.nytimes.com/2026/12/10/us/concord-hate-speech-bias-reporting.html",
-   "at": "2026-12-10T15:08:06+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-   "desc": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
-   "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-   "at": "2026-12-10T14:58:59+00:00"
   }
  ]
 }

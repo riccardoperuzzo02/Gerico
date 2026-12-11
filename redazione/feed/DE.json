@@ -1,7 +1,56 @@
 {
  "code": "DE",
- "asOf": "2026-12-11T13:17:34+00:00",
+ "asOf": "2026-12-11T15:17:36+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Israel: Der Hass hat sich längst ausgebreitet",
+   "desc": "Benjamin Netanjahus Abwahl bedeutet eine Zäsur für die Nationalisten und Israels Bild in der Welt. Aber kann sein Nachfolger Gadi Eisenkot die Extremisten bezwingen?",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/israel-gadi-eisenkot-neuer-premierminister",
+   "at": "2026-12-11T15:11:49+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "SPD – Kevin Kühnert: Ein personeller Neuanfang der SPD? Der Ex-Generalsekretär ist skeptisch",
+   "desc": "Brächte Manuela Schwesig der SPD an der Parteispitze neue Dynamik? Neue Gesichter könnten allenfalls ein kurzfristiges Strohfeuer auslösen, sagt Kevin Kühnert. Der ehemalige SPD-Generalsekretär sieht grundsätzliche Herausforderungen für seine Partei.",
+   "url": "https://www.spiegel.de/politik/deutschland/spd-kevin-kuehnert-ein-personeller-neuanfang-der-spd-der-ex-generalsekretaer-ist-skeptisch-a-bec2724c-0331-49d8-8371-c80b0b1c3ed9",
+   "at": "2026-12-11T14:59:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Krieg gegen die Ukraine: 20 Tote bei russischem Angriff auf Stadtbus in Saporischschja",
+   "desc": "Ein russischer Angriff auf einen Bus hat in der ukrainischen Stadt Saporischschja 20 Menschen getötet. In Kyjiw explodiert ein Auto, vier Menschen sterben. Das Liveblog",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "at": "2026-12-11T14:57:23+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Hausausweis im Bundestag: Bundestag darf Zugang für AfD-Mitarbeiter einschränken",
+   "desc": "Die Bundestagsverwaltung hatte einem Mitarbeiter wegen Russlandkontakten und rechtsextremen Positionen keinen Hausausweis ausgestellt. Ein Gericht bestätigte den Vorgang.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/hausausweis-bundestag-mitarbeiter-russland-verwaltungsgericht-gxe",
+   "at": "2026-12-11T14:23:25+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
+   "desc": "Eigentlich wird das Wohngeld alle zwei Jahre erhöht - Anfang 2027 fällt die Anhebung aber einmalig aus. Der Bundestag bestätigte damit die Pläne der schwarz-roten Regierung. Grund sind Sparmaßnahmen. Auf Kürzungen wird aber verzichtet.",
+   "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
+   "at": "2026-12-11T13:47:11+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Pflegeneuordnungsgesetz: Bundestag beschließt schwarz-rote Pflegereform",
+   "desc": "Nach monatelangem Ringen hat der Bundestag weitreichende Änderungen im Pflegesystem beschlossen. Auf Gutverdiener und Menschen ohne Kinder kommen höhere Belastungen zu.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/pflegereform-pflegeneuordnungsgesetz-bundestag-carsten-linnemann-pflegeversicherung-gxe",
+   "at": "2026-12-11T13:28:54+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wahl",
+   "desc": "Seit der Wahl Siegmunds zum ersten AfD-Ministerpräsidenten wird diskutiert, woher die zusätzlichen Stimmen kamen. Eine solche Debatte würde sich Landtagsvizepräsident Borchert von der CDU in Zukunft lieber sparen. Von R. Bongen und S. Friedrich.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
+   "at": "2026-12-11T13:21:06+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "AfD: So weit reicht der Rechtsruck in Deutschland",
@@ -24,13 +73,6 @@
    "at": "2026-12-11T12:19:44+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Pflegeneuordnungsgesetz: Bundestag beschließt schwarz-rote Pflegereform",
-   "desc": "Nach monatelangem Ringen hat der Bundestag weitreichende Änderungen im Pflegesystem beschlossen. Auf Gutverdiener und Menschen ohne Kinder kommen höhere Belastungen zu.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/pflegereform-pflegeneuordnungsgesetz-bundestag-carsten-linnemann-pflegeversicherung-gxe",
-   "at": "2026-12-11T11:50:19+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Bundeswehr: Fast 80 Prozent haben null Bock auf den neuen Wehrdienst",
    "desc": "Geht es nach Boris Pistorius, ist der weitgehend freiwillige Wehrdienst ein Erfolg. Neue Zahlen aus dem Verteidigungsministerium zeigen indes: Wirklich Interesse haben nur wenige junge Leute.",
@@ -40,7 +82,7 @@
   {
    "source": "Die Zeit",
    "title": "Péter Magyar: Ungarns Geheimdienst soll heutigen Regierungschef ausgespäht haben",
-   "desc": "Während seines Wahlkampfs gegen Viktor Orbán soll Péter Maygar vom Inlandsgeheimdienst überwacht worden sein. Der Premier spricht von einem »Verbrechen gegen den Staat«.",
+   "desc": "Während seines Wahlkampfs gegen Viktor Orbán soll Péter Magyar vom Inlandsgeheimdienst überwacht worden sein. Der Premier spricht von einem »Verbrechen gegen den Staat«.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/peter-magyar-ungarn-geheimdienst-ueberwachung-viktor-orban-gxe",
    "at": "2026-12-11T11:43:56+00:00"
   },
@@ -150,27 +192,6 @@
    "at": "2026-12-11T08:24:00+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "AfD: CDU-Vorstand beschließt Parteiausschluss von Mike Mohring",
-   "desc": "Der CDU-Bundesvorstand hat sich für den Ausschluss des früheren Thüringer Landesparteichefs ausgesprochen. Der Vorstand wirft ihm parteischädigendes Verhalten vor.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-vorstand-beschliesst-parteiausschluss-von-mike-mohring",
-   "at": "2026-12-11T08:16:34+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Ministerpräsidentenkonferenz: Friedrich Merz nennt Ministerpräsidentenkonferenz mit AfD »eine Zäsur«",
-   "desc": "Auf der MPK war erstmals ein Vertreter der AfD dabei. CDU-Chef Friedrich Merz bezeichnete das Treffen als einen Einschnitt. Man habe sich aber auf die Sache konzentriert.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-ministerpraesident-ulrich-siegmund-sachsen-anhalt-friedrich-merz-gxe",
-   "at": "2026-12-11T08:15:03+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Migration: Frontex erfasst deutlich mehr Einreiseversuche über Kanarische Inseln",
-   "desc": "70 Prozent mehr irreguläre Einreisen hat die EU-Grenzschutzbehörde Frontex auf den Kanarischen Inseln erfasst. Insgesamt sind die Migrationsversuche in die EU rückläufig.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/migration-kanaren-westafrika-frontex-europa-gxe",
-   "at": "2026-12-11T08:00:36+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Krankenkassen: Nur vier Kassen haben Beauftragten für Behandlungsfehler",
    "desc": "Wer Opfer von ärztlichen Behandlungsfehlern ist, weiß oft nicht, wo man Hilfe bekommt. Wie unterstützen Krankenkassen ihre Versicherten? Eine Umfrage zeigt große Unterschiede.",
@@ -260,20 +281,6 @@
    "desc": "Wechsel ins AfD-Lager und trotzdem Distanz zu den Rechtsextremen? Nach der heftigen Kritik an seinem Job in Sachsen-Anhalts neuer Regierung versucht Mike Mohring offenbar diesen Spagat.",
    "url": "https://www.spiegel.de/politik/deutschland/afd-bjoern-hoecke-ist-fuer-mike-mohring-immer-noch-ein-nazi-a-eaa6efcd-88b8-429c-ac96-4715f48b417d",
    "at": "2026-12-10T15:20:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Wie gefährdet ist der Verfassungsschutz in Sachsen-Anhalt?",
-   "desc": "Angesichts einer AfD-Regierung in Sachsen-Anhalt befürchten Experten eine Gefahr für den dortigen Verfassungsschutz. Der Bund hat deshalb Vorbereitungen getroffen. Ist die Gefahr gebannt? Von Antonetta Stephany und Anne Stein.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-verfassungsschutz-102.html",
-   "at": "2026-12-10T14:16:04+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Pkw-Maut: Staatsanwaltschaft fordert Geldstrafe für Scheuer",
-   "desc": "Wegen einer mutmaßlichen Falschaussage zur gescheiterten Pkw-Maut droht Ex-Verkehrsminister Scheuer eine Geldstrafe von 54.000 Euro. Die Staatsanwaltschaft ist überzeugt, dass er vor dem Untersuchungsausschuss gelogen hat.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html",
-   "at": "2026-12-10T13:48:29+00:00"
   }
  ]
 }

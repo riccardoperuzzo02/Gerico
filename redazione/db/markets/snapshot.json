@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-11T13:21:47+01:00",
- "label": "Dati di metà giornata",
- "summary": "Le Borse europee restano in calo a metà giornata, tra -1,2% e -1,9%, dopo il ribasso di Wall Street di giovedì (Dow Jones -3,1%, S&P 500 -2,9%). Il Brent cade del 5% e scende sotto gli 85 dollari; i future di Wall Street sono leggermente positivi.",
+ "asOf": "2026-12-11T18:46:31+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Le Borse europee chiudono in calo ma lontano dai minimi della giornata: Milano -1,11%, Francoforte -1,13%, Londra -0,79%, Parigi -0,37%. Il petrolio e il gas scendono, lo spread Btp-Bund chiude a 101 punti.",
  "classes": [
   {
    "key": "indici",
@@ -33,33 +33,33 @@
     },
     {
      "name": "Ftse Mib",
-     "chg": -1.75,
+     "chg": -1.11,
      "value": "n.d.",
-     "note": "Milano, alle 12:53 di venerdì 11 dicembre",
+     "note": "Milano, chiusura di venerdì 11 dicembre",
      "why": "Pesano le difficoltà a finanziare gli investimenti nell'intelligenza artificiale, il rialzo dei tassi della Fed e l'inflazione Usa.",
      "story": "2026-12-11-eu-wall-street-ribasso-ia-inflazione-fed"
     },
     {
      "name": "Dax",
-     "chg": -1.9,
+     "chg": -1.13,
      "value": "n.d.",
-     "note": "Francoforte, alle 12:53 di venerdì 11 dicembre",
+     "note": "Francoforte, chiusura di venerdì 11 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Cac 40",
-     "chg": -1.35,
+     "chg": -0.37,
      "value": "n.d.",
-     "note": "Parigi, alle 12:53 di venerdì 11 dicembre",
+     "note": "Parigi, chiusura di venerdì 11 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Ftse 100",
-     "chg": -1.18,
+     "chg": -0.79,
      "value": "n.d.",
-     "note": "Londra, alle 12:53 di venerdì 11 dicembre",
+     "note": "Londra, chiusura di venerdì 11 dicembre",
      "why": "",
      "story": ""
     },
@@ -111,13 +111,20 @@
    "items": [
     {
      "name": "Spread Btp-Bund",
-     "value": "poco sotto 102 punti",
-     "note": "Alle 11:53 di venerdì 11 dicembre",
-     "why": "Giovedì aveva chiuso a 102 punti, in rialzo dai 99 di mercoledì.",
+     "value": "101 punti",
+     "note": "Chiusura di venerdì 11 dicembre",
+     "why": "Giovedì aveva chiuso a 102 punti.",
+     "story": ""
+    },
+    {
+     "name": "Btp 10 anni",
+     "value": "4,13%",
+     "note": "Chiusura di venerdì 11 dicembre; giovedì 4,15%",
+     "why": "",
      "story": ""
     }
    ],
-   "note": "Nessun dato verificato sui rendimenti di Btp, Bund e Treasury in questo aggiornamento."
+   "note": "Nessun dato verificato sui rendimenti di Bund e Treasury in questo aggiornamento."
   },
   {
    "key": "valute",
@@ -155,9 +162,9 @@
     },
     {
      "name": "Gas TTF",
-     "chg": -3,
-     "value": "75,75 €/MWh",
-     "note": "Alle 12:46 di venerdì 11 dicembre",
+     "chg": -5.6,
+     "value": "73,7 €/MWh",
+     "note": "Alle 18:19 di venerdì 11 dicembre",
      "why": "",
      "story": ""
     }
@@ -172,6 +179,22 @@
   }
  ],
  "sources": [
+  {
+   "name": "ANSA, Borsa: l'Europa termina debole ma in recupero dai minimi, Parigi -0,37% (11 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-leuropa-termina-debole-ma-in-recupero-dai-minimi-parigi-037_bd5fde98-5277-4119-a1c1-4bf9eaab6d28.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude negativa, -1,11% (11 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-milano-chiude-negativa-111_bc5351e4-5586-4e1c-85a0-dc480e3218dd.html"
+  },
+  {
+   "name": "ANSA, Lo spread Btp-Bund chiude in calo a 101 punti (11 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/lo-spread-btp-bund-chiude-in-calo-a-101-punti-nellultima-seduta-della_2e5e273f-6231-4ea1-bd58-bdad337eb1fa.html"
+  },
+  {
+   "name": "ANSA, Il prezzo del gas scivola come il petrolio (11 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/il-prezzo-del-gas-scivola-come-il-petrolio-ad-amsterdam-e-scambiato-a-73-euro_7f7cf13d-4367-44bc-aef1-e76c24a5437b.html"
+  },
   {
    "name": "ANSA, Borsa: l'Europa resta in tensione, future Wall Street leggermente positivi (11 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-leuropa-resta-in-tensione-future-wall-street-leggermente-positivi_da9340ff-6a18-427c-8423-9eccc5d806ae.html"

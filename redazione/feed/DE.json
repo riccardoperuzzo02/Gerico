@@ -1,13 +1,76 @@
 {
  "code": "DE",
- "asOf": "2026-12-10T21:17:36+00:00",
+ "asOf": "2026-12-11T05:17:36+00:00",
  "items": [
   {
    "source": "Die Zeit",
-   "title": "Ministerpräsidentenkonferenz: »Streitige« Diskussion zwischen Merz und Siegmund über Ukrainehilfen",
-   "desc": "In der Sache »streitig«, in der Form »in Ordnung«: So haben Merz und Siegmund über Ukrainehilfen geredet. Insgesamt hat man sich laut Merz »gut verständigt«. Das Liveblog",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-berlin-afd-ulrich-siegmund",
-   "at": "2026-12-10T21:07:25+00:00"
+   "title": "Rechtsruck in Deutschland: Beginnt jetzt die Operation Aufräumen von rechts?",
+   "desc": "Die AfD regiert zum ersten Mal in Deutschland. Kommt jetzt ein rechter Lauf – oder kämpft die AfD bald selbst mit dem Vorwurf, sie sei Teil des »Establishments«?",
+   "url": "https://www.zeit.de/politik/2026-12/rechtsruck-deutschland-afd-ulrich-siegmund-politikpodcast",
+   "at": "2026-12-11T05:00:08+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Ministerpräsidentenkonferenz in Berlin: Das erste Treffen",
+   "desc": "Zum ersten Mal war ein AfD-Politiker Teil der Ministerpräsidentenkonferenz. Und: Kommt jetzt die Cyberkalypse?",
+   "url": "https://www.zeit.de/politik/2026-12/ministerpraesidentenkonferenz-berlin-ulrich-siegmund-nachrichtenpodcast",
+   "at": "2026-12-11T04:55:46+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "News: AfD-Pläne in Sachsen-Anhalt, Nvidia-Chips in China, Wort des Jahres",
+   "desc": "In Sachsen-Anhalt hat die AfD hochtrabende Pläne – aber denen sind Grenzen gesetzt. In China ist der Einsatz von Nvidia-Chips viel üblicher, als Jensen Huang wahrhaben möchte. Und in Israel wird Gadi Eisenkot neuer Premierminister. Das ist die Lage am Freitagmorgen.",
+   "url": "https://www.spiegel.de/politik/deutschland/news-afd-plaene-in-sachsen-anhalt-nvidia-chips-in-china-wort-des-jahres-a-c4769c20-f008-47b6-a6d1-544140eb8bc9",
+   "at": "2026-12-11T04:43:00+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
+   "desc": "Der Bundestag stimmt heute über das Pflegeneuordnungsgesetz ab. Es soll ab 2027 die Beiträge der Pflegeversicherung stabilisieren und das erwartete Milliardendefizit ausgleichen. Was bedeutet das für Betroffene?",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
+   "at": "2026-12-11T04:15:21+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Abelardo de la Espriella: Vier Festnahmen nach mutmaßlichem Attentat auf Kolumbiens Präsidenten",
+   "desc": "Kolumbiens Präsident Abelardo de la Espriella ist nach eigenen Angaben Ziel eines Anschlagsversuchs geworden. Jetzt wurden vier Menschen festgenommen.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/drohnenangriff-abelardo-de-la-espriella-farc-kolumbien",
+   "at": "2026-12-11T04:09:13+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Irankrieg: US-Repräsentantenhauses stimmt für Resolution gegen Irankrieg",
+   "desc": "Die Abgeordneten des US-Repräsentantenhauses erhöhen den Druck auf die US‑Regierung. Sie fordern mit einer Resolution ein Ende des Irankrieges.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/iran-krieg-usa-repraesentantenhaus-resolution-donald-trump",
+   "at": "2026-12-11T04:05:37+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Bundestag beschließt mehr Lärmschutz an Flughäfen",
+   "desc": "Wer in der Nähe von Flughäfen wohnt, soll in Zukunft weniger durch den Lärm des Luftverkehrs beeinträchtigt werden. Das hat der Bundestag beschlossen. Airlines sollen etwa angehalten werden, leisere Flugzeuge anzuschaffen.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
+   "at": "2026-12-11T02:10:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Frankreich: Oberstes Gericht will Marine Le Pens Berufung im März prüfen",
+   "desc": "Marine Le Pen ist wegen Veruntreuung zu drei Jahren Haft verurteilt. Der oberste Gerichtshof will kurz vor der Präsidentenwahl prüfen, ob das Urteil rechtmäßig war.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/marine-le-pen-kassationsgericht-veruntreuung-eu-gelder-berufung",
+   "at": "2026-12-11T00:57:24+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Gadi Eisenkot: Regierungschefs gratulieren Israels neuem Ministerpräsidenten Eisenkot",
+   "desc": "Regierungschefs aus Europa hoffen auf ein neues Kapitel in den Beziehungen zu Israel. US-Präsident Donald Trump lädt Eisenkot offenbar nach Washington ein.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-israel-premierminister-jaschar-benjamin-netanjahu",
+   "at": "2026-12-11T00:12:46+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Jensen Huang: Nvidia-Chef entschuldigt sich für »mangelhaftes Urteilsvermögen«",
+   "desc": "Vor dem US-Kongress hat Jensen Huang Fehler im Umgang mit der mutmaßlichen chinesischen Spionin eingeräumt. Er kündigte außerdem strengere Kontrollen für KI-Chips an.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/chipschmuggel-china-nvidia-jensen-huang-megaspeed",
+   "at": "2026-12-10T23:50:10+00:00"
   },
   {
    "source": "Die Zeit",
@@ -25,21 +88,28 @@
   },
   {
    "source": "Die Zeit",
-   "title": "Regierungswechsel in Israel: Ein Pragmatiker für ein gespaltenes Land",
-   "desc": "Israels neuer Premier ist kein Friedensbringer, er will Ruhe ins Land bringen. Das wird nicht einfach: Die Rechten sind mächtig, Gadi Eisenkots Koalition ist instabil.",
+   "title": "Ministerpräsidentenkonferenz: »Streitige« Diskussion zwischen Merz und Siegmund über Ukrainehilfen",
+   "desc": "In der Sache »streitig«, in der Form »in Ordnung«: So haben Merz und Siegmund über Ukrainehilfen geredet. Insgesamt hat man sich laut Merz »gut verständigt«. Das Liveblog",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenkonferenz-berlin-afd-ulrich-siegmund",
+   "at": "2026-12-10T21:07:25+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Regierungswechsel in Israel: Einer mit Anstand",
+   "desc": "Israels neuer Premier ist kein Friedensbringer, aber er kann das Land beruhigen. Gadi Eisenkots Koalition ist instabil, der Gegner mächtig. Doch der Mann hat eine Chance.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/regierungswechsel-israel-gadi-eisenkot-benjamin-netanjahu",
    "at": "2026-12-10T21:05:32+00:00"
   },
   {
    "source": "Tagesschau",
    "title": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat",
-   "desc": "Keine politische Zusammenarbeit mit der AfD einerseits - andererseits eine gemeinsame Linie aller Länder finden: Diesen Spagat übten die Ministerpräsidenten heute auf ihrer ersten Konferenz mit AfD-Beteiligung. Von Dagmar Pepping.",
+   "desc": "Keine politische Zusammenarbeit mit der AfD einerseits - andererseits eine gemeinsame Linie aller Länder finden: Diesen Spagat übten die Ministerpräsidenten auf ihrer ersten Konferenz mit AfD-Beteiligung. Von Dagmar Pepping.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
    "at": "2026-12-10T20:54:11+00:00"
   },
   {
    "source": "Die Zeit",
-   "title": "»Was jetzt: Erster AfD-Ministerpräsident: Wie verändert das Deutschland?",
+   "title": "»Was jetzt?«: Erster AfD-Ministerpräsident: Wie verändert das Deutschland?",
    "desc": "Ulrich Siegmund ist der erste AfD-Ministerpräsident. Wer hat ihm die Stimmen gegeben? Und ist Sachsen-Anhalt der Testlauf für Berlin? In »Was jetzt? – Die Woche«",
    "url": "https://www.zeit.de/politik/2026-12/afd-sachsen-anhalt-ulrich-siegmund-ministerpraesident-cdu-mariam-lau-was-jetzt-videopodcast",
    "at": "2026-12-10T20:40:19+00:00"
@@ -73,20 +143,6 @@
    "at": "2026-12-10T19:29:42+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Ulrich Siegmund: Einer von 16",
-   "desc": "An seinem dritten Tag als Ministerpräsident betritt Ulrich Siegmund die Berliner Bühne. Der Kanzler hofft auf Normalität, doch es kommt natürlich anders.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/ulrich-siegmund-afd-ministerpraesidentenkonferenz-friedrich-merz-kanzleramt",
-   "at": "2026-12-10T19:18:18+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "USA: Donald Trump will lebenslange Haft für Minderjährige ermöglichen",
-   "desc": "Nach einem tödlichen Angriff in New York fordert der US-Präsident härtere Haftstrafen auch für Minderjährige. Bei der Attacke sollen zwei Kinder beteiligt gewesen sein.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-jugendstrafrecht-usa-minderjaehrige-gewalt-new-york",
-   "at": "2026-12-10T18:58:24+00:00"
-  },
-  {
    "source": "Tagesschau",
    "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
    "desc": "Auch Sicht des rheinland-pfälzischen Landeschefs Schnieder sollten Ministerpräsidentenkonferenzen mit AfD-Beteiligung nicht normal werden. Deshalb müsse \"ordentliche Politik für die Menschen\" gemacht werden, fordert er in den tagesthemen.",
@@ -108,13 +164,6 @@
    "at": "2026-12-10T18:11:00+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "AfD-Landesinnenminister: Wenn das Beobachtungsobjekt den Beobachter kontrolliert",
-   "desc": "Kassiert der neue Innenminister von Sachsen-Anhalt die Einstufung seiner Partei als rechtsextrem? Was der AfD-Politker Matthias Büttner tun könnte und was nicht.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/matthias-buettner-afd-inneminister-verfassungsschutz-beobachtung-gesichert-rechtsextrem",
-   "at": "2026-12-10T16:57:41+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "News des Tages: Markus Söder, MPK, Neues Nazi-Archiv, Wladimir Putin",
    "desc": "Die Forderungen nach einem Kanzlertausch werden lauter. Russlands Präsident Putin lädt zur »Bürgersprechstunde«. Und ab sofort gibt es ein neues interaktives Tool zur NS-Vergangenheit. Das ist die Lage am Donnerstagabend.",
@@ -122,39 +171,11 @@
    "at": "2026-12-10T16:53:00+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Türkei: Abgesetzte kurdische Bürgermeister dürfen zurück in ihre Ämter",
-   "desc": "Die türkische Regierung hat Forderungen der prokurdischen Dem-Partei umgesetzt. Zwei vorläufig abgesetzte kurdische Bürgermeister dürfen ihre Ämter wieder ausüben.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/tuerkei-buergermeister-absetzung-pkk-dem-partei-ahmet-tuerk",
-   "at": "2026-12-10T16:16:29+00:00"
-  },
-  {
    "source": "Tagesschau",
    "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
    "desc": "Der Landtag in Magdeburg befasst sich kommende Woche mit der Kündigung der Medienstaatsverträge. Dazu hat die AfD jetzt wie angekündigt einen Antrag eingereicht. MDR und DJV kritisierten den Schritt scharf.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
    "at": "2026-12-10T16:11:44+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Donald Trump: USA droht erneuter Shutdown",
-   "desc": "Sollte sich der US-Kongress bis Freitag nicht einigen, droht in den USA ein Stillstand der Regierungsgeschäfte. Donald Trump sagte, er arbeite daran, das abzuwenden.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/shutdown-usa-donald-trump-kongress-regierungsgeschaefte",
-   "at": "2026-12-10T16:11:02+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Israel: Donald Trump bezeichnet Eisenkot als »ausgezeichneten« Regierungschef",
-   "desc": "Im israelischen Parlament wird heute entschieden, ob Gadi Eisenkot neuer Ministerpräsident wird. US-Präsident Donald Trump denkt, dieser »wird großartige Arbeit leisten«.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-minderheitsregierung-israel-jaschar-partei-benjamin-netanjahu",
-   "at": "2026-12-10T16:08:36+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Manuela Schwesig: Die Frau gegen Blau will die SPD führen – kann das gelingen?",
-   "desc": "Manuela Schwesig will SPD-Vorsitzende werden. Was heißt das für Friedrich Merz? Und: Ulrich Siegmunds erster Auftritt mit allen Ministerpräsidenten",
-   "url": "https://www.zeit.de/politik/2026-12/manuela-schwesig-spd-parteivorsitz-koalition-nachrichtenpodcast",
-   "at": "2026-12-10T16:07:42+00:00"
   },
   {
    "source": "Der Spiegel",
@@ -288,20 +309,6 @@
    "desc": "Zwei Brüder lenken nun Sachsen-Anhalts Staatskanzlei – beide waren in einer Neonazigruppe aktiv, die der Hitlerjugend nacheiferte. Dem SPIEGEL liegen Aufnahmen aus dem inzwischen verbotenen Verein vor.",
    "url": "https://www.spiegel.de/politik/deutschland/heimattreue-deutsche-jugend-dieser-mann-hier-im-video-tanzte-mit-neonazis-kuenftig-ist-er-ulrich-siegmunds-staatssekretaer-a-f220007b-69ec-40ec-b089-980df2ec3719",
    "at": "2026-12-10T05:29:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "News: Manuela Schwesig und SPD-Vorsitz, Ulrich Siegmund in Berlin und Abstimmung in Israel",
-   "desc": "Manuela Schwesig will SPD-Vorsitzende werden. Ministerpräsidenten und Kanzler treffen erstmals auf den neuen Kollegen von der AfD. Und Israel könnte eine neue Regierung bekommen. Das ist die Lage am Donnerstagmorgen.",
-   "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81",
-   "at": "2026-12-10T04:36:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
-   "desc": "Kurz nach seiner Vereidigung in Sachsen-Anhalt nimmt mit Ministerpräsident Siegmund heute erstmals ein AfD-Politiker an der Konferenz der Regierungschefs der Bundesländer teil. Für die anderen Teilnehmer wird es ein Spagat. Von Chris Berdrow.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html",
-   "at": "2026-12-10T03:05:10+00:00"
   }
  ]
 }

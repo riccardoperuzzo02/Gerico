@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-11-fr-lecornu-58-miliardi-mozioni-censura",
+  "title": "Francia: Lecornu porta i risparmi a 58 miliardi, oggi il voto sulle due censure",
+  "figure": {"value": "58 miliardi", "label": "di euro di sforzo di bilancio per il 2027, contro i 54 previsti prima"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.31},
+  "prev": "2026-12-10-fr-rn-niente-censura-bilancio-lecornu",
+  "rank": 305,
+  "summary": "Il primo ministro annuncia 4 miliardi di risparmi in più sul bilancio 2027. Le mozioni di sinistra sono votate in mattinata e il Rassemblement national non le sosterrà.",
+  "article": "L'Assemblea nazionale vota oggi due mozioni di censura contro il governo di Sébastien Lecornu, il primo ministro francese. Le ha presentate la sinistra, dopo il primo ricorso all'articolo 49.3, che permette di far passare una legge senza voto, sul bilancio della Sécurité sociale, la previdenza sociale. Il voto è previsto tra le 11 e le 11.30.\n\nIl Rassemblement national, il partito di estrema destra di Marine Le Pen, ha annunciato che non voterà le mozioni dopo aver ottenuto l'indicizzazione di tutte le pensioni all'inflazione. Per questo il governo dovrebbe sopravvivere. Mathilde Panot, capogruppo di La France insoumise, sostiene che il governo deve la sua sopravvivenza «alla complicità del Rassemblement national». Romain Eskenazi, deputato socialista, dice che votare la mozione è l'unico modo per far cadere un bilancio che fa pesare lo sforzo sui più fragili.\n\nGiovedì Lecornu ha annunciato altri 4 miliardi di euro di risparmi sul bilancio 2027: lo sforzo sale a 58 miliardi, contro i 54 previsti. Il Rassemblement national ha presentato due emendamenti per mantenere l'abbattimento fiscale del 10% sulle pensioni, con un tetto oggi a 4.439 euro, che il governo vuole portare a 1.000 euro. Il portavoce del governo, Mathieu Lefèvre, dice che la misura è «perfettamente reversibile». Il deputato del partito Jean-Philippe Tanguy avverte che «la censura resta sul tavolo».\n\nLecornu dovrebbe ricorrere di nuovo al 49.3 sulla parte entrate del bilancio della Sécurité sociale e poi su quello dello Stato, con nuove mozioni possibili.",
+  "facts": [
+    {"text": "L'Assemblea nazionale vota oggi due mozioni di censura presentate dalla sinistra.", "who": ["Assemblea nazionale"]},
+    {"text": "Il Rassemblement national ha detto che non voterà le mozioni.", "who": ["Rassemblement national"]},
+    {"text": "Lecornu ha annunciato 4 miliardi di euro di risparmi in più: lo sforzo per il 2027 sale a 58 miliardi, da 54.", "who": ["Sébastien Lecornu"]},
+    {"text": "Il governo vuole portare il tetto dell'abbattimento del 10% sulle pensioni da 4.439 a 1.000 euro.", "who": ["Governo francese"]}
+  ],
+  "view": "Si può dire con certezza che le mozioni si votano in mattinata e che il Rassemblement national ha detto di non sostenerle. Non si sa quanti voti otterranno, né se il governo cederà sul tetto per i pensionati.\n\nUna sopravvivenza di Lecornu grazie all'astensione dell'estrema destra rende il suo governo dipendente da quel partito sui prossimi passaggi. Da guardare: l'esito del voto, i nuovi ricorsi al 49.3 e gli emendamenti sulle pensioni.",
+  "open": [
+    "Quanti voti otterranno le due mozioni?",
+    "Il governo cederà sul tetto di 1.000 euro per l'abbattimento sulle pensioni?",
+    "Quando si voterà sul bilancio dello Stato?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html", "angle": "Orario del voto, posizioni di Panot, Eskenazi e Tanguy, emendamenti sulle pensioni.", "at": "2026-12-11T07:12:21+00:00"},
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression", "angle": "Lecornu dovrebbe sopravvivere alle mozioni ma nuovi 49.3 sono attesi su entrate e bilancio dello Stato.", "at": "2026-12-11T00:05:38+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-entre-sebastien-lecornu-et-le-rn-itineraire-d-une-entente-implicite_6820643_823448.html", "angle": "L'intesa implicita tra Lecornu e l'estrema destra, che si astiene.", "at": "2026-12-11T04:28:31+00:00"}
+  ],
+  "firstSeen": "2026-12-11T09:49:00+01:00",
+  "updated": "2026-12-11T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-11T09:49:00+01:00", "text": "Prima notizia: 4 miliardi di risparmi in più e voto sulle due mozioni di censura."}
+  ],
+  "tags": ["Francia", "Conti pubblici", "Parlamento"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

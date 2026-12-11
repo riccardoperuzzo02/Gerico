@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-11-gb-passaporti-reali-ex-premier-violazione",
+  "title": "Regno Unito: il governo indaga sui passaporti di reali ed ex premier esposti",
+  "figure": {"value": "Indagine urgente", "label": "aperta dal governo britannico dopo le accuse di un ricercatore di sicurezza"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.51, "lon": -0.13},
+  "rank": 206,
+  "summary": "Un ricercatore di sicurezza dice di aver avuto accesso ai dati dei passaporti dei duchi di Sussex e di ex primi ministri. Il governo dice di indagare con urgenza e non ha ancora confermato la violazione.",
+  "article": "Il governo britannico ha detto di stare «indagando con urgenza» sulle affermazioni di un ricercatore di sicurezza, secondo cui avrebbe avuto accesso ai dati dei passaporti di diverse persone molto note. Tra loro ci sono il duca e la duchessa di Sussex, Harry e Meghan, e alcuni ex primi ministri.\n\nIl ricercatore ha diffuso documenti con parti oscurate che, a suo dire, appartengono ai duchi di Sussex. Per ora non c'è una verifica indipendente: il governo non ha confermato che i file siano autentici né spiegato da quale sistema sarebbero usciti.\n\nLa vicenda è al centro delle prime pagine dei giornali britannici di venerdì. I passaporti contengono dati personali come nome, data di nascita e fotografia, che possono essere usati per furti di identità e frodi.\n\nNon si sa quante persone siano coinvolte, da quanto tempo i dati fossero accessibili e se siano stati copiati da altri. Le fonti non indicano una data per i risultati dell'indagine.",
+  "facts": [
+    {"text": "Il governo britannico dice di stare indagando con urgenza sulle affermazioni di un ricercatore di sicurezza.", "who": ["Governo britannico"]},
+    {"text": "Il ricercatore dice di aver avuto accesso ai passaporti dei duchi di Sussex e di ex primi ministri.", "who": ["Ricercatore di sicurezza"]},
+    {"text": "Il ricercatore ha diffuso documenti con parti oscurate che dice appartenere ai duchi di Sussex.", "who": ["Ricercatore di sicurezza"]}
+  ],
+  "view": "Si può dire con certezza che il governo ha aperto un'indagine e che un ricercatore ha diffuso documenti. Non è verificato che i file siano autentici, né quale sistema sia stato violato.\n\nSe l'accesso fosse confermato, il caso riguarderebbe la protezione dei dati di persone esposte a minacce. Da guardare: la conferma del governo, l'indicazione del sistema coinvolto e l'eventuale avviso a chi è stato colpito.",
+  "open": [
+    "I documenti diffusi sono autentici?",
+    "Da quale sistema sono stati prelevati i dati?",
+    "Quante persone sono coinvolte oltre a quelle citate?"
+  ],
+  "sources": [
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo", "angle": "Il ricercatore ha condiviso documenti oscurati che dice appartenere ai duchi di Sussex.", "at": "2026-12-11T06:46:28+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572", "angle": "Il governo dice di indagare con urgenza sulle affermazioni del ricercatore.", "at": "2026-12-11T04:06:00+00:00"}
+  ],
+  "firstSeen": "2026-12-11T09:49:00+01:00",
+  "updated": "2026-12-11T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-11T09:49:00+01:00", "text": "Prima notizia: il governo indaga sui passaporti di reali ed ex premier che sarebbero stati esposti."}
+  ],
+  "tags": ["Regno Unito", "Sicurezza informatica", "Governo"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

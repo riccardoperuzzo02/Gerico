@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-11-gb-economia-ferma-ottobre",
+  "title": "Regno Unito: a ottobre l'economia non è cresciuta, sotto le attese",
+  "figure": {"value": "0%", "label": "crescita del Pil britannico a ottobre, dopo lo 0,2% di settembre"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.51, "lon": -0.13},
+  "rank": 205,
+  "summary": "Il Pil britannico è rimasto fermo a ottobre, mentre gli economisti prevedevano +0,1%. Le famiglie risentono dei costi dell'energia legati alla guerra in Medio Oriente.",
+  "article": "L'economia britannica non è cresciuta a ottobre. Secondo l'Office for National Statistics (Ons), l'istituto di statistica del Regno Unito, il prodotto interno lordo mensile ha registrato una variazione dello 0%, dopo il +0,2% di settembre. Gli economisti della City prevedevano un aumento dello 0,1%.\n\nIl dato arriva mentre le famiglie affrontano costi dell'energia più alti, legati alle conseguenze della guerra in Medio Oriente. I consumi sono quindi sotto pressione, e il rallentamento è una sorpresa rispetto alle stime.\n\nIl giorno prima il cancelliere dello Scacchiere, John Healey, aveva detto di essere fiducioso di poter superare le previsioni di crescita del governo. Aveva anche escluso nuovi fondi per i ministeri prima della revisione della spesa del prossimo anno.\n\nLe fonti non indicano ancora quali settori abbiano frenato e se il dato verrà rivisto.",
+  "facts": [
+    {"text": "Il Pil britannico a ottobre ha registrato una crescita dello 0%, contro lo 0,2% di settembre.", "who": ["Office for National Statistics"]},
+    {"text": "Gli economisti della City prevedevano una crescita dello 0,1%.", "who": ["Economisti della City"]},
+    {"text": "Le famiglie sono sotto pressione per i costi dell'energia legati alla guerra in Medio Oriente.", "who": ["Office for National Statistics"]}
+  ],
+  "view": "Si può dire con certezza che a ottobre l'attività si è fermata e che il dato è sotto le attese. Non si sa se sia un episodio isolato, perché le stime mensili vengono spesso riviste.\n\nPer il governo il dato complica l'impegno a superare le previsioni di crescita. Da guardare: il dato di novembre e le scelte del governo sui conti dei ministeri.",
+  "open": [
+    "Quali settori hanno frenato a ottobre?",
+    "Il dato verrà rivisto nelle prossime stime?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs", "angle": "I dati dell'Ons, le attese degli economisti e il peso dell'energia sulle famiglie.", "at": "2026-12-11T07:01:21+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/uk-economy-flatlines-with-no-growth-recorded-in-october-13622592", "angle": "Conferma il dato di crescita zero a ottobre, definito a sorpresa.", "at": "2026-12-11T06:20:00+00:00"}
+  ],
+  "firstSeen": "2026-12-11T09:49:00+01:00",
+  "updated": "2026-12-11T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-11T09:49:00+01:00", "text": "Prima notizia: il Pil britannico fermo a ottobre."}
+  ],
+  "tags": ["Regno Unito", "Economia", "Conti pubblici"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

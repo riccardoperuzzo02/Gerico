@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-11-us-shutdown-senato-voto-venerdi",
+  "title": "Stati Uniti: il Senato vota venerdì per evitare lo shutdown fino al 19 marzo",
+  "figure": {"value": "19 marzo", "label": "nuova scadenza dei fondi federali se il Senato approva la legge della Camera"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.89, "lon": -77.0},
+  "rank": 103,
+  "summary": "Il Senato vota venerdì la legge semplificata della Camera, che finanzia il governo fino al 19 marzo. Il pacchetto più ampio, con difesa e legge agricola, è fermo.",
+  "article": "Il Senato degli Stati Uniti voterà venerdì 11 dicembre la legge approvata dalla Camera per finanziare il governo federale fino al 19 marzo 2027. I fondi attuali scadono alle 00:00 del 12 dicembre: senza un voto favorevole scatterebbe lo shutdown, la chiusura degli uffici federali, a poche settimane da Natale.\n\nIl leader della maggioranza repubblicana, John Thune, ha detto che il Senato andrà avanti con il testo della Camera. «Giochiamo la mano che ci è stata data e terremo il governo aperto», ha dichiarato. Il piano più ampio dei senatori, che univa i fondi al governo, la legge agricola, alcune misure sanitarie e la legge annuale sulla difesa con la proroga di un programma di sorveglianza senza mandato, è fermo. La Camera ha approvato la versione ridotta il 9 dicembre a larga maggioranza.\n\nI democratici hanno bloccato il pacchetto del Senato. Chiedono una clausola che vieti di usare fondi del Pentagono per scopi offensivi nella guerra con l'Iran e, senza di essa, non sostengono altri fondi per la difesa. Il leader della minoranza, Chuck Schumer, attribuisce la situazione ai contrasti interni ai repubblicani e alla scelta dei vertici della Camera di imporre al Senato il piano semplificato. Thune sostiene che i democratici non abbiano più incentivi a collaborare.\n\nIl presidente Donald Trump ha definito il testo della Camera «molto semplice» e si è detto ottimista sul fatto che la chiusura sarà evitata. Restano in sospeso le leggi su difesa, agricoltura e intelligence.",
+  "facts": [
+    {"text": "Il Senato vota venerdì 11 dicembre la legge della Camera che finanzia il governo fino al 19 marzo.", "who": ["John Thune", "Senato degli Stati Uniti"]},
+    {"text": "I fondi attuali scadono alle 00:00 del 12 dicembre.", "who": ["Congresso degli Stati Uniti"]},
+    {"text": "I democratici chiedono una clausola che vieti di usare fondi del Pentagono per scopi offensivi nella guerra con l'Iran.", "who": ["Democratici del Senato"]},
+    {"text": "Il pacchetto più ampio, con legge agricola, misure sanitarie e legge sulla difesa, è fermo.", "who": ["John Thune"]}
+  ],
+  "view": "Si può dire con certezza che il Senato vota venerdì un testo già approvato dalla Camera e che i fondi scadono a mezzanotte. Non si sa se i democratici lo sosterranno senza la clausola sull'Iran, né quando verranno approvate le leggi su difesa e agricoltura.\n\nUn voto favorevole sposta il confronto a marzo e lascia aperta la questione dei limiti alla guerra con l'Iran. Da guardare: il numero dei voti democratici e il destino della legge sulla difesa a fine anno.",
+  "open": [
+    "Quanti democratici voteranno a favore del testo della Camera?",
+    "Che fine farà la legge sulla difesa, con la proroga del programma di sorveglianza?",
+    "I democratici riproporranno la clausola sull'Iran a marzo?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/", "angle": "Thune porta in aula il testo della Camera, le richieste dei democratici sull'Iran.", "at": "2026-12-11T00:38:24+00:00"},
+    {"name": "The New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html", "angle": "Voto fissato per venerdì sui fondi fino a marzo, mentre difesa, agricoltura e intelligence restano in sospeso.", "at": "2026-12-10T23:14:58+00:00"}
+  ],
+  "firstSeen": "2026-12-11T09:49:00+01:00",
+  "updated": "2026-12-11T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-11T09:49:00+01:00", "text": "Prima notizia: il Senato vota venerdì la legge della Camera per evitare lo shutdown."}
+  ],
+  "tags": ["Stati Uniti", "Congresso", "Conti pubblici"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

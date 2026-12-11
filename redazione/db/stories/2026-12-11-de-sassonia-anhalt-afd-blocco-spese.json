@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-11-de-sassonia-anhalt-afd-blocco-spese",
+  "title": "Germania: il governo AfD in Sassonia-Anhalt blocca le spese non obbligatorie",
+  "figure": {"value": "8 dicembre", "label": "elezione di Ulrich Siegmund, primo premier regionale dell'AfD"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Magdeburgo", "lat": 52.13, "lon": 11.63},
+  "rank": 405,
+  "summary": "Il ministro delle Finanze Peter Kurth ha deciso il blocco di tutte le spese non dovute per legge. L'AfD ha anche chiesto al parlamento regionale di disdire i trattati sui media pubblici.",
+  "article": "Il governo dell'AfD in Sassonia-Anhalt ha bloccato tutte le spese non obbligatorie per legge. Lo ha deciso il nuovo ministro regionale delle Finanze, Peter Kurth, due giorni dopo l'elezione di Ulrich Siegmund a premier del Land, il primo dell'AfD in Germania. Kurth ha definito «seria» la situazione del bilancio regionale e ha cominciato con una verifica dei conti.\n\nIl blocco colpisce anche l'assunzione di tirocinanti e di nuovi funzionari. A temere le conseguenze sono soprattutto le associazioni sociali, che dipendono dai fondi del Land e che non sanno quali contributi saranno confermati.\n\nNello stesso giorno il gruppo dell'AfD nel Landtag, il parlamento regionale di Magdeburgo, ha depositato la mozione per disdire i trattati sui media pubblici fra i Länder. Il Landtag ne discute la settimana prossima e deve approvare la disdetta. L'emittente pubblica regionale MDR e l'associazione dei giornalisti tedeschi (DJV) hanno criticato il passo in modo netto.\n\nSiegmund ha partecipato giovedì alla sua prima conferenza dei premier dei Länder a Berlino, con il cancelliere Friedrich Merz.",
+  "facts": [
+    {"text": "Il ministro delle Finanze della Sassonia-Anhalt, Peter Kurth, ha disposto il blocco delle spese non obbligatorie per legge.", "who": ["Peter Kurth"]},
+    {"text": "Il blocco riguarda anche l'assunzione di tirocinanti e di nuovi funzionari.", "who": ["Peter Kurth"]},
+    {"text": "Il gruppo dell'AfD ha depositato la mozione per disdire i trattati sui media pubblici; il Landtag ne discute la prossima settimana.", "who": ["AfD in Sassonia-Anhalt"]},
+    {"text": "L'emittente MDR e l'associazione dei giornalisti DJV hanno criticato la mozione.", "who": ["MDR", "DJV"]}
+  ],
+  "view": "Si può dire con certezza che il blocco delle spese è in vigore e che la mozione sui media è stata depositata. Non si sa quali spese saranno tagliate, quanto durerà il blocco né se la disdetta dei trattati avrà i voti necessari.\n\nSono le prime scelte concrete di un governo regionale dell'AfD, e dicono quali settori vengono toccati per primi. Da guardare: il voto del Landtag della prossima settimana e l'elenco delle spese ferme.",
+  "open": [
+    "Quali spese vengono fermate e per quanto tempo?",
+    "Il Landtag ha i voti per disdire i trattati sui media?",
+    "Come reagiranno gli altri Länder alla disdetta?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html", "angle": "Kurth blocca le spese non obbligatorie, anche l'assunzione di tirocinanti.", "at": "2026-12-10T15:24:56+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-finanzminister-peter-kurth-erlaesst-haushaltssperre-a-dd275484-85c0-4ea4-a8d0-25bd46c7a060", "angle": "Verifica dei conti e timori delle associazioni sociali.", "at": "2026-12-10T13:12:00+00:00"}
+  ],
+  "firstSeen": "2026-12-11T09:49:00+01:00",
+  "updated": "2026-12-11T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-11T09:49:00+01:00", "text": "Prima notizia: il governo AfD della Sassonia-Anhalt blocca le spese non obbligatorie."}
+  ],
+  "tags": ["Germania", "Conti pubblici", "Politica regionale"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-11-es-vertice-ue-bilancio-slitta-gennaio",
+  "title": "Spagna: il vertice Ue sul bilancio slitta a gennaio su richiesta di Sánchez",
+  "figure": {"value": "Gennaio", "label": "mese in cui il Consiglio europeo discuterà il bilancio Ue, con il nuovo governo spagnolo"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.70},
+  "rank": 505,
+  "summary": "Il presidente del Consiglio europeo ha accolto la richiesta del premier uscente di rinviare la riunione sul bilancio Ue. Il Pp approva il rinvio e critica il metodo.",
+  "article": "Il presidente del Consiglio europeo, António Costa, ha rinviato a gennaio la riunione dei capi di governo sul bilancio dell'Unione europea prevista per questo mese. Lo ha chiesto con una lettera il presidente del governo spagnolo in funzioni, Pedro Sánchez, che ha proposto di lasciare la decisione al suo successore, Alberto Núñez Feijóo.\n\nSánchez sostiene che il suo governo, essendo in funzioni, non può votare il bilancio europeo. Costa ha parlato con Feijóo e con altri leader europei prima di decidere. Il nuovo esecutivo spagnolo debutterà così in Europa su una trattativa in corso, che non ha ancora una data precisa nelle fonti.\n\nIl Partito popolare, che guida Feijóo, ritiene giusta la decisione di Costa ma critica la Moncloa, la sede del governo, per non aver concordato la richiesta con il partito. Altri commentatori ricordano che Sánchez si era appellato a una legge del 1997 sul governo in funzioni, dopo aver gestito il voto europeo per anni con la stessa limitazione.\n\nIl governo uscente si è dimesso dopo le elezioni del 29 novembre. Feijóo e Sánchez si incontrano lunedì per il passaggio di poteri.",
+  "facts": [
+    {"text": "Costa ha rinviato a gennaio la riunione del Consiglio europeo sul bilancio Ue prevista a dicembre.", "who": ["António Costa"]},
+    {"text": "Sánchez ha chiesto il rinvio con una lettera, sostenendo che un governo in funzioni non può votare il bilancio.", "who": ["Pedro Sánchez"]},
+    {"text": "Il Partito popolare approva la decisione ma critica il metodo.", "who": ["Partito popolare"]}
+  ],
+  "view": "Si può dire con certezza che la riunione è rinviata e che la richiesta è partita da Sánchez. Non è chiaro quando in gennaio si terrà il vertice né se la scelta cambierà la posizione spagnola sul bilancio.\n\nIl rinvio sposta la decisione sul nuovo governo e rende più difficile il suo debutto europeo. Da guardare: la data del nuovo vertice e la posizione di Feijóo sul bilancio.",
+  "open": [
+    "In quale data di gennaio si terrà la riunione?",
+    "Quale posizione prenderà Feijóo sul bilancio europeo?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html", "angle": "Costa accoglie la richiesta e lascia la discussione a Feijóo.", "at": "2026-12-10T17:28:50+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/sanchez-pide-posponer-consejo-europeo-este-mes-enero-cuando-previsiblemente-espana-ya-tendra-un-nuevo-gobierno_7071729_0.html", "angle": "Gli argomenti di Sánchez e la posizione del Partito popolare.", "at": "2026-12-10T12:20:14+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html", "angle": "Costa ha parlato con Feijóo e altri leader; il rinvio è stato chiesto per lettera.", "at": "2026-12-10T12:37:35+00:00"}
+  ],
+  "firstSeen": "2026-12-11T09:49:00+01:00",
+  "updated": "2026-12-11T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-11T09:49:00+01:00", "text": "Prima notizia: il vertice Ue sul bilancio rinviato a gennaio su richiesta di Sánchez."}
+  ],
+  "tags": ["Spagna", "Governo", "Unione europea"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

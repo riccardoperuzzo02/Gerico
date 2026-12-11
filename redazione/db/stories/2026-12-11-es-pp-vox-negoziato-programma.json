@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-11-es-pp-vox-negoziato-programma",
+  "title": "Spagna: Pp e Vox avanzano sul programma, rinviata la coalizione",
+  "figure": {"value": "23 dicembre", "label": "data entro cui il Pp punta a un accordo con Vox"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.70},
+  "rank": 506,
+  "summary": "Alle prime riunioni di persona i due partiti parlano di programma e non di ministeri. Il Pp conferma che abrogherà le leggi sulla memoria democratica e sull'amnistia.",
+  "article": "Il Partito popolare (Pp) e Vox hanno tenuto le prime riunioni di persona tra le rispettive squadre sul governo che dovrebbe guidare Alberto Núñez Feijóo. Hanno parlato di un programma comune e hanno rinviato la discussione sulla coalizione. Nessuno ha parlato ancora di posti nel Consiglio dei ministri.\n\nI due partiti hanno diffuso un comunicato con lo stesso testo e alla stessa ora: «Le conversazioni vanno nella linea giusta. L'animo di intesa è totale». Ester Muñoz, portavoce del Pp, ha detto di scommettere che l'accordo sarà avviato entro il 23 dicembre.\n\nMuñoz ha confermato che il Pp abrogherà la legge sulla memoria democratica e quella sull'amnistia. Ha anche detto che «bisogna cambiare» la norma sul voto degli spagnoli naturalizzati, e parla di questioni «morali».\n\nVox, guidato da Santiago Abascal, intanto alza la pressione sul Pp. Il partito ha espresso «perplessità» per l'ultimo accordo siglato dai popolari con i socialisti a Bruxelles e chiede di cambiare il ruolo del Pp in Europa. Secondo gli osservatori citati dalle cronache, vuole così segnare il proprio profilo, mentre critica anche le presidenti e i presidenti regionali popolari.",
+  "facts": [
+    {"text": "Pp e Vox hanno tenuto le prime riunioni di persona sul programma comune.", "who": ["Partito popolare", "Vox"]},
+    {"text": "I due partiti dicono che le conversazioni vanno nella linea giusta e rinviano il tema della coalizione.", "who": ["Partito popolare", "Vox"]},
+    {"text": "Il Pp punta a un accordo entro il 23 dicembre.", "who": ["Ester Muñoz"]},
+    {"text": "Il Pp abrogherà le leggi sulla memoria democratica e sull'amnistia.", "who": ["Ester Muñoz"]}
+  ],
+  "view": "Si può dire con certezza che le squadre si sono incontrate e che entrambe parlano di progressi. Non si sa se Vox entrerà al governo, né quali ministeri chiederà.\n\nLa pressione di Vox sul ruolo del Pp in Europa mostra che il negoziato riguarda anche la politica estera. Da guardare: l'accordo atteso entro il 23 dicembre e la decisione della Giunta elettorale sui ricorsi di Vox.",
+  "open": [
+    "Vox entrerà nel governo o lo sosterrà dall'esterno?",
+    "Che cosa prevede il programma comune su immigrazione e Europa?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html", "angle": "Il comunicato congiunto e il rinvio del tema della coalizione.", "at": "2026-12-10T17:15:48+00:00"},
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html", "angle": "Abascal alza la pressione sul Pp per segnare il proprio profilo.", "at": "2026-12-11T04:30:01+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html", "angle": "Le squadre avanzano sul programma senza parlare di ministeri.", "at": "2026-12-10T17:18:17+00:00"}
+  ],
+  "firstSeen": "2026-12-11T09:49:00+01:00",
+  "updated": "2026-12-11T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-11T09:49:00+01:00", "text": "Prima notizia: Pp e Vox avanzano sul programma e rinviano la coalizione."}
+  ],
+  "tags": ["Spagna", "Governo", "Parlamento"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

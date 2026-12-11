@@ -557,8 +557,9 @@ async function visita(c) {
   return vuota();
 }
 
+const firmaErrore = async (e) => (await sha256hex([e.tipo, e.messaggio, e.file, e.riga].join("|"))).slice(0, 32);
 async function annotaErrore(db, e, ora) {
-  const firma = (await sha256hex([e.tipo, e.messaggio, e.file, e.riga].join("|"))).slice(0, 32);
+  const firma = await firmaErrore(e);
   await db.prepare("INSERT INTO errori (firma, tipo, messaggio, file, riga, pagina, n, primo, ultimo) VALUES (?1, ?2, ?3, ?4, ?5, ?6, 1, ?7, ?7) ON CONFLICT (firma) DO UPDATE SET n = n + 1, ultimo = ?7, pagina = ?6")
     .bind(firma, e.tipo, e.messaggio, e.file, e.riga, e.pagina, ora).run();
 }
@@ -568,7 +569,12 @@ async function errore(c) {
   if (!messaggio || (file && !/^\/[\w./-]*$/.test(file)) || !(PAGINE.has(pagina) || pagina === "admin")) throw new Fallito(400, "errore");
   const chi = await impronta(c.request, c.env, giornoRoma(c.ora), false);
   if (!tetto("e" + chi, 20)) return vuota();
-  await annotaErrore(c.db, { tipo: "js", messaggio, file, riga, pagina }, c.ora);
+  // un tetto nel database (il limite qui sopra vale per un'istanza del Worker sola): oltre 200 errori diversi delle
+  // pagine, uno nuovo non si annota; quelli già in elenco continuano a contare
+  const e = { tipo: "js", messaggio, file, riga, pagina };
+  const quanti = await c.db.prepare("SELECT COUNT(*) AS n FROM errori WHERE tipo = 'js'").first();
+  if (quanti && quanti.n >= 200 && !(await c.db.prepare("SELECT 1 AS x FROM errori WHERE firma = ?1").bind(await firmaErrore(e)).first())) return vuota();
+  await annotaErrore(c.db, e, c.ora);
   return vuota();
 }
 
@@ -581,6 +587,9 @@ async function segnala(c) {
   const storia = String(b.s || ""), testo = pulisci(b.t), lingua = b.l === "en" ? "en" : "it";
   if (!STORIA.test(storia)) throw new Fallito(400, "storia");
   if (testo.length < 5 || testo.length > 1000) throw new Fallito(400, "testo");
+  // un tetto: con 200 segnalazioni da leggere, le nuove aspettano che l'amministratore legga le vecchie
+  const da = await c.db.prepare("SELECT COUNT(*) AS n FROM segnalazioni WHERE letta = 0").first();
+  if (da && da.n >= 200) throw new Fallito(429, "troppi-tentativi");
   await c.db.prepare("INSERT INTO segnalazioni (storia, testo, lingua, creata) VALUES (?1, ?2, ?3, ?4)").bind(storia, testo, lingua, c.ora).run();
   return json({ ricevuta: true });
 }

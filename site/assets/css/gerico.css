@@ -91,6 +91,8 @@ main { min-height: calc(100vh - var(--top-h)); min-height: calc(100svh - var(--t
   padding: 10px 14px; background: var(--ink); color: var(--ground); border-radius: 10px;
 }
 .skip:focus { top: 8px; }
+/* col mouse sopra resta come prima: la regola generale dei link lo farebbe sparire nel suo fondo */
+html body a.skip:hover { color: var(--ground); }
 .up { color: var(--up); }
 .down { color: var(--down); }
 .loading { padding: 32px 0; color: var(--muted); }
@@ -1884,7 +1886,7 @@ html.nuova .item h2 { display: block; -webkit-line-clamp: none; overflow: visibl
 /* «Dentro l'indice»: il numero dei titoli e la freccia restano insieme quando il pulsante va a capo */
 .t-inbtn .nw { display: inline-flex; align-items: baseline; gap: 8px; white-space: nowrap; }
 /* il link «Vai alla mappa» per chi usa la tastiera: nel Terminal era chiaro su chiaro */
-body.term a.skip, body.term a.skip:hover { background: #EEF2F8; color: #0A1428; }
+body.term a.skip, html body.term a.skip:hover { background: #EEF2F8; color: #0A1428; }
 /* bersagli del tocco di almeno 44 pixel: la pausa dell'Ultim'ora, il ritorno dalla mappa dei titoli, le notizie del
    Terminal (tutta la riga), le schede con un nome corto («All») */
 .ultim-p { position: relative; }

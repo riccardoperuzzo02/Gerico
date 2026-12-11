@@ -228,3 +228,33 @@ def test_cerca_accanto_a_tutte_e_nell_archivio(browser, base):
     assert form.get_attribute("action") == "/" and form.locator("input[name=cerca]").count() == 1
     assert pg.evaluate("() => document.documentElement.scrollWidth") <= 390
     ctx.close()
+
+
+def _contrasto(a, b):
+    def lum(c):
+        v = [int(x) / 255 for x in re.findall(r"\d+", c)[:3]]
+        v = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in v]
+        return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]
+    l1, l2 = sorted((lum(a), lum(b)), reverse=True)
+    return (l1 + 0.05) / (l2 + 0.05)
+
+
+@pytest.mark.parametrize("pagina", ["/index.html", "/terminal.html", "/glossario.html"])
+@pytest.mark.parametrize("schema", ["light", "dark"])
+def test_link_salta_si_legge_anche_col_mouse_sopra(browser, base, pagina, schema):
+    # il link «Vai a…» compare col tasto Tab; col mouse sopra non deve sparire nel suo fondo
+    pg = browser.new_page(color_scheme=schema)
+    pg.route("**/api/**", lambda r: r.fulfill(status=503, body="{}"))
+    pg.goto(base + pagina)
+    pg.wait_for_function("document.readyState === 'complete' && !/intro/.test(document.documentElement.className)")
+    pg.keyboard.press("Tab")
+    s = pg.locator("a.skip")
+    bb = s.bounding_box()
+    pg.mouse.move(bb["x"] + 5, bb["y"] + 5)
+    # i colori passano da una tela, così anche quelli in oklch arrivano come rgb
+    sopra, colore, fondo = s.evaluate("""e => { const rgb = (c) => { const x = document.createElement('canvas').getContext('2d');
+      x.fillStyle = c; x.fillRect(0, 0, 1, 1); return 'rgb(' + [...x.getImageData(0, 0, 1, 1).data].slice(0, 3) + ')'; };
+      const s = getComputedStyle(e); return [e.matches(':hover'), rgb(s.color), rgb(s.backgroundColor)]; }""")
+    assert sopra
+    pg.close()
+    assert _contrasto(colore, fondo) >= 4.5, (colore, fondo)

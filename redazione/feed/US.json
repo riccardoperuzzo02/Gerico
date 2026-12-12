@@ -1,7 +1,63 @@
 {
  "code": "US",
- "asOf": "2026-12-12T17:17:34+00:00",
+ "asOf": "2026-12-12T19:17:34+00:00",
  "items": [
+  {
+   "source": "New York Times",
+   "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
+   "desc": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
+   "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
+   "at": "2026-12-12T19:00:01+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Milwaukee Muslims Mourn After Shooting at Mosque",
+   "desc": "Members of the Islamic Dawah Center gathered to pray on Saturday as Muslim leaders called for urgent action to address Islamophobia.",
+   "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
+   "at": "2026-12-12T18:58:32+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+   "desc": "One person was killed and another wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
+   "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+   "at": "2026-12-12T18:42:24+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+   "desc": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+   "at": "2026-12-12T18:21:24+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "ICE Claims Authority to Investigate Its Own Shootings",
+   "desc": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+   "at": "2026-12-12T18:21:12+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+   "desc": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
+   "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+   "at": "2026-12-12T18:20:23+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Government shutdown averted as Trump signs short-term funding bill",
+   "desc": "President Trump has signed a bill to keep the government funded for another three months, eliminating the threat of a shutdown.",
+   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+   "at": "2026-12-12T18:02:33+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+   "desc": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+   "at": "2026-12-12T17:59:33+00:00"
+  },
   {
    "source": "CBS News",
    "title": "This week on \"Sunday Morning\" (Dec. 13)",
@@ -17,18 +73,18 @@
    "at": "2026-12-12T16:28:45+00:00"
   },
   {
+   "source": "CNBC",
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "desc": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "at": "2026-12-12T16:00:01+00:00"
+  },
+  {
    "source": "New York Times",
    "title": "In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols",
    "desc": "The street patrols do not just involve F.B.I. investigators who work in or near the city. They are also pulling in personnel from other cities and divisions.",
    "url": "https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html",
    "at": "2026-12-12T15:50:34+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "ICE Claims Authority to Investigate Its Own Shootings",
-   "desc": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
-   "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
-   "at": "2026-12-12T15:35:57+00:00"
   },
   {
    "source": "CNBC",
@@ -39,24 +95,10 @@
   },
   {
    "source": "CNBC",
-   "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-   "desc": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
-   "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
-   "at": "2026-12-12T14:30:01+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
    "desc": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
    "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html",
    "at": "2026-12-12T14:30:01+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Senate passes House bill to avoid government shutdown",
-   "desc": "The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of the midnight deadline.",
-   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-   "at": "2026-12-12T14:25:15+00:00"
   },
   {
    "source": "CNBC",
@@ -71,6 +113,13 @@
    "desc": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
    "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
    "at": "2026-12-12T14:05:15+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "12/12: CBS Saturday Morning",
+   "desc": "A factory explosion in Serbia wounded hundreds. Plus, a shooting at a Milwaukee Islamic center was a targeted attack, police say. All this and more.",
+   "url": "https://www.cbsnews.com/video/121226-cbs-saturday-morning/",
+   "at": "2026-12-12T14:00:00+00:00"
   },
   {
    "source": "CBS News",
@@ -151,16 +200,16 @@
   },
   {
    "source": "CNBC",
-   "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-   "desc": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
-   "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+   "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "desc": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+   "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
    "at": "2026-12-12T12:00:01+00:00"
   },
   {
    "source": "CNBC",
-   "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-   "desc": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
-   "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+   "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+   "desc": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+   "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
    "at": "2026-12-12T12:00:01+00:00"
   },
   {
@@ -214,8 +263,8 @@
   },
   {
    "source": "NPR",
-   "title": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
-   "desc": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,300, damaged houses and forced evacuations.",
+   "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+   "desc": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
    "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
    "at": "2026-12-12T09:18:01+00:00"
   },
@@ -256,13 +305,6 @@
   },
   {
    "source": "New York Times",
-   "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
-   "desc": "The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.",
-   "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
-   "at": "2026-12-12T02:20:17+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
    "desc": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
    "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
@@ -295,13 +337,6 @@
    "desc": "For more than a decade, Kim Slavens has hand-delivered an annual thank you card to the trooper who arrested her for a DUI.",
    "url": "https://www.cbsnews.com/news/kim-slavens-thank-you-card-ohio-trooper-dui-arrest/",
    "at": "2026-12-12T01:44:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
-   "desc": "One person was killed and another wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
-   "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
-   "at": "2026-12-12T01:42:29+00:00"
   },
   {
    "source": "CBS News",
@@ -430,13 +465,6 @@
    "at": "2026-12-11T22:11:27+00:00"
   },
   {
-   "source": "NPR",
-   "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-   "desc": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-   "at": "2026-12-11T22:05:31+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Democrats Embrace Generational Change — Just Not All at Once",
    "desc": "Democrats in Congress agreed to eventually impose term limits on committee leaders, but they also re-elected some of their longest-serving and oldest members for key posts.",
@@ -547,55 +575,6 @@
    "desc": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
    "at": "2026-12-11T19:25:30+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Mangione moved to special housing unit in lockup, source says",
-   "desc": "Mangione, who is facing murder charges, was moved to the special housing unit at the Metropolitan Detention Center in Brooklyn, a source told CBS News.",
-   "url": "https://www.cbsnews.com/news/luigi-mangione-special-housing-unit-brooklyn-mdc-flash-drive/",
-   "at": "2026-12-11T19:07:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Maps and charts show record number of measles cases in U.S. this year",
-   "desc": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
-   "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
-   "at": "2026-12-11T19:05:49+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "desc": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
-   "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-   "at": "2026-12-11T19:00:01+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
-   "desc": "The transfer means that a majority of the money raised for Donald Trump’s inauguration was not ultimately used for that purpose.",
-   "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-inaugural-fund-library.html",
-   "at": "2026-12-11T18:43:54+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
-   "desc": "The Fed is signaling that policymakers won't come to the stock market's rescue, according to Wall Street analysts. That's rattling investors.",
-   "url": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/",
-   "at": "2026-12-11T18:17:28+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-   "desc": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
-   "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-   "at": "2026-12-11T18:05:32+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
-   "desc": "National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.",
-   "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
-   "at": "2026-12-11T17:46:22+00:00"
   }
  ]
 }

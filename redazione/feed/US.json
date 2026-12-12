@@ -1,34 +1,300 @@
 {
  "code": "US",
- "asOf": "2026-12-11T21:17:34+00:00",
+ "asOf": "2026-12-12T05:17:34+00:00",
  "items": [
   {
-   "source": "CBS News",
-   "title": "Shooting reported at Milwaukee Islamic center, mayor's office says",
-   "desc": "Police urged people to avoid the area near the Islamic Dawa Center in Milwaukee after reports of a shooting, but did not provide additional details.",
-   "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
-   "at": "2026-12-11T21:16:37+00:00"
+   "source": "New York Times",
+   "title": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
+   "desc": "Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.",
+   "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html",
+   "at": "2026-12-12T03:53:41+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What We Know About the Suspect in the Mosque Shooting",
+   "desc": "The 19-year-old from Edgerton, a small Wisconsin town, is said to have worn tactical gear adorned with a swastika during the attack, which shocked those who knew him.",
+   "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html",
+   "at": "2026-12-12T03:50:51+00:00"
   },
   {
    "source": "CBS News",
-   "title": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
-   "desc": "The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada.",
-   "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
-   "at": "2026-12-11T21:14:49+00:00"
+   "title": "Supreme Court halts order reinstating deportation protections for some",
+   "desc": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants.",
+   "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
+   "at": "2026-12-12T03:35:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+   "desc": "The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+   "at": "2026-12-12T02:20:17+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+   "desc": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+   "at": "2026-12-12T02:18:53+00:00"
   },
   {
    "source": "New York Times",
    "title": "Here’s the latest.",
    "desc": "Details of violence reported at the Milwaukee Islamic Da’wa Center were scant. Investigators raced to the scene.",
    "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/mosque-shooting-islamic-center-milwaukee-wisconsin",
-   "at": "2026-12-11T21:12:58+00:00"
+   "at": "2026-12-12T02:14:41+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Senate passes House bill to avoid government shutdown",
+   "desc": "The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of the midnight deadline.",
+   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
+   "at": "2026-12-12T02:13:36+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "From New York to California, the shooting draws condemnation and calls for heightened security.",
+   "desc": "Law enforcement officers responded to a shooting at the Islamic Dawah Center on Friday in Milwaukee.",
+   "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/from-new-york-to-california-the-shooting-draws-condemnation-and-calls-for-heightened-security",
+   "at": "2026-12-12T02:13:23+00:00"
   },
   {
    "source": "CNBC",
-   "title": "Daylight saving push jeopardizes government funding deal",
-   "desc": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.",
+   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+   "desc": "The government funding bill will extend funding at current levels through March 2027.",
    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "at": "2026-12-11T21:10:38+00:00"
+   "at": "2026-12-12T02:05:02+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Woman delivers annual card to trooper who arrested her for DUI",
+   "desc": "For more than a decade, Kim Slavens has hand-delivered an annual thank you card to the trooper who arrested her for a DUI.",
+   "url": "https://www.cbsnews.com/news/kim-slavens-thank-you-card-ohio-trooper-dui-arrest/",
+   "at": "2026-12-12T01:44:00+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Deadly shooting at Islamic center was \"targeted attack,\" police say",
+   "desc": "One person was killed and another wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
+   "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+   "at": "2026-12-12T01:42:29+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Commerce officials say Nvidia CEO's clout with Trump slowed probes",
+   "desc": "\"It was clear that a decision was made to not shine a bad light on a company that's 10% of the S&P 500,\" a former Commerce Department official said of Nvidia.",
+   "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/",
+   "at": "2026-12-12T01:24:58+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations",
+   "desc": "In 1996, Chief Washington Correspondent Peter Baker began reporting on the White House, and Benjamin Netanyahu started his first term as Israel’s prime minister. Since then, Mr. Netanyahu has tried to persuade U.S. presidents to take military action against Iran. It wasn’t until President Trump’s second term that he was successful.",
+   "url": "https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html",
+   "at": "2026-12-12T01:23:26+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "This week on \"Sunday Morning\" (Dec. 13)",
+   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
+   "at": "2026-12-12T01:06:34+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Witnesses recount what they saw and heard during the shooting.",
+   "desc": "Police officers investigating a shooting near the Islamic Dawa Center on Friday in Milwaukee.",
+   "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/witnesses-recount-what-they-saw-and-heard-during-the-shooting",
+   "at": "2026-12-12T00:58:04+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "desc": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "at": "2026-12-12T00:45:12+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Former Sheriff’s Deputy Gets Nearly 4 Years for Attacking Trans Man",
+   "desc": "The sentencing brought to a close a yearslong case that had sparked outrage in the L.G.B.T.Q. community in Los Angeles and resulted in the firing of nine sheriff’s deputies.",
+   "url": "https://www.nytimes.com/2026/12/11/us/los-angeles-sheriff-deputy-trans-man-assault.html",
+   "at": "2026-12-12T00:36:52+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Attackers Increasingly Use Livestreams to Broadcast Their Violence",
+   "desc": "The shooting in Milwaukee on Friday followed a pattern of assailants posting their attacks online. Some have become totemic for those who want to kill in public.",
+   "url": "https://www.nytimes.com/2026/12/11/us/mass-attackers-livestreaming-violence.html",
+   "at": "2026-12-12T00:33:21+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "The ‘targeted attack’ in Milwaukee recalls a 2012 shooting.",
+   "desc": "The community mourned the loss of the shooting victims from the Oak Creek Sikh temple at a group wake and visitation service in August 2012 in Oak Creek, Wis.",
+   "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/the-targeted-attack-in-milwaukee-recalls-a-2012-shooting",
+   "at": "2026-12-12T00:21:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Milwaukee Shooting Follows Over 70 Attacks or Threats on U.S. Mosques in 2026",
+   "desc": "There was an uptick in instances of anti-Muslim hate against mosques in 2026, according to the Council on American-Islamic Relations.",
+   "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html",
+   "at": "2026-12-11T23:56:42+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Live Video Streamed Out to the World During Milwaukee Mosque Attack",
+   "desc": "“I hope that this is not something that people think this is entertainment,” said Milwaukee’s police chief. “This is not a game.”",
+   "url": "https://www.nytimes.com/2026/12/11/us/live-stream-milwaukee-islamic-center-shooting.html",
+   "at": "2026-12-11T23:43:35+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+   "desc": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+   "at": "2026-12-11T23:39:15+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "12/11: CBS Evening News",
+   "desc": "1 killed in Milwaukee Islamic center attack; Senate expected to pass government funding bill.",
+   "url": "https://www.cbsnews.com/video/121126-cbs-evening-news/",
+   "at": "2026-12-11T23:30:00+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
+   "desc": "A federal appeals court said the Pentagon's attempt to punish Sen. Mark Kelly is \"incompatible\" with the First Amendment.",
+   "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
+   "at": "2026-12-11T23:22:50+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "What we know about the Milwaukee Islamic center shooting",
+   "desc": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+   "at": "2026-12-11T22:58:23+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+   "desc": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+   "at": "2026-12-11T22:58:14+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+   "desc": "By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+   "at": "2026-12-11T22:57:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "The mosque is a large, primarily Black congregation in the Old North Milwaukee neighborhood.",
+   "desc": "Police officers stand outside the Islamic Dawah Center on Friday in Milwaukee.",
+   "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center/the-mosque-is-a-large-primarily-black-congregation-in-the-old-north-milwaukee-neighborhood",
+   "at": "2026-12-11T22:50:38+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash",
+   "desc": "An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.",
+   "url": "https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html",
+   "at": "2026-12-11T22:47:35+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+   "desc": "The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+   "at": "2026-12-11T22:44:54+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "desc": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "at": "2026-12-11T22:29:18+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Principal 401(k)s remain inaccessible. Customers are suing.",
+   "desc": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
+   "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
+   "at": "2026-12-11T22:11:27+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+   "desc": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+   "at": "2026-12-11T22:05:31+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Democrats Embrace Generational Change — Just Not All at Once",
+   "desc": "Democrats in Congress agreed to eventually impose term limits on committee leaders, but they also re-elected some of their longest-serving and oldest members for key posts.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html",
+   "at": "2026-12-11T22:04:52+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Musk building wall taller than the Great Wall to hush data center",
+   "desc": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
+   "url": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+   "at": "2026-12-11T22:02:41+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "12/11: The Takeout with Major Garrett",
+   "desc": "Gunman kills one in shooting at Milwaukee Islamic center; Congress works to prevent a government shutdown.",
+   "url": "https://www.cbsnews.com/video/121126-the-takeout-with-major-garrett/",
+   "at": "2026-12-11T22:00:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "desc": "The agency first cleared Foundayo for weight management in April.",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "at": "2026-12-11T21:43:24+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Court Orders Trump Administration to Release California Highway Funds",
+   "desc": "The appeals court found that a division of the Transportation Department had acted “contrary to the law” by withholding the funds in a dispute over trucking licenses for noncitizens.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
+   "at": "2026-12-11T21:42:44+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+   "desc": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+   "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+   "at": "2026-12-11T21:42:31+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "desc": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "at": "2026-12-11T21:41:41+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Supreme Court agrees to look at Trump's acting U.S. attorney moves",
+   "desc": "The Supreme Court will review cases involving the appointments of President Trump's allies to serve as acting U.S. attorneys in New York and Nevada.",
+   "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
+   "at": "2026-12-11T21:29:51+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans",
+   "desc": "The new map is the second time this month that Mississippi has capitalized on a weakened Voting Rights Act to increase the chances of flipping seats to Republicans.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
+   "at": "2026-12-11T21:24:47+00:00"
   },
   {
    "source": "CBS News",
@@ -40,9 +306,9 @@
   {
    "source": "CBS News",
    "title": "What the new hemp ban means for THC-infused products",
-   "desc": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+   "desc": "New federal rules taking effect on Dec. 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
    "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
-   "at": "2026-12-11T21:02:33+00:00"
+   "at": "2026-12-11T21:02:00+00:00"
   },
   {
    "source": "New York Times",
@@ -53,8 +319,8 @@
   },
   {
    "source": "NPR",
-   "title": "Police respond to Milwaukee shooting, mayor's office says possibly 'multiple victims'",
-   "desc": "Police were responding Friday to a shooting at the Islamic Dawa Center in Milwaukee, where there were possibly \"multiple victims,\" according to the mayor's office.",
+   "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+   "desc": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
    "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
    "at": "2026-12-11T20:51:10+00:00"
   },
@@ -80,25 +346,11 @@
    "at": "2026-12-11T20:23:20+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-   "desc": "A options trader placed a low probability bet that the VIX will make a record high in February",
-   "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-   "at": "2026-12-11T20:15:33+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Chicago’s Finances Are a Mess. Taxpayers Could Pay the Price.",
    "desc": "Pensions, police settlements and social programs are straining the budget. As a possible bond rating downgrade looms, city leaders remain at odds.",
    "url": "https://www.nytimes.com/2026/12/11/us/chicago-budget-credit-brandon-johnson.html",
    "at": "2026-12-11T20:08:06+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "In Georgia, a Growing Mosque Faces a Wave of anti-Muslim Backlash",
-   "desc": "An Islamic center submitted plans this year to expand its building. Then anti-Muslim activists caught wind, and the city of Loganville spiraled.",
-   "url": "https://www.nytimes.com/2026/12/11/us/georgia-mosque-islamic-center-threats.html",
-   "at": "2026-12-11T20:05:47+00:00"
   },
   {
    "source": "CNBC",
@@ -113,34 +365,6 @@
    "desc": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
    "at": "2026-12-11T19:52:02+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-   "desc": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
-   "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-   "at": "2026-12-11T19:48:24+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "This week on \"Sunday Morning\" (Dec. 13)",
-   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
-   "at": "2026-12-11T19:44:15+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
-   "desc": "By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.",
-   "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
-   "at": "2026-12-11T19:32:35+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Senate advances bill to avoid shutdown, teeing up final vote",
-   "desc": "The Senate advanced a House-passed measure on Friday to keep the government funded and avoid a shutdown, teeing up a final vote.",
-   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-   "at": "2026-12-11T19:32:34+00:00"
   },
   {
    "source": "New York Times",
@@ -175,14 +399,7 @@
    "title": "Fire That Destroyed James Taylor’s Home Was Accidental, Officials Say",
    "desc": "The blaze in the Berkshires this week consumed the home of the singer, a six-time Grammy winner with deep roots in Massachusetts.",
    "url": "https://www.nytimes.com/2026/12/11/us/james-taylor-fire-accidental.html",
-   "at": "2026-12-11T19:20:14+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Senate Moves Toward Passing Spending Bill to Avert Government Shutdown",
-   "desc": "The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.",
-   "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
-   "at": "2026-12-11T19:13:55+00:00"
+   "at": "2026-12-11T19:20:15+00:00"
   },
   {
    "source": "CBS News",
@@ -213,13 +430,6 @@
    "at": "2026-12-11T19:00:01+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Musk building wall taller than the Great Wall to hush data center",
-   "desc": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
-   "url": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
-   "at": "2026-12-11T18:54:01+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
    "desc": "The transfer means that a majority of the money raised for Donald Trump’s inauguration was not ultimately used for that purpose.",
@@ -248,13 +458,6 @@
    "at": "2026-12-11T18:05:32+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
-   "desc": "A federal appeals court said the Pentagon's attempt to punish Sen. Mark Kelly is \"incompatible\" with the First Amendment.",
-   "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
-   "at": "2026-12-11T17:56:59+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Public Square: How a story about an election became a series about community",
    "desc": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
@@ -274,13 +477,6 @@
    "desc": "Mike Khouw thinks fear in the neocloud space is overstated",
    "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
    "at": "2026-12-11T17:21:08+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-   "desc": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-   "at": "2026-12-11T17:19:37+00:00"
   },
   {
    "source": "New York Times",
@@ -305,10 +501,10 @@
   },
   {
    "source": "CBS News",
-   "title": "Visitor finds \"exceptionally rare\" Ice Age artifact at national park",
+   "title": "\"Exceptionally rare\" Ice Age artifact found at national park",
    "desc": "The discovery shows people who traveled through southeast Utah millennia ago made tools from local materials, the NPS said.",
    "url": "https://www.cbsnews.com/news/arches-national-park-utah-ice-age-artifact-discovery/",
-   "at": "2026-12-11T16:46:47+00:00"
+   "at": "2026-12-11T16:46:00+00:00"
   },
   {
    "source": "CNBC",
@@ -374,20 +570,6 @@
    "at": "2026-12-11T14:49:16+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-   "desc": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
-   "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-   "at": "2026-12-11T14:46:51+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "What's next for Luigi Mangione after judge rejects double jeopardy argument",
-   "desc": "A judge ruled Luigi Mangione will face a state trial for the murder of UnitedHealthcare CEO Brian Thompson after rejecting the defense's double jeopardy argument. CBS News legal analyst Caroline Polisi explains what's next.",
-   "url": "https://www.cbsnews.com/video/whats-next-for-luigi-mangione-after-judge-rejects-double-jeopardy-argument/",
-   "at": "2026-12-11T14:44:09+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Senate Democrats Ask How TikTok Settlement Was Diverted to Fund Trump’s D.C. Projects",
    "desc": "The incoming leaders of the Senate Appropriations Committee asked how a legal settlement paid by TikTok was shifted into a fund for the president’s projects.",
@@ -416,25 +598,11 @@
    "at": "2026-12-11T13:55:39+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’",
-   "desc": "The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
-   "at": "2026-12-11T13:24:15+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
    "desc": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
    "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
    "at": "2026-12-11T12:59:15+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "For American Jews, New Israeli Government Brings Both Relief and Dismay",
-   "desc": "Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.",
-   "url": "https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html",
-   "at": "2026-12-11T12:53:04+00:00"
   },
   {
    "source": "CBS News",
@@ -463,146 +631,6 @@
    "desc": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
    "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
    "at": "2026-12-11T12:03:29+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
-   "desc": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
-   "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
-   "at": "2026-12-11T12:00:01+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Will this law lower your electricity bill?",
-   "desc": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
-   "url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-   "at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-   "desc": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\"",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
-   "at": "2026-12-11T11:39:40+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
-   "desc": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more.",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
-   "at": "2026-12-11T10:01:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
-   "desc": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion.",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
-   "at": "2026-12-11T10:00:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-   "desc": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
-   "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-   "at": "2026-12-11T09:00:01+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
-   "desc": "For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
-   "at": "2026-12-11T03:33:54+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci",
-   "desc": "Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
-   "at": "2026-12-11T02:26:30+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-   "desc": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
-   "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
-   "at": "2026-12-11T00:56:16+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
-   "desc": "The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
-   "at": "2026-12-11T00:42:50+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
-   "desc": "Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. In an unexpected twist, the owl died of suspected rodenticide poisoning, an official said.",
-   "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
-   "at": "2026-12-11T00:38:09+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "General grilled by senators over Kuwait attack early in Iran war",
-   "desc": "At one point, the GOP chairman of the Senate Armed Services Committee grew impatient with Lt. Gen. Patrick Frank, telling him, \"You should answer the question because you've dodged it now three times.\"",
-   "url": "https://www.cbsnews.com/news/top-general-grilled-by-senators-about-deadly-kuwait-attack-early-in-iran-war/",
-   "at": "2026-12-11T00:10:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
-   "desc": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
-   "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
-   "at": "2026-12-10T23:43:04+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties",
-   "desc": "A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html",
-   "at": "2026-12-10T23:15:04+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
-   "desc": "Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
-   "at": "2026-12-10T23:14:58+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Judge Orders Afghan Migrant’s Release as U.S. Push for Deportation Stalls",
-   "desc": "The case of Sardar Akbari, an Afghan national, highlights the controversy over deportees who could face torture or persecution by foreign governments.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-deportations-sardar-akbari-release.html",
-   "at": "2026-12-10T23:06:34+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Republicans Opposed to Nvidia’s Jensen Huang Mark a New Divide Within the Party",
-   "desc": "The scrutiny of Nvidia and the Trump administration by Republicans marks a break in the party.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/nvidia-huang-republicans-trump-rubio.html",
-   "at": "2026-12-10T23:01:44+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
-   "desc": "It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
-   "at": "2026-12-10T22:56:15+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-   "desc": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "at": "2026-12-10T22:53:34+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "College Sports Bill Falters in the House, Likely Sealing Its Fate",
-   "desc": "A group of House Republicans joined Democrats in blocking debate on the legislation, forcing leaders to try to find another way forward and likely dooming its chances of enactment this year.",
-   "url": "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html",
-   "at": "2026-12-10T22:10:23+00:00"
   }
  ]
 }

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-12-us-corte-appello-kelly-pentagono",
+  "title": "Stati Uniti: la corte d'appello blocca la punizione del Pentagono a Kelly",
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "photo": {"wiki": "en", "title": "E. Barrett Prettyman United States Courthouse"},
+  "city": {"name": "Washington", "lat": 38.89, "lon": -77.0},
+  "rank": 102,
+  "summary": "Con un voto di 2 a 1 i giudici dicono che il Pentagono ha probabilmente violato il Primo emendamento. Il segretario alla Difesa Hegseth annuncia il ricorso alla Corte Suprema.",
+  "article": "La corte d'appello federale del distretto di Columbia ha stabilito venerdì 11 dicembre, con un voto di 2 a 1, che il tentativo del Pentagono di punire il senatore democratico Mark Kelly viola con ogni probabilità il Primo emendamento, quello che tutela la libertà di espressione. La corte ha confermato l'ordinanza con cui un giudice di primo grado aveva bloccato la misura.\n\nKelly è un capitano di vascello della Marina in pensione. Il Pentagono aveva avviato la procedura per ridurre il suo grado e la sua pensione e gli aveva inviato una lettera di censura, dopo un video in cui sei parlamentari democratici invitavano i militari a rifiutare gli ordini illegali. Il presidente Donald Trump aveva definito quel comportamento «sedizioso». Kelly è l'unico dei sei ad aver servito nelle forze armate ed è l'unico colpito dai provvedimenti.\n\nLa sentenza è firmata dalla giudice Florence Pan, con la giudice Cornelia Pillard; la giudice Karen Henderson ha scritto un parere contrario. Secondo la maggioranza, il messaggio di Kelly non era un ordine di disobbedire a disposizioni legittime. Il giudice distrettuale Richard Leon aveva emesso l'ordinanza a febbraio, in attesa della decisione di merito, dopo la causa avviata da Kelly a gennaio contro il segretario alla Difesa Pete Hegseth.\n\nKelly ha definito la decisione «una vittoria per la Costituzione» e ha detto che la battaglia non è finita. Hegseth ha scritto sul social X che il Pentagono farà ricorso: «Ci vediamo alla Corte Suprema». Il governo può anche chiedere il riesame all'intera corte d'appello.",
+  "facts": [
+    {"text": "La corte d'appello del distretto di Columbia ha deciso 2 a 1 che il Pentagono ha probabilmente violato il Primo emendamento nei confronti di Kelly.", "who": ["Corte d'appello del distretto di Columbia"]},
+    {"text": "Resta in vigore l'ordinanza di febbraio che blocca la riduzione del grado e della pensione di Kelly.", "who": ["Richard Leon", "Corte d'appello del distretto di Columbia"]},
+    {"text": "Hegseth ha annunciato che il Pentagono farà ricorso alla Corte Suprema.", "who": ["Pete Hegseth"]},
+    {"text": "Kelly è l'unico dei sei parlamentari del video ad essere un militare in pensione e l'unico colpito dalle misure.", "who": ["Mark Kelly"]}
+  ],
+  "view": "Si può dire con certezza che per ora Kelly conserva grado e pensione e che il governo vuole arrivare alla Corte Suprema. Non è deciso il merito della causa: la corte ha parlato di violazione probabile, in una fase cautelare.\n\nIl caso stabilisce quanto il governo può punire un militare in pensione per ciò che dice da parlamentare. Da guardare: la richiesta di riesame o il ricorso alla Corte Suprema.",
+  "open": [
+    "Il governo chiederà il riesame all'intera corte d'appello o andrà direttamente alla Corte Suprema?",
+    "Come finirà la decisione di merito sulla causa di Kelly?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/", "angle": "Voto dei giudici, contesto del video e reazioni di Kelly e Hegseth.", "at": "2026-12-11T23:22:50+00:00"},
+    {"name": "The New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html", "angle": "Il collegio di tre giudici: il messaggio di Kelly non era un ordine di disobbedire a disposizioni legittime.", "at": "2026-12-11T22:57:00+00:00"}
+  ],
+  "firstSeen": "2026-12-12T09:50:00+01:00",
+  "updated": "2026-12-12T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-12T09:50:00+01:00", "text": "Prima notizia: la corte d'appello blocca la punizione del Pentagono a Kelly."}
+  ],
+  "tags": ["Stati Uniti", "Giustizia", "Difesa"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

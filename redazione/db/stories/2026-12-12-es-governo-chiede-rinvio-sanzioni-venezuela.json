@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-12-es-governo-chiede-rinvio-sanzioni-venezuela",
+  "title": "Spagna: il governo chiede alla Ue di rinviare le sanzioni al Venezuela",
+  "figure": {"value": "27", "label": "paesi dell'Unione europea chiamati a votare sulle sanzioni ai dirigenti venezuelani"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Bruxelles", "lat": 50.85, "lon": 4.35},
+  "rank": 502,
+  "summary": "Madrid vuole aspettare l'investitura di Feijóo, che chiede di mantenere le sanzioni a Delcy Rodríguez. A Bruxelles c'è confusione.",
+  "article": "Il governo spagnolo in funzione ha chiesto all'Unione europea di rinviare il voto sulle sanzioni ai dirigenti venezuelani fino all'investitura di Alberto Núñez Feijóo, il leader del Partito popolare (Pp). Lo ha fatto dopo lo scontro con il Pp, che chiede a Pedro Sánchez, il premier uscente, di opporsi alla revoca delle sanzioni a Delcy Rodríguez, la presidente incaricata del Venezuela.\n\nLa Moncloa, la sede del governo, dice che non prenderà decisioni che condizionino il futuro esecutivo ma che non imporrà ai Ventisette la volontà del Pp. Secondo indiscrezioni, Feijóo è pronto a una battaglia fino in fondo, anche se resta solo a Bruxelles.\n\nSecondo indiscrezioni, la richiesta del Pp crea confusione nelle istituzioni europee: la decisione metterebbe a rischio le altre misure contro i responsabili venezuelani.",
+  "facts": [
+    {"text": "Il governo in funzione ha chiesto di rinviare il voto europeo sulle sanzioni fino all'investitura di Feijóo.", "who": ["Governo spagnolo"]},
+    {"text": "Il Pp chiede di mantenere le sanzioni a Delcy Rodríguez.", "who": ["Alberto Núñez Feijóo"]},
+    {"text": "Il governo dice che non imporrà ai Ventisette la volontà del Pp.", "who": ["La Moncloa"]}
+  ],
+  "view": "Si può dire con certezza che Madrid ha chiesto il rinvio e che il Pp vuole mantenere le sanzioni. Non è noto se la Ue accoglierà la richiesta.\n\nLa vicenda mostra il passaggio di consegne tra governo uscente e futuro esecutivo. Da guardare: la data del voto europeo e la data dell'investitura di Feijóo.",
+  "open": [
+    "La Ue accoglierà la richiesta di rinvio?",
+    "Quando ci sarà l'investitura di Feijóo?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html", "angle": "La posizione della Moncloa: nessuna decisione che condizioni il futuro governo.", "at": "2026-12-11T17:22:24+00:00"},
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html", "angle": "Feijóo chiede a Sánchez di opporsi alla revoca; il governo chiede il rinvio.", "at": "2026-12-11T17:16:16+00:00"}
+  ],
+  "firstSeen": "2026-12-12T09:51:00+01:00",
+  "updated": "2026-12-12T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-12T09:51:00+01:00", "text": "Prima notizia: il governo chiede alla Ue di rinviare il voto sulle sanzioni al Venezuela."}
+  ],
+  "tags": ["Spagna", "Politica estera", "Venezuela"],
+  "themes": [],
+  "places": ["ES", "VE"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-12-us-shutdown-evitato-senato-82-14",
+  "prev": "2026-12-11-us-shutdown-senato-voto-venerdi",
+  "title": "Stati Uniti: il Senato approva per 82 a 14 i fondi fino al 19 marzo",
+  "figure": {"value": "82 a 14", "label": "il voto del Senato sulla legge che finanzia il governo fino al 19 marzo"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.89, "lon": -77.0},
+  "rank": 101,
+  "summary": "Lo shutdown è evitato: la legge passa ora alla firma di Trump. Restano fuori la legge sulla difesa, quella agricola e il divieto di fondi per la guerra con l'Iran.",
+  "article": "Il Senato degli Stati Uniti ha approvato venerdì 11 dicembre, con 82 voti a favore e 14 contrari, la legge che finanzia il governo federale fino al 19 marzo 2027. Il voto è arrivato poche ore prima della scadenza di mezzanotte e il testo passa ora alla firma del presidente Donald Trump.\n\nSenza l'approvazione sarebbe scattato lo shutdown, la chiusura degli uffici federali, a due settimane dal Natale. La legge conferma quasi ovunque i livelli di spesa attuali e include due stanziamenti annuali completi: quello per il ramo legislativo e quello per le costruzioni militari e il dipartimento dei Veterani.\n\nÈ la versione ridotta già approvata dalla Camera, scelta dopo che il pacchetto più ampio del Senato non aveva superato un voto procedurale. Restano fuori la legge agricola, la legge annuale sulla difesa, che scade il 31 dicembre, e il rinnovo del programma di sorveglianza senza mandato. Il punto di rottura è stata la clausola chiesta dai democratici per vietare l'uso di fondi del Pentagono in operazioni offensive contro l'Iran. «Tutto dipendeva dall'accordo sull'Iran», ha detto il senatore repubblicano John Hoeven. Il leader della maggioranza, John Thune, ha detto che i democratici «non hanno più incentivi a collaborare con noi». Il voto è slittato di alcune ore perché il senatore repubblicano Rick Scott chiedeva un voto sull'ora legale permanente; poi ha ritirato l'opposizione.\n\nAl Congresso resta una settimana di lavoro prima della fine della legislatura. La Camera ha approvato la legge agricola venerdì mattina e il Senato potrebbe votarla la prossima settimana. Il leader democratico Chuck Schumer ha detto che la nuova maggioranza «si muoverà in fretta dopo il 3 gennaio»: i democratici intendono riproporre allora il divieto di fondi per l'Iran.",
+  "facts": [
+    {"text": "Il Senato ha approvato la legge sui fondi fino al 19 marzo con 82 voti a favore e 14 contrari.", "who": ["Senato degli Stati Uniti"]},
+    {"text": "La legge passa ora alla firma di Trump; senza il voto lo shutdown sarebbe scattato a mezzanotte.", "who": ["Congresso degli Stati Uniti"]},
+    {"text": "Restano fuori la legge sulla difesa, che scade il 31 dicembre, e la legge agricola.", "who": ["John Thune", "Senato degli Stati Uniti"]},
+    {"text": "I democratici vogliono riproporre dopo il 3 gennaio il divieto di fondi per operazioni offensive contro l'Iran.", "who": ["Chuck Schumer"]}
+  ],
+  "view": "Si può dire con certezza che il governo resta aperto fino al 19 marzo, se Trump firma, e che il confronto sull'Iran non è stato risolto. Non si sa se la legge sulla difesa passerà prima del 31 dicembre.\n\nIl rinvio sposta la questione dei limiti alla guerra al nuovo Congresso. Da guardare: il voto sulla legge agricola, il destino della legge sulla difesa e la prima mossa dei democratici dopo il 3 gennaio.",
+  "open": [
+    "La legge sulla difesa sarà approvata prima del 31 dicembre?",
+    "Il Senato voterà la legge agricola la prossima settimana?",
+    "Il divieto di fondi per l'Iran passerà con la nuova maggioranza?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/", "angle": "Voto 82 a 14, cosa resta fuori e il peso della clausola sull'Iran.", "at": "2026-12-12T02:13:36+00:00"},
+    {"name": "CNBC", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html", "angle": "Il ritardo di Rick Scott, i prossimi passi dei democratici dal 3 gennaio.", "at": "2026-12-12T02:05:02+00:00"}
+  ],
+  "firstSeen": "2026-12-12T09:50:00+01:00",
+  "updated": "2026-12-12T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-12T09:50:00+01:00", "text": "Prima notizia: il Senato approva i fondi fino al 19 marzo e evita lo shutdown."}
+  ],
+  "tags": ["Stati Uniti", "Congresso", "Conti pubblici"],
+  "themes": [],
+  "places": ["US", "IR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-12-fr-nimes-valentin-rey-omaggio",
+  "title": "Francia: più di mille persone ricordano Valentin Rey, ucciso a Nîmes",
+  "figure": {"value": "Più di 1.000", "label": "persone all'omaggio a Valentin Rey a Langlade"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Nîmes", "lat": 43.84, "lon": 4.36},
+  "rank": 302,
+  "summary": "Due persone sono indagate e in detenzione provvisoria. Il caso diventa politico: il Rn parla alla marcia, la prefettura vieta un raduno dell'estrema destra.",
+  "article": "Più di mille persone hanno partecipato venerdì 11 dicembre a Langlade, nel dipartimento del Gard, all'omaggio a Valentin Rey, 22 anni, ucciso a coltellate nel centro di Nîmes nella notte tra sabato e domenica scorsi. La cerimonia ha preceduto i funerali.\n\nUn giovane di 18 anni è sospettato di aver inferto il colpo mortale. Lui e la sua compagna sono stati formalmente indagati e si trovano in detenzione provvisoria. Sono indagati e non sono stati giudicati; l'inchiesta prosegue.\n\nIl padre ha preso la parola davanti al ritratto del figlio: «Figlio mio, sei una vittima innocente». Ha detto che la Francia è «malata» di violenza e ha rivolto un appello ai rappresentanti politici.\n\nLa vicenda ha assunto un peso politico. Il deputato del Rassemblement national della circoscrizione, Yoann Gillet, ha parlato alla marcia bianca d'accordo con il padre della vittima. La prefettura ha invece vietato un altro raduno, convocato sui social da account di estrema destra.",
+  "facts": [
+    {"text": "Più di mille persone hanno reso omaggio a Valentin Rey a Langlade prima dei funerali.", "who": ["Autorità locali del Gard"]},
+    {"text": "Un giovane di 18 anni e la sua compagna sono indagati e in detenzione provvisoria.", "who": ["Procura di Nîmes"]},
+    {"text": "La prefettura ha vietato un raduno convocato da account di estrema destra.", "who": ["Prefettura del Gard"]}
+  ],
+  "view": "Si può dire con certezza che l'inchiesta è aperta e che i due indagati non sono stati giudicati. Le circostanze dell'aggressione restano da chiarire in sede giudiziaria.\n\nIl caso ha acceso un dibattito sulla violenza e sull'uso politico del lutto. Da guardare: le prossime decisioni dei giudici e le mobilitazioni dei prossimi giorni.",
+  "open": [
+    "Quali accuse precise sono state contestate ai due indagati?",
+    "Come si sono svolti i fatti secondo l'inchiesta?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html", "angle": "L'omaggio, le parole del padre, gli indagati in detenzione provvisoria.", "at": "2026-12-11T19:21:59+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/societe/article/2026/12/12/meurtre-de-valentin-a-nimes-comment-l-extreme-droite-tente-de-recuperer-l-emotion-causee-par-le-drame_6821071_3224.html", "angle": "Il deputato del Rn alla marcia e il raduno vietato dalla prefettura.", "at": "2026-12-12T04:15:10+00:00"}
+  ],
+  "firstSeen": "2026-12-12T09:50:00+01:00",
+  "updated": "2026-12-12T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-12T09:50:00+01:00", "text": "Prima notizia: omaggio a Valentin Rey, ucciso a Nîmes."}
+  ],
+  "tags": ["Francia", "Cronaca", "Giustizia"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

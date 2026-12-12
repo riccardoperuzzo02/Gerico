@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-12-de-bundestag-riforma-assistenza-pflege",
+  "title": "Germania: il Bundestag approva la riforma dell'assistenza agli anziani",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "photo": {"wiki": "de", "title": "Reichstagsgebäude"},
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.37},
+  "rank": 402,
+  "summary": "L'assicurazione per la non autosufficienza costerà di più a chi guadagna bene e a chi non ha figli. La riforma punta a ridurre la spesa.",
+  "article": "Il Bundestag, il parlamento federale tedesco, ha approvato venerdì 11 dicembre la riforma dell'assistenza di lungo periodo, la legge di riordino della Pflege. È un testo della coalizione tra Unione (Cdu-Csu) e Spd.\n\nSecondo le prime ricostruzioni della stampa tedesca, la riforma serve a contenere la spesa e chiede rinunce a chi ha bisogno di assistenza. Per chi guadagna bene e per chi non ha figli l'assicurazione per la non autosufficienza diventa più cara. Unione e Spd hanno attenuato alcune delle misure più dure prima del voto.\n\nI critici sostengono che la riforma rinvia i problemi senza risolverli. Restano da verificare i risparmi previsti, il numero dei voti e il passaggio al Bundesrat, la camera dei Länder.",
+  "facts": [
+    {"text": "Il Bundestag ha approvato la riforma dell'assistenza di lungo periodo venerdì 11 dicembre.", "who": ["Bundestag"]},
+    {"text": "L'assicurazione per la non autosufficienza costerà di più a chi guadagna bene e a chi non ha figli.", "who": ["Coalizione Unione-Spd"]},
+    {"text": "Unione e Spd hanno attenuato alcune misure prima del voto.", "who": ["Coalizione Unione-Spd"]}
+  ],
+  "view": "Si può dire con certezza che il testo è stato approvato dal Bundestag e che aumenta i costi per alcune categorie. Non è chiaro quanto farà risparmiare né come sarà accolto dal Bundesrat.\n\nLa riforma tocca i contributi di molti lavoratori e le prestazioni per chi è assistito. Da guardare: il voto del Bundesrat e le cifre ufficiali del governo.",
+  "open": [
+    "Quanto risparmierà la riforma secondo il governo?",
+    "Con quanti voti è passata al Bundestag?",
+    "Quando decide il Bundesrat?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html", "angle": "Chi paga di più e quali durezze sono state attenuate da Unione e Spd.", "at": "2026-12-11T16:40:45+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-autobombe-in-kyjiw-bundestag-beschliesst-pflegeneuordnungsgesetz-affe-punch-ist-tot-a-b6a5b634-a11d-4ce1-b8d7-cfb721a6601c", "angle": "Il Bundestag approva il riordino dell'assistenza.", "at": "2026-12-11T16:47:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/2026-12/pflegereform-bundestag-carsten-linnemann-nachrichtenpodcast", "angle": "La riforma taglia la spesa e chiede rinunce; per i critici rinvia i problemi.", "at": "2026-12-12T05:00:29+00:00"}
+  ],
+  "firstSeen": "2026-12-12T09:51:00+01:00",
+  "updated": "2026-12-12T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-12T09:51:00+01:00", "text": "Prima notizia: il Bundestag approva la riforma dell'assistenza."}
+  ],
+  "tags": ["Germania", "Sanità", "Conti pubblici"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-12-de-klingbeil-non-si-ricandida-spd",
+  "prev": "2026-12-10-de-schwesig-candidata-presidenza-spd",
+  "title": "Germania: Klingbeil non si ricandida alla guida della Spd",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "photo": {"wiki": "de", "title": "Willy-Brandt-Haus"},
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "rank": 401,
+  "summary": "Il vicecancelliere lascia la presidenza al congresso di gennaio. Il sindaco di Brema Bovenschulte, il suo candidato preferito, dice no.",
+  "article": "Lars Klingbeil, vicecancelliere tedesco e presidente della Spd, i socialdemocratici, non si ricandiderà alla guida del partito al congresso di gennaio. Lo ha annunciato venerdì 11 dicembre, dicendo di averci pensato «a fondo» e che ora conta la compattezza del partito.\n\nSecondo le ricostruzioni della stampa tedesca, negli ultimi tempi gli mancava l'appoggio nel partito e ora cerca di influire sulla scelta del successore. Klingbeil avrebbe voluto come candidato Andreas Bovenschulte, il sindaco di Brema, che però ha detto di non voler diventare presidente della Spd. Per ora sono ufficialmente in corsa due nomi. Tra questi c'è Manuela Schwesig, la presidente del Land Meclemburgo-Pomerania Anteriore, che ha annunciato la candidatura giovedì.\n\nKevin Kühnert, ex segretario generale della Spd, dice di non credere più al «fattore magico del cambio di persone». Per lui il partito deve imparare a raggiungere la gente attraverso le emozioni, come fa l'AfD, l'estrema destra.\n\nSecondo indiscrezioni, nella Cdu-Csu c'è il timore di uno spostamento a sinistra della Spd con Schwesig. Klingbeil resta vicecancelliere nel governo con l'Unione.",
+  "facts": [
+    {"text": "Klingbeil non si ricandiderà alla presidenza della Spd al congresso di gennaio.", "who": ["Lars Klingbeil"]},
+    {"text": "Il sindaco di Brema Andreas Bovenschulte non vuole diventare presidente della Spd.", "who": ["Andreas Bovenschulte"]},
+    {"text": "Per ora sono ufficialmente in corsa due candidati, tra cui Manuela Schwesig.", "who": ["Spd"]}
+  ],
+  "view": "Si può dire con certezza che Klingbeil lascia la presidenza e che la Spd sceglierà il nuovo vertice a gennaio. Non si sa chi sarà il secondo candidato né quanto peso avrà Klingbeil nella scelta.\n\nLa guida della Spd pesa sulla coalizione di governo con l'Unione. Da guardare: le altre candidature e il programma del congresso.",
+  "open": [
+    "Chi è il secondo candidato ufficiale?",
+    "Quanto influirà Klingbeil sulla scelta del successore?",
+    "Cambierà la linea della Spd nella coalizione con l'Unione?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html", "angle": "L'annuncio di Klingbeil e le sue parole sul congresso di gennaio.", "at": "2026-12-11T18:45:03+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/andreas-bovenschulte-buergermeister-von-bremen-will-nicht-spd-chef-werden-a-f3380940-f501-4397-9cc3-a6adaf35d1c9", "angle": "Bovenschulte rifiuta la candidatura; due nomi ufficiali in corsa.", "at": "2026-12-11T16:01:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-partei-vorsitz-lars-klingbeil-manuela-schwesig", "angle": "Il calo di appoggio interno e il tentativo di orientare la successione.", "at": "2026-12-11T19:50:28+00:00"}
+  ],
+  "firstSeen": "2026-12-12T09:51:00+01:00",
+  "updated": "2026-12-12T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-12T09:51:00+01:00", "text": "Prima notizia: Klingbeil non si ricandida alla guida della Spd."}
+  ],
+  "tags": ["Germania", "Spd", "Governo"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-12-gb-burnham-canone-bbc-nessuna-decisione",
+  "title": "Regno Unito: Burnham dice che sul canone della Bbc non c'è ancora decisione",
+  "figure": {"value": "10 anni", "label": "il piano del governo Burnham, in pubblicazione la prossima settimana"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.12},
+  "rank": 204,
+  "summary": "L'annuncio è atteso la prossima settimana, insieme al piano decennale del governo. Ministri e deputati laburisti chiedono di rinviarlo.",
+  "article": "Il primo ministro britannico Andy Burnham dice che sul futuro finanziamento della Bbc non è stata presa ancora nessuna decisione. Lo ha affermato in interviste rilasciate venerdì 11 dicembre, aggiungendo che il governo sta completando la «valutazione finale delle opzioni» e che l'annuncio arriverà la prossima settimana.\n\nBurnham sostiene di voler trovare una soluzione che porti il massimo sostegno pubblico all'emittente. Tutte le ipotesi restano sul tavolo, compresi i modelli ad abbonamento, e quindi una modifica del canone attuale.\n\nSecondo quanto riferito dalla stampa britannica, ministri e deputati laburisti chiedono di rinviare l'annuncio, per il timore che il governo non abbia costruito consenso attorno al cambio del canone. Un deputato laburista anziano ha descritto la gestione del dossier come un «incidente al rallentatore».\n\nBurnham ha promesso anche più sostegno contro il costo della vita nel piano decennale del governo, che sarà pubblicato la prossima settimana: vuole che le famiglie sentano «benefici tangibili» prima delle prossime elezioni generali.",
+  "facts": [
+    {"text": "Il governo sta completando la valutazione finale delle opzioni sul finanziamento della Bbc e l'annuncio è atteso la prossima settimana.", "who": ["Andy Burnham"]},
+    {"text": "Tutte le opzioni restano sul tavolo, compresi i modelli ad abbonamento.", "who": ["Andy Burnham"]},
+    {"text": "Ministri e deputati laburisti chiedono di rinviare l'annuncio, secondo la stampa britannica.", "who": ["Deputati e ministri laburisti"]},
+    {"text": "Il piano decennale del governo sarà pubblicato la prossima settimana.", "who": ["Andy Burnham"]}
+  ],
+  "view": "Si può dire con certezza che il governo non ha ancora scelto e che l'annuncio è fissato per la prossima settimana. Che il rinvio chiesto dai laburisti venga accolto resta un'indiscrezione.\n\nLa scelta sul canone riguarda le famiglie che lo pagano e il futuro dell'emittente pubblica. Da guardare: la data dell'annuncio e se il piano decennale conterrà misure sul costo della vita.",
+  "open": [
+    "L'annuncio sulla Bbc sarà rinviato?",
+    "Quale modello di finanziamento sceglierà il governo?",
+    "Quali misure contro il costo della vita conterrà il piano decennale?"
+  ],
+  "sources": [
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo", "angle": "Burnham: nessuna decisione, vuole la soluzione con più sostegno pubblico.", "at": "2026-12-11T18:06:30+00:00"},
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table", "angle": "Tutte le opzioni sul tavolo e le richieste di rinvio dentro il Labour.", "at": "2026-12-11T17:09:43+00:00"}
+  ],
+  "firstSeen": "2026-12-12T09:50:00+01:00",
+  "updated": "2026-12-12T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-12T09:50:00+01:00", "text": "Prima notizia: Burnham dice che sul finanziamento della Bbc non c'è ancora decisione."}
+  ],
+  "tags": ["Regno Unito", "Governo", "Media"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,7 +1,42 @@
 {
  "code": "ES",
- "asOf": "2026-12-12T09:17:35+00:00",
+ "asOf": "2026-12-12T11:17:34+00:00",
  "items": [
+  {
+   "source": "El País",
+   "title": "Maíllo busca aplacar las críticas y llama a la “cohesión” interna para afrontar las elecciones de mayo",
+   "desc": "El coordinador federal de IU reclama el apoyo del Gobierno y del Congreso a Enrique Santiago tras su expulsión de Argentina",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html",
+   "at": "2026-12-12T10:58:50+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Lotería Nacional de hoy sábado 12 de diciembre de 2026, en directo| Resultados y premios",
+   "desc": "Última hora del sorteo de Lotería Nacional de este sábado, que pone en juego 42 millones de euros.",
+   "url": "https://www.20minutos.es/nacional/loteria-nacional-hoy-sabado-12-diciembre-2026-directo-resultados-premios_7072586_6.html",
+   "at": "2026-12-12T10:38:44+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "Valladolid|Sucesos",
+   "desc": "El agresor fue detenido por la Policía Nacional en las inmediaciones. La mujer, de unos 40 años, recibió un corte en la cara y sangraba profusamente Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/12/6b1d203ae9cf4a52148b4590.html",
+   "at": "2026-12-12T10:23:21+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Qué pasa si cobras el paro o un subsidio y te toca la Lotería de Navidad",
+   "desc": "Según los datos, en España unos 1,76 millones de personas cobran alguna prestación por desempleo del Servicio Público de Empleo Estatal.",
+   "url": "https://www.20minutos.es/loterias/loteria-navidad/que-pasa-si-cobras-paro-un-subsidio-te-toca-loteria-navidad_5200810_0.html",
+   "at": "2026-12-12T10:21:08+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "España",
+   "desc": "El portavoz adjunto del Departamento de Estado, Tommy Pigott, reitera su petición de elevar el gasto en Defensa hasta el 5 % Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/12/6b1d1f59fc6c8302658b45a9.html",
+   "at": "2026-12-12T10:20:15+00:00"
+  },
   {
    "source": "El Mundo",
    "title": "Política",
@@ -222,6 +257,13 @@
   {
    "source": "El Mundo",
    "title": "España",
+   "desc": "La magistrada presentó el miércoles una denuncia al recibir un correo intimidatorio Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1c1c6cfdddff224f8b4583.html",
+   "at": "2026-12-11T15:53:22+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "España",
    "desc": "Enrique Santiago, líder del Partido Comunista español y exsecretario de Estado del gobierno de Pedro Sánchez, vio impedido su ingreso a Argentina y obligado a regresar a España por \"falso turismo\", según las autoridades argentinas. Leer",
    "url": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
    "at": "2026-12-11T15:43:45+00:00"
@@ -239,6 +281,13 @@
    "desc": "Los líquidos habrían salido de la cámara de máquinas durante los trabajos de nivelación. Los equipos de salvamento se encuentran retirando los productos con barreras de contención Leer",
    "url": "https://www.elmundo.es/murcia/2026/12/11/6b1c1146e4d4d8a06a8b4586.html",
    "at": "2026-12-11T15:09:25+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "Política",
+   "desc": "Rechaza también una docena de recursos presentados en otras tantas provincias por el partido de Abascal cuestionando el voto CERA y da vía libre para que los electos recojan sus actas de diputado Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
+   "at": "2026-12-11T14:57:36+00:00"
   },
   {
    "source": "20minutos",
@@ -290,6 +339,13 @@
    "at": "2026-12-11T12:53:54+00:00"
   },
   {
+   "source": "El Mundo",
+   "title": "Tribunales",
+   "desc": "A petición de la Fiscalía, el instructor del 'caso Cloacas' matiza la advertencia de que podría adoptar medidas penales contra el partido por desobediencia a la autoridad si no cumplía el requerimiento Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/11/6b1beafefdddff6e798b4573.html",
+   "at": "2026-12-11T12:48:16+00:00"
+  },
+  {
    "source": "20minutos",
    "title": "Un vuelo de Gran Canaria a Viena aterriza de emergencia en Málaga por un pasajero que fumaba en el baño",
    "desc": "El humo a bordo es uno de los mayores peligros en un avión, ya que podría hacer fallar cualquier sistema o, aún peor, tratarse de un conato de incendio en vuelo.",
@@ -337,41 +393,6 @@
    "desc": "Entre las normas que se someterán a convalidación están el que amplía los permisos de nacimiento y por fallecimiento o el que prorroga las ayudas al transporte público.",
    "url": "https://www.20minutos.es/nacional/diputacion-permanente-se-reunira-para-votar-los-ultimos-decretos-sanchez-un-dia-antes-formacion-las-nuevas-cortes_7072245_0.html",
    "at": "2026-12-11T11:43:15+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "Monarquia",
-   "desc": "Conmemoran con una reunión del su Patronato, el 40 aniversario de la Fundación de Ayuda a la Drogadicción Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/11/6b1bcbedfdddff831d8b4593.html",
-   "at": "2026-12-11T11:11:25+00:00"
-  },
-  {
-   "source": "El País",
-   "title": "El PP de Moreno ofreció a Landaluce frenar una denuncia interna por agresión sexual si dejaba la Alcaldía de Algeciras",
-   "desc": "El exregidor de Algeciras se ha querellado contra cargos populares andaluces y ha aportado audios de esas presiones: “Quitar la denuncia a cambio de dimisión”",
-   "url": "https://elpais.com/espana/2026-12-11/el-pp-de-moreno-ofrecio-a-landaluce-frenar-una-denuncia-interna-por-agresion-sexual-si-dejaba-la-alcaldia-de-algeciras.html",
-   "at": "2026-12-11T11:08:23+00:00"
-  },
-  {
-   "source": "20minutos",
-   "title": "Médicos sin Fronteras denuncia que la ayuda humanitaria cuenta con el mismo dinero que en 2017 para atender al doble de personas",
-   "desc": "El Informe anual de Médicos Sin Fronteras revela que España, a contracorriente, aumentó un 25,5% su acción humanitaria, aunque sigue lejos del compromiso que marca la ley.",
-   "url": "https://www.20minutos.es/nacional/medicos-sin-fronteras-denuncia-que-ayuda-humanitaria-cuenta-con-mismo-dinero-que-2017-para-atender-doble-personas_7071055_0.html",
-   "at": "2026-12-11T11:07:53+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "La Rioja",
-   "desc": "El caso se conoció públicamente en 2021, después de que en 2017 la abuela de una de las jóvenes, que fue la primera indemnizada, interpuso una demanda de manutención contra el que creía progenitor de la niña, quien rechazó el pago Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/11/6b1bd4bafdddffdb558b456e.html",
-   "at": "2026-12-11T11:05:10+00:00"
-  },
-  {
-   "source": "El País",
-   "title": "La investigación concluye que el impacto de un ganso causó el accidente de helicóptero donde murió una familia catalana en Nueva York",
-   "desc": "La agencia estadounidense encargada del informe apunta a la falta de medidas para prevenir los siniestros por choque de aves y pide aumentar la seguridad en estas aeronaves",
-   "url": "https://elpais.com/espana/2026-12-11/la-investigacion-concluye-que-el-impacto-de-un-ganso-causo-el-accidente-de-helicoptero-donde-murio-una-familia-catalana-en-nueva-york.html",
-   "at": "2026-12-11T09:24:40+00:00"
   }
  ]
 }

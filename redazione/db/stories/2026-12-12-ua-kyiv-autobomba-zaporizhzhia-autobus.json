@@ -1,0 +1,41 @@
+{
+ "title": "Ucraina: autobomba a Kiev, almeno 25 morti sugli autobus a Zaporizhzhia",
+ "figure": {"value": "25 morti", "label": "negli attacchi agli autobus a Zaporizhzhia"},
+ "section": "mondo",
+ "rank": 2,
+ "status": "live",
+ "summary": "Venerdì un'esplosione nel centro di Kiev ha ucciso quattro persone, tra cui un generale. A Zaporizhzhia due attacchi russi contro mezzi pubblici hanno causato almeno 25 morti.",
+ "article": "Un'autobomba è esplosa venerdì 11 dicembre nel centro di Kiev e ha ucciso quattro persone, tra cui alti ufficiali dell'esercito. Secondo una fonte delle forze dell'ordine ucraine tra le vittime c'è il generale di brigata Serhii Sirchenko, vicecomandante del Comando operativo Nord. La procura generale ucraina indaga sull'esplosione come sospetto attentato terroristico.\n\nLo stesso giorno, a Zaporizhzhia, nel sud-est del paese, due attacchi russi hanno colpito il trasporto pubblico. Un autobus municipale colpito su un ponte ha ucciso 20 persone, un minibus ne ha uccise altre cinque, secondo il capo dell'amministrazione militare regionale. Il bilancio finale, riportato dalla stampa ucraina, è di almeno 26 morti e 33 feriti. Il primo ministro Serhii Koretskyi ha parlato di «un'altra tragedia e un crimine cinico».\n\nIl presidente Volodymyr Zelensky ha definito l'attacco agli autobus «assurdo» e «barbaro». Ha scritto su X che il colpo è stato deliberato e che i russi non potevano ignorare quale fosse il bersaglio. Il ministero della Difesa russo non ha commentato gli autobus: ha dichiarato di aver colpito sottostazioni elettriche e un impianto nella regione di Dnipropetrovsk, e dice che i ponti colpiti servono al trasporto di armi e mezzi militari.\n\nSull'autobomba le versioni sono diverse. Kiev accusa la Russia, ma l'accusa non ha avuto una risposta di Mosca e non sono state rese pubbliche prove. Un attacco russo ha colpito anche il ponte Meridionale sul Dnipro, con restrizioni al traffico, dicono le autorità cittadine.\n\nSecondo le autorità ucraine gli attacchi di droni e missili nella notte hanno causato almeno 32 morti nel paese e danni a centrali elettriche. La Russia, dal canto suo, dice che droni ucraini hanno ucciso due persone a Belgorod e ferito cinque a Brjansk. Nella notte, secondo residenti citati dalla stampa ucraina, droni di Kiev hanno colpito impianti chimici, elettrici e di semiconduttori in diverse regioni russe.\n\nL'escalation è arrivata poche ore prima dell'annuncio della tregua per le feste, che Trump ha dato dopo una telefonata con Putin. Il presidente russo aveva detto il giorno prima che la conquista della regione di Donetsk è «inevitabile».",
+ "facts": [
+  {"text": "Un'autobomba a Kiev ha ucciso quattro persone, tra cui alti ufficiali.", "who": ["Procura generale ucraina", "Kyiv Independent", "Al Jazeera"]},
+  {"text": "Tra le vittime dell'autobomba ci sarebbe il generale di brigata Serhii Sirchenko, secondo una fonte delle forze dell'ordine.", "who": ["Kyiv Independent"]},
+  {"text": "Due attacchi contro autobus a Zaporizhzhia hanno ucciso almeno 25 persone.", "who": ["Amministrazione militare regionale", "Kyiv Independent", "Al Jazeera", "Il Post"]},
+  {"text": "Il ministero della Difesa russo dice di aver colpito sottostazioni elettriche e un impianto nella regione di Dnipropetrovsk.", "who": ["Ministero della Difesa russo"]},
+  {"text": "Droni ucraini hanno colpito impianti industriali in diverse regioni russe, secondo i residenti.", "who": ["Kyiv Independent"]}
+ ],
+ "view": "Il bilancio di Zaporizhzhia e l'esplosione di Kiev sono confermati da più fonti. Non sono confermati chi ha ordinato l'autobomba e perché sia stato scelto quel generale: l'accusa di Kiev non ha prove pubbliche.\n\nGli attacchi sono arrivati proprio mentre si trattava la tregua. Da guardare: se le indagini a Kiev danno un nome ai responsabili e se le pause annunciate per le feste vengono rispettate.",
+ "open": [
+  "Chi ha organizzato l'autobomba di Kiev e con quale scopo?",
+  "Il Cremlino risponde all'accusa di Kiev sull'attentato?",
+  "Quale bilancio definitivo hanno gli attacchi di venerdì in tutta l'Ucraina?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine", "angle": "Il bilancio di Zaporizhzhia e Kiev e le versioni di Zelensky e del ministero russo della Difesa.", "date": "2026-12-11"},
+  {"name": "Kyiv Independent", "kind": "quotidiano online", "country": "Ucraina", "area": "Ucraina e Russia", "url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/", "angle": "L'identità del generale ucciso, secondo una fonte delle forze dell'ordine, e le dichiarazioni del governo ucraino.", "date": "2026-12-11"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/11/esplosione-auto-kyiv-morti/", "angle": "Il generale Sirchenko e le tre persone morte nell'esplosione.", "date": "2026-12-11"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/russian-strikes-kill-six-in-ukraine-hit-a-kyiv-bridge", "angle": "Il quadro dell'attacco a Kiev e degli attacchi agli autobus.", "date": "2026-12-12"}
+ ],
+ "firstSeen": "2026-12-12T07:22:00+01:00",
+ "updated": "2026-12-12T07:22:00+01:00",
+ "change": "",
+ "tags": ["Ucraina", "Russia", "Difesa"],
+ "themes": ["ucraina"],
+ "places": ["UA", "RU"],
+ "city": {"name": "Kiev", "lat": 50.45, "lon": 30.52},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-12T07:22:00+01:00", "text": "Prima notizia: autobomba a Kiev e attacchi agli autobus a Zaporizhzhia."}
+ ],
+ "prev": "2026-12-11-ua-kyiv-missili-balistici-buchansky"
+}

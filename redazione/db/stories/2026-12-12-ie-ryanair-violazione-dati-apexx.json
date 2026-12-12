@@ -1,0 +1,36 @@
+{
+ "title": "Ryanair: violati i dati di circa 500 mila clienti tramite un fornitore",
+ "section": "tecnologia",
+ "rank": 15,
+ "status": "live",
+ "summary": "La compagnia dice che l'attacco ha colpito Apexx, la società che gestisce i suoi pagamenti, e che i dati di pagamento non sono stati diffusi. Apexx non ha ancora risposto.",
+ "article": "Ryanair ha confermato venerdì 11 dicembre che i dati personali di circa 500 mila clienti sono stati violati in un attacco informatico a Apexx, un fornitore esterno di servizi di pagamento con sede a Londra. La compagnia irlandese dice che non sono state diffuse informazioni sui pagamenti.\n\nNella dichiarazione Ryanair afferma di lavorare con Apexx per capire la natura e la portata dell'incidente e di avvisare tutti i clienti interessati. Dice inoltre di aver preso misure per proteggere le prenotazioni da accessi non autorizzati. Apexx non elaborerà più i pagamenti della compagnia fino alla soluzione completa del problema.\n\nTra i clienti di Apexx ci sono, secondo le fonti, Virgin Atlantic, Jet2, ASOS e TUI. Al momento della pubblicazione la società non aveva risposto alle richieste di commento.\n\nNon è stato detto quali dati personali siano stati esposti, quando sia cominciato l'attacco né chi sia il responsabile. Non è noto se i dati siano stati usati.",
+ "facts": [
+  {"text": "Ryanair ha confermato la violazione dei dati di circa 500 mila clienti.", "who": ["Ryanair"]},
+  {"text": "L'attacco ha colpito Apexx, fornitore esterno di pagamenti.", "who": ["Ryanair"]},
+  {"text": "Secondo la compagnia i dati di pagamento non sono stati diffusi.", "who": ["Ryanair"]},
+  {"text": "Apexx non elaborerà più i pagamenti Ryanair fino alla soluzione del problema.", "who": ["Ryanair"]}
+ ],
+ "view": "È confermato dalla compagnia che circa 500 mila clienti sono coinvolti e che l'origine è un fornitore. Non è chiaro quali dati personali siano usciti, e l'affermazione che i pagamenti non sono stati toccati viene solo da Ryanair.\n\nDa guardare: le comunicazioni ai clienti, la risposta di Apexx e le verifiche delle autorità sulla protezione dei dati.",
+ "open": [
+  "Quali dati personali sono stati esposti?",
+  "Quando è cominciato l'attacco e chi lo ha fatto?",
+  "Altri clienti di Apexx sono stati colpiti?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers", "angle": "La dichiarazione di Ryanair, il ruolo di Apexx e i clienti del fornitore.", "date": "2026-12-12"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/11/violazione-dati-500mila-clienti-ryanair/", "angle": "La notizia dell'attacco al fornitore di servizi della compagnia.", "date": "2026-12-11"}
+ ],
+ "firstSeen": "2026-12-12T07:22:00+01:00",
+ "updated": "2026-12-12T07:22:00+01:00",
+ "change": "",
+ "tags": ["Cybersicurezza", "Ryanair", "Dati personali"],
+ "themes": [],
+ "places": ["IE", "GB"],
+ "figure": {"value": "500 mila", "label": "i clienti Ryanair coinvolti, secondo la compagnia"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-12T07:22:00+01:00", "text": "Prima notizia: violazione dei dati Ryanair tramite Apexx."}
+ ]
+}

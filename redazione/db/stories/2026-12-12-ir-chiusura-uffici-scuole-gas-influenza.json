@@ -1,0 +1,38 @@
+{
+ "title": "Iran: uffici e scuole chiusi per la seconda volta in pochi giorni",
+ "figure": {"value": "20%", "label": "il taglio dei consumi di energia chiesto dal governo"},
+ "section": "mondo",
+ "rank": 8,
+ "status": "live",
+ "summary": "Il governo ha dichiarato sabato giorno di chiusura per ridurre i consumi di energia e frenare l'influenza. La società del gas dice che quattro impianti sono stati danneggiati dalla guerra.",
+ "article": "Il governo iraniano ha chiuso sabato 12 dicembre uffici pubblici e scuole, la seconda chiusura di emergenza in quattro giorni dopo quella di mercoledì. Il governo dice che serve a ridurre i consumi di energia e a contenere la diffusione dell'influenza. I negozi possono scegliere se aprire.\n\nLa portavoce del governo, Fatemeh Mohajerani, ha detto che serve un taglio del 20 per cento dei consumi per evitare interruzioni della fornitura, in particolare nel nord del paese. Le scuole di Teheran e della maggior parte delle province restano chiuse e fanno lezione online fino al 21 dicembre, la fine del mese iraniano in corso. Anche i dormitori universitari sono chiusi: gli studenti dell'Università di Teheran hanno protestato, e il ministro della Scienza Hossein Simaei Sarraf ha detto che i dottorandi potranno restare e che si cerca una soluzione per i master.\n\nLa compagnia nazionale del gas attribuisce la carenza a quattro impianti di trattamento danneggiati nella guerra con Stati Uniti e Israele, e dice di lavorare alle riparazioni. Le sanzioni americane aggravano la situazione, secondo le fonti. L'Iran ha una delle maggiori riserve di gas del mondo ma soffre da tempo di carenze d'inverno, quando il gas serve per il riscaldamento delle case. In altri anni le chiusure erano state usate nei periodi di freddo per spegnere le caldaie.\n\nGiovedì i Guardiani della rivoluzione avevano detto che due petroliere «fuori controllo» erano esplose nello Stretto di Hormuz. Il dipartimento di Stato americano dice che il rial ha toccato il minimo storico sul dollaro.",
+ "facts": [
+  {"text": "Il governo iraniano ha chiuso uffici pubblici e scuole sabato 12 dicembre, dopo una chiusura analoga mercoledì.", "who": ["Governo iraniano", "Reuters", "Il Post"]},
+  {"text": "La portavoce del governo dice che serve un taglio del 20% dei consumi di energia.", "who": ["Fatemeh Mohajerani"]},
+  {"text": "Le scuole restano chiuse con lezioni online fino al 21 dicembre.", "who": ["Governo iraniano"]},
+  {"text": "La compagnia del gas attribuisce la carenza a quattro impianti danneggiati nella guerra.", "who": ["Compagnia nazionale del gas iraniana"]}
+ ],
+ "view": "È certo che il governo ha chiuso uffici e scuole due volte in pochi giorni e che indica come causa i consumi di energia. Non si sa quanto gas manchi né quando saranno finite le riparazioni.\n\nLa misura mostra gli effetti della guerra sulla vita quotidiana. Da guardare: altre chiusure oltre il 21 dicembre e i tempi di riparazione degli impianti.",
+ "open": [
+  "Quanto gas manca rispetto alla domanda invernale?",
+  "Quando saranno riparati i quattro impianti?",
+  "Le chiusure continueranno dopo il 21 dicembre?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread", "angle": "Le parole della portavoce, il taglio del 20%, la compagnia del gas e le proteste universitarie.", "date": "2026-12-11"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/11/iran-sabato-festivo-risparmio-carburante/", "angle": "Il contesto delle carenze di gas e le regole della chiusura.", "date": "2026-12-11"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit", "angle": "Le petroliere esplose a Hormuz secondo i Guardiani della rivoluzione e il rial ai minimi.", "date": "2026-12-11"}
+ ],
+ "firstSeen": "2026-12-12T07:22:00+01:00",
+ "updated": "2026-12-12T07:22:00+01:00",
+ "change": "",
+ "tags": ["Iran", "Energia", "Medio Oriente"],
+ "themes": ["iran-usa"],
+ "places": ["IR"],
+ "city": {"name": "Teheran", "lat": 35.69, "lon": 51.39},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-12T07:22:00+01:00", "text": "Prima notizia: seconda chiusura di emergenza in Iran per il gas."}
+ ]
+}

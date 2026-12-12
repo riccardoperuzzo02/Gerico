@@ -1,0 +1,37 @@
+{
+ "title": "Urbania: uno studente di 15 anni accoltella un compagno e ferisce una docente",
+ "section": "italia",
+ "rank": 12,
+ "status": "live",
+ "summary": "È successo venerdì all'istituto superiore Della Rovere, nel Pesarese. Il ministro Valditara dice che il ragazzo frequentava siti che incitano alla violenza.",
+ "article": "Venerdì 11 dicembre uno studente di 15 anni ha accoltellato un compagno di 14 anni all'istituto superiore Della Rovere di Urbania, in provincia di Pesaro e Urbino. Una docente è rimasta ferita: secondo una prima ricostruzione aveva cercato di fermarlo.\n\nLe versioni sulle condizioni del ragazzo ferito sono diverse: secondo una è stato ferito gravemente e portato in elicottero all'ospedale di Ancona, ma non sarebbe in pericolo di vita; un'altra fonte parla di ferite non gravi. Secondo una ricostruzione, l'aggressore si era allontanato dalla scuola ed è stato fermato circa due ore dopo.\n\nIl ministro dell'Istruzione Giuseppe Valditara ha detto che il quindicenne frequentava siti che incitano alla violenza e all'estremismo, senza precisare il legame con l'accaduto, e ha accennato a «alcuni problemi» del giovane. Un compagno racconta che prima c'erano stati episodi con una pistola giocattolo e minacce in classe durante l'ora di religione.\n\nNon sono noti l'arma usata, il movente e le condizioni della docente.",
+ "facts": [
+  {"text": "Uno studente di 15 anni ha accoltellato un compagno di 14 anni all'istituto Della Rovere di Urbania.", "who": ["Il Post", "Open"]},
+  {"text": "Una docente è rimasta ferita.", "who": ["Il Post", "Open"]},
+  {"text": "Il ministro Valditara dice che il ragazzo frequentava siti che incitano alla violenza.", "who": ["Giuseppe Valditara"]},
+  {"text": "Il ragazzo ferito è stato portato in elicottero ad Ancona.", "who": ["Il Post"]}
+ ],
+ "view": "Si può dire con certezza che uno studente ha ferito un compagno e una docente a scuola. Non sono accertati il movente né il peso dei siti citati dal ministro.\n\nDa guardare: le indagini della procura dei minori e le misure annunciate dal ministero per le scuole.",
+ "open": [
+  "Quale arma è stata usata e come è entrata a scuola?",
+  "Quali siti frequentava il ragazzo e che cosa c'entrano con l'aggressione?",
+  "In che condizioni sono i due feriti?"
+ ],
+ "sources": [
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/11/accoltellamento-scuola-superiore-urbania/", "angle": "La cronaca dei fatti, il trasporto ad Ancona e le parole di Valditara.", "date": "2026-12-11"},
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/12/urbania-aggressione-scuola-testimonianza-compagno-baffetti-hitler-pistola/", "angle": "La testimonianza di un compagno su pistola giocattolo e minacce in classe.", "date": "2026-12-12"}
+ ],
+ "firstSeen": "2026-12-12T07:22:00+01:00",
+ "updated": "2026-12-12T07:22:00+01:00",
+ "change": "",
+ "tags": ["Scuola", "Cronaca", "Marche"],
+ "figure": {"value": "15 anni", "label": "l'età dello studente che ha aggredito il compagno"},
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "Urbania", "lat": 43.67, "lon": 12.52},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-12T07:22:00+01:00", "text": "Prima notizia: accoltellamento a scuola a Urbania."}
+ ]
+}

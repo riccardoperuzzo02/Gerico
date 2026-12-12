@@ -1,0 +1,37 @@
+{
+ "title": "Serbia: esplosioni in una fabbrica di esplosivi vicino a Belgrado, molti feriti",
+ "figure": {"value": "700-1.000", "label": "i feriti, secondo le diverse autorità serbe"},
+ "section": "mondo",
+ "rank": 16,
+ "status": "live",
+ "summary": "Sabato all'alba una serie di esplosioni ha distrutto parte dello stabilimento Prva Iskra a Barič. Il ministero della Salute serbo parla di più di mille feriti, altre autorità di circa 700.",
+ "article": "Una serie di esplosioni ha colpito sabato 12 dicembre, intorno alle 3:30, lo stabilimento di esplosivi Prva Iskra a Barič, una cittadina di meno di 7.000 abitanti alle porte di Belgrado. La prima detonazione ne ha innescate altre negli edifici vicini. C'è almeno un morto, un vigile del fuoco, e i feriti sono centinaia.\n\nI numeri non coincidono. Secondo il ministero della Salute serbo, citato dalla televisione pubblica, i feriti sono più di mille, tra cui almeno 90 bambini, e 122 persone sono ricoverate. Altre autorità serbe parlano invece di circa 700 feriti. Nessuna fonte ha ancora dato un bilancio definitivo dei morti.\n\nLo stabilimento sorge in una zona residenziale. Sono andati distrutti molti edifici e i vetri si sono rotti fino a tre chilometri di distanza, comprese case, scuole e chiese. Alcuni edifici bruciavano ancora in mattinata. Sono interrotte la fornitura di gas e di elettricità, e ai residenti è stato sconsigliato di bere l'acqua del rubinetto. Migliaia di persone sono state invitate a lasciare le case per il timore di nuove esplosioni.\n\nL'istituto sismologico serbo ha registrato una scossa di magnitudo 2,8 e altre nei 15 minuti successivi, che potrebbero corrispondere a ulteriori detonazioni. La causa della prima esplosione non è nota. Nello stesso stabilimento nel 2006 un'esplosione aveva ucciso tre operai.\n\nLa presidente della Commissione europea, Ursula von der Leyen, ha detto che l'Unione è pronta a dare assistenza alla Serbia. Offerte di aiuto sono arrivate da Bosnia-Erzegovina, Montenegro, Repubblica Ceca e Macedonia del Nord. In Serbia, dove c'è un governo provvisorio dopo le elezioni di ottobre, sono stati annullati gli appuntamenti elettorali dei prossimi giorni.\n\nSempre sabato, secondo i media serbi, un incendio ha colpito il reparto verniciatura di un'altra azienda della difesa del paese. Non ci sono feriti e non è chiaro se i due fatti siano collegati.",
+ "facts": [
+  {"text": "Esplosioni a catena nello stabilimento Prva Iskra a Barič, vicino a Belgrado, intorno alle 3:30 di sabato.", "who": ["ANSA", "Il Post", "Reuters"]},
+  {"text": "Il ministero della Salute serbo parla di più di mille feriti, tra cui almeno 90 bambini.", "who": ["ANSA", "Il Post"]},
+  {"text": "Altre autorità serbe indicano circa 700 feriti.", "who": ["Reuters"]},
+  {"text": "Almeno un morto, un vigile del fuoco; la causa non è nota.", "who": ["Il Post"]},
+  {"text": "Von der Leyen ha offerto l'assistenza dell'Unione europea.", "who": ["Il Post"]}
+ ],
+ "view": "Sono accertati l'esplosione, il numero molto alto di feriti e i danni nell'area abitata. Non lo sono il bilancio dei morti, che i primi resoconti non danno in modo uniforme, e la causa: nessuna fonte ha indicato un'origine, e collegarla all'incendio in un'altra azienda sarebbe un'ipotesi.\n\nLa distanza tra le cifre dei feriti dipende probabilmente dai criteri di conteggio nelle prime ore. Da guardare nei prossimi giorni: il bilancio ufficiale, l'esito dell'inchiesta e la sicurezza degli stabilimenti costruiti vicino a zone abitate.",
+ "open": [
+  "Quante persone sono morte e quanti sono i feriti secondo il bilancio ufficiale?",
+  "Che cosa ha causato la prima esplosione a Barič?",
+  "C'è un legame con l'incendio nell'altra azienda della difesa?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/oltre-mille-i-feriti-tra-cui-90-bambini-nellesplosione-della-fabbrica-serba_beadedd2-7273-447f-bfef-5bfca8dde512.html", "angle": "Il bilancio dei feriti dato dal ministero della Salute serbo e i ricoveri.", "date": "2026-12-12"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/12/esplosione-fabbrica-munizioni-belgrado-serbia/", "angle": "Cronologia, danni, evacuazioni, contesto e reazioni internazionali.", "date": "2026-12-12"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/powerful-explosions-rip-through-industrial-area-in-serbia", "angle": "Il bilancio di circa 700 feriti dato dalle autorità.", "date": "2026-12-12"} ],
+ "firstSeen": "2026-12-12T13:20:00+01:00",
+ "updated": "2026-12-12T13:20:00+01:00", "change": "",
+ "tags": ["Serbia", "Esplosioni", "Difesa"],
+ "themes": [],
+ "places": ["RS"],
+ "city": {"name": "Barič", "lat": 44.65, "lon": 20.40},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-12T13:20:00+01:00", "text": "Prima notizia: esplosioni nello stabilimento Prva Iskra a Barič, centinaia di feriti."}
+ ]
+}

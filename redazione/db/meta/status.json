@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: prezzi al consumo della Francia (dato finale) e disoccupazione trimestrale dell'Italia non trovati nelle fonti. Agenda già completa dal calendario."
   },
   "lastPublish": {
-    "at": "2026-12-13T09:51:33+01:00",
-    "esito": "Giro paesi su GitHub; check_dump.py: 0 correzioni; brevi.py: 14 brevi copiate; riepilogo.py: riepilogo copiato (236 parole); titoli.py: nessun titolo nel database; cancellate 9 storie archiviate da più di 7 giorni."
+    "at": "2026-12-13T13:21:28+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (236 parole); titoli.py: nessun titolo nel database."
   },
-  "lastRun": "2026-12-13T07:26:00+01:00",
+  "lastRun": "2026-12-13T13:20:00+01:00",
   "marketsRun": {
     "at": "2026-12-11T18:46:31+01:00",
     "esito": "Aggiornati Ftse Mib (-1,11%), Dax (-1,13%), Cac 40 (-0,37%), Ftse 100 (-0,79%), spread Btp-Bund (101), Btp 10 anni (4,13%) e gas TTF (73,7), chiusura dell'11 dicembre da ANSA. Aex, Smi, Bund, euro/dollaro e Brent non trovati; agenda: nessun dato nuovo da aggiungere."
@@ -32,18 +32,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 30,
-    "at": "2026-12-13T07:26:00+01:00",
-    "factsChecked": 5,
+    "articlesRead": 8,
+    "at": "2026-12-13T13:20:00+01:00",
+    "factsChecked": 4,
     "factsCorrected": 0,
-    "storiesArchived": 11,
-    "storiesNew": 8,
-    "storiesUpdated": 0
+    "storiesArchived": 0,
+    "storiesNew": 2,
+    "storiesUpdated": 1
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 28
+  "storiesLive": 29
 }

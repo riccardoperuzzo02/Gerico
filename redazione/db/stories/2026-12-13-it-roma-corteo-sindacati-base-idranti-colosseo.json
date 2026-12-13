@@ -1,0 +1,39 @@
+{
+ "title": "Roma: scontri e idranti al corteo dei sindacati di base contro il governo Meloni",
+ "section": "italia",
+ "rank": 6,
+ "status": "live",
+ "summary": "Il corteo nazionale di sindacati di base e studenti ha attraversato il centro con richieste su salari e casa. Un gruppo si è staccato, la polizia ha usato gli idranti.",
+ "article": "Sabato 12 dicembre a Roma la polizia ha usato gli idranti contro un gruppo di manifestanti che si era staccato da un corteo nazionale contro il carovita e il governo di Giorgia Meloni. Il corteo era promosso dal sindacato di base Usb e da organizzazioni studentesche, e gli organizzatori parlano di decine di migliaia di partecipanti.\n\nLe richieste sono salari più alti, case a prezzi accessibili, scuole migliori e meno spese militari. Alcuni manifestanti hanno chiesto le dimissioni del governo. C'erano lavoratori, studenti e comitati per la casa, tra cui circa cento operai di Taranto, dove è incerto il futuro dell'ex Ilva. Il corteo è passato vicino al Colosseo, mentre al Circo Massimo si svolgeva Atreju, la festa di Fratelli d'Italia: la polizia ha chiuso gli accessi.\n\nGli scontri sono cominciati quando un gruppo si è separato dal corteo. Vicino a Termini, in via Gaeta, sono stati lanciati oggetti e fumogeni contro un cordone di agenti in assetto antisommossa, che hanno fatto una carica di alleggerimento. Alcuni manifestanti hanno spostato dei cassonetti per fermare gli agenti. Nella zona di San Giovanni sono volate bottiglie e petardi, e la polizia ha risposto con gli idranti. Le autorità dicono che alcuni manifestanti mascherati hanno lanciato bottiglie e pietre e hanno cercato di uscire dal percorso concordato.\n\nAlcune fonti parlano di otto agenti feriti. Sono rimasti feriti anche dei manifestanti, tra cui uno studente di 17 anni colpito alla testa da un manganello, che ha avuto bisogno di cure in ospedale. Le autorità hanno identificato 22 manifestanti e almeno due persone sono state fermate. Gli organizzatori dicono che la polizia ha attaccato il corteo senza provocazione e che il governo ha ordinato la repressione. Non c'è una risposta del governo.\n\nDurante il corteo i Collettivi autorganizzati universitari e il collettivo Cambiare Rotta hanno bruciato dei cartonati con l'immagine di Meloni e di altre persone. La manifestazione segue gli scioperi nazionali del 30 ottobre e del 20 novembre e le occupazioni di scuole superiori di queste settimane.",
+ "facts": [
+  {"text": "Il corteo nazionale di Usb e studenti a Roma ha avuto scontri, con idranti della polizia.", "who": ["Usb", "Polizia"]},
+  {"text": "Gli organizzatori parlano di decine di migliaia di partecipanti.", "who": ["Usb"]},
+  {"text": "Otto agenti feriti secondo alcune fonti, tra i manifestanti uno studente di 17 anni.", "who": ["Fonti della polizia"]},
+  {"text": "Le autorità hanno identificato 22 manifestanti e almeno due persone sono state fermate.", "who": ["Autorità di Roma"]},
+  {"text": "Il corteo chiedeva salari più alti, case accessibili e meno spese militari.", "who": ["Usb"]}
+ ],
+ "view": "È accertato che ci sono stati scontri e che la polizia ha usato gli idranti. Le versioni su chi li ha provocati sono opposte: le autorità parlano di manifestanti mascherati che hanno lasciato il percorso, gli organizzatori di una carica senza provocazione. Non ci sono conteggi indipendenti dei partecipanti.\n\nIl corteo è l'ultimo di una serie di mobilitazioni cominciate a ottobre. Da guardare: le indagini sui disordini, la risposta politica e le prossime date di sciopero o di occupazione delle scuole.",
+ "open": [
+  "Quanti erano i manifestanti secondo fonti indipendenti?",
+  "Chi ha provocato i primi scontri?",
+  "Quante persone sono state denunciate o fermate?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest", "angle": "Organizzatori, richieste, feriti, identificati e versioni opposte su chi ha provocato.", "date": "2026-12-12"},
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/12/corteo-roma-cartonati-bruciati-disordini-video/", "angle": "Il percorso, i luoghi degli scontri e i cartonati bruciati dai collettivi.", "date": "2026-12-12"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/12/rome-police-use-water-cannon-to-disperse-protesters-near-the-colosseum", "angle": "Gli idranti contro i giovani incappucciati ai margini della manifestazione vicino al Colosseo.", "date": "2026-12-12"}
+ ],
+ "firstSeen": "2026-12-13T07:22:00+01:00",
+ "updated": "2026-12-13T07:22:00+01:00",
+ "change": "",
+ "tags": ["Roma", "Proteste", "Sindacati"],
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "Roma", "lat": 41.90, "lon": 12.50},
+ "photo": {"wiki": "it", "title": "Colosseo"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-13T07:22:00+01:00", "text": "Prima notizia: scontri e idranti al corteo dei sindacati di base a Roma."}
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-13-us-giudice-reyes-campo-golf-east-potomac",
+  "title": "Stati Uniti: un giudice impone di tenere aperto il campo da golf di Washington",
+  "figure": {"value": "31 dicembre", "label": "riunione della commissione per l'approvazione finale del progetto"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.84, "lon": -77.03},
+  "rank": 104,
+  "summary": "Il giudice federale Ana Reyes blocca il piano di Trump di chiudere East Potomac e farne un campo da campionato. Il governo potrebbe fare appello.",
+  "article": "Una giudice federale, Ana Reyes, ha ordinato sabato 12 dicembre di tenere aperto a tempo indeterminato il campo da golf East Potomac Golf Links e il parco che lo ospita, a Washington. L'ordinanza ferma il progetto del presidente Donald Trump di chiuderli per costruire un campo da campionato.\n\nL'ordinanza accoglie la richiesta della D.C. Preservation League e di due golfisti. Il campo deve restare aperto al pubblico, salvo le chiusure stagionali ordinarie e i casi di pericolo immediato. Il dipartimento dell'Interno e il servizio dei parchi nazionali devono gestirlo «secondo le pratiche storiche». L'ordinanza è accompagnata da un parere di 68 pagine.\n\nIn ottobre Trump aveva annunciato la chiusura dal 15 novembre dei tre campi esistenti, per sostituirli con un unico percorso a 18 buche progettato da Tom Fazio. Il servizio dei parchi aveva anche disdetto il contratto con l'ente che gestiva il campo. Chi ha fatto ricorso dice che le spiegazioni dell'amministrazione sono «mutevoli, implausibili e a tratti incoerenti» e cita più di 500 alberi abbattuti in un fine settimana di ottobre.\n\nIl dipartimento della Giustizia, per il governo, sostiene che il muro di sponda si sta deteriorando, che ci sono rischi per la sicurezza e che manca un gestore. Secondo le stime dell'Interno i lavori sul muro durerebbero almeno tre anni e mezzo e costerebbero più di 300 milioni di dollari. Il governo dice che il progetto deve ancora avere l'approvazione di due commissioni federali e che rispetterà le leggi ambientali. La commissione nazionale per la pianificazione della capitale, che ha dato un via libera preliminare, si riunirà il 31 dicembre per l'approvazione finale. Un appello del governo è probabile.",
+  "facts": [
+    {"text": "La giudice Ana Reyes ha ordinato di tenere aperti a tempo indeterminato il campo e il parco di East Potomac.", "who": ["Ana Reyes"]},
+    {"text": "Il progetto di Trump prevedeva la chiusura dal 15 novembre e un nuovo percorso a 18 buche progettato da Tom Fazio.", "who": ["Amministrazione Trump"]},
+    {"text": "I lavori sul muro di sponda durerebbero almeno tre anni e mezzo e costerebbero più di 300 milioni di dollari.", "who": ["Dipartimento dell'Interno"]},
+    {"text": "La commissione per la pianificazione della capitale si riunirà il 31 dicembre per l'approvazione finale.", "who": ["National Capital Planning Commission"]}
+  ],
+  "view": "Si può dire con certezza che il campo deve restare aperto finché dura la causa e che il governo può impugnare l'ordinanza. Non si sa se l'appello ci sarà né come deciderà la commissione del 31 dicembre.\n\nLa decisione frena un progetto personale del presidente e mette alla prova i limiti dei suoi poteri sui parchi federali. Da guardare: l'eventuale appello e la riunione del 31 dicembre.",
+  "open": [
+    "Il dipartimento della Giustizia farà appello?",
+    "Che cosa deciderà la commissione per la pianificazione il 31 dicembre?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/", "angle": "Ordinanza, piano di Trump, posizioni delle parti e prossimi passi.", "at": "2026-12-13T05:25:57+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html", "angle": "Il blocco a tempo indeterminato fa parte di uno scontro più ampio sul futuro di East Potomac Park.", "at": "2026-12-13T06:02:02+00:00"}
+  ],
+  "firstSeen": "2026-12-13T09:50:00+01:00",
+  "updated": "2026-12-13T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-13T09:50:00+01:00", "text": "Prima notizia: un giudice federale blocca la chiusura del campo da golf di East Potomac."}
+  ],
+  "tags": ["Stati Uniti", "Giustizia", "Amministrazione Trump"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

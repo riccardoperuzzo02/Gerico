@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-13-fr-nimes-procura-esclude-pista-razzista",
+  "prev": "2026-12-12-fr-nimes-valentin-rey-omaggio",
+  "title": "Francia: la procura di Nîmes non ritiene razzista l'omicidio di Valentin",
+  "figure": {"value": "22 anni", "label": "l'età di Valentin, ucciso nella notte tra il 5 e il 6 dicembre"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Nîmes", "lat": 43.84, "lon": 4.36},
+  "rank": 303,
+  "summary": "Per ora le indagini non permettono di attribuire un movente razzista. La prefettura ha vietato il raduno di domenica, chiamato da gruppi di estrema destra.",
+  "article": "La procura di Nîmes ha comunicato sabato 12 dicembre che «lo stato attuale delle indagini non permette di attribuire alcun carattere razzista» all'omicidio di Valentin Rey, 22 anni, ucciso con due coltellate nella notte tra il 5 e il 6 dicembre. Lo ha scritto la procuratrice Cécile Gensac.\n\nUna coppia è indagata per omicidio aggravato ed è in detenzione provvisoria. I due sono accusati e non sono stati giudicati; rischiano l'ergastolo. Gli esami tossicologici sulla vittima non sono ancora arrivati. Un amico, presente al momento della lite, aveva un tasso alcolemico di 0,90 milligrammi per litro. I due indagati sono risultati negativi all'alcol.\n\nLa procura ha anche detto che la vittima era già nota alla giustizia: una indagine aperta quest'anno per un'accusa che lui negava, un procedimento del 2025 per violenze e uno del 2022 poi archiviato. Valentin non era stato ancora interrogato nell'indagine più recente.\n\nIl caso ha un peso politico. Un deputato del Rassemblement national ha parlato alla marcia bianca di venerdì, che ha riunito più di mille persone. Per domenica 13 dicembre era stato chiamato un raduno sui social. La prefettura l'ha vietato e il tribunale amministrativo ha respinto il ricorso del gruppo identitario Tenesoun. Il sindaco dice che la chiamata viene da gruppi di estrema destra esterni alla città.",
+  "facts": [
+    {"text": "La procura dice che le indagini non permettono di attribuire un carattere razzista all'omicidio.", "who": ["Cécile Gensac"]},
+    {"text": "Una coppia è indagata per omicidio aggravato ed è in detenzione provvisoria.", "who": ["Procura di Nîmes"]},
+    {"text": "Un raduno chiamato per domenica 13 dicembre è stato vietato dalla prefettura; il tribunale amministrativo ha respinto il ricorso.", "who": ["Prefettura del Gard"]}
+  ],
+  "view": "Si può dire con certezza che la procura non ritiene al momento di poter parlare di movente razzista e che i due indagati non sono stati giudicati. Gli esami tossicologici sono ancora attesi.\n\nIl caso è diventato un terreno di scontro politico. Da guardare: gli esiti tossicologici, le decisioni dei giudici e la tenuta del divieto di domenica.",
+  "open": [
+    "Che cosa mostreranno gli esami tossicologici sulla vittima?",
+    "Come si sono svolti i fatti secondo l'inchiesta?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/faits-divers/la-piste-raciste-non-retenue-apres-la-mort-de-valentin-a-nimes-la-victime-deja-connue-de-la-justice_8326788.html", "angle": "Comunicato della procuratrice, indagati, esami in attesa e raduno vietato.", "at": "2026-12-12T21:16:10+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/societe/article/2026/12/12/meurtre-de-valentin-a-nimes-comment-l-extreme-droite-tente-de-recuperer-l-emotion-causee-par-le-drame_6821071_3224.html", "angle": "Il deputato del Rn alla marcia e la mobilitazione dell'estrema destra.", "at": "2026-12-12T04:15:10+00:00"}
+  ],
+  "firstSeen": "2026-12-13T09:50:00+01:00",
+  "updated": "2026-12-13T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-13T09:50:00+01:00", "text": "Prima notizia: la procura non ritiene razzista l'omicidio di Valentin a Nîmes."}
+  ],
+  "tags": ["Francia", "Cronaca", "Giustizia"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

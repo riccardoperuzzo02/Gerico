@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-13-de-spd-schwesig-nominata-heil-nrw",
+  "prev": "2026-12-12-de-klingbeil-non-si-ricandida-spd",
+  "title": "Germania: la Spd nomina Schwesig alla guida, la Renania resiste a Heil",
+  "figure": {"value": "Gennaio", "label": "congresso della Spd che eleggerà il nuovo vertice"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "rank": 403,
+  "summary": "Il vertice del partito propone Manuela Schwesig come presidente e le lascia scegliere il co-presidente. La federazione della Renania Settentrionale-Vestfalia frena sull'ex ministro Hubertus Heil.",
+  "article": "Il vertice della Spd, il partito socialdemocratico tedesco, ha nominato sabato 12 dicembre Manuela Schwesig come candidata alla presidenza. Schwesig, la presidente del Land Meclemburgo-Pomerania Anteriore, può ora proporre lei stessa il suo co-presidente. Il presidium ha approvato la nomina all'unanimità, ma non ha trovato una soluzione completa per la guida a due.\n\nLa scelta segue l'annuncio di Lars Klingbeil, il vicecancelliere, che non si ricandida al congresso di gennaio. Tra i nomi in discussione per la seconda carica ci sono l'ex ministro del Lavoro Hubertus Heil, il sindaco di Lipsia Burkhard Jung e l'ex ministro della Salute Karl Lauterbach. Alcuni sindaci spd, secondo quanto riferito, sostengono Jung.\n\nLa direzione della Spd della Renania Settentrionale-Vestfalia, la federazione regionale più grande, vuole impedire che Heil diventi presidente e propone un'alternativa. Il nome non è indicato nelle sintesi disponibili.\n\nIl congresso della Spd, che eleggerà il nuovo vertice, è fissato per gennaio.",
+  "facts": [
+    {"text": "Il presidium della Spd ha nominato Manuela Schwesig candidata alla presidenza.", "who": ["Spd"]},
+    {"text": "Schwesig può proporre lei stessa il co-presidente.", "who": ["Spd"]},
+    {"text": "La federazione della Renania Settentrionale-Vestfalia vuole impedire che Hubertus Heil diventi presidente.", "who": ["Spd della Renania Settentrionale-Vestfalia"]}
+  ],
+  "view": "Si può dire con certezza che Schwesig è la candidata del vertice e che il secondo nome non è deciso. Non si sa chi sarà il co-presidente né se la federazione della Renania riuscirà a fermare Heil.\n\nLa scelta definirà la linea del partito dentro la coalizione con l'Unione. Da guardare: la proposta di Schwesig e le candidature prima del congresso di gennaio.",
+  "open": [
+    "Chi proporrà Schwesig come co-presidente?",
+    "Che alternativa a Heil propone la Spd della Renania Settentrionale-Vestfalia?"
+  ],
+  "sources": [
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/spd-praesidium-nominiert-manuela-schwesig-als-parteichefin-a-1dc70335-c38f-4e1d-a970-40240b3e05a3", "angle": "Nomina all'unanimità di Schwesig, che può scegliere il co-presidente.", "at": "2026-12-12T12:03:00+00:00"},
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html", "angle": "Heil, Jung o Lauterbach come co-presidente: la lista dei nomi si allunga.", "at": "2026-12-12T22:44:44+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-parteivorsitz-burkhard-jung-leipzig-oberbuergermeister-manuela-schwesig", "angle": "Sindaci spd a favore di Jung; resistenze alla Nrw contro Heil.", "at": "2026-12-12T20:00:05+00:00"}
+  ],
+  "firstSeen": "2026-12-13T09:50:00+01:00",
+  "updated": "2026-12-13T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-13T09:50:00+01:00", "text": "Prima notizia: la Spd nomina Schwesig, la Renania resiste a Heil."}
+  ],
+  "tags": ["Germania", "Spd", "Governo"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

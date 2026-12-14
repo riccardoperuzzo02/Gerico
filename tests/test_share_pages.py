@@ -7,6 +7,7 @@ import os
 import re
 import sys
 import types
+from pathlib import Path
 from html import unescape
 
 import pytest
@@ -293,3 +294,10 @@ def test_pagine_vecchie_prendono_titolo_descrizione_e_percorso(sito):
     # rifare il giro non cambia più niente
     share_pages.main(str(sito))
     assert leggi(sito / "s" / f"{sid}.html") == html
+
+
+def test_la_storia_dentro_gerico_non_si_indicizza():
+    # /storia?id= si riempie con lo script: per i motori di ricerca la pagina della storia è /s/<id>,
+    # altrimenti ogni storia avrebbe una copia (o una pagina vuota «Una storia») tra i risultati
+    head = (Path(__file__).resolve().parent.parent / "site" / "storia.html").read_text(encoding="utf-8").split("</head>")[0]
+    assert '<meta name="robots" content="noindex, follow">' in head

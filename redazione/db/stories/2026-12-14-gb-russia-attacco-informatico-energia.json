@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-14-gb-russia-attacco-informatico-energia",
+  "title": "Regno Unito: il governo accusa la Russia di un attacco informatico all'energia",
+  "figure": {"value": "Giugno", "label": "mese del tentato attacco al settore energetico britannico"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.12},
+  "rank": 201,
+  "summary": "Il premier Burnham annuncia sanzioni contro un'unità dei servizi russi. È il primo attacco di questo tipo contro il Regno Unito attribuito a un gruppo legato a Mosca.",
+  "article": "Il governo britannico accusa la Russia di aver lanciato un grande attacco informatico contro il sistema energetico del Paese. Andy Burnham, il primo ministro, ha detto che il Regno Unito imporrà sanzioni a «FSB Centre 16», il gruppo di hacker legato ai servizi di sicurezza russi, per il tentativo di colpire il settore energetico nel giugno scorso, e ha promesso una «risposta robusta».\n\nSecondo il governo è il primo attacco di questo genere contro il Regno Unito attribuito a un gruppo sostenuto da uno Stato e collegato all'intelligence russa. Non sono stati indicati danni o interruzioni del servizio, e i dettagli tecnici dell'operazione non sono ancora noti.\n\nL'annuncio segue la valutazione dell'intelligence britannica resa pubblica sabato sera. Secondo quel documento è «molto probabile» che la Russia intensifichi la guerra in Ucraina l'anno prossimo e «probabilmente» lanci attacchi informatici e sabotaggi sempre più aggressivi contro il Regno Unito e gli altri alleati della Nato.\n\nLe fonti disponibili non indicano quando entreranno in vigore le sanzioni né quali persone ed enti colpiranno.",
+  "facts": [
+    {"text": "Il governo accusa la Russia di un grande attacco informatico contro il settore energetico britannico, tentato in giugno.", "who": ["Andy Burnham"]},
+    {"text": "Il Regno Unito imporrà sanzioni a FSB Centre 16, gruppo legato ai servizi di sicurezza russi.", "who": ["Andy Burnham"]},
+    {"text": "È il primo attacco di questo tipo contro il Regno Unito attribuito a un gruppo statale legato all'intelligence russa.", "who": ["Governo britannico"]},
+    {"text": "L'intelligence britannica ritiene «molto probabile» che la Russia intensifichi la guerra in Ucraina l'anno prossimo.", "who": ["Intelligence britannica"]}
+  ],
+  "view": "Si può dire con certezza che il governo attribuisce l'attacco a un gruppo legato ai servizi russi e annuncia sanzioni. Le prove tecniche e l'esito dell'attacco non sono state rese pubbliche.\n\nL'accusa arriva mentre Burnham è al G20 di Miami, dove Putin dovrebbe collegarsi in video. Da guardare: le sanzioni concrete e la risposta di Mosca.",
+  "open": [
+    "Quali persone ed enti saranno colpiti dalle sanzioni?",
+    "Ci sono stati danni o interruzioni ai sistemi energetici?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector", "angle": "L'accusa, le sanzioni a FSB Centre 16 e la promessa di una risposta robusta.", "at": "2026-12-14T07:00:28+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/public-punishments-and-covert-tactics-how-burnham-could-respond-to-russian-cyber-attack-13623575", "angle": "Come il governo può rispondere: denuncia pubblica e misure non dichiarate.", "at": "2026-12-14T07:00:00+00:00"}  ],
+  "firstSeen": "2026-12-14T09:50:00+01:00",
+  "updated": "2026-12-14T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-14T09:50:00+01:00", "text": "Prima notizia: Londra accusa la Russia di un attacco informatico al settore energetico."}
+  ],
+  "tags": ["Regno Unito", "Sicurezza", "Energia"],
+  "themes": [],
+  "places": ["GB", "RU"],
+  "divergences": [],
+  "notCovered": []
+}

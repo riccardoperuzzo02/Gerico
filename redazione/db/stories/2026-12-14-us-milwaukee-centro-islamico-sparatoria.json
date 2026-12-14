@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-14-us-milwaukee-centro-islamico-sparatoria",
+  "title": "Stati Uniti: sparatoria in un centro islamico di Milwaukee, ucciso un volontario",
+  "figure": {"value": "21 anni", "label": "l'età del volontario della sicurezza ucciso"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Milwaukee", "lat": 43.04, "lon": -87.91},
+  "rank": 102,
+  "summary": "L'aggressore è morto, colpito da un altro volontario armato. La polizia parla di un attacco mirato contro la comunità musulmana.",
+  "article": "Venerdì 11 dicembre un uomo ha aperto il fuoco all'Islamic Dawah Center di Milwaukee, nel Wisconsin, poco dopo la preghiera del primo pomeriggio. È morto David Alston, 21 anni, un volontario armato della sicurezza che viveva in Illinois. Un fedele di lunga data, Antonio McGee, è stato ferito ed è sopravvissuto.\n\nL'aggressore, un uomo di 19 anni di Edgerton, nello stesso stato, è stato ucciso da un altro volontario armato. Secondo le informazioni disponibili indossava un giubbotto antiproiettile e simboli suprematisti bianchi, tra cui una svastica, e ha trasmesso l'attacco in diretta su una piattaforma online. La polizia di Milwaukee indaga con l'Fbi, la polizia federale, e sta esaminando un testo di 14 pagine di matrice suprematista attribuito all'uomo.\n\nJeffrey Norman, il capo della polizia di Milwaukee, ha definito l'episodio un «attacco mirato contro la comunità musulmana». Trump ha parlato di una «cosa terribile» e ha elogiato chi ha fermato l'aggressore. Burhan Clark, presidente del centro, ha ricordato il ruolo della comunità. Il fratello maggiore di Alston lo ha descritto come «un'anima bella».\n\nDomenica diversi leader musulmani hanno detto di vedere un legame tra la retorica contro i musulmani e l'attacco. Molte moschee negli Stati Uniti si chiedono ora se spendere per la sicurezza o affidarsi a volontari, dopo l'aumento di minacce e attacchi contro i luoghi di culto islamici. Nel fine settimana ci sono state una veglia interreligiosa e una manifestazione a Milwaukee.",
+  "facts": [
+    {"text": "Venerdì 11 dicembre un uomo ha sparato all'Islamic Dawah Center di Milwaukee: è morto David Alston, 21 anni, volontario della sicurezza.", "who": ["Polizia di Milwaukee"]},
+    {"text": "L'aggressore, 19 anni, è stato ucciso da un altro volontario armato.", "who": ["Polizia di Milwaukee"]},
+    {"text": "La polizia indaga con l'Fbi e sta esaminando un testo di 14 pagine di matrice suprematista attribuito all'aggressore.", "who": ["Polizia di Milwaukee"]},
+    {"text": "Il capo della polizia ha definito l'attacco mirato contro la comunità musulmana.", "who": ["Jeffrey Norman"]}
+  ],
+  "view": "Si può dire con certezza che l'attacco ha ucciso un volontario e che la polizia lo considera diretto contro la comunità musulmana. Il movente resta da accertare e dipende dall'esito dell'indagine.\n\nL'episodio riporta al centro la sicurezza dei luoghi di culto e il ruolo dei volontari armati. Da guardare: gli esiti dell'indagine federale e le misure annunciate per le moschee.",
+  "open": [
+    "Quale sarà l'esito dell'indagine dell'Fbi sul testo attribuito all'aggressore?",
+    "Quali misure di protezione verranno prese per le moschee?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/", "angle": "Ricostruzione dell'attacco, vittima, aggressore e dichiarazioni della polizia.", "at": "2026-12-14T02:20:29+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html", "angle": "I leader musulmani vedono un legame tra la retorica anti-musulmana e l'attacco.", "at": "2026-12-14T00:49:20+00:00"}
+  ],
+  "firstSeen": "2026-12-14T09:50:00+01:00",
+  "updated": "2026-12-14T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-14T09:50:00+01:00", "text": "Prima notizia: sparatoria in un centro islamico di Milwaukee, ucciso un volontario della sicurezza."}
+  ],
+  "tags": ["Stati Uniti", "Cronaca", "Sicurezza"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

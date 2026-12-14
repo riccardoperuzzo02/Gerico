@@ -1,0 +1,38 @@
+{
+ "title": "Ue: accordo politico sul 22° pacchetto di sanzioni alla Russia",
+ "figure": {"value": "22°", "label": "il pacchetto di sanzioni alla Russia deciso dall'Ue"},
+ "section": "mondo",
+ "rank": 23,
+ "status": "live",
+ "summary": "Diplomatici europei dicono che i paesi Ue hanno raggiunto lunedì l'accordo politico sul 22° pacchetto di sanzioni contro Mosca. L'adozione formale è attesa entro la settimana e le sanzioni economiche vengono prorogate di 36 mesi.",
+ "article": "I paesi dell'Unione europea hanno raggiunto lunedì 14 dicembre un accordo politico sul 22° pacchetto di sanzioni contro la Russia, secondo diplomatici europei che non sono stati nominati. L'adozione formale è attesa entro la settimana, senza una data precisa.\n\nLa presidenza irlandese del Consiglio aveva indicato che i ministri degli Esteri avrebbero preso atto dell'intesa nella riunione di lunedì. L'accordo tra gli ambasciatori dei Ventisette risale a venerdì 11 dicembre. Le sanzioni richiedono l'unanimità per diventare definitive, e la fonte non riferisce di posizioni contrarie di singoli governi.\n\nTra le misure c'è il divieto di rilasciare visti ai combattenti e agli ex combattenti russi, e il divieto per gli atleti e i dirigenti sportivi che rappresentano lo Stato russo di partecipare a eventi nell'Ue. Il pacchetto aggiunge altre navi della cosiddetta flotta ombra alle liste, limita i servizi al settore energetico russo, colpisce imprese dell'industria militare e le loro catene di fornitura e vieta le transazioni con altre banche e con le cripto-attività.\n\nLa proposta presentata dalla Commissione l'8 dicembre prevedeva più di 70 navi, oltre 60 banche e istituti finanziari, 17 operatori di cripto-attività e pagamenti e quasi 20 imprese di paesi terzi, tra cui Turchia, Serbia, Emirati, India e Thailandia. Il testo finale potrebbe essere diverso: le fonti non danno l'elenco completo.\n\nLa presidente della Commissione, Ursula von der Leyen, ha detto che tutte le sanzioni economiche contro la Russia vengono prorogate di 36 mesi. La ministra degli Esteri irlandese, Helen McEntee, ha detto che l'aggressione russa «non resterà senza risposta». Mosca non ha commentato l'intesa nelle fonti lette.",
+ "facts": [
+  {"text": "I paesi Ue hanno raggiunto l'accordo politico sul 22° pacchetto di sanzioni alla Russia, secondo diplomatici europei.", "who": ["Diplomatici europei", "Presidenza irlandese del Consiglio Ue"]},
+  {"text": "Gli ambasciatori dei Ventisette hanno dato il via libera venerdì 11 dicembre; l'adozione formale è attesa entro la settimana.", "who": ["Coreper", "Presidenza irlandese del Consiglio Ue"]},
+  {"text": "Il pacchetto prevede il divieto di visti ai combattenti russi e il divieto di partecipazione per gli atleti che rappresentano lo Stato russo.", "who": ["Commissione europea", "Diplomatici europei"]},
+  {"text": "Von der Leyen dice che le sanzioni economiche sono prorogate di 36 mesi.", "who": ["Ursula von der Leyen"]},
+  {"text": "La proposta della Commissione dell'8 dicembre includeva più di 70 navi della flotta ombra e più di 60 banche.", "who": ["Commissione europea"]}
+ ],
+ "view": "Si può dire con certezza che l'intesa tra gli ambasciatori c'è e che i ministri ne hanno preso atto; il testo definitivo e i numeri delle misure non sono pubblici nelle fonti lette, perché quelli noti vengono dalla proposta della Commissione e non dal testo approvato. Le date riportate (venerdì per gli ambasciatori, lunedì per l'accordo politico) vanno lette come due passaggi dello stesso percorso.\n\nChe cosa guardare: la pubblicazione nella Gazzetta ufficiale dell'Ue, che rende le misure efficaci, e l'elenco finale di navi, banche e imprese di paesi terzi. Per la Russia e i paesi coinvolti le reazioni arrivano di solito dopo l'adozione formale.",
+ "open": [
+  "Quando il Consiglio adotterà formalmente il pacchetto?",
+  "Quante navi, banche e imprese contiene il testo finale?",
+  "Come risponderà Mosca all'adozione del pacchetto?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/14/eu-countries-politically-agree-on-22nd-package-of-russia-sanctions-diplomats-say", "angle": "L'accordo politico di lunedì secondo diplomatici europei, le misure su visti e atleti e i numeri della proposta della Commissione dell'8 dicembre.", "date": "2026-12-14"},
+  {"name": "Eunews", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.eunews.it/2026/12/11/si-paesi-ue-22-pacchetto-sanzioni-mosca/", "angle": "Il via libera degli ambasciatori l'11 dicembre, le misure e le dichiarazioni di von der Leyen e McEntee.", "date": "2026-12-11"}
+ ],
+ "firstSeen": "2026-12-14T13:20:00+01:00",
+ "updated": "2026-12-14T13:20:00+01:00",
+ "change": "",
+ "tags": ["Russia", "Ucraina", "Sanzioni", "Unione europea"],
+ "themes": ["ucraina"],
+ "places": ["EU", "RU"],
+ "city": {"name": "Bruxelles", "lat": 50.85, "lon": 4.35},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-14T13:20:00+01:00", "text": "Prima notizia: i Ventisette trovano l'accordo politico sul 22° pacchetto di sanzioni alla Russia."}
+ ]
+}

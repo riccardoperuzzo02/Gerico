@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: i nuovi prestiti in yuan della Cina non trovati nelle fonti (la ricerca mostra solo dati di anni passati); gli altri eventi, i prezzi al consumo del Canada, sono alle 14:30. Agenda già completa dal calendario."
   },
   "lastPublish": {
-    "at": "2026-12-14T12:11:35+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (255 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-14T13:21:09+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (255 parole); titoli.py: nessun titolo nel database."
   },
-  "lastRun": "2026-12-14T07:29:00+01:00",
+  "lastRun": "2026-12-14T13:21:00+01:00",
   "marketsRun": {
     "at": "2026-12-11T18:46:31+01:00",
     "esito": "Aggiornati Ftse Mib (-1,11%), Dax (-1,13%), Cac 40 (-0,37%), Ftse 100 (-0,79%), spread Btp-Bund (101), Btp 10 anni (4,13%) e gas TTF (73,7), chiusura dell'11 dicembre da ANSA. Aex, Smi, Bund, euro/dollaro e Brent non trovati; agenda: nessun dato nuovo da aggiungere."
@@ -32,19 +32,19 @@
     "esito": "US 2 nuove (Trump e la legge sulla difesa, sparatoria a Milwaukee)/0/2 archiviate; GB 1 nuova (accusa alla Russia per l'attacco informatico)/0/1 archiviata; FR 1 nuova (quattro mozioni di sfiducia a Lecornu)/0/1 archiviata; DE 1 nuova (Spd, sostegno a Heil)/0/2 archiviate; ES 1 nuova (incontro Sánchez-Feijóo)/0/2 archiviate. Articoli aperti per Usa e Francia (CBS, CNBC, franceinfo); GB, DE e ES da feed con due o tre testate perché Sky, Tagesschau, Zeit e 20minutos non si aprono. Non scritte: uscita di BP dal Mare del Nord e morte di Maragall (una sola testata con testo sufficiente), Homann in Sassonia-Anhalt."
   },
   "quality": {
-    "articlesDiscarded": 2,
-    "articlesRead": 36,
-    "at": "2026-12-14T07:29:00+01:00",
-    "factsChecked": 6,
-    "factsCorrected": 1,
-    "storiesArchived": 6,
-    "storiesNew": 13,
-    "storiesUpdated": 0
+    "articlesDiscarded": 0,
+    "articlesRead": 9,
+    "at": "2026-12-14T13:21:00+01:00",
+    "factsChecked": 2,
+    "factsCorrected": 0,
+    "storiesArchived": 0,
+    "storiesNew": 1,
+    "storiesUpdated": 1
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 36
+  "storiesLive": 35
 }

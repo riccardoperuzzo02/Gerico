@@ -1,13 +1,181 @@
 {
  "code": "US",
- "asOf": "2026-12-14T19:17:35+00:00",
+ "asOf": "2026-12-14T21:17:36+00:00",
  "items": [
   {
    "source": "CNBC",
-   "title": "Principal Financial says customers can log in and view their accounts after outage",
-   "desc": "",
+   "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+   "desc": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "at": "2026-12-14T21:17:03+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+   "desc": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
    "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-   "at": "2026-12-14T19:16:53+00:00"
+   "at": "2026-12-14T21:13:44+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Judge dismisses criminal leak case against James Comey",
+   "desc": "Former FBI Director James Comey has been repeatedly targeted for criminal prosecution by the DOJ during the second administration of President Donald Trump.",
+   "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "at": "2026-12-14T21:11:35+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "California Supreme Court Weighs Newsom Death Row Commutations",
+   "desc": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.",
+   "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+   "at": "2026-12-14T21:10:27+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Warren Buffett leaves Berkshire HQ workers at least $100,000 each",
+   "desc": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and longtime employees.",
+   "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
+   "at": "2026-12-14T21:08:49+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+   "desc": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
+   "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+   "at": "2026-12-14T20:59:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Congress Votes to Legalize Supersonic Flight Over U.S.",
+   "desc": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+   "at": "2026-12-14T20:53:35+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Principal 401(k) users can access accounts again after disruption",
+   "desc": "Principal Financial's CEO said the company is restoring its systems after shutting them down earlier this month due to \"suspicious activity.\"",
+   "url": "https://www.cbsnews.com/news/principal-financial-group-account-access-restored-ceo/",
+   "at": "2026-12-14T20:40:38+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+   "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+   "at": "2026-12-14T20:12:53+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "desc": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "at": "2026-12-14T20:12:47+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars",
+   "desc": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
+   "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
+   "at": "2026-12-14T20:11:20+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Maps and charts show record number of measles cases in U.S. this year",
+   "desc": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
+   "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
+   "at": "2026-12-14T19:57:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "",
+   "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/heres-the-latest",
+   "at": "2026-12-14T19:56:55+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+   "desc": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
+   "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+   "at": "2026-12-14T19:47:54+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "desc": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "at": "2026-12-14T19:46:06+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+   "desc": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
+   "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "at": "2026-12-14T19:43:22+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Questions Swirl After Off-Duty Federal Border Agent Fatally Shoots Woman",
+   "desc": "The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.",
+   "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
+   "at": "2026-12-14T19:42:53+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "desc": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "at": "2026-12-14T19:41:38+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+   "desc": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
+   "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+   "at": "2026-12-14T19:40:23+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
+   "desc": "Options traders see big moves for Monday's earnings. Here are the trades",
+   "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+   "at": "2026-12-14T19:34:37+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "What the new hemp ban means for THC-infused products",
+   "desc": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
+   "url": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
+   "at": "2026-12-14T19:30:56+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Boeing to cut more than 800 workers in Washington state",
+   "desc": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+   "at": "2026-12-14T19:25:52+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered",
+   "desc": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
+   "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
+   "at": "2026-12-14T19:24:10+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms",
+   "desc": "The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+   "at": "2026-12-14T19:18:57+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
+   "desc": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
+   "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
+   "at": "2026-12-14T19:14:02+00:00"
   },
   {
    "source": "NPR",
@@ -18,31 +186,17 @@
   },
   {
    "source": "New York Times",
-   "title": "Here’s the latest.",
-   "desc": "",
-   "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/heres-the-latest",
-   "at": "2026-12-14T19:03:33+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman",
-   "desc": "The altercation, on Friday in San Francisco, was described by the authorities as a “road rage incident.” No arrests have been made.",
-   "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
-   "at": "2026-12-14T19:01:05+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Boeing to cut more than 800 workers in Washington state",
-   "desc": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
-   "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-   "at": "2026-12-14T18:56:51+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close",
    "desc": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.",
    "url": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
    "at": "2026-12-14T18:56:40+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Entire police force resigns after bodycam shows woman's arrest",
+   "desc": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
+   "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/",
+   "at": "2026-12-14T18:56:00+00:00"
   },
   {
    "source": "New York Times",
@@ -66,25 +220,11 @@
    "at": "2026-12-14T18:46:10+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "California Supreme Court Weighs Newsom Death Row Commutations",
-   "desc": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.",
-   "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
-   "at": "2026-12-14T18:33:23+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
    "desc": "SpaceX shares gifted by SpaceX executive Gwynne Shotwell are starting to hit kids' Trump Accounts. Here's when the other two shares will arrive.",
    "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/",
    "at": "2026-12-14T18:19:17+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
-   "desc": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security — just not this soon.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
-   "at": "2026-12-14T18:18:13+00:00"
   },
   {
    "source": "New York Times",
@@ -116,38 +256,10 @@
   },
   {
    "source": "New York Times",
-   "title": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
-   "desc": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
-   "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
-   "at": "2026-12-14T17:50:21+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "desc": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "at": "2026-12-14T17:48:53+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars",
-   "desc": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
-   "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
-   "at": "2026-12-14T17:44:19+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms",
-   "desc": "The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
-   "at": "2026-12-14T17:41:10+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Trump Uses Misleading Arguments to Push His D.C. Construction Projects",
    "desc": "President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.",
    "url": "https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html",
-   "at": "2026-12-14T17:23:03+00:00"
+   "at": "2026-12-14T17:23:04+00:00"
   },
   {
    "source": "New York Times",
@@ -155,13 +267,6 @@
    "desc": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output.",
    "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
    "at": "2026-12-14T17:00:22+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
-   "desc": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
-   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "at": "2026-12-14T17:00:01+00:00"
   },
   {
    "source": "New York Times",
@@ -193,13 +298,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-   "desc": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
-   "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-   "at": "2026-12-14T16:09:06+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Surging demand for office space gives new life to the Chrysler Building",
    "desc": "The Chrysler Building is getting a $100 million glow-up under its new owner, with hopes that soaring demand for office space restores the building's glory.",
    "url": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
@@ -211,20 +309,6 @@
    "desc": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
    "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
    "at": "2026-12-14T15:49:10+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-   "desc": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
-   "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-   "at": "2026-12-14T15:45:32+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered",
-   "desc": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
-   "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
-   "at": "2026-12-14T15:45:21+00:00"
   },
   {
    "source": "CBS News",
@@ -260,13 +344,6 @@
    "desc": "Tom Hanson shares tips for reducing your stress levels as Christmas quickly approaches, from deadlines to deals you should know about.",
    "url": "https://www.cbsnews.com/video/crunch-time-holiday-shopping-tips-including-deadlines-deals-and-more/",
    "at": "2026-12-14T15:00:53+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-   "desc": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
-   "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-   "at": "2026-12-14T15:00:11+00:00"
   },
   {
    "source": "CBS News",
@@ -395,13 +472,6 @@
    "at": "2026-12-14T12:42:40+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-   "desc": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
-   "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
-   "at": "2026-12-14T12:13:32+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
    "desc": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
@@ -493,25 +563,11 @@
    "at": "2026-12-14T06:46:24+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-   "desc": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.",
-   "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-   "at": "2026-12-14T06:27:40+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Philadelphia to Host 2028 Democratic National Convention",
    "desc": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
    "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
    "at": "2026-12-14T02:28:08+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Nationwide calls for action in Jacky Liang's death continue across U.S.",
-   "desc": "Demonstrators across the U.S. continued to demand justice in the death of a Chinese immigrant over the weekend. Jacky Liang was brutally beaten on a New York City subway platform. Jarred Hill has more details on the juvenile suspects.",
-   "url": "https://www.cbsnews.com/video/nationwide-calls-action-jacky-liangs-death-continue-across-us/",
-   "at": "2026-12-14T02:23:00+00:00"
   },
   {
    "source": "CBS News",
@@ -526,27 +582,6 @@
    "desc": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
    "url": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
    "at": "2026-12-14T02:20:29+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Chicago's Christkindlmarket captures Germany's holiday magic: \"It absolutely feels like home\"",
-   "desc": "The sights, sounds and smells of the holidays are captured at Chicago's Christkindlmarket. Ian Lee reports on the festive fun that's been around for 30 years.",
-   "url": "https://www.cbsnews.com/video/chicagos-christkindlmarket-captures-germanys-holiday-magic-feels-like-home/",
-   "at": "2026-12-14T02:12:57+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Lee Majors, known for \"The Six Million Dollar Man,\" dies at 87",
-   "desc": "TV star Lee Majors died on Saturday at 87. He was best known for his roles in the TV series \"The Six Million Dollar Man\" and \"The Fall Guy.\" Jericka Duncan looks back on his life.",
-   "url": "https://www.cbsnews.com/video/lee-majors-known-six-million-dollar-man-dies-87/",
-   "at": "2026-12-14T02:08:24+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "String of LA break-ins target wealthy neighborhoods",
-   "desc": "Los Angeles police are searching for the suspects responsible for a series of burglaries in the city's wealthiest neighborhoods. The latest was at the home of The Killers guitarist Dave Keuning. Akiko Fujito reports on a daring escape.",
-   "url": "https://www.cbsnews.com/video/string-la-break-ins-target-wealthy-neighborhoods/",
-   "at": "2026-12-14T02:06:14+00:00"
   },
   {
    "source": "CBS News",
@@ -575,13 +610,6 @@
    "desc": "First, Dario Amodei: The 60 Minutes Interview. Then, combating cocaine from Ecuador to the U.S. And, a shake-up at Louvre after crown jewel heist.",
    "url": "https://www.cbsnews.com/video/60minutes-2026-12-13/",
    "at": "2026-12-14T00:00:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "12/13: CBS Weekend News",
-   "desc": "President Trump hosts G20 leaders in Florida; deadly blasts at an explosives factory in Serbia.",
-   "url": "https://www.cbsnews.com/video/121326-cbs-weekend-news/",
-   "at": "2026-12-13T23:30:00+00:00"
   },
   {
    "source": "NPR",

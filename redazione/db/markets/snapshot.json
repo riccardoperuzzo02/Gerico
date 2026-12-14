@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-14T07:22:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Wall Street chiude la settimana in calo, con l'S&P 500 a -3,2%, ma il Nasdaq sale dell'1,1% venerdì. Le Borse europee avevano chiuso in ribasso: Milano -1,11%, Francoforte -1,13%. I future americani di lunedì sono in rialzo.",
+ "asOf": "2026-12-14T18:46:36+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Le Borse europee chiudono senza una direzione precisa: Milano +0,04%, Francoforte +0,3%, Parigi -0,1%, Londra -0,2%. Lo spread Btp-Bund è a 102 punti e il gas ad Amsterdam scende sotto i 70 euro al megawattora.",
  "classes": [
   {
    "key": "indici",
@@ -33,46 +33,54 @@
     },
     {
      "name": "Ftse Mib",
-     "chg": -1.11,
-     "value": "n.d.",
-     "note": "Milano, chiusura di venerdì 11 dicembre",
-     "why": "Pesano le difficoltà a finanziare gli investimenti nell'intelligenza artificiale, il rialzo dei tassi della Fed e l'inflazione Usa.",
-     "story": "2026-12-11-eu-wall-street-ribasso-ia-inflazione-fed"
+     "chg": 0.04,
+     "value": "49.257",
+     "note": "Milano, chiusura di lunedì 14 dicembre",
+     "why": "",
+     "story": ""
     },
     {
      "name": "Dax",
-     "chg": -1.13,
+     "chg": 0.3,
      "value": "n.d.",
-     "note": "Francoforte, chiusura di venerdì 11 dicembre",
+     "note": "Francoforte, chiusura di lunedì 14 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Cac 40",
-     "chg": -0.37,
+     "chg": -0.1,
      "value": "n.d.",
-     "note": "Parigi, chiusura di venerdì 11 dicembre",
+     "note": "Parigi, chiusura di lunedì 14 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Ftse 100",
-     "chg": -0.79,
+     "chg": -0.2,
      "value": "n.d.",
-     "note": "Londra, chiusura di venerdì 11 dicembre",
+     "note": "Londra, chiusura di lunedì 14 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Aex",
+     "chg": 0.1,
+     "value": "n.d.",
+     "note": "Amsterdam, chiusura di lunedì 14 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Ibex 35",
-     "chg": -1.38,
+     "chg": -0.1,
      "value": "n.d.",
-     "note": "Madrid, alle 12:53 di venerdì 11 dicembre",
+     "note": "Madrid, chiusura di lunedì 14 dicembre",
      "why": "",
      "story": ""
     }
    ],
-   "note": "Lunedì mattina i future di Wall Street salgono: Dow +0,55%, S&P 500 +0,57%, Nasdaq 100 +0,39%."
+   "note": "Dow Jones, S&P 500 e Nasdaq: ultime chiusure di venerdì 11 dicembre."
   },
   {
    "key": "azioni",
@@ -111,15 +119,15 @@
    "items": [
     {
      "name": "Spread Btp-Bund",
-     "value": "101 punti",
-     "note": "Chiusura di venerdì 11 dicembre",
-     "why": "Giovedì aveva chiuso a 102 punti.",
+     "value": "102 punti",
+     "note": "Chiusura di lunedì 14 dicembre",
+     "why": "Venerdì aveva chiuso a 101 punti.",
      "story": ""
     },
     {
      "name": "Btp 10 anni",
-     "value": "4,13%",
-     "note": "Chiusura di venerdì 11 dicembre; giovedì 4,15%",
+     "value": "4,11%",
+     "note": "Chiusura di lunedì 14 dicembre; venerdì 4,13%",
      "why": "",
      "story": ""
     }
@@ -162,9 +170,9 @@
     },
     {
      "name": "Gas TTF",
-     "chg": -5.6,
-     "value": "73,7 €/MWh",
-     "note": "Alle 18:19 di venerdì 11 dicembre",
+     "chg": -6.5,
+     "value": "69,7 €/MWh",
+     "note": "Alle 18:10 di lunedì 14 dicembre; sotto i 70 € per la prima volta da settembre",
      "why": "",
      "story": ""
     }
@@ -179,6 +187,22 @@
   }
  ],
  "sources": [
+  {
+   "name": "ANSA, Borsa: l'Europa conclude incerta, Londra -0,2% (14 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-conclude-incerta-londra-02_dbb3495e-407f-49e9-a45f-4a16f7c88eb3.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude in marginale rialzo, Ftse Mib +0,04% (14 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-milano-chiude-in-marginale-rialzo-ftse-mib-004_2b7b7bff-1794-49f6-a679-78bca5fe3223.html"
+  },
+  {
+   "name": "ANSA, Lo spread tra Btp e Bund chiude calmo a 102 punti base (14 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/lo-spread-tra-btp-e-bund-chiude-calmo-a-102-punti-base_ab047460-0ce5-4988-9c8d-3d4b313ecc85.html"
+  },
+  {
+   "name": "ANSA, Il gas scivola (-6%) sotto i 70 euro al Megawattora (14 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html"
+  },
   {
    "name": "ANSA, Borsa: l'Europa termina debole ma in recupero dai minimi, Parigi -0,37% (11 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-leuropa-termina-debole-ma-in-recupero-dai-minimi-parigi-037_bd5fde98-5277-4119-a1c1-4bf9eaab6d28.html"

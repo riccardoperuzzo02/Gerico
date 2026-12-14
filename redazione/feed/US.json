@@ -1,13 +1,174 @@
 {
  "code": "US",
- "asOf": "2026-12-14T15:17:36+00:00",
+ "asOf": "2026-12-14T17:17:35+00:00",
  "items": [
+  {
+   "source": "New York Times",
+   "title": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
+   "desc": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
+   "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
+   "at": "2026-12-14T17:13:07+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "desc": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "at": "2026-12-14T17:05:43+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What Is the G20?",
+   "desc": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output.",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
+   "at": "2026-12-14T17:00:22+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
+   "desc": "Oracle is heading into earnings with a challenging backdrop as capital costs are rising.",
+   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "at": "2026-12-14T17:00:01+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "One Dead in Shooting at Indiana Mall, Police Say",
+   "desc": "The Bloomington Police identified a suspect on Monday and asked for the public’s help in finding him.",
+   "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html",
+   "at": "2026-12-14T16:58:41+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Jim Cramer says these are two stocks to buy for your kids",
+   "desc": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+   "at": "2026-12-14T16:57:26+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ohio confirms teen measles death, its 1st fatal case in decades",
+   "desc": "A 17-year-old died in Ohio from health complications of measles, the state's health director said Monday.",
+   "url": "https://www.cbsnews.com/news/ohio-teen-dies-measles-complications-first-death-decades/",
+   "at": "2026-12-14T16:43:39+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms",
+   "desc": "The Supreme Court declined to intervene in lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+   "at": "2026-12-14T16:42:12+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
+   "desc": "President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
+   "at": "2026-12-14T16:30:24+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "California Supreme Court Weighs Newsom Death Row Commutations",
+   "desc": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.",
+   "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+   "at": "2026-12-14T16:27:57+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Supreme Court rejects cases over Ten Commandments in schools",
+   "desc": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
+   "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
+   "at": "2026-12-14T16:12:45+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+   "desc": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
+   "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+   "at": "2026-12-14T16:09:06+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Wife of The Killers’ Guitarist Said She Jumped From Window to Escape Burglars",
+   "desc": "Emilie Kuening was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
+   "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
+   "at": "2026-12-14T16:05:58+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Surging demand for office space gives new life to the Chrysler Building",
+   "desc": "The Chrysler Building is getting a $100 million glow-up under its new owner, with hopes that soaring demand for office space restores the building's glory.",
+   "url": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
+   "at": "2026-12-14T15:54:20+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What to Know About the G20 Meeting of World Leaders",
+   "desc": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
+   "at": "2026-12-14T15:49:10+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+   "desc": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
+   "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+   "at": "2026-12-14T15:45:32+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered",
+   "desc": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
+   "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
+   "at": "2026-12-14T15:45:21+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "",
+   "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/heres-the-latest",
+   "at": "2026-12-14T15:43:15+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
+   "desc": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
+   "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
+   "at": "2026-12-14T15:36:44+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ford faces mounting litigation over carbon monoxide risk",
+   "desc": "Plaintiffs allege that Ford concealed a defect that poses a potentially lethal risk to owners of some Escape and Bronco Sport vehicles.",
+   "url": "https://www.cbsnews.com/news/ford-class-action-lawsuits-carbon-monoxide-recall/",
+   "at": "2026-12-14T15:31:48+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
    "desc": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
    "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-   "at": "2026-12-14T15:13:18+00:00"
+   "at": "2026-12-14T15:30:36+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
+   "desc": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
+   "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
+   "at": "2026-12-14T15:30:08+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
+   "desc": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
+   "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+   "at": "2026-12-14T15:27:46+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses",
+   "desc": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career.",
+   "url": "https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html",
+   "at": "2026-12-14T15:18:17+00:00"
   },
   {
    "source": "CBS News",
@@ -15,13 +176,6 @@
    "desc": "A recent uptick in Los Angeles burglaries has locals on edge, including The Killers guitarist Dave Keuning, whose wife jumped out their second-floor window to escape a break-in. Carter Evans reports.",
    "url": "https://www.cbsnews.com/video/wife-of-the-killers-guitarist-jumps-out-second-floor-window-with-baby-to-escape-home-invasion/",
    "at": "2026-12-14T15:09:15+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Oklahoma Town’s Police Resign After Video of 70-Year-Old Woman’s Traffic Stop Goes Viral",
-   "desc": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
-   "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
-   "at": "2026-12-14T15:05:24+00:00"
   },
   {
    "source": "CBS News",
@@ -36,13 +190,6 @@
    "desc": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
    "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
    "at": "2026-12-14T15:00:11+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Should you add gold to your portfolio in 2027?",
-   "desc": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
-   "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-   "at": "2026-12-14T14:58:23+00:00"
   },
   {
    "source": "CBS News",
@@ -80,25 +227,11 @@
    "at": "2026-12-14T14:37:28+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Here’s the latest.",
-   "desc": "",
-   "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/heres-the-latest",
-   "at": "2026-12-14T14:36:29+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
    "desc": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
    "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
    "at": "2026-12-14T14:35:08+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
-   "desc": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
-   "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
-   "at": "2026-12-14T14:33:54+00:00"
   },
   {
    "source": "NPR",
@@ -115,13 +248,6 @@
    "at": "2026-12-14T14:32:45+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses",
-   "desc": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career.",
-   "url": "https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html",
-   "at": "2026-12-14T14:32:13+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
    "desc": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
@@ -129,32 +255,11 @@
    "at": "2026-12-14T14:21:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
-   "desc": "Futures are modestly in the green, pointing to a higher open after last week's rough ride.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
-   "at": "2026-12-14T14:15:49+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "One Dead in Shooting at Indiana Mall, Police Say",
-   "desc": "The shooting happened at the College Mall in Bloomington, Ind., on Sunday evening. The gunman fled the scene and was being sought, the police said.",
-   "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html",
-   "at": "2026-12-14T14:09:10+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
    "desc": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.",
    "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
    "at": "2026-12-14T14:04:20+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
-   "desc": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
-   "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
-   "at": "2026-12-14T14:01:24+00:00"
   },
   {
    "source": "CBS News",
@@ -169,13 +274,6 @@
    "desc": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
    "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
    "at": "2026-12-14T13:32:33+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-   "desc": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
-   "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
-   "at": "2026-12-14T13:14:07+00:00"
   },
   {
    "source": "CNBC",
@@ -256,20 +354,6 @@
   },
   {
    "source": "New York Times",
-   "title": "What to Know About the G20 Meeting of World Leaders",
-   "desc": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
-   "at": "2026-12-14T10:03:45+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "California Supreme Court Weighs Newsom Death Row Commutations",
-   "desc": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court’s approval to spare the lives of more than half of them.",
-   "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
-   "at": "2026-12-14T10:03:44+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.",
    "desc": "A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.",
    "url": "https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html",
@@ -305,13 +389,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-   "desc": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
-   "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-   "at": "2026-12-14T07:36:31+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
    "desc": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
    "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
@@ -319,8 +396,8 @@
   },
   {
    "source": "NPR",
-   "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
-   "desc": "A strong earthquake struck northwestern China early Monday, killing at least 62 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+   "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+   "desc": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
    "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
    "at": "2026-12-14T06:46:24+00:00"
   },
@@ -416,20 +493,6 @@
    "at": "2026-12-14T00:49:20+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "A New L.A. Mayor Is Sworn In to Face the Same Thorny Challenges",
-   "desc": "Nithya Raman’s inauguration on Sunday ushered in a new generation of leadership for the country’s second-largest city.",
-   "url": "https://www.nytimes.com/2026/12/13/us/raman-mayor-los-angeles.html",
-   "at": "2026-12-14T00:48:39+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
-   "desc": "As President Trump meets again with Xi Jinping in an effort to curb the growth of China’s nuclear arsenal, new evidence suggests the nation is accelerating its atomic buildup.",
-   "url": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
-   "at": "2026-12-14T00:44:36+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "12/13/2026: Dario Amodei; Cocaine Wars; The Louvre Lift",
    "desc": "First, Dario Amodei: The 60 Minutes Interview. Then, combating cocaine from Ecuador to the U.S. And, a shake-up at Louvre after crown jewel heist.",
@@ -442,20 +505,6 @@
    "desc": "President Trump hosts G20 leaders in Florida; deadly blasts at an explosives factory in Serbia.",
    "url": "https://www.cbsnews.com/video/121326-cbs-weekend-news/",
    "at": "2026-12-13T23:30:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-   "desc": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses the stock market and efforts to address the “Korea discount.”",
-   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-   "at": "2026-12-13T23:00:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "desc": "In an exclusive interview with CNBC’s Lisa Kim, South Korean President Lee Jae Myung discusses denuclearization, a possible Trump-Kim meeting and Alaska LNG.",
-   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-   "at": "2026-12-13T23:00:01+00:00"
   },
   {
    "source": "NPR",
@@ -494,20 +543,6 @@
   },
   {
    "source": "CBS News",
-   "title": "Duckworth says \"a deal can be made\" on Iran war funding curbs",
-   "desc": "Democratic Sen. Tammy Duckworth of Illinois expressed optimism about the outlook for a deal to bar Pentagon funding from being used for offensive operations in Iran.",
-   "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/",
-   "at": "2026-12-13T19:02:34+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Himes says Democrats will subpoena Rubio for memo on Jensen Huang",
-   "desc": "Democratic Rep. Jim Himes of Connecticut, the top Democrat on the House Intelligence Committee, said that the panel will seek a memo from Secretary of State Marco Rubio.",
-   "url": "https://www.cbsnews.com/news/jim-himes-marco-rubio-subpoena-jensen-huang-memo/",
-   "at": "2026-12-13T18:40:48+00:00"
-  },
-  {
-   "source": "CBS News",
    "title": "Gold Star family wants answers on Iran attack that hit strategic U.S. position",
    "desc": "Sgt. Ben Pennington, 26, was killed in an Iranian attack on his unit's position at Prince Sultan Air Base, in Saudi Arabia, in the first week of the Iran war​.",
    "url": "https://www.cbsnews.com/news/gold-star-family-answers-iranian-attack-hit-strategic-us-position-pentagon/",
@@ -540,27 +575,6 @@
    "desc": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
    "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
    "at": "2026-12-13T17:39:45+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-   "desc": "In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
-   "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-   "at": "2026-12-13T16:15:09+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-   "desc": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-   "at": "2026-12-13T15:46:31+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "12/13: Face The Nation",
-   "desc": "This week on \"Face the Nation with Margaret Brennan,\" President Trump prepares to host the G20 in Doral, Florida, amid the Nvidia scandal. Rep. Jim Himes, the top Democrat on the House Intelligence Committee, discusses the latest. Plus, Sen. Tammy Duckworth and Rep. Dan Crenshaw join.",
-   "url": "https://www.cbsnews.com/video/121326-face-the-nation/",
-   "at": "2026-12-13T15:30:00+00:00"
   }
  ]
 }

@@ -1,0 +1,38 @@
+{
+ "title": "Disservizi in più paesi: giù i servizi di Meta e il cloud Azure di Microsoft",
+ "figure": {"value": "250", "label": "i voli cancellati da IndiGo dopo il guasto di Azure"},
+ "section": "tecnologia",
+ "rank": 11,
+ "status": "live",
+ "summary": "Dopo le 6 di lunedì sono arrivate segnalazioni di problemi per i servizi di Meta in diversi paesi. Microsoft dice che un guasto ad Azure, non un attacco, ha fermato più di 250 voli in India.",
+ "article": "Lunedì 14 dicembre, poco dopo le 6 del mattino in Italia, molti utenti hanno segnalato problemi con WhatsApp, Facebook e Instagram, tutti di proprietà di Meta. Le segnalazioni arrivano da Italia, India, Thailandia, Malesia e Stati Uniti. Gli utenti non riescono a inviare messaggi, foto, video e stati, a pubblicare su Facebook e a caricare il feed di Instagram. Downdetector segnala problemi anche per WhatsApp Business e Threads.\n\nMeta non ha pubblicato una dichiarazione ufficiale. La causa non è nota: non è chiaro se sia un guasto comune ai servizi o se siano problemi distinti di connessione e di app. Alcuni monitor indipendenti, ha scritto un sito indiano, non avevano ancora confermato un guasto diffuso a WhatsApp.\n\nIn parallelo Microsoft ha spiegato che il suo servizio cloud Azure ha avuto un'interruzione cominciata intorno alle 17:30 Utc di domenica (le 18:30 italiane), che ha colpito l'archiviazione dati e diversi servizi collegati in più regioni. Una prima verifica indica come causa possibile una modifica recente al software o alla configurazione. Un portavoce di Microsoft dice: «Non è un attacco informatico e i dati dei clienti non sono a rischio». L'azienda dice di aver individuato la causa e che alcuni clienti vedono già miglioramenti.\n\nIl ministero indiano dell'Aviazione civile dice che il guasto ad Azure ha colpito i sistemi di IndiGo, la maggiore compagnia indiana, che ha cancellato più di 250 voli di lunedì sulle tratte interne verso Delhi, Mumbai, Bengaluru, Calcutta e Hyderabad. IndiGo dice che i sistemi sono tornati online e offre rimborso o cambio gratuito.\n\nLe fonti non indicano un collegamento tra il guasto di Microsoft e quello dei servizi di Meta.",
+ "facts": [
+  {"text": "Dopo le 6 di lunedì sono arrivate segnalazioni di problemi con WhatsApp, Facebook e Instagram in più paesi.", "who": ["Downdetector"]},
+  {"text": "Meta non ha dato una spiegazione ufficiale e la causa non è nota.", "who": ["Meta"]},
+  {"text": "Microsoft dice che l'interruzione di Azure non è un attacco informatico.", "who": ["Microsoft"]},
+  {"text": "IndiGo ha cancellato più di 250 voli di lunedì.", "who": ["IndiGo"]},
+  {"text": "Il ministero indiano dell'Aviazione civile collega i problemi di IndiGo all'interruzione di Azure.", "who": ["ministero dell'Aviazione civile indiano"]}
+ ],
+ "view": "Si può dire con certezza che i due disservizi sono avvenuti nello stesso arco di ore e che le fonti non li collegano. Per Microsoft c'è una spiegazione dell'azienda; per Meta c'è soltanto la segnalazione degli utenti.\n\nIl caso mostra quanto i servizi quotidiani, dai messaggi ai voli, dipendano da pochi grandi fornitori di cloud. Da guardare: una dichiarazione di Meta e le spiegazioni complete di Microsoft sulla modifica che ha causato l'interruzione.",
+ "open": [
+  "Qual è la causa del problema dei servizi di Meta?",
+  "I due guasti hanno un collegamento tecnico?",
+  "Quanti utenti e quali altri servizi sono stati colpiti dall'interruzione di Azure?"
+ ],
+ "sources": [
+  {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html", "angle": "L'interruzione di Azure, la spiegazione di Microsoft e i voli cancellati da IndiGo.", "date": "2026-12-14"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/14/whatsapp-instagram-facebook-problemi/", "angle": "Il disservizio di Instagram, WhatsApp e Facebook in tutto il mondo.", "date": "2026-12-14"},
+  {"name": "Open", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.open.online/2026/12/14/whatsapp-faceboom-meta-down-14-dic-segnalazioni/", "angle": "Servizi colpiti, paesi e segnalazioni dopo le 6 del mattino.", "date": "2026-12-14"}
+ ],
+ "firstSeen": "2026-12-14T07:22:00+01:00",
+ "updated": "2026-12-14T07:22:00+01:00",
+ "change": "",
+ "tags": ["Meta", "Microsoft", "Cloud"],
+ "themes": [],
+ "places": ["US", "IN", "IT"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-14T07:22:00+01:00", "text": "Prima notizia: disservizi per Meta e per il cloud di Microsoft."}
+ ]
+}

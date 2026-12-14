@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: prezzi al consumo della Francia (dato finale) e disoccupazione trimestrale dell'Italia non trovati nelle fonti. Agenda già completa dal calendario."
   },
   "lastPublish": {
-    "at": "2026-12-13T13:21:28+01:00",
-    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (236 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-14T07:30:35+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (255 parole); titoli.py: nessun titolo nel database; cancellate 4 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-13T13:20:00+01:00",
+  "lastRun": "2026-12-14T07:29:00+01:00",
   "marketsRun": {
     "at": "2026-12-11T18:46:31+01:00",
     "esito": "Aggiornati Ftse Mib (-1,11%), Dax (-1,13%), Cac 40 (-0,37%), Ftse 100 (-0,79%), spread Btp-Bund (101), Btp 10 anni (4,13%) e gas TTF (73,7), chiusura dell'11 dicembre da ANSA. Aex, Smi, Bund, euro/dollaro e Brent non trovati; agenda: nessun dato nuovo da aggiungere."
@@ -23,27 +23,28 @@
     "Teleborsa",
     "CNBC",
     "Times of Israel",
-    "Arab News",
-    "VentureBeat"
+    "Domani",
+    "Il Sole 24 Ore",
+    "Avvenire"
   ],
   "paesiRun": {
     "at": "2026-12-13T09:52:00+01:00",
     "esito": "US 3 nuove (Trump firma i fondi, ballottaggi in Louisiana, campo da golf di East Potomac)/0/1 archiviata; GB 1 nuova (piano decennale di Burnham)/0/2 archiviate; FR 1 nuova (Nîmes, pista razzista non ritenuta)/0/2 archiviate; DE 2 nuove (Spd e Schwesig, proteste contro il governo AfD)/0/2 archiviate; ES 1 nuova (ricorsi di Vox respinti, colloqui Pp-Vox)/0/2 archiviate. Articoli aperti per Usa e Francia; GB, DE e ES da feed con due o tre testate (Tagesschau e 20minutos non si aprono). Non scritte: bilancio francese 2027 (una sola testata), Ecologisti francesi (voto non ancora noto)."
   },
   "quality": {
-    "articlesDiscarded": 0,
-    "articlesRead": 8,
-    "at": "2026-12-13T13:20:00+01:00",
-    "factsChecked": 4,
-    "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 2,
-    "storiesUpdated": 1
+    "articlesDiscarded": 2,
+    "articlesRead": 36,
+    "at": "2026-12-14T07:29:00+01:00",
+    "factsChecked": 6,
+    "factsCorrected": 1,
+    "storiesArchived": 6,
+    "storiesNew": 13,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 29
+  "storiesLive": 36
 }

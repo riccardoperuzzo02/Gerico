@@ -1,0 +1,39 @@
+{
+ "title": "Albanese chiede il controllo umano sull'IA dopo gli attacchi informatici",
+ "figure": {"value": "180 mln A$", "label": "le vendite perse da Woolworths dopo il blocco dei sistemi"},
+ "section": "tecnologia",
+ "rank": 10,
+ "status": "live",
+ "summary": "Il premier australiano ha incontrato a Doral i capi di Anthropic, OpenAI e Alphabet e chiede cooperazione con i servizi di sicurezza. In Australia aziende e uffici pubblici sono colpiti da settimane.",
+ "article": "Il primo ministro australiano Anthony Albanese ha chiesto ai vertici delle principali aziende di intelligenza artificiale di garantire la supervisione umana dei sistemi, dopo un'ondata di attacchi informatici contro aziende, banche e ministeri australiani. «Gli esseri umani devono restare al controllo di questa nuova tecnologia», ha detto ai giornalisti.\n\nDomenica, a margine del G20 a Doral, in Florida, Albanese ha incontrato Dario Amodei di Anthropic, Sam Altman di OpenAI e Sundar Pichai di Alphabet. Ha proposto una collaborazione più stretta tra le aziende e le agenzie australiane di intelligence e sicurezza informatica, e dice di aver chiesto «in modo esplicito» che l'Australia abbia accesso ai modelli più avanzati, che a suo avviso proteggono meglio le imprese. Per ragioni di sicurezza non ha dato dettagli.\n\nIl supermercato Woolworths ha un blocco dei sistemi che dura da quasi una settimana e che, secondo l'azienda, è costato circa 180 milioni di dollari australiani di vendite. Australia Post dice che sono stati consultati circa cinque milioni di record, tra clienti e dipendenti, e i dati sarebbero offerti in vendita online. Anche Monash IVF ha visto pubblicati dati sottratti. Il tesoriere Jim Chalmers dice che gli attacchi sono sempre più automatizzati e frequenti; il capo dell'opposizione Angus Taylor parla di un paese «sotto assedio informatico». OpenAI dice di non aver trovato prove di un legame tra i suoi modelli e gli attacchi delle ultime due settimane.\n\nAmodei ha detto separatamente che il rischio di estinzione dovuto all'intelligenza artificiale è «molto inferiore al 10 per cento» e che Anthropic non comprende del tutto che cosa accade nei suoi modelli.",
+ "facts": [
+  {"text": "Albanese chiede il controllo umano sull'IA e cooperazione tra aziende e servizi di sicurezza.", "who": ["Anthony Albanese"]},
+  {"text": "Albanese ha incontrato Amodei, Altman e Pichai a margine del G20.", "who": ["Anthony Albanese"]},
+  {"text": "Il blocco dei sistemi di Woolworths è costato circa 180 milioni di dollari australiani di vendite.", "who": ["Woolworths"]},
+  {"text": "Australia Post dice che sono stati consultati circa cinque milioni di record.", "who": ["Australia Post"]},
+  {"text": "OpenAI dice di non aver trovato prove di un legame tra i suoi modelli e gli attacchi.", "who": ["OpenAI"]}
+ ],
+ "view": "Il fatto verificato è la richiesta di Albanese e l'elenco degli attacchi: non c'è una fonte che colleghi gli attacchi a un modello di IA preciso, e OpenAI lo esclude per i suoi. Resta aperto quanto siano davvero automatizzati e da chi.\n\nPer i governi la questione è l'accesso ai modelli più avanzati per difendersi. Da guardare: se il G20 prende un impegno comune e come rispondono le aziende alla richiesta australiana.",
+ "open": [
+  "Chi ha eseguito gli attacchi e con quali strumenti?",
+  "Le aziende di IA concederanno all'Australia l'accesso ai modelli avanzati?",
+  "Il G20 adotterà un testo comune su IA e sicurezza informatica?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "quotidiano online", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate", "angle": "Le parole di Albanese, l'elenco degli attacchi e l'incontro con i capi delle aziende di IA.", "date": "2026-12-14"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/14/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks", "angle": "L'appello di Albanese al controllo umano sull'IA durante l'ondata di attacchi.", "date": "2026-12-14"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/amodei-il-rischio-di-estinzione-dovuto-allia-e-molto-inferiore-al-10_1330b1a3-709c-4e1f-8dd8-512103d81288.html", "angle": "Amodei: il rischio di estinzione dovuto all'IA è molto inferiore al 10 per cento.", "date": "2026-12-14"}
+ ],
+ "firstSeen": "2026-12-14T07:22:00+01:00",
+ "updated": "2026-12-14T07:22:00+01:00",
+ "change": "",
+ "tags": ["Intelligenza artificiale", "Cybersicurezza", "Australia"],
+ "themes": ["borse-ia"],
+ "places": ["AU", "US"],
+ "city": {"name": "Doral", "lat": 25.82, "lon": -80.35},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-14T07:22:00+01:00", "text": "Prima notizia: Albanese chiede il controllo umano sull'IA dopo gli attacchi informatici."}
+ ]
+}

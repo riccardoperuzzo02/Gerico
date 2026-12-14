@@ -1,0 +1,36 @@
+{
+ "title": "Wall Street chiude la settimana in calo, i future di lunedì salgono",
+ "section": "mercati",
+ "rank": 19,
+ "status": "live",
+ "summary": "L'S&P 500 perde il 3,2% nella settimana, il Dow il 3,5% e il Nasdaq il 2,5%, la seconda in ribasso di fila. Venerdì il Nasdaq ha guadagnato l'1,1%.",
+ "article": "Wall Street ha chiuso venerdì 11 dicembre la seconda settimana consecutiva in calo, con una seduta finale divisa: il Nasdaq ha guadagnato l'1,1% grazie ai titoli tecnologici, l'S&P 500 lo 0,3%, mentre il Dow Jones ha perso lo 0,3%. Nella settimana l'S&P 500 ha lasciato il 3,2%, il Dow il 3,5% e il Nasdaq il 2,5%.\n\nI livelli di chiusura di venerdì sono 7.066,17 punti per l'S&P 500, 48.993,88 per il Dow e 23.587,96 per il Nasdaq, secondo i dati riportati dall'agenzia Ap. Giovedì c'era stata una forte vendita, legata ai timori sulla finanza dell'intelligenza artificiale, all'inflazione e al rialzo dei tassi della Fed.\n\nLunedì mattina i future sono in rialzo: quelli sul Dow guadagnano 270 punti, pari allo 0,55%, quelli sull'S&P 500 lo 0,57% e quelli sul Nasdaq 100 lo 0,39%. Gli investitori guardano ai conti di Oracle, attesi lunedì dopo la chiusura, e a quelli di Micron, giovedì. Martedì alle 14:30 italiane esce l'indice dei prezzi alla produzione americano di novembre.\n\nI funzionari della Fed prevedono altri due rialzi dei tassi nel prossimo anno, e gli operatori temono un'inflazione che non scende. Trump dovrebbe firmare lunedì un accordo commerciale con il Vietnam e incontrare Xi al G20 in Florida.",
+ "facts": [
+  {"text": "Nella settimana l'S&P 500 ha perso il 3,2%, il Dow il 3,5% e il Nasdaq il 2,5%.", "who": ["Associated Press"]},
+  {"text": "Venerdì il Nasdaq è salito dell'1,1%, l'S&P 500 dello 0,3%, il Dow è sceso dello 0,3%.", "who": ["Associated Press"]},
+  {"text": "I future sul Dow guadagnano 270 punti lunedì mattina, lo 0,55%.", "who": ["CNBC"]},
+  {"text": "Oracle presenta i conti lunedì dopo la chiusura, Micron giovedì.", "who": ["CNBC"]},
+  {"text": "I funzionari della Fed prevedono altri due rialzi dei tassi nel 2027.", "who": ["Federal Reserve"]}
+ ],
+ "view": "Il quadro certo è quello dei numeri della settimana: due settimane di fila in ribasso e una chiusura di venerdì spaccata tra tecnologia in rialzo e Dow in calo. Le cause attribuite al ribasso, intelligenza artificiale e tassi, restano interpretazioni degli operatori.\n\nLunedì i future positivi, i conti di Oracle e il dato sui prezzi alla produzione di martedì dicono se il rimbalzo di venerdì regge. Nessuna di queste indicazioni è una previsione.",
+ "open": [
+  "I conti di Oracle confermano o smentiscono i timori sull'intelligenza artificiale?",
+  "Il dato sui prezzi alla produzione di novembre cambia le attese sulla Fed?"
+ ],
+ "sources": [
+  {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html", "angle": "Bilancio settimanale, future di lunedì, calendario della settimana e previsioni della Fed.", "date": "2026-12-13"},
+  {"name": "La Nación (Ap)", "kind": "quotidiano", "country": "Argentina", "area": "America Latina", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/", "angle": "Livelli e variazioni di chiusura di S&P 500, Dow e Nasdaq di venerdì.", "date": "2026-12-11"}
+ ],
+ "firstSeen": "2026-12-14T07:22:00+01:00",
+ "updated": "2026-12-14T07:22:00+01:00",
+ "change": "",
+ "tags": ["Wall Street", "Fed", "Intelligenza artificiale"],
+ "themes": ["borse-ia"],
+ "places": ["US"],
+ "figure": {"value": "-3,2%", "label": "il calo settimanale dell'S&P 500"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-14T07:22:00+01:00", "text": "Prima notizia: Wall Street chiude la settimana in calo, i future di lunedì salgono."}
+ ]
+}

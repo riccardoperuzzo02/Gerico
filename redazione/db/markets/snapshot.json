@@ -1,115 +1,37 @@
 {
- "asOf": "2026-12-14T18:46:36+01:00",
- "label": "Chiusura delle Borse europee",
- "summary": "Le Borse europee chiudono senza una direzione precisa: Milano +0,04%, Francoforte +0,3%, Parigi -0,1%, Londra -0,2%. Lo spread Btp-Bund è a 102 punti e il gas ad Amsterdam scende sotto i 70 euro al megawattora.",
+ "asOf": "2026-12-15T07:28:00+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
+ "summary": "Wall Street ha chiuso in calo dell'1,2% sull'S&P 500 dopo aver ceduto i guadagni della mattina. Le Borse europee erano finite senza direzione, con Stellantis in calo del 6%. Stamattina Tokyo e Hong Kong aprono in ribasso.",
  "classes": [
   {
    "key": "indici",
    "label": "Indici",
    "items": [
-    {
-     "name": "Dow Jones",
-     "chg": -0.3,
-     "value": "48.993,88",
-     "note": "New York, chiusura di venerdì 11 dicembre; nella settimana -3,5%",
-     "why": "Seconda settimana di fila in calo, dopo la forte vendita di giovedì.",
-     "story": "2026-12-14-us-wall-street-settimana-in-calo-future-positivi"
-    },
-    {
-     "name": "S&P 500",
-     "chg": 0.3,
-     "value": "7.066,17",
-     "note": "New York, chiusura di venerdì 11 dicembre; nella settimana -3,2%",
-     "why": "",
-     "story": "2026-12-14-us-wall-street-settimana-in-calo-future-positivi"
-    },
-    {
-     "name": "Nasdaq Composite",
-     "chg": 1.1,
-     "value": "23.587,96",
-     "note": "New York, chiusura di venerdì 11 dicembre; nella settimana -2,5%",
-     "why": "Rimbalzo dei titoli tecnologici dopo il calo di giovedì.",
-     "story": "2026-12-14-us-wall-street-settimana-in-calo-future-positivi"
-    },
-    {
-     "name": "Ftse Mib",
-     "chg": 0.04,
-     "value": "49.257",
-     "note": "Milano, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Dax",
-     "chg": 0.3,
-     "value": "n.d.",
-     "note": "Francoforte, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Cac 40",
-     "chg": -0.1,
-     "value": "n.d.",
-     "note": "Parigi, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Ftse 100",
-     "chg": -0.2,
-     "value": "n.d.",
-     "note": "Londra, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Aex",
-     "chg": 0.1,
-     "value": "n.d.",
-     "note": "Amsterdam, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Ibex 35",
-     "chg": -0.1,
-     "value": "n.d.",
-     "note": "Madrid, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    }
+    {"name": "Dow Jones", "chg": -1.0, "value": "48.499,55", "note": "New York, chiusura di lunedì 14 dicembre", "why": "Hanno pesato le banche e i timori di altri rialzi dei tassi della Fed.", "story": "2026-12-15-us-wall-street-calo-banche-tassi"},
+    {"name": "S&P 500", "chg": -1.2, "value": "6.984,58", "note": "New York, chiusura di lunedì 14 dicembre", "why": "Era salito di quasi l'1% in mattinata, poi ha ceduto i guadagni.", "story": "2026-12-15-us-wall-street-calo-banche-tassi"},
+    {"name": "Nasdaq Composite", "chg": -1.2, "value": "23.308,75", "note": "New York, chiusura di lunedì 14 dicembre", "why": "", "story": "2026-12-15-us-wall-street-calo-banche-tassi"},
+    {"name": "Ftse Mib", "chg": 0.04, "value": "49.257", "note": "Milano, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Dax", "chg": 0.3, "value": "n.d.", "note": "Francoforte, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Cac 40", "chg": -0.1, "value": "n.d.", "note": "Parigi, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Ftse 100", "chg": -0.2, "value": "n.d.", "note": "Londra, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Aex", "chg": 0.1, "value": "n.d.", "note": "Amsterdam, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Ibex 35", "chg": -0.1, "value": "n.d.", "note": "Madrid, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Nikkei 225", "chg": -0.61, "value": "n.d.", "note": "Tokyo, apertura di martedì 15 dicembre", "why": "Pesa il settore tecnologico, in attesa dei dati sull'inflazione americana.", "story": ""},
+    {"name": "Hang Seng", "chg": -0.68, "value": "n.d.", "note": "Hong Kong, alle 6:20 di martedì 15 dicembre", "why": "", "story": ""}
    ],
-   "note": "Dow Jones, S&P 500 e Nasdaq: ultime chiusure di venerdì 11 dicembre."
+   "note": ""
   },
   {
    "key": "azioni",
    "label": "Azioni",
    "items": [
-    {
-     "name": "Ryanair",
-     "chg": 5,
-     "value": "n.d.",
-     "note": "Alle 12:53 di venerdì 11 dicembre",
-     "why": "Aiutata dal calo del petrolio e da un giudizio più alto di Bank of America.",
-     "story": ""
-    },
-    {
-     "name": "Air France-Klm",
-     "chg": 4.7,
-     "value": "n.d.",
-     "note": "Alle 12:53 di venerdì 11 dicembre",
-     "why": "Il calo del petrolio alleggerisce i costi del carburante.",
-     "story": ""
-    },
-    {
-     "name": "Lufthansa",
-     "chg": 3,
-     "value": "n.d.",
-     "note": "Alle 12:53 di venerdì 11 dicembre",
-     "why": "Il calo del petrolio alleggerisce i costi del carburante.",
-     "story": ""
-    }
+    {"name": "Stellantis", "chg": -6, "value": "2,92 €", "note": "Milano, chiusura di lunedì 14 dicembre", "why": "Il gruppo ferma nove stabilimenti nordamericani nel primo trimestre 2027.", "story": "2026-12-15-us-stellantis-stop-nove-stabilimenti"},
+    {"name": "Ferrari", "chg": -2.8, "value": "369 €", "note": "Milano, chiusura di lunedì 14 dicembre", "why": "Barclays ha abbassato il giudizio e Frédéric Vasseur ha lasciato la guida della scuderia.", "story": ""},
+    {"name": "Amplifon", "chg": 4, "value": "circa 13 €", "note": "Milano, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Pirelli", "chg": 2.5, "value": "n.d.", "note": "Milano, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "UniCredit", "chg": 0.9, "value": "n.d.", "note": "Milano, chiusura di lunedì 14 dicembre", "why": "S&P ha alzato il rating a «A», due livelli sopra quello dell'Italia.", "story": ""},
+    {"name": "Fincantieri", "chg": -2.4, "value": "n.d.", "note": "Milano, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Nvidia", "chg": -3.1, "value": "123,62 $", "note": "New York, chiusura di lunedì 14 dicembre; minimo dal maggio 2025", "why": "Ha azzerato il rialzo seguito al ritorno di Jensen Huang come amministratore delegato.", "story": "2026-12-15-us-nvidia-minimi-oracle-ia"}
    ],
    "note": ""
   },
@@ -117,20 +39,8 @@
    "key": "obbligazioni",
    "label": "Titoli di Stato",
    "items": [
-    {
-     "name": "Spread Btp-Bund",
-     "value": "102 punti",
-     "note": "Chiusura di lunedì 14 dicembre",
-     "why": "Venerdì aveva chiuso a 101 punti.",
-     "story": ""
-    },
-    {
-     "name": "Btp 10 anni",
-     "value": "4,11%",
-     "note": "Chiusura di lunedì 14 dicembre; venerdì 4,13%",
-     "why": "",
-     "story": ""
-    }
+    {"name": "Spread Btp-Bund", "value": "102 punti", "note": "Chiusura di lunedì 14 dicembre", "why": "Venerdì aveva chiuso a 101 punti.", "story": ""},
+    {"name": "Btp 10 anni", "value": "4,11%", "note": "Chiusura di lunedì 14 dicembre; venerdì 4,13%", "why": "", "story": ""}
    ],
    "note": "Nessun dato verificato sui rendimenti di Bund e Treasury in questo aggiornamento."
   },
@@ -138,46 +48,18 @@
    "key": "valute",
    "label": "Valute",
    "items": [
-    {
-     "name": "USD/JPY",
-     "value": "161,5",
-     "note": "Venerdì 11 dicembre mattina",
-     "why": "Le autorità giapponesi hanno avvertito contro movimenti eccessivi dello yen.",
-     "story": ""
-    }
+    {"name": "EUR/USD", "chg": -0.3, "value": "1,075", "note": "Lunedì 14 dicembre, a fine seduta europea", "why": "", "story": ""}
    ],
-   "note": "Nessun dato verificato sul cambio euro-dollaro in questo aggiornamento."
+   "note": "Nessun dato verificato sulle altre valute in questo aggiornamento."
   },
   {
    "key": "materie",
    "label": "Materie prime",
    "items": [
-    {
-     "name": "Brent",
-     "chg": -5.13,
-     "value": "sotto 85 $",
-     "note": "Alle 12:46 di venerdì 11 dicembre; sotto questa soglia per la prima volta da agosto",
-     "why": "Gli analisti indicano l'avversione al rischio sui mercati e le attese di un'offerta abbondante, anche se gli attacchi alle petroliere in Medio Oriente sono aumentati.",
-     "story": ""
-    },
-    {
-     "name": "Wti",
-     "chg": -5.12,
-     "value": "77,70 $",
-     "note": "Alle 12:46 di venerdì 11 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Gas TTF",
-     "chg": -6.5,
-     "value": "69,7 €/MWh",
-     "note": "Alle 18:10 di lunedì 14 dicembre; sotto i 70 € per la prima volta da settembre",
-     "why": "",
-     "story": ""
-    }
+    {"name": "Wti", "value": "circa 78 $", "note": "New York, lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Gas TTF", "chg": -6.5, "value": "69,7 €/MWh", "note": "Alle 18:10 di lunedì 14 dicembre; sotto i 70 € per la prima volta da settembre", "why": "", "story": ""}
    ],
-   "note": "Nessuna quotazione verificata per l'oro in questo aggiornamento."
+   "note": "Nessuna quotazione verificata per Brent e oro in questo aggiornamento."
   },
   {
    "key": "cripto",
@@ -187,73 +69,14 @@
   }
  ],
  "sources": [
-  {
-   "name": "ANSA, Borsa: l'Europa conclude incerta, Londra -0,2% (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-conclude-incerta-londra-02_dbb3495e-407f-49e9-a45f-4a16f7c88eb3.html"
-  },
-  {
-   "name": "ANSA, Borsa: Milano chiude in marginale rialzo, Ftse Mib +0,04% (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-milano-chiude-in-marginale-rialzo-ftse-mib-004_2b7b7bff-1794-49f6-a679-78bca5fe3223.html"
-  },
-  {
-   "name": "ANSA, Lo spread tra Btp e Bund chiude calmo a 102 punti base (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/lo-spread-tra-btp-e-bund-chiude-calmo-a-102-punti-base_ab047460-0ce5-4988-9c8d-3d4b313ecc85.html"
-  },
-  {
-   "name": "ANSA, Il gas scivola (-6%) sotto i 70 euro al Megawattora (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html"
-  },
-  {
-   "name": "ANSA, Borsa: l'Europa termina debole ma in recupero dai minimi, Parigi -0,37% (11 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-leuropa-termina-debole-ma-in-recupero-dai-minimi-parigi-037_bd5fde98-5277-4119-a1c1-4bf9eaab6d28.html"
-  },
-  {
-   "name": "ANSA, Borsa: Milano chiude negativa, -1,11% (11 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-milano-chiude-negativa-111_bc5351e4-5586-4e1c-85a0-dc480e3218dd.html"
-  },
-  {
-   "name": "ANSA, Lo spread Btp-Bund chiude in calo a 101 punti (11 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/lo-spread-btp-bund-chiude-in-calo-a-101-punti-nellultima-seduta-della_2e5e273f-6231-4ea1-bd58-bdad337eb1fa.html"
-  },
-  {
-   "name": "ANSA, Il prezzo del gas scivola come il petrolio (11 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/il-prezzo-del-gas-scivola-come-il-petrolio-ad-amsterdam-e-scambiato-a-73-euro_7f7cf13d-4367-44bc-aef1-e76c24a5437b.html"
-  },
-  {
-   "name": "ANSA, Borsa: l'Europa resta in tensione, future Wall Street leggermente positivi (11 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/borsa-leuropa-resta-in-tensione-future-wall-street-leggermente-positivi_da9340ff-6a18-427c-8423-9eccc5d806ae.html"
-  },
-  {
-   "name": "ANSA, Non si arresta il tonfo del petrolio, il Brent scivola sotto 85 dollari (11 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/non-si-arresta-il-tonfo-del-petrolio-il-brent-scivola-sotto-85-dollari_a483b1c6-241a-4650-892d-094b559451e6.html"
-  },
-  {
-   "name": "ANSA, Lo spread tra Btp e Bund lima e si muove sotto i 102 punti base (11 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/11/lo-spread-tra-btp-e-bund-lima-e-si-muove-sotto-i-102-punti-base_d36ba93a-b1e6-4de6-b85f-7b9e96fa8133.html"
-  },
-  {
-   "name": "CNBC, Stock market today: future in rialzo dopo una settimana in calo (13 dicembre)",
-   "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
-  },
-  {
-   "name": "La Nación (Ap), How major US stock indexes fared Friday 12/11/2026",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
-  },
-  {
-   "name": "ANSA, Borsa: l'Europa conclude in ampio ribasso, Francoforte -1,5% (10 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-leuropa-conclude-in-ampio-ribasso-francoforte-15_5a5faeb2-ffa7-4653-8b1e-ec575ca1c34c.html"
-  },
-  {
-   "name": "ANSA, Borsa: Milano chiude in forte calo, Ftse Mib -1,32% (10 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/borsa-milano-chiude-in-forte-calo-ftse-mib-132_9e008a78-a0d5-4c0d-9f9d-65b541608962.html"
-  },
-  {
-   "name": "ANSA, Lo spread tra Btp e Bund chiude in rialzo a 102 punti base (10 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-102-punti-base_30b88f66-7510-49a2-bad4-917e1d63dbb6.html"
-  },
-  {
-   "name": "ANSA, Il gas in aumento (+3%) a 78 euro al Megawattora (10 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/10/il-gas-in-aumento-3-a-78-euro-al-megawattora_e02eb0f3-f0b0-4458-ac1a-37c9d563ace4.html"
-  }
+  {"name": "La Nación (Ap), How major US stock indexes fared Monday 12/14/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"},
+  {"name": "ANSA, Borsa: l'Europa piatta con Wall Street, scivolano Stellantis e Ferrari (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-piatta-con-wall-street-scivolano-stellantis-e-ferrari_05da142a-555c-4572-b034-4c86dbc6f668.html"},
+  {"name": "ANSA, Borsa: l'Europa conclude incerta, Londra -0,2% (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-conclude-incerta-londra-02_dbb3495e-407f-49e9-a45f-4a16f7c88eb3.html"},
+  {"name": "ANSA, Borsa: Milano chiude in marginale rialzo, Ftse Mib +0,04% (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-milano-chiude-in-marginale-rialzo-ftse-mib-004_2b7b7bff-1794-49f6-a679-78bca5fe3223.html"},
+  {"name": "ANSA, Lo spread tra Btp e Bund chiude calmo a 102 punti base (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/lo-spread-tra-btp-e-bund-chiude-calmo-a-102-punti-base_ab047460-0ce5-4988-9c8d-3d4b313ecc85.html"},
+  {"name": "ANSA, Il gas scivola (-6%) sotto i 70 euro al Megawattora (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html"},
+  {"name": "ANSA, S&P alza il rating di UniCredit a «A» (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/sp-alza-il-rating-di-unicredit-a-a-due-livelli-sopra-quello-italiano_f36ecf86-7484-41d6-8b08-d176454f1957.html"},
+  {"name": "ANSA, Borsa: Tokyo, apertura in ribasso (-0,61%) (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html"},
+  {"name": "CNBC, Nvidia stock erases gains since Jensen Huang's return (14 dicembre)", "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"}
  ]
 }

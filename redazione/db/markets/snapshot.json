@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-15T07:28:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Wall Street ha chiuso in calo dell'1,2% sull'S&P 500 dopo aver ceduto i guadagni della mattina. Le Borse europee erano finite senza direzione, con Stellantis in calo del 6%. Stamattina Tokyo e Hong Kong aprono in ribasso.",
+ "asOf": "2026-12-15T13:22:00+01:00",
+ "label": "Dati di metà giornata",
+ "summary": "Piazza Affari amplia il calo e a mezzogiorno il Ftse Mib perde l'1,1%. Il gas TTF risale a 71,36 euro al megawattora. Le altre voci sono le chiusure di lunedì: Wall Street ha chiuso con l'S&P 500 in calo dell'1,2%.",
  "classes": [
   {
    "key": "indici",
@@ -10,7 +10,7 @@
     {"name": "Dow Jones", "chg": -1.0, "value": "48.499,55", "note": "New York, chiusura di lunedì 14 dicembre", "why": "Hanno pesato le banche e i timori di altri rialzi dei tassi della Fed.", "story": "2026-12-15-us-wall-street-calo-banche-tassi"},
     {"name": "S&P 500", "chg": -1.2, "value": "6.984,58", "note": "New York, chiusura di lunedì 14 dicembre", "why": "Era salito di quasi l'1% in mattinata, poi ha ceduto i guadagni.", "story": "2026-12-15-us-wall-street-calo-banche-tassi"},
     {"name": "Nasdaq Composite", "chg": -1.2, "value": "23.308,75", "note": "New York, chiusura di lunedì 14 dicembre", "why": "", "story": "2026-12-15-us-wall-street-calo-banche-tassi"},
-    {"name": "Ftse Mib", "chg": 0.04, "value": "49.257", "note": "Milano, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
+    {"name": "Ftse Mib", "chg": -1.13, "value": "n.d.", "note": "Milano, ore 12:53 di martedì 15 dicembre", "why": "Forti ribassi di Prysmian, St e Technoprobe.", "story": ""},
     {"name": "Dax", "chg": 0.3, "value": "n.d.", "note": "Francoforte, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
     {"name": "Cac 40", "chg": -0.1, "value": "n.d.", "note": "Parigi, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
     {"name": "Ftse 100", "chg": -0.2, "value": "n.d.", "note": "Londra, chiusura di lunedì 14 dicembre", "why": "", "story": ""},
@@ -57,7 +57,7 @@
    "label": "Materie prime",
    "items": [
     {"name": "Wti", "value": "circa 78 $", "note": "New York, lunedì 14 dicembre", "why": "", "story": ""},
-    {"name": "Gas TTF", "chg": -6.5, "value": "69,7 €/MWh", "note": "Alle 18:10 di lunedì 14 dicembre; sotto i 70 € per la prima volta da settembre", "why": "", "story": ""}
+    {"name": "Gas TTF", "value": "71,36 €/MWh", "note": "Alle 13:09 di martedì 15 dicembre; ieri 69,7 €", "why": "Secondo il lancio pesa anche il timore per il danneggiamento di una nave cisterna.", "story": ""}
    ],
    "note": "Nessuna quotazione verificata per Brent e oro in questo aggiornamento."
   },
@@ -69,6 +69,8 @@
   }
  ],
  "sources": [
+  {"name": "ANSA, Borsa: Milano amplia il calo, Ftse Mib -1,13% (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/borsa-milano-amplia-il-calo-ftse-mib-113_50347786-6f61-4777-ada8-3c5ba945c15d.html"},
+  {"name": "ANSA, I futures su gas risalgono a 71,36 euro (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/i-futures-su-gas-risalgono-a-7136-euro_0b36c9ca-a476-41f6-a217-228267bec05d.html"},
   {"name": "La Nación (Ap), How major US stock indexes fared Monday 12/14/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"},
   {"name": "ANSA, Borsa: l'Europa piatta con Wall Street, scivolano Stellantis e Ferrari (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-piatta-con-wall-street-scivolano-stellantis-e-ferrari_05da142a-555c-4572-b034-4c86dbc6f668.html"},
   {"name": "ANSA, Borsa: l'Europa conclude incerta, Londra -0,2% (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-conclude-incerta-londra-02_dbb3495e-407f-49e9-a45f-4a16f7c88eb3.html"},

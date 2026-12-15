@@ -1,20 +1,195 @@
 {
  "code": "FR",
- "asOf": "2026-12-15T15:17:35+00:00",
+ "asOf": "2026-12-15T17:17:40+00:00",
  "items": [
   {
    "source": "franceinfo",
-   "title": "Sommet du G20 à Miami : la régulation de l'IA et un dîner entre Donald Trump et Xi Jinping au menu du dernier jour des discussions",
-   "desc": "De nombreux dirigeants ont alerté sur l'impératif de réguler la croissance rapide de l'intelligence artificielle. Mais le président américain préfère, lui, laisser cette technologie largement dérégulée.",
+   "title": "Entre appels à la régulation et concurrence internationale, l'intelligence artificielle est au centre des discussions lors du sommet du G20",
+   "desc": "Alors que les Etats-Unis de Donald Trump se livrent à une lutte effrénée sur le développement de l'IA avec la Chine de Xi Jinping, plusieurs dirigeants tentent d'imposer une régulation dont le président américain ne veut pas entendre parler.",
+   "url": "https://www.franceinfo.fr/monde/g20/entre-appels-a-la-regulation-et-concurrence-internationale-l-intelligence-artificielle-est-au-centre-des-discussions-lors-du-sommet-du-g20_8330256.html",
+   "at": "2026-12-15T17:05:40+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "L'Union européenne veut interdire aux employeurs de se reposer sur l'IA pour licencier ou sanctionner des salariés",
+   "desc": "Ce texte vise à encadrer le \"management algorithmique\", à savoir l'utilisation de l'intelligence artificielle pour gérer les employés au sein des entreprises.",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-union-europeenne-veut-interdire-aux-employeurs-de-se-reposer-sur-l-ia-pour-licencier-ou-sanctionner-des-salaries_8330487.html",
+   "at": "2026-12-15T17:03:22+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Présidentielle : les formations politiques reçues au ministère de l'Intérieur pour une \"consultation\" sur les dates du scrutin au printemps prochain",
+   "desc": "Cette nouvelle concertation a été organisée à la demande d'Emmanuel Macron. Pour l'heure, le premier tour est prévu le 18 avril et le second tour le 2 mai, au lendemain des défilés du 1er-Mai, une proximité qui inquiète une partie des candidats.",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html",
+   "at": "2026-12-15T16:57:34+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Présidentielle 2027 : David Lisnard se met « en réserve » de l’Association des maires de France",
+   "desc": "La décision, entérinée le 15 décembre par le bureau de l’AMF, avait été annoncée lors du congrès de novembre. Les opposants de celui qui est aussi candidat à la présidentielle réclamaient sa mise en retrait de l’association pendant la campagne, dénonçant un « mélange des genres ».",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/15/presidentielle-2027-david-lisnard-se-met-en-reserve-de-l-association-des-maires-de-france_6821880_823448.html",
+   "at": "2026-12-15T16:53:42+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Enchères : 2026, une \"excellente année\" pour Christie's en France",
+   "desc": "Pour l'ensemble du groupe, 2026 représente \"la meilleure année de l'histoire de Christie's\" avec un total de ventes mondiales de 8,5 milliards de dollars, en hausse de 38%.",
+   "url": "https://www.franceinfo.fr/culture/patrimoine/encheres-2026-une-excellente-annee-pour-christie-s-en-france_8330349.html",
+   "at": "2026-12-15T16:51:15+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "« Klaus Nomi. Chanteur du troisième type », sur Arte.tv : itinéraire d’une comète musicale queer",
+   "desc": "Dans un récit bien ficelé, Thomas Boujut revient sur le phénomène pop qu’a incarné, au tournant des années 1970 et 1980, l’artiste allemand qui mêlait opéra et new wave.",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/15/klaus-nomi-chanteur-du-troisieme-type-sur-arte-tv-itineraire-d-une-comete-musicale-queer_6821878_3246.html",
+   "at": "2026-12-15T16:30:10+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Technip Energies France condamnée pour homicide involontaire après le suicide d’un salarié",
+   "desc": "L’entreprise, condamnée à 150 000 euros d’amende mardi 15 décembre par le tribunal judiciaire de Nanterre, était poursuivie après le suicide de trois de ses employés entre 2015 et 2017. Si le tribunal a reconnu la négligence de l’employeur amenant au décès de l’ingénieur Marcos Galindez, il l’a relaxé concernant les deux autres décès.",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/15/technip-energies-france-condamnee-pour-homicide-involontaire-apres-le-suicide-d-un-salarie_6821877_3234.html",
+   "at": "2026-12-15T16:20:46+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Question de dignité\", \"exigence claire\", \"indécence crasse\"... : à l'Assemblée nationale, la volonté du RN de se rendre à l'hommage à Ginette Kolinka ne passe pas",
+   "desc": "Marine Le Pen refuse d'accepter la demande qui a été faite au Rassemblement national de ne pas assister à l'hommage rendu à l'ancienne déportée. Cette décision suscite de vives critiques à l'Assemblée nationale, à gauche comme à droite.",
+   "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/une-question-de-dignite-le-rn-maintient-sa-venue-a-l-hommage-a-ginette-kolinka-malgre-la-demande-de-sa-famille_8330322.html",
+   "at": "2026-12-15T16:19:48+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Sommet du G20 à Miami : Donald Trump appelle Vladimir Poutine et Volodymyr Zelensky à négocier",
+   "desc": "\"Cela pourrait prendre dix minutes\", a estimé mardi le président américain, citant l'exemple des dirigeants arménien et azerbaïdjanais à ses côtés, qui se sont \"assis à la table\" pour négocier un accord de paix.",
    "url": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html",
-   "at": "2026-12-15T15:06:18+00:00"
+   "at": "2026-12-15T16:15:58+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Au Venezuela, la présidente intérimaire, Delcy Rodriguez, organise « la plus grande grâce de l’histoire »",
+   "desc": "Depuis l’enlèvement de Nicolas Maduro, le 3 janvier, par les forces spéciales américaines, c’est la huitième fois que Caracas libère des prisonniers politiques. A leur sortie de prison, ils racontent les conditions extrêmement difficiles de leur détention.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/au-venezuela-la-presidente-interimaire-delcy-rodriguez-organise-la-plus-grande-grace-de-l-histoire_6821876_3210.html",
+   "at": "2026-12-15T16:15:06+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Sahel : l’Europe divisée sur un éventuel réengagement avec les Etats de la région",
+   "desc": "Plusieurs Etats membres, sous l’impulsion de la Belgique, ont pesé pour que les institutions européennes débloquent des fonds communautaires pour aider les populations de l’Alliance des Etats du Sahel. Un épisode qui trahit les fortes tensions entre Européens sur la meilleure politique à mener envers cette région.",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/15/sahel-l-europe-divisee-sur-un-eventuel-reengagement-avec-les-etats-de-la-region_6821875_3212.html",
+   "at": "2026-12-15T16:15:03+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"L'IA est en train de prendre la place des salariés\" : une pétition réclame le droit de choisir entre un robot et un conseiller humain au service client",
+   "desc": "Face à la place grandissante de l'intelligence artificielle dans les services client et les administrations, une intersyndicale réclame le droit de pouvoir échanger avec un interlocuteur humain. Une pétition a été lancée pour garantir ce choix aux consommateurs et aux usagers des services publics.",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-est-en-train-de-prendre-la-place-des-salaries-une-petition-reclame-le-droit-de-choisir-entre-un-robot-et-un-conseiller-humain-au-service-client_8330478.html",
+   "at": "2026-12-15T16:14:28+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Une juge italienne, réputée pour sa productivité, épinglée pour avoir utilisé l'intelligence artificielle",
+   "desc": "La magistrate de la cour d'appel de Turin a écopé d'un blâme : ses décisions mentionnaient des points de droit... inexistants.",
+   "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/une-juge-italienne-reputee-pour-sa-productivite-epinglee-pour-avoir-utilise-l-intelligence-artificielle_8330499.html",
+   "at": "2026-12-15T16:07:03+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Ascenseurs, téléassistance pour les personnes âgées, vieux téléphones… Ce que va changer la fin du réseau 2G, qui s'éteint définitivement aujourd'hui",
+   "desc": "Une extinction progressive de la 3G est également prévue entre fin 2028 et fin 2029. Annoncés depuis 2022, ces arrêts relèvent de décisions prises par les opérateurs.",
+   "url": "https://www.franceinfo.fr/internet/telephonie/ascenseurs-teleassistance-pour-les-personnes-agees-vieux-telephones-ce-que-va-changer-la-fin-du-reseau-2g-qui-s-eteint-definitivement-mardi_8330277.html",
+   "at": "2026-12-15T16:03:22+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Le projet de loi sur la cybersécurité adopté définitivement au Parlement dans un contexte de multiples cyberattaques contre des institutions publiques",
+   "desc": "Face aux multiples cyberattaques des derniers mois, ce texte est considéré comme une parade et permettrait de mettre à niveau de nombreuses institutions sur le plan de la sécurité informatique, et faire mieux face aux enjeux.",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/15/le-projet-de-loi-sur-la-cybersecurite-adopte-definitivement-au-parlement-dans-un-contexte-de-multiples-cyberattaques-contre-des-institutions-publiques_6821869_823448.html",
+   "at": "2026-12-15T15:55:43+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp",
+   "desc": "Kiev et Moscou engagent le plus vaste échange de prisonniers depuis le début du conflit : 1 700 hommes de chaque camp vont rentrer chez eux. Certains sont en captivité depuis des mois ou des années.",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html",
+   "at": "2026-12-15T15:51:34+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Face aux cyberattaques à répétition, le Parlement adopte définitivement le projet de loi sur la cybersécurité",
+   "desc": "Ce texte très technique renforce également les pouvoirs de l'Agence nationale de cybersécurité.",
+   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-a-repetition-le-parlement-adopte-le-projet-de-loi-sur-la-cybersecurite_8330451.html",
+   "at": "2026-12-15T15:49:47+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "La préfecture de l'Hérault prolonge une nouvelle fois l'interdiction de vente des coquillages de l'étang de Thau",
+   "desc": "\"À ce jour, les résultats d'analyses communiqués sur les coquillages de l'étang de Thau et l'eau ne permettent pas d'envisager une levée des interdictions en vigueur\", écrit la préfecture du département. Cette interdiction est en vigueur depuis la mi-novembre en raison de la présence de phytoplanctons toxiques.",
+   "url": "https://www.franceinfo.fr/sante/alimentation/la-prefecture-de-l-herault-prolonge-une-nouvelle-fois-l-interdiction-de-vente-des-coquillages-de-l-etang-de-thau_8330496.html",
+   "at": "2026-12-15T15:48:43+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Les négociations pour augmenter les salaires débutent au ministère du Travail, mais \"le compte n'y est pas\", dénonce la CGT",
+   "desc": "Ce \"comité de suivi des salaires\" se réunit mardi avec le gouvernement, le patronat et les syndicats.",
+   "url": "https://www.franceinfo.fr/economie/pouvoir-achat/les-negociations-pour-augmenter-les-salaires-debutent-au-ministere-du-travail-mais-le-compte-n-y-est-pas-denonce-la-cgt_8330406.html",
+   "at": "2026-12-15T15:46:05+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Bali, la côte amalfitaine, Edimbourg... Ces huit destinations à \"éviter\" en 2027, selon le Fodor's Travel Guide",
+   "desc": "A rebours des tops et autres rétrospectives qui fleurissent en fin d'année, le très réputé guide de voyage américain Fodor’s Travel a dévoilé sa \"No list\" 2027, qui recense huit destinations confrontées au surtourisme et invite à faire évoluer les mentalités.",
+   "url": "https://www.franceinfo.fr/economie/tourisme/bali-la-cote-amalfitaine-ou-encore-edimbourg-ces-huit-destinations-a-eviter-en-2027-selon-le-fodor-s-travel-guide_8328981.html",
+   "at": "2026-12-15T15:42:53+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Deux avions entrent en collision au sol à l’aéroport JFK de New York, faisant trois blessés",
+   "desc": "La collision entre un avion de la compagnie israélienne El Al et un appareil d’Endeavor Air, filiale de la compagnie américaine Delta, a fait trois blessés. Les passagers des deux avions ont dû débarquer et ont été reconduits au terminal.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/15/deux-avions-entrent-en-collision-au-sol-a-l-aeroport-jfk-de-new-york-faisant-trois-blesses_6821864_3210.html",
+   "at": "2026-12-15T15:35:24+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Le suspect Abdoul Diallo fait appel de son renvoi aux assises pour le meurtre de l'agent municipal Lilian Dejean, à Grenoble, en 2024",
+   "desc": "Abdoul Diallo doit être jugé pour \"violences volontaires ayant entraîné la mort sans intention de la donner\" et non pour \"meurtre\", estime mardi son avocat Grégoire de Petiville, auprès d'ICI Isère. Il avance que son client \"conteste avoir visé une zone vitale de Lilian Dejean\".",
+   "url": "https://www.franceinfo.fr/faits-divers/justice-proces/le-suspect-abdoul-diallo-fait-appel-de-son-renvoi-aux-assises-pour-le-meurtre-de-l-agent-municipal-lilian-dejean-a-grenoble-en-2024_8330457.html",
+   "at": "2026-12-15T15:33:08+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "L’Assemblée nationale rend hommage à Ginette Kolinka, un des derniers témoins de l’« indicible »",
+   "desc": "Lors d’un hommage suivi d’une minute de silence, mardi dans l’Hémicycle, la présidente Yaël Braun-Pivet a rappelé le combat que menait Ginette Kolinka contre la haine, « à l’heure où le venin de l’antisémitisme se répand de nouveau ».",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-assemblee-nationale-rend-hommage-a-ginette-kolinka-un-des-derniers-temoins-de-l-indicible_6821863_823448.html",
+   "at": "2026-12-15T15:32:58+00:00"
   },
   {
    "source": "franceinfo",
    "title": "Mort de Quentin Deranque : le député insoumis Raphaël Arnault porte plainte en diffamation contre Jordan Bardella et Marion Maréchal",
    "desc": "Les deux plaintes ont été déposées vendredi auprès du tribunal judiciaire de Paris, précise dans un communiqué l'avocate de l'élu.",
    "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-insoumis-raphael-arnault-porte-plainte-en-diffamation-contre-jordan-bardella-et-marion-marechal_8330394.html",
-   "at": "2026-12-15T14:56:10+00:00"
+   "at": "2026-12-15T15:24:15+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"Si j'ai été déportée, c'est bien parce qu'elle était au pouvoir\" : ce que disait Ginette Kolinka à propos de l'extrême droite",
+   "desc": "La famille de cette figure majeure de la transmission de la mémoire de la Shoah en France, morte mercredi à l'âge de 101 ans, s'oppose à la présence du Rassemblement national à l'hommage national qui lui sera rendu jeudi, car \"l'extrême droite, elle ne voulait pas en entendre parler\".",
+   "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/si-j-ai-ete-deportee-c-est-bien-parce-qu-elle-etait-au-pouvoir-ce-que-disait-ginette-kolinka-a-propos-de-l-extreme-droite_8329965.html",
+   "at": "2026-12-15T15:24:07+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Un des fondateurs présumés de la DZ Mafia mis en examen pour avoir menacé de mort la directrice de la prison des Baumettes en 2024",
+   "desc": "Mahdi Zerdoum a été mis en examen notamment pour \"complicité de tentative de meurtre en bande organisée en récidive\" et \"participation à une association de malfaiteurs en vue de la préparation d'un crime en récidive\", a appri franceinfo auprès du parquet de Marseille.",
+   "url": "https://www.franceinfo.fr/faits-divers/criminalite-a-marseille/un-des-fondateurs-presumes-de-la-dz-mafia-mis-en-examen-pour-avoir-menace-de-mort-la-directrice-de-la-prison-des-baumettes-en-2024_8330427.html",
+   "at": "2026-12-15T15:18:32+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "« Dune. Troisième partie » : la saga de Denis Villeneuve s’ensable dans un final monumental",
+   "desc": "Le dernier volet de la trilogie signée Denis Villeneuve, aux personnages sans relief, voit le héros devenu un empereur impitoyable paranoïaque affronter un complot mené par ses anciens alliés.",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/15/dune-troisieme-partie-la-saga-de-denis-villeneuve-s-ensable-dans-un-final-monumental_6821855_3246.html",
+   "at": "2026-12-15T15:00:01+00:00"
   },
   {
    "source": "franceinfo",
@@ -25,7 +200,7 @@
   },
   {
    "source": "Le Monde",
-   "title": "EN DIRECT, G20 de Miami : suivez la seconde journée du sommet, avec une prise de parole de Donald Trump et des discussions sur la régulation de l’IA",
+   "title": "EN DIRECT, G20 de Miami : suivez la seconde journée du sommet, avec l’intervention de Donald Trump et des discussions sur la régulation de l’IA",
    "desc": "Donald Trump, qui reçoit en Floride 35 dirigeants, des pays membres du G20 et de 15 pays invités, doit s’adresser à la presse mardi après-midi, avant un dîner avec Xi Jinping. L’IA et sa régulation seront au programme de cette seconde journée.",
    "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-suivez-la-seconde-journee-du-sommet-avec-une-prise-de-parole-de-donald-trump-et-des-discussions-sur-la-regulation-de-l-ia_6821562_3210.html",
    "at": "2026-12-15T14:49:12+00:00"
@@ -39,10 +214,10 @@
   },
   {
    "source": "franceinfo",
-   "title": "\"Si j'ai été déportée, c'est bien parce qu'elle était au pouvoir\" : ce que disait Ginette Kolinka à propos de l'extrême droite",
-   "desc": "La famille de cette figure majeure de la transmission de la mémoire de la Shoah en France, morte mercredi à l'âge de 101 ans, s'oppose à la présence du Rassemblement national à l'hommage national qui lui sera rendu jeudi, car \"l'extrême droite, elle ne voulait pas en entendre parler\".",
-   "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/si-j-ai-ete-deportee-c-est-bien-parce-qu-elle-etait-au-pouvoir-ce-que-disait-ginette-kolinka-a-propos-de-l-extreme-droite_8329965.html",
-   "at": "2026-12-15T14:34:03+00:00"
+   "title": "Mobilisation lycéenne : la justice suspend l'interdiction des rassemblements devant 16 lycées parisiens",
+   "desc": "Saisi par des syndicats, le tribunal administratif de Paris a notamment considéré que la préfecture n'avait pas suffisamment démontré les risques de nouveaux troubles à l'ordre public. L'arrêté préfectoral pris lundi interdisait les rassemblements devant 16 lycées parisiens.",
+   "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/mobilisation-lyceenne-la-justice-suspend-l-interdiction-des-rassemblements-devant-16-lycees-parisiens-3466661.html",
+   "at": "2026-12-15T14:29:19+00:00"
   },
   {
    "source": "franceinfo",
@@ -66,32 +241,11 @@
    "at": "2026-12-15T14:16:50+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logiciels de Microsoft",
-   "desc": "Les autorités estiment que les pirates ont très vraisemblablement utilisé des méthodes d’attaques dopées à l’intelligence artificielle compte tenu de la rapidité avec laquelle ils ont procédé.",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/15/la-direction-generale-du-tresor-et-des-dizaines-d-organismes-publics-americains-pirates-a-cause-de-failles-dans-des-logiciels-de-microsoft_6821847_4408996.html",
-   "at": "2026-12-15T14:03:47+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "\"On est débordés\" : à l'approche de Noël, les professionnels de la livraison peinent à absorber l'afflux de colis",
-   "desc": "Points relais saturés, livreurs sous pression et files d'attente dans les bureaux de Poste... À quelques jours du réveillon, les commandes et les livraisons de cadeaux s'intensifient et mettent à rude épreuve les professionnels du secteur.",
-   "url": "https://www.franceinfo.fr/decouverte/noel/reportage-on-est-debordes-a-l-approche-de-noel-les-professionnels-de-la-livraison-peinent-a-absorber-l-afflux-de-colis_8330193.html",
-   "at": "2026-12-15T13:45:16+00:00"
-  },
-  {
    "source": "franceinfo",
    "title": "Le gouvernement prévoit cinq millions d'euros supplémentaires dans le budget 2027 pour la recherche sur les cancers les plus mortels",
    "desc": "\"C'est une première pièce dans la machine\", se réjouit Pauline Crucis-Mouline, ambassadrice de l'Institut du cerveau, mardi auprès de France Inter.",
    "url": "https://www.franceinfo.fr/sante/cancer/le-gouvernement-prevoit-cinq-millions-d-euros-supplementaires-dans-le-budget-2027-pour-la-recherche-sur-les-cancers-les-plus-mortels_8330313.html",
    "at": "2026-12-15T13:41:20+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Affaire Marion Wagon : l'inscription de l'ADN des victimes au fichier national des empreintes génétiques est une \"victoire tardive\", salue l'avocat de la famille",
-   "desc": "George Catala reconnaît une avancée, après la publication mardi au Journal officiel d'un décret permettant l'inscription au fichier national les empreintes génétiques des victimes.",
-   "url": "https://www.franceinfo.fr/societe/justice/affaire-marion-wagon-l-inscription-de-l-adn-des-victimes-au-fichier-national-des-empreintes-genetiques-est-une-victoire-tardive-salue-l-avocat-de-la-famille_8330274.html",
-   "at": "2026-12-15T13:28:57+00:00"
   },
   {
    "source": "franceinfo",
@@ -123,38 +277,10 @@
   },
   {
    "source": "franceinfo",
-   "title": "Le parquet de Brest affirme que les documents ont été détruits, après les saisies de trombinoscopes dans des lycées bretons",
-   "desc": "Après l'ouverture d'une enquête début novembre pour \"mise en danger de la vie d'autrui\", suite à une tentative de blocage sur une route en marge du mouvement lycéen, les trombinoscopes saisis ont été détruits, affirme mardi le parquet de Brest.",
-   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-parquet-de-brest-affirme-que-les-documents-ont-ete-detruits-apres-les-saisies-de-trombinoscopes-dans-des-lycees-bretons_8330289.html",
-   "at": "2026-12-15T13:03:58+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Nscale, cette start-up britannique du « néocloud » aux yeux plus gros que le ventre",
-   "desc": "Les déboires s’accumulent pour la société britannique, qui a dû mettre en pause un centre de données en Virginie-Occidentale et a perdu l’unique client d’un autre projet au Royaume-Uni. Son modèle de financement est désormais en cause.",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/15/nscale-cette-start-up-britannique-du-neocloud-aux-yeux-plus-gros-que-le-ventre_6821838_3234.html",
-   "at": "2026-12-15T13:00:14+00:00"
-  },
-  {
-   "source": "franceinfo",
    "title": "Un homme tire sur sa compagne puis sur des policiers en plein Paris avant de se suicider",
    "desc": "L'un des policiers est en urgence relative après avoir été touché par les coups de feu de cet homme dans le 10e arrondissement de Paris.",
    "url": "https://www.franceinfo.fr/faits-divers/un-homme-se-suicide-apres-avoir-tire-sur-sa-compagne-puis-sur-des-policiers_8329431.html",
    "at": "2026-12-15T12:50:57+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Plus de morts que de naissances, moins de divorces, une natalité qui ne baisse plus aussi vite... L'Ined dresse le bilan démographique de la France en 2025",
-   "desc": "Désormais, la population française continue d'augmenter mais uniquement grâce aux migrations, selon l'Institut national d'études démographiques.",
-   "url": "https://www.franceinfo.fr/societe/plus-de-morts-que-de-naissances-moins-de-divorces-une-baisse-demographique-stagnante-l-ined-dresse-le-bilan-de-l-annee-2025_8330232.html",
-   "at": "2026-12-15T12:46:30+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Airbags Takata : tout ce que vous devez savoir sur l’indemnisation du « stop drive »",
-   "desc": "Montants, délais, pièces à fournir : voici le mode d’emploi pour les propriétaires de Citroën, DS et Opel immobilisées pendant les rappels des véhicules pour cause d’airbags défectueux.",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/15/airbags-takata-tout-ce-que-vous-devez-savoir-sur-l-indemnisation-du-stop-drive_6821836_1657007.html",
-   "at": "2026-12-15T12:45:24+00:00"
   },
   {
    "source": "franceinfo",
@@ -164,13 +290,6 @@
    "at": "2026-12-15T12:39:28+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement projette un examen du projet de loi le 18 janvier à l'Assemblée nationale",
-   "desc": "Cette décision fait suite à la décision de la Commission européenne lundi de laisser la voie libre à la France pour légiférer sur le sujet.",
-   "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/le-gouvernement-projette-un-examen-de-projet-de-loi-interdisant-l-acces-aux-reseaux-sociaux-pour-les-mineurs-de-moins-de-15-ans-le-18-janvier-a-l-assemblee-nationale_8330175.html",
-   "at": "2026-12-15T12:29:56+00:00"
-  },
-  {
    "source": "Le Monde",
    "title": "Le nouveau gouvernement d’Israël promet d’agir contre les violences des colons en Cisjordanie occupée, « un phénomène qui nous fait honte »",
    "desc": "Yaïr Lapid, ministre des affaires étrangères israélien, a dit sa volonté d’améliorer ses relations avec l’UE, premier partenaire commercial du pays, lors d’une visite de la cheffe de la diplomatie européenne, Kaja Kallas.",
@@ -178,32 +297,11 @@
    "at": "2026-12-15T12:22:26+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "La Commission européenne ne constate pas \"d'effets négatifs graves\" sur les filières agricoles sensibles à ce stade, depuis l'accord entre l'UE et le Mercosur",
-   "desc": "Depuis la mise en place de l'accord entre l'UE et les pays du Mercosur, très critiquée par les agriculteurs français, la commission européenne révèle mardi dans un premier bilan ne pas avoir constaté d'effet négatif pour les filières.",
-   "url": "https://www.franceinfo.fr/economie/commerce/mercosur/la-commission-europeenne-ne-constate-pas-d-effets-negatifs-graves-sur-les-filieres-agricoles-sensibles-a-ce-stade-depuis-l-accord-entre-l-ue-et-le-mercosur_8330223.html",
-   "at": "2026-12-15T12:03:43+00:00"
-  },
-  {
    "source": "Le Monde",
-   "title": "En Serbie, après l’explosion, le patron de l’usine de Baric dénonce les failles de sécurité du site",
-   "desc": "La destruction quasi totale du site industriel, dans la nuit de vendredi à samedi, prive les Européens de l’un de leurs rares fabricants d’explosifs, au moment où l’Ukraine a un besoin urgent de munitions. Les autorités serbes s’interrogent sur une éventuelle implication de la Russie, alors que l’usine approvisionnait indirectement Kiev.",
+   "title": "En Serbie, après l’explosion de l’usine de Baric, le directeur dénonce les failles de sécurité du site",
+   "desc": "La destruction quasi totale du site industriel, dans la nuit de vendredi à samedi, prive les Européens de l’un des rares fabricants d’explosifs, au moment où l’Ukraine a un besoin urgent de munitions. Les autorités serbes s’interrogent sur une éventuelle implication de la Russie, alors que l’usine approvisionnait indirectement Kiev.",
    "url": "https://www.lemonde.fr/international/article/2026/12/15/en-serbie-apres-l-explosion-le-patron-de-l-usine-de-baric-denonce-les-failles-de-securite-du-site_6821829_3210.html",
    "at": "2026-12-15T11:47:09+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "L’AfD annonce la création d’un service chargé de la « remigration » dans le Land de Saxe-Anhalt, une semaine après son arrivée au pouvoir",
-   "desc": "Le chef de file régional, Ulrich Siegmund veut, par ailleurs, instaurer une obligation de travail pour les demandeurs d’asile et accélérer l’expulsion des personnes soumises à une obligation de quitter le territoire.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/15/en-saxe-anhalt-l-extreme-droite-annonce-la-creation-d-un-service-de-la-remigration_6821827_3210.html",
-   "at": "2026-12-15T11:34:55+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Le prix Goncourt des détenus est décerné à Sylvain Prudhomme pour \"De l'autre côté du lac\"",
-   "desc": "Plus de 600 détenus, membres du jury, ont salué le roman de Sylvain Prudhomme, révèle le Centre national du livre mardi. L'auteur avait déjà été récompensé du prix Femina en 2019.",
-   "url": "https://www.franceinfo.fr/culture/livres/prix-litteraires/le-prix-goncourt-des-detenus-est-decerne-a-sylvain-prudhomme-pour-de-l-autre-cote-du-lac_8330184.html",
-   "at": "2026-12-15T11:25:56+00:00"
   },
   {
    "source": "franceinfo",
@@ -213,25 +311,11 @@
    "at": "2026-12-15T11:21:18+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "Affaire Marion Wagon : ce que change la publication du décret tant attendu par les parents de l'enfant disparue en 1996",
-   "desc": "La justice pourra désormais inscrire au fichier national automatisé des empreintes génétiques l'ADN des victimes de crimes non élucidés ou celui de leurs proches, avec leur accord, afin de faciliter leur identification.",
-   "url": "https://www.franceinfo.fr/faits-divers/affaire-marion-wagon-ce-que-change-la-publication-du-decret-tant-attendu-par-les-parents-de-l-enfant-disparue-en-1996_8329860.html",
-   "at": "2026-12-15T09:55:33+00:00"
-  },
-  {
    "source": "France 24",
    "title": "Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en \"excluant\" le RN",
    "desc": "Alors que la famille de Ginette Kolinka a exprimé son opposition à la présence du RN lors de l'hommage national organisé jeudi en mémoire de l'une des dernières rescapées du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans, Marine Le Pen a déclaré mardi que cette cérémonie ne pouvait pas se faire en \"excluant\" son parti.",
    "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite",
    "at": "2026-12-15T09:37:59+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "100 euros pour quatre heures d’affilée dans le centre : la Ville de Paris revoit ses tarifs de stationnement",
-   "desc": "Pour les visiteurs, le tarif de la première heure de stationnement va passer de 6 à 8 euros dans le centre de Paris, la durée maximale sera réduite à quatre heures et la plage payante débutera dès 8 heures le matin. Pour les SUV, cela pourra grimper jusqu’à 225 euros pour quatre heures. La nouvelle réglementation n’épargne pas les véhicules hybrides et électriques.",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/15/100-euros-les-quatre-heures-la-ville-de-paris-revoit-ses-tarifs-de-stationnement-pour-gagner-100-millions-d-euros_6821809_823448.html",
-   "at": "2026-12-15T09:30:00+00:00"
   },
   {
    "source": "France 24",
@@ -249,27 +333,6 @@
   },
   {
    "source": "franceinfo",
-   "title": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet",
-   "desc": "Si la plupart ont été déférées dans les jours qui ont suivi les faits, une soixantaine de mis en cause l'ont été depuis. Les enquêteurs ont entamé lundi un vaste coup de filet dans le cadre de l'enquête sur ces pillages.",
-   "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-en-deux-mois-selon-le-parquet_8329950.html",
-   "at": "2026-12-15T09:05:57+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen",
-   "desc": "Sa famille, qui envisage de ne pas assister à la cérémonie si le parti d’extrême droite est présent, peut « refuser l’hommage national » si elle y voit « un inconvénient », a affirmé la candidate à l’élection présidentielle.",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
-   "at": "2026-12-15T08:47:33+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "\"On ne va pas attendre janvier pour savoir à quelle date sera la présidentielle\", estime Marine Le Pen avant la réunion sur le calendrier du scrutin",
-   "desc": "Le ministre de l'Intérieur organise une nouvelle concertation mardi après-midi, à la demande d'Emmanuel Macron. Pour l'heure, le premier tour est prévu le 18 avril et le second tour le 2 mai, au lendemain des défilés du 1er-Mai, une proximité qui inquiète une partie des candidats.",
-   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html",
-   "at": "2026-12-15T08:16:14+00:00"
-  },
-  {
-   "source": "franceinfo",
    "title": "Hommage à Ginette Kolinka : \"À chaque fois que la République nous convoque nous répondons présent\", affirme le député RN Sébastien Chenu",
    "desc": "Le député du Rassemblement national affirme mardi sur franceinfo que son parti sera représenté lors de l'hommage national à Ginette Kolinka, malgré l'opposition de la famille.",
    "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html",
@@ -281,13 +344,6 @@
    "desc": "Les Français doivent élire leur président de la République, les 18 avril et 2 mai, pour un mandat de cinq ans renouvelable une seule fois. Mais quels sont précisément les pouvoirs du chef de l’État ? France 24 fait le point.",
    "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution",
    "at": "2026-12-15T06:24:17+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "A Marseille, six ans après les effondrements de la rue d’Aubagne, la question du mal-logement reste « une cicatrice ouverte »",
-   "desc": "Alors que le procès en appel se tient jusqu’au 18 décembre, la ville fait toujours face au défi de résorber l’habitat indigne, huit ans après le drame du 5 novembre 2018. Une tâche colossale, qui ne pourra se faire que sur le temps long. En parallèle, de nouveaux écroulements font ressurgir les blessures des habitants, qui continuent à se mobiliser.",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/15/au-proces-en-appel-des-effondrements-de-la-rue-d-aubagne-a-marseille-la-question-du-mal-logement-reste-une-cicatrice-ouverte_6821785_3224.html",
-   "at": "2026-12-15T05:30:12+00:00"
   },
   {
    "source": "Le Monde",
@@ -304,20 +360,6 @@
    "at": "2026-12-15T05:30:01+00:00"
   },
   {
-   "source": "franceinfo",
-   "title": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier",
-   "desc": "Le premier tour est actuellement fixé au 18 avril 2027 et le second au 2 mai, le lendemain des traditionnels défilés du 1er-Mai. Plusieurs candidats à l'élection souhaitent anticiper le scrutin, mais les alternatives sont limitées.",
-   "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html",
-   "at": "2026-12-15T05:02:06+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
-   "desc": "Près de 40 % des Français ont été alimentés en 2025 par une eau non conforme si on réintègre des polluants dispensés du seuil réglementaire au terme d’expertises controversées.",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
-   "at": "2026-12-15T05:00:30+00:00"
-  },
-  {
    "source": "France 24",
    "title": "Un serpent dans la bouche de la Vierge Marie ? L'IA et Moscou derrière ces théories complotistes",
    "desc": "La cathédrale Notre-Dame de Paris arbore de nouveaux vitraux depuis quelques jours, et les polémiques se multiplient. Certains assurent y voir la Vierge Marie représentée sous des contours sataniques. Mais ces visuels reposent soit sur l'IA, soit sur des ressemblances fortuites. Un rapport pointe également la responsabilité de la propagande russe dans la diffusion des accusations de satanisme.",
@@ -330,55 +372,6 @@
    "desc": "David Lisnard peut-il s'imposer comme le troisième homme de cette élection présidentielle ? Le maire de Cannes a franchi une première étape dimanche à Lyon, en réunissant près de 15 000 militants lors de son premier grand meeting de campagne. Quelques jours plus tôt, il s'était soumis à un premier grand test médiatique dans L'Heure de vérité, sur France 2. Deux rendez-vous clés pour mesurer la capacité du candidat de Nouvelle Énergie à s'imposer dans le débat politique national.",
    "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte",
    "at": "2026-12-14T19:58:11+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "\"Ce serait vraiment un outrage à sa mémoire\" : la belle-fille de Ginette Kolinka se dit fermement opposée à la présence du RN à l'hommage national",
-   "desc": "\"J'espère que ces personnes auront un minimum de décence, même si j'en doute\", a ajouté Hélène Kolinka, lundi sur franceinfo. La cérémonie doit avoir lieu jeudi matin aux Invalides à Paris. Des représentants du Rassemblement national prévoient de s'y rendre.",
-   "url": "https://www.franceinfo.fr/politique/temoignage-ce-serait-vraiment-un-outrage-a-sa-memoire-la-belle-fille-de-ginette-kolinka-se-dit-fermement-opposee-a-la-presence-du-rn-a-l-hommage-national_8329257.html",
-   "at": "2026-12-14T18:53:11+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
-   "desc": "L'Arcom a sanctionné, lundi, la chaîne CNews, qui écope de deux amendes pour un montant total de 650 000 euros. Le régulateur de l'audiovisuel reproche notamment des manquements à l'\"honnêteté\" dans des émissions avec Xenia Fedorova et des propos incitant à la \"haine\" dans des séquences sur Gaza. La chaîne a annoncé déposer un recours au conseil d'État.",
-   "url": "https://www.france24.com/fr/france/20261214-l-arcom-inflige-deux-amendes-record-%C3%A0-cnews-pour-incitation-%C3%A0-la-haine-et-manque-d-honn%C3%AAtet%C3%A9",
-   "at": "2026-12-14T17:13:43+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "101 affirmations-chocs des candidats à la présidentielle de 2027 et de leurs soutiens fact-checkées",
-   "desc": "Les Décodeurs du « Monde » ont vérifié les principales déclarations des candidats à la présidentielle et de leur entourage, en les confrontant aux faits et aux données de référence.",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/presidentielle-2027-les-candidats-disent-ils-la-verite-101-declarations-passees-au-crible-de-notre-verificateur_6811018_4355771.html",
-   "at": "2026-12-14T17:00:06+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "France : le french cancan attendu au patrimoine culturel immatériel (PCI) national",
-   "desc": "Le french cancan a longtemps été considéré comme scandaleux, mais deux cents ans après sa naissance, cette danse endiablée est proche d'une reconnaissance officielle. Le ministère de la Culture a en effet initié une démarche d'inscription au patrimoine culturel immatériel (PCI) national, dans le cadre d'un plan de soutien au cabaret.",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-france-le-french-cancan-attendu-au-patrimoine-culturel-immat%C3%A9riel-pci-national",
-   "at": "2026-12-14T16:42:52+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "Outre-mer : des promesses puis l'oubli ?",
-   "desc": "Jean-Luc Mélenchon aux Antilles, Marine Le Pen à La Réunion après Mayotte, Jordan Bardella en déplacement aux Antilles il y a quinze jours, Raphaël Glucksmann attendu en début d'année... les candidats à l'élection présidentielle de 2027 se pressent outre-mer, entre stratégie électorale et prise de conscience des défis ultramarins. Pourquoi y aller maintenant ? Que représente l'outre-mer dans l'électorat ?",
-   "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261214-outre-mer-des-promesses-puis-l-oubli",
-   "at": "2026-12-14T15:47:10+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "Présidentielle 2027 : bras de fer entre les candidats en Outre-mer",
-   "desc": "Arrivée samedi 12 décembre à Mayotte pour parler avant tout d'immigration, Le Pen a accusé son rival Mélenchon de vouloir \"larguer\" l'Outre-mer, ce dernier allant au contact des électeurs aux Antilles, où il avait connu des records en 2022. Peu de risque pour la dirigeante d'extrême droite d'être mal reçue dans ce département qui l'avait portée largement en tête en 2022 avec 43 % des voix au premier tour, son meilleur score. Les précisions de Flore Simon, journaliste politique à France 24.",
-   "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-bras-de-fer-entre-les-candidats-en-outre-mer",
-   "at": "2026-12-14T15:44:39+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "Hommage national à Ginette Kolinka : la présence annoncée du RN suscite à nouveau des critiques",
-   "desc": "L'hommage à Ginette Kolinka, l'une des dernières rescapées du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans, aura lieu jeudi aux Invalides. Alors qu'elle ne cessait de s'exprimer contre les dangers de l'extrême droite, le RN a annoncé sa participation. Une présence très critiquée comme lors de la cérémonie organisée après l'attentat raciste de Trappes.",
-   "url": "https://www.france24.com/fr/france/20261214-hommage-national-ginette-kolinka-presence-rassemblement-national-polemique-extreme-droite",
-   "at": "2026-12-14T15:22:26+00:00"
   }
  ]
 }

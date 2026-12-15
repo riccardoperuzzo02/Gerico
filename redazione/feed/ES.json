@@ -1,25 +1,88 @@
 {
  "code": "ES",
- "asOf": "2026-12-15T15:17:35+00:00",
+ "asOf": "2026-12-15T17:17:40+00:00",
  "items": [
-  {
-   "source": "El País",
-   "title": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
-   "desc": "El tribunal inflige un brutal golpe al PP y declara probado que el Gobierno de Rajoy activó una operación ilegal contra Bárcenas para boicotear el ‘caso Gürtel’",
-   "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
-   "at": "2026-12-15T15:07:15+00:00"
-  },
   {
    "source": "El Mundo",
    "title": "Tribunales",
    "desc": "El tribunal considera también culpables de la operación contra el ex tesorero del PP a los comisarios Villarejo, Pino y Gómez Gordo, así como al ex tesorero de la familia Bárcenas Leer",
    "url": "https://www.elmundo.es/espana/2026/12/15/6b214383fc6c834c298b45c5.html",
-   "at": "2026-12-15T14:52:50+00:00"
+   "at": "2026-12-15T17:12:53+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "Asturias",
+   "desc": "La vaca había caído por un desnivel y estaba atrapada entre piedras en el concejo de Quirós Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/15/6b21681221efa0110e8b45a2.html",
+   "at": "2026-12-15T16:29:29+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "Extremadura",
+   "desc": "El alcalde aclara que se trata de un funcionario de carrera que ganó el puesto en un concurso público Leer",
+   "url": "https://www.elmundo.es/espana/extremadura/2026/12/15/6b21662221efa03c088b4586.html",
+   "at": "2026-12-15T16:22:15+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Eiffage, constructora de 'Madring', mira hacia el mantenimiento ferroviario a la espera de tener los permisos para licitar con Adif",
+   "desc": "Confía en la próxima aprobación de Presupuestos Generales del Estado para dar \"previsibilidad\" a las inversiones de empresas como la suya, que en España también apunta a las obras hidráulicas.",
+   "url": "https://www.20minutos.es/nacional/eiffage-constructora-madring-mira-hacia-mantenimiento-ferroviario-espera-tener-los-permisos-para-licitar-con-adif_7073801_0.html",
+   "at": "2026-12-15T16:20:36+00:00"
+  },
+  {
+   "source": "El País",
+   "title": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
+   "desc": "El tribunal inflige un brutal golpe al PP y declara probado que el Gobierno de Rajoy activó una operación ilegal contra Bárcenas para boicotear el ‘caso Gürtel’. El exdirigente popular y su antiguo número dos recurrirán el fallo",
+   "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
+   "at": "2026-12-15T16:20:22+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Renfe recupera los 22 servicios de trenes Avant diarios entre Madrid, Ciudad Real y Puertollano desde este jueves",
+   "desc": "La recuperación de estas circulaciones se produce después de que Adif haya finalizado las actuaciones necesarias en la infraestructura.",
+   "url": "https://www.20minutos.es/nacional/renfe-recupera-los-22-servicios-trenes-avant-diarios-entre-madrid-ciudad-real-puertollano-desde-este-jueves_7073862_0.html",
+   "at": "2026-12-15T16:18:28+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "Política",
+   "desc": "El partido de Abascal insiste en impugnar los comicios pese al rechazo de la Junta Electoral Leer",
+   "url": "https://www.elmundo.es/espana/2026/12/15/6b21543be9cf4acb1f8b4576.html",
+   "at": "2026-12-15T16:04:54+00:00"
+  },
+  {
+   "source": "El Mundo",
+   "title": "España",
+   "desc": "Desde que Pedro Sánchez decidió adelantar las elecciones generales, la decisión sobre si indultar o no al ex fiscal general del Estado, Álvaro García Ortiz, ha sido uno de los a",
+   "url": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
+   "at": "2026-12-15T15:48:27+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Casi un millón de mujeres trabaja en empleos a tiempo parcial en España no porque quiera sino porque no encuentra a tiempo completo",
+   "desc": "En servicio doméstico, limpieza o el cuidados, las mujeres representan entre el 70% y el 90% de las personas empleadas y el tiempo parcial es frecuente.",
+   "url": "https://www.20minutos.es/nacional/casi-un-millon-mujeres-trabaja-empleos-tiempo-parcial-espana-no-porque-quiera-sino-porque-no-encuentra-tiempo-completo_7073811_0.html",
+   "at": "2026-12-15T15:43:56+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "El PP dice que respeta la acción de la justicia tras la condena a Fernández Díaz: \"No somos el partido del lawfare\"",
+   "desc": "La condena de la Audiencia Nacional aún puede recurrirse al Supremo y no es firme, condición que los estatutos del PP fijan para hacer efectiva la expulsión definitiva.",
+   "url": "https://www.20minutos.es/nacional/pp-dice-que-respeta-accion-justicia-tras-condena-fernandez-diaz-no-somos-partido-lawfare_7073839_0.html",
+   "at": "2026-12-15T15:43:20+00:00"
+  },
+  {
+   "source": "20minutos",
+   "title": "Felipe González afirma que el PSOE \"nunca\" le suspenderá de militancia: quiere \"volver a ser parte de un partido socialdemócrata\"",
+   "desc": "El expresidente del Gobierno ha expuesto que el partido que él lideró \"tenía un proyecto de país\" que era \"mayoritario, constitucionalista y europeísta\".",
+   "url": "https://www.20minutos.es/nacional/felipe-gonzalez-afirma-que-psoe-nunca-le-suspendera-militancia-quiere-volver-ser-parte-un-partido-socialdemocrata_7073824_0.html",
+   "at": "2026-12-15T15:28:32+00:00"
   },
   {
    "source": "El Mundo",
    "title": "Reacciones",
-   "desc": "El exministro del Interior, que tiene la militancia suspendida desde su procesamiento en 2021, ha sido condenado este martes por la Audiencia Nacional por revelación de secretos, encubrimiento y malversación Leer",
+   "desc": "Los estatutos del PP prevén la expulsión definitiva del ex ministro Fernández Díaz cuando su condena sea firme Leer",
    "url": "https://www.elmundo.es/espana/2026/12/15/6b214672e85ece78578b4595.html",
    "at": "2026-12-15T14:34:30+00:00"
   },
@@ -108,6 +171,13 @@
    "at": "2026-12-15T13:11:32+00:00"
   },
   {
+   "source": "El Mundo",
+   "title": "País Vasco",
+   "desc": "El presidente del PNV envía, quince días después, una carta a sus afiliados en la que asume que la caída no fue solo por la \"polarización\". \"Tenemos que evolucionar\", señala 21 meses después ser elegido para revitalizar el partido y relevar a Ortuzar. Leer",
+   "url": "https://www.elmundo.es/pais-vasco/2026/12/15/6b2134dee4d4d896098b4597.html",
+   "at": "2026-12-15T13:09:04+00:00"
+  },
+  {
    "source": "El País",
    "title": "Despliegue policial en el CETI de Ceuta para localizar migrantes con el asilo rechazado",
    "desc": "La ONG ceutí Elín denuncia la aceleración de los procesos para retornar a los inmigrantes que no tengan resolución antes de que acabe el mando único el 31 de diciembre",
@@ -143,13 +213,6 @@
    "at": "2026-12-15T12:33:31+00:00"
   },
   {
-   "source": "El Mundo",
-   "title": "España",
-   "desc": "Desde que Pedro Sánchez decidió adelantar las elecciones generales, la decisión sobre si indultar o no al ex fiscal general del Estado, Álvaro García Ortiz, ha sido uno de los a",
-   "url": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
-   "at": "2026-12-15T12:24:13+00:00"
-  },
-  {
    "source": "20minutos",
    "title": "El 78% de los propietarios mayores de 65 años tienen solo la casa en la que viven y han pasado de comprar a vender vivienda",
    "desc": "Aunque son minoría, un 15% de la población sénior que vive de alquiler lo hace en infraviviendas o pisos sin ascensor, lo que los deja atrapados en \"viviendas cárcel\".",
@@ -159,7 +222,7 @@
   {
    "source": "20minutos",
    "title": "El Gobierno no descarta indultar a García Ortiz la semana que viene pese a la oposición expresa de Feijóo en su reunión con Sánchez",
-   "desc": "La ministra portavoz, Elma Saiz, ha advertido este martes de que aún hay margen para indultar al ex fiscal general del Estado: \"Queda por delante un Consejo de Ministros.",
+   "desc": "La ministra portavoz, Elma Saiz, advierte de que aún hay margen para indultar al ex fiscal general del Estado: \"Queda por delante un Consejo de Ministros\".",
    "url": "https://www.20minutos.es/nacional/gobierno-no-descarta-indultar-garcia-ortiz-semana-que-viene-pese-oposicion-expresa-feijoo-su-reunion-con-sanchez_7073692_0.html",
    "at": "2026-12-15T11:49:45+00:00"
   },
@@ -215,13 +278,6 @@
   {
    "source": "El Mundo",
    "title": "España",
-   "desc": "La presidenta de Navarra asegura que \"todo el mundo merece conocer la verdad\" tras los papeles de Mitterrand y critica a González como expresidente, mientras García-Page rebaja las revelaciones a \"dimes y diretes\" Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/15/6b211464fc6c83427b8b4578.html",
-   "at": "2026-12-15T10:24:43+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "España",
    "desc": "El ex fiscal general del Estado tendrá que abonar la citada cuantía por los honorarios de la defensa de González Amador. Leer",
    "url": "https://www.elmundo.es/espana/2026/12/15/6b210faee9cf4a982d8b4593.html",
    "at": "2026-12-15T10:20:48+00:00"
@@ -250,7 +306,7 @@
   {
    "source": "El País",
    "title": "Detenido un concejal del PP en Ribeira en una nueva fase de la operación de narcotráfico contra Sito Miñanco",
-   "desc": "La Policía ha arrestado a Eladio Muñiz y también al hijastro del célebre narco gallego Oubiña por su presunta implicación en la trama",
+   "desc": "El partido ha destituido al edil y le ha exigido que entregue el acta. La Policía ha arrestado a Eladio Muñiz y también al hijastro del célebre narco gallego Oubiña por su presunta implicación en la trama.",
    "url": "https://elpais.com/espana/2026-12-15/detenido-un-concejal-del-pp-en-ribeira-en-una-nueva-fase-de-la-operacion-de-narcotrafico-de-sito-minanco.html",
    "at": "2026-12-15T09:24:39+00:00"
   },
@@ -451,32 +507,11 @@
    "at": "2026-12-14T20:01:03+00:00"
   },
   {
-   "source": "20minutos",
-   "title": "Comprobar ONCE: resultados de hoy, lunes 14 de diciembre de 2026",
-   "desc": "Los resultados de la ONCE del lunes 14 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es.",
-   "url": "https://www.20minutos.es/nacional/comprobar-once-resultados-hoy-lunes-14-diciembre-2026_7073412_0.html",
-   "at": "2026-12-14T19:00:06+00:00"
-  },
-  {
-   "source": "20minutos",
-   "title": "Comprobar Primitiva: resultados de hoy, lunes 14 de diciembre de 2026",
-   "desc": "Los resultados de La Primitiva del lunes 14 de diciembre de 2026 se conocerán a partir de las 21:30h. Puedes consultar todos los resultados en la web de 20minutos.es.",
-   "url": "https://www.20minutos.es/nacional/comprobar-primitiva-resultados-hoy-lunes-14-diciembre-2026_7073410_0.html",
-   "at": "2026-12-14T19:00:03+00:00"
-  },
-  {
    "source": "El Mundo",
    "title": "Política",
    "desc": "Responde así a la información de EL MUNDO sobre el rechazo de los populares europeos a que el partido de Abascal ocupe la cartera de Exteriores Leer",
    "url": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
    "at": "2026-12-14T18:47:12+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "Traspaso de poderes",
-   "desc": "Sánchez avanza las primeras \"explicaciones orales\" al líder del PP sobre lo que lleva negociando más de un año del programa presupuestario plurianual de la UE Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/14/6b2036df21efa001438b4594.html",
-   "at": "2026-12-14T18:43:38+00:00"
   },
   {
    "source": "20minutos",
@@ -498,27 +533,6 @@
    "desc": "Un ex alcalde de Bildu impulsa la iniciativa en Euskadi que activó una asociación presidida por un arrestado por homenajear a etarras en 2014. El Gobierno socialista de Chivite aportó 30.000 euros en 2024 y entregará otros 40.000 en 2027. La Diputación de Guipúzcoa también apoya la iniciativa Leer",
    "url": "https://www.elmundo.es/espana/2026/12/14/6b2028ed21efa0d06f8b4590.html",
    "at": "2026-12-14T18:06:23+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "España",
-   "desc": "El fugitivo dejó de usar su casa, su vehículo y trató de cambiar su aspecto físico para evitar su detención Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/14/6b201a93fc6c83ee6b8b45a5.html",
-   "at": "2026-12-14T16:40:31+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "Meteorología",
-   "desc": "En la meseta norte las nieblas podrán ser engelantes, lo que significa que se podrá formar hielo en la carretera, por lo que es necesario precaución en las carreteras Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/14/6b201990fc6c832f518b4586.html",
-   "at": "2026-12-14T16:33:36+00:00"
-  },
-  {
-   "source": "El Mundo",
-   "title": "Política",
-   "desc": "Los jefes de Gabinete del presidente del Gobierno y del líder de la oposición harán tándem con dos perfiles más conocidos: Bolaños y Ezcurra Leer",
-   "url": "https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html",
-   "at": "2026-12-14T16:29:51+00:00"
   }
  ]
 }

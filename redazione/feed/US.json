@@ -1,7 +1,91 @@
 {
  "code": "US",
- "asOf": "2026-12-15T11:17:36+00:00",
+ "asOf": "2026-12-15T13:17:35+00:00",
  "items": [
+  {
+   "source": "New York Times",
+   "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
+   "desc": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
+   "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
+   "at": "2026-12-15T13:09:15+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
+   "desc": "",
+   "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/heres-the-latest",
+   "at": "2026-12-15T13:08:28+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+   "desc": "A CNBC poll found 71% of registered voters saw or expected higher holiday gift prices. Among those planning to spend more, 46% cited higher costs as the reason.",
+   "url": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+   "at": "2026-12-15T12:58:42+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+   "desc": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
+   "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+   "at": "2026-12-15T12:45:08+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+   "desc": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+   "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+   "at": "2026-12-15T12:31:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "desc": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
+   "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+   "at": "2026-12-15T12:24:43+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Raccoon kills baby at Florida daycare; 2 charged, including deputy",
+   "desc": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
+   "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+   "at": "2026-12-15T12:24:04+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "desc": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
+   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "at": "2026-12-15T12:13:43+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "desc": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+   "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "at": "2026-12-15T12:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "desc": "Tesla said European Union countries had voted in favor of its assisted driving.",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "at": "2026-12-15T11:56:54+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+   "desc": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
+   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+   "at": "2026-12-15T11:43:19+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+   "desc": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+   "url": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+   "at": "2026-12-15T11:30:00+00:00"
+  },
   {
    "source": "CBS News",
    "title": "Banned Nvidia chips now powering some Chinese defense projects",
@@ -122,13 +206,6 @@
    "at": "2026-12-15T08:58:13+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
-   "desc": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
-   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-   "at": "2026-12-15T08:47:51+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
    "desc": "The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.",
@@ -183,13 +260,6 @@
    "desc": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.",
    "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
    "at": "2026-12-15T03:10:54+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Here’s the latest.",
-   "desc": "",
-   "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/heres-the-latest",
-   "at": "2026-12-15T02:36:42+00:00"
   },
   {
    "source": "New York Times",
@@ -374,13 +444,6 @@
    "at": "2026-12-14T22:03:06+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-   "desc": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version.",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-   "at": "2026-12-14T22:01:23+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "12/14: The Takeout with Major Garrett",
    "desc": "Trump hosts world leaders for G20 summit; Israel's new government launches probe into October 7 security failures.",
@@ -473,31 +536,10 @@
   },
   {
    "source": "CNBC",
-   "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
-   "desc": "Overlooked shares of Ingersoll Rand could provide steady returns to an otherwise volatile market",
-   "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
-   "at": "2026-12-14T19:47:54+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
    "desc": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
    "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
    "at": "2026-12-14T19:41:38+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-   "desc": "Companies including Darden Restaurants and Stanley Black & Decker have filed blackout notices for the Principal Financial Group outage. Here's what to know.",
-   "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-   "at": "2026-12-14T19:40:23+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
-   "desc": "Options traders see big moves for Monday's earnings. Here are the trades",
-   "url": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
-   "at": "2026-12-14T19:34:37+00:00"
   },
   {
    "source": "CBS News",
@@ -533,20 +575,6 @@
    "desc": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
    "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
    "at": "2026-12-14T19:14:02+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-   "desc": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-   "at": "2026-12-14T19:04:49+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close",
-   "desc": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
-   "at": "2026-12-14T18:56:41+00:00"
   },
   {
    "source": "CBS News",
@@ -603,34 +631,6 @@
    "desc": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
    "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
    "at": "2026-12-14T16:12:45+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
-   "desc": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
-   "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
-   "at": "2026-12-14T15:36:44+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Ford faces mounting litigation over carbon monoxide risk",
-   "desc": "Plaintiffs allege that Ford concealed a defect that poses a potentially lethal risk to owners of some Escape and Bronco Sport vehicles.",
-   "url": "https://www.cbsnews.com/news/ford-class-action-lawsuits-carbon-monoxide-recall/",
-   "at": "2026-12-14T15:31:48+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Trump-created panel says no active criminal probe of Lisa Cook",
-   "desc": "The Trump-created panel is examining mortgage fraud allegations against Lisa Cook in a hearing Monday and is then expected to make a recommendation on whether there is cause to oust her from the Fed board.",
-   "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/",
-   "at": "2026-12-14T14:45:44+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "A G20 Snub? Trump Leaves South Africa Off the Invite List",
-   "desc": "President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html",
-   "at": "2026-12-14T14:45:38+00:00"
   }
  ]
 }

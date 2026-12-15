@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-15-de-mietrecht-commissione-proposte",
+  "title": "Germania: una commissione propone modifiche al diritto di locazione",
+  "figure": {"value": "30", "label": "proposte della commissione sul diritto di locazione"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.40},
+  "rank": 402,
+  "summary": "Circa trenta proposte per affitti, sublocazione e disdetta per uso personale. Sul freno agli affitti senza multe arrivano le critiche.",
+  "article": "Una commissione di esperti ha consegnato lunedì 14 dicembre al governo tedesco circa trenta proposte per cambiare il diritto di locazione. Alcune riguardano i proprietari, altre gli inquilini, e su alcuni punti il gruppo non ha trovato un accordo.\n\nTra le raccomandazioni, rendere più semplice imporre multe per gli affitti eccessivi, il cosiddetto Mietwucher. La commissione propone di rendere più severe anche le regole sulla sublocazione e sulla disdetta per uso personale del proprietario, l'Eigenbedarf.\n\nLe reazioni sono arrivate subito. Le critiche si concentrano sul freno agli affitti, la Mietpreisbremse, che nelle proposte non prevede sanzioni. La Cdu frena sull'attuazione, mentre la Linke ha presentato una perizia alternativa.\n\nNon è ancora noto quali proposte il governo di Friedrich Merz intenda trasformare in legge e con quali tempi.",
+  "facts": [
+    {"text": "La commissione ha consegnato circa trenta proposte sul diritto di locazione.", "who": ["commissione sul diritto di locazione"]},
+    {"text": "Tra le proposte, multe più facili per gli affitti eccessivi e regole più severe su sublocazione e disdetta per uso personale.", "who": ["commissione sul diritto di locazione"]},
+    {"text": "La Cdu frena sull'attuazione e la Linke ha presentato una perizia alternativa.", "who": ["Cdu", "Linke"]}
+  ],
+  "view": "Si può dire con certezza che la commissione ha consegnato le proposte e che i partiti sono già divisi. Le raccomandazioni non sono legge e dipendono dal governo.\n\nIl tema degli affitti pesa sul bilancio di molte famiglie. Da guardare: quali punti la coalizione trasformerà in un disegno di legge.",
+  "open": [
+    "Su quali punti la commissione non ha trovato un accordo?",
+    "Quali proposte entreranno in un disegno di legge del governo?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html", "angle": "Le circa trenta proposte, le multe per gli affitti eccessivi, sublocazione e uso personale.", "at": "2026-12-14T12:13:38+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/mietrecht-befriedigend-enttaeuschend-bedauerlich-geteilte-reaktionen-auf-vorschlaege-der-kommission-a-986f70fb-d037-42b6-b218-3f759098face", "angle": "Le critiche al freno agli affitti senza multe e le posizioni di Cdu e Linke.", "at": "2026-12-14T17:51:00+00:00"}
+  ],
+  "firstSeen": "2026-12-15T09:49:55+01:00",
+  "updated": "2026-12-15T09:49:55+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-15T09:49:55+01:00", "text": "Prima notizia: la commissione consegna le proposte sul diritto di locazione."}
+  ],
+  "tags": ["Germania", "Affitti", "Casa"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

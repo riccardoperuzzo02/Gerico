@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-15-us-cook-comitato-casa-bianca-udienza",
+  "title": "Stati Uniti: un comitato di Trump esamina la rimozione di Lisa Cook dalla Fed",
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "photo": {"wiki": "en", "title": "Marriner S. Eccles Federal Reserve Board Building"},
+  "city": {"name": "Washington", "lat": 38.89, "lon": -77.05},
+  "rank": 104,
+  "summary": "Il comitato dice che non c'è un'indagine penale attiva su Cook. Deve raccomandare a Trump se esistano motivi per rimuoverla dal consiglio della banca centrale.",
+  "article": "Un comitato creato dal presidente Donald Trump ha esaminato lunedì 14 dicembre alla Casa Bianca le accuse di frode ipotecaria contro Lisa Cook, membro del consiglio della Federal Reserve, la banca centrale americana. Il comitato dovrà raccomandare a Trump se esistano motivi per rimuoverla.\n\nIn una lettera a Cook il comitato ha scritto che il Dipartimento di Giustizia non ha un'indagine penale attiva su di lei. Alla presentazione delle prove partecipano avvocati civili del dipartimento, non procuratori. I tre membri sono Kevin Hassett, Andrea Lucas e Keith Sonderling.\n\nLe accuse riguardano due immobili, ad Atlanta e ad Ann Arbor, in Michigan, acquistati prima che Cook fosse confermata alla Fed. Secondo Trump, lei li avrebbe indicati entrambi come residenza principale per ottenere un mutuo migliore. Cook nega ogni illecito e sostiene che Trump voglia rimuoverla per le sue posizioni sui tassi d'interesse.\n\nIl suo avvocato, Abbe Lowell, dice che l'assenza di un'indagine penale toglie la base per una rimozione «per giusta causa». Il comitato ha respinto le richieste di sostituire Hassett, che la difesa giudica di parte, e di avere le prove con più anticipo. Cook non dovrebbe partecipare all'udienza. A giugno la Corte suprema le ha permesso di restare in carica mentre il caso prosegue, rilevando che non aveva ricevuto un preavviso adeguato né la possibilità di rispondere.",
+  "facts": [
+    {"text": "Il comitato creato da Trump ha esaminato le accuse di frode ipotecaria contro Cook lunedì 14 dicembre.", "who": ["Casa Bianca"]},
+    {"text": "Il comitato scrive che il Dipartimento di Giustizia non ha un'indagine penale attiva su Cook.", "who": ["comitato della Casa Bianca"]},
+    {"text": "Le accuse riguardano due immobili, ad Atlanta e ad Ann Arbor, acquistati prima della conferma di Cook alla Fed.", "who": ["Donald Trump"]},
+    {"text": "Cook nega ogni illecito e il suo avvocato dice che senza indagine penale manca la base per la rimozione.", "who": ["Lisa Cook", "Abbe Lowell"]}
+  ],
+  "view": "Si può dire con certezza che non c'è un'indagine penale attiva e che il comitato deve solo raccomandare, non decidere. Non si sa quando arriverà la raccomandazione né se Trump la userà per rimuovere Cook.\n\nIl caso mette alla prova l'indipendenza della banca centrale. Da guardare: la raccomandazione del comitato, un eventuale ricorso di Cook e la posizione di Kevin Warsh, il presidente della Fed.",
+  "open": [
+    "Quando il comitato presenterà la raccomandazione a Trump?",
+    "Cook ricorrerà ai giudici se verrà rimossa?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/lisa-cook-trump-created-committee-no-active-criminal-investigation-federal-reserve/", "angle": "La lettera del comitato, le accuse sugli immobili, la posizione dell'avvocato di Cook.", "at": "2026-12-14T14:45:44+00:00"},
+    {"name": "CNBC", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html", "angle": "Il Dipartimento di Giustizia partecipa all'udienza ma non porta avanti un caso contro Cook.", "at": "2026-12-14T14:21:00+00:00"},
+    {"name": "NPR", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing", "angle": "L'udienza arriva dopo il tentativo di Trump di licenziare Cook per le accuse sul mutuo.", "at": "2026-12-14T12:02:02+00:00"}
+  ],
+  "firstSeen": "2026-12-15T09:49:55+01:00",
+  "updated": "2026-12-15T09:49:55+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-15T09:49:55+01:00", "text": "Prima notizia: il comitato di Trump esamina la rimozione di Lisa Cook dalla Fed."}
+  ],
+  "tags": ["Stati Uniti", "Banca centrale", "Giustizia"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

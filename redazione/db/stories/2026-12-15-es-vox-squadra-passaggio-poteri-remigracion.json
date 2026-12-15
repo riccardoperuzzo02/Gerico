@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-15-es-vox-squadra-passaggio-poteri-remigracion",
+  "title": "Spagna: Vox entra nel passaggio di poteri, Feijóo apre alla «remigración»",
+  "figure": {"value": "23 dicembre", "label": "data entro cui il Pp punta a un accordo con Vox"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.70},
+  "rank": 501,
+  "prev": "2026-12-14-es-sanchez-feijoo-incontro-transizione",
+  "summary": "Vox accetta di far parte del team di transizione ma dice di non impegnarsi sul governo. Feijóo accetta una versione limitata della «remigración».",
+  "article": "Vox, il partito di estrema destra guidato da Santiago Abascal, ha accettato di far parte della squadra del passaggio di poteri, dopo l'invito del leader del Partito popolare, Alberto Núñez Feijóo. Vox precisa che la sua partecipazione «non compromette nulla» sull'ingresso nel futuro governo: prima, dice, bisogna capire se sia possibile un programma comune.\n\nLunedì 14 dicembre Feijóo e il presidente del governo in carica, Pedro Sánchez, si sono incontrati per due ore alla Moncloa in un clima definito «cordiale» e «istituzionale». Per il governo guideranno la transizione Félix Bolaños e Diego Rubio, per il Pp Marta Varela e Alma Ezcurra. Feijóo ha chiesto informazioni su sei temi, tra cui Gibraltar, il Marocco, i bilanci e gli indulti.\n\nFeijóo ha poi accettato il termine «remigración», che Vox chiede di inserire nell'accordo, intendendolo come «l'espulsione degli immigrati che commettono reati» e il principio che «l'immigrazione irregolare non può produrre diritti». Dice di vedere una «volontà di accordo» in Vox e che la maggioranza degli spagnoli sostiene l'espulsione di chi delinque. Il concetto, aggiunge, non è ancora stato scritto.\n\nIl Pp prevede di chiudere l'accordo con Vox entro il 23 dicembre, quando si costituiscono le nuove Cortes.",
+  "facts": [
+    {"text": "Vox ha accettato di entrare nella squadra del passaggio di poteri ma dice che la partecipazione non impegna sul governo.", "who": ["Vox"]},
+    {"text": "Feijóo e Sánchez si sono incontrati per due ore alla Moncloa lunedì 14 dicembre.", "who": ["Partito popolare", "Governo spagnolo"]},
+    {"text": "Feijóo accetta la «remigración» intesa come espulsione di chi commette reati e nessun diritto per l'immigrazione irregolare.", "who": ["Alberto Núñez Feijóo"]},
+    {"text": "Per il passaggio guidano Bolaños e Rubio per il governo, Varela ed Ezcurra per il Pp.", "who": ["Governo spagnolo", "Partito popolare"]}
+  ],
+  "view": "Si può dire con certezza che Vox partecipa alla transizione e che Feijóo ha accolto una versione ristretta della richiesta sull'immigrazione. Non si sa se l'accordo di governo si farà né con quali ministeri.\n\nLa trattativa si sposta così dal piano dei partiti a quello istituzionale. Da guardare: il testo su immigrazione e il calendario fino al 23 dicembre.",
+  "open": [
+    "Vox entrerà nel governo di Feijóo e con quali ministeri?",
+    "Cosa comprenderà il testo sulla «remigración»?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html", "angle": "Vox accetta l'invito e Feijóo definisce la «remigración» come espulsione di chi commette reati.", "at": "2026-12-14T15:02:48+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/feijoo-lleva-ya-negociacion-con-vox-terreno-institucional-con-un-traspaso-poderes-tres-bandas_7073344_0.html", "angle": "Vox dice che la partecipazione non impegna sul governo.", "at": "2026-12-15T04:00:00+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html", "angle": "I sei temi chiesti da Feijóo a Sánchez nell'incontro alla Moncloa.", "at": "2026-12-14T14:52:01+00:00"}
+  ],
+  "firstSeen": "2026-12-15T09:49:55+01:00",
+  "updated": "2026-12-15T09:49:55+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-15T09:49:55+01:00", "text": "Prima notizia: Vox entra nel passaggio di poteri e Feijóo apre alla «remigración»."}
+  ],
+  "tags": ["Spagna", "Governo", "Immigrazione"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

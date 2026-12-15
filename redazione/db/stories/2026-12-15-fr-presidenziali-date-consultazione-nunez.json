@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-15-fr-presidenziali-date-consultazione-nunez",
+  "title": "Francia: Nuñez consulta i partiti sulle date delle presidenziali 2027",
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "photo": {"wiki": "fr", "title": "Hôtel de Beauvau"},
+  "city": {"name": "Parigi", "lat": 48.87, "lon": 2.32},
+  "rank": 302,
+  "summary": "Il ministro dell'Interno incontra i partiti martedì su richiesta di Macron. Il secondo turno cade il giorno dopo le sfilate del 1° maggio.",
+  "article": "Il ministro dell'Interno francese, Laurent Nuñez, riceve martedì 15 dicembre i partiti politici per una nuova consultazione sulle date delle elezioni presidenziali del 2027, su richiesta del presidente Emmanuel Macron. Il primo turno è fissato al 18 aprile e il secondo al 2 maggio, il giorno dopo le sfilate del 1° maggio.\n\nQuella vicinanza preoccupa una parte dei candidati: molti temono che le manifestazioni disturbino il silenzio elettorale e favoriscano disordini. Diversi candidati e il presidente del Senato, Gérard Larcher, chiedono di anticipare il voto di una settimana, all'11 e al 25 aprile. La Costituzione lascia questa come unica alternativa.\n\nI partiti sono divisi. Il Rassemblement national frena perché ha già prenotato sale per i comizi e sostenuto spese. La France insoumise non vuole cambiare le regole a campagna iniziata.\n\nLa decisione è attesa tra fine gennaio e inizio febbraio. Il decreto di convocazione degli elettori dovrà essere pubblicato almeno dieci settimane prima del voto.",
+  "facts": [
+    {"text": "Nuñez riceve i partiti martedì 15 dicembre su richiesta di Macron per una consultazione sulle date del voto.", "who": ["Laurent Nuñez", "Emmanuel Macron"]},
+    {"text": "Oggi il primo turno è fissato al 18 aprile 2027 e il secondo al 2 maggio.", "who": ["governo francese"]},
+    {"text": "Larcher e diversi candidati chiedono di anticipare di una settimana, all'11 e al 25 aprile.", "who": ["Gérard Larcher"]},
+    {"text": "La decisione è attesa tra fine gennaio e inizio febbraio.", "who": ["governo francese"]}
+  ],
+  "view": "Si può dire con certezza che le date oggi sono il 18 aprile e il 2 maggio e che i partiti non sono d'accordo su un cambio. Resta aperto se Macron deciderà di spostarle.\n\nLo spostamento di una settimana è l'unica alternativa prevista dalla Costituzione. Da guardare: l'esito dell'incontro di martedì e l'eventuale decisione di fine gennaio.",
+  "open": [
+    "Macron deciderà di anticipare il voto di una settimana?",
+    "Il Rassemblement national e La France insoumise cambieranno posizione?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html", "angle": "Le ragioni dei partiti, l'alternativa di una settimana e i tempi della decisione.", "at": "2026-12-15T05:02:06+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html", "angle": "La consultazione è chiesta da Macron.", "at": "2026-12-15T05:30:28+00:00"},
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution", "angle": "Conferma le date del 18 aprile e del 2 maggio.", "at": "2026-12-15T06:24:17+00:00"}
+  ],
+  "firstSeen": "2026-12-15T09:49:55+01:00",
+  "updated": "2026-12-15T09:49:55+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-15T09:49:55+01:00", "text": "Prima notizia: Nuñez consulta i partiti sulle date delle presidenziali 2027."}
+  ],
+  "tags": ["Francia", "Presidenziali 2027", "Partiti"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

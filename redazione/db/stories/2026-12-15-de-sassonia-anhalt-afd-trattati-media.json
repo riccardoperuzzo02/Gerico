@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-15-de-sassonia-anhalt-afd-trattati-media",
+  "title": "Germania: in Sassonia-Anhalt l'AfD vuole disdire i trattati sui media",
+  "figure": {"value": "16 dicembre", "label": "voto del Landtag sulla prima mozione dell'AfD"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Magdeburgo", "lat": 52.13, "lon": 11.63},
+  "rank": 403,
+  "summary": "Mercoledì il Landtag vota una prima mozione e il Bsw annuncia il sì. In discussione anche i fondi alla cultura giudicata «antitedesca».",
+  "article": "L'AfD, il partito di estrema destra che guida il governo del Land Sassonia-Anhalt, vuole disdire i trattati statali sui media, che regolano radio e televisione pubbliche. Mercoledì 16 dicembre il Landtag, il parlamento regionale, vota una prima mozione.\n\nIl Bsw, il partito di Sahra Wagenknecht, ha annunciato che i suoi deputati la voteranno. La seduta del Landtag a Magdeburgo comincia martedì, dopo l'elezione di Ulrich Siegmund a presidente del Land.\n\nL'AfD vuole anche intervenire sulla cultura, tagliando i contributi pubblici a ciò che definisce «arte e cultura antitedesche». Resta da chiarire se sia giuridicamente possibile e quali sarebbero le conseguenze.\n\nNon è noto se la mozione di mercoledì abbia i voti per passare né quali passaggi seguirebbero.",
+  "facts": [
+    {"text": "L'AfD vuole disdire i trattati sui media in Sassonia-Anhalt e mercoledì 16 dicembre si vota una prima mozione.", "who": ["AfD", "Landtag della Sassonia-Anhalt"]},
+    {"text": "I deputati del Bsw hanno annunciato che voteranno a favore della mozione.", "who": ["Bsw"]},
+    {"text": "L'AfD vuole tagliare i contributi pubblici a ciò che definisce «arte e cultura antitedesche».", "who": ["AfD"]}
+  ],
+  "view": "Si può dire con certezza che l'AfD ha presentato la mozione e che il Bsw la sosterrà. Non è chiaro se il voto basti a produrre effetti o se serviranno altri passaggi.\n\nIl primo atto del nuovo governo regionale riguarda l'informazione pubblica, un tema che coinvolge tutti i Länder. Da guardare: l'esito del voto di mercoledì e le reazioni degli altri Länder.",
+  "open": [
+    "La mozione ha la maggioranza e quali effetti avrebbe?",
+    "È giuridicamente possibile tagliare i fondi a «arte antitedesca»?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html", "angle": "Il voto di mercoledì e il sì annunciato dal Bsw.", "at": "2026-12-14T16:36:55+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/2026-12/rundfunkstaatsvertraege-afd-sachsen-anhalt-nachrichtenpodcast", "angle": "L'AfD vuole disdire i trattati e la domanda su cosa significherebbe per radio e tv pubbliche.", "at": "2026-12-15T04:59:30+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/news-friedrich-merz-bei-g20-landtagsitzung-in-sachsen-anhalt-raeumung-rigaer-strasse-94-in-berlin-a-1000833c-c4a4-4749-9ba8-d49e5dff91d9", "angle": "L'inizio dei lavori del Landtag a Magdeburgo.", "at": "2026-12-15T04:46:00+00:00"}
+  ],
+  "firstSeen": "2026-12-15T09:49:55+01:00",
+  "updated": "2026-12-15T09:49:55+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-15T09:49:55+01:00", "text": "Prima notizia: l'AfD vuole disdire i trattati sui media in Sassonia-Anhalt."}
+  ],
+  "tags": ["Germania", "AfD", "Media"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

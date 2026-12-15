@@ -1,27 +1,237 @@
 {
  "code": "US",
- "asOf": "2026-12-15T13:17:35+00:00",
+ "asOf": "2026-12-15T15:17:35+00:00",
  "items": [
   {
+   "source": "CNBC",
+   "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "desc": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
+   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "at": "2026-12-15T15:07:29+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
+   "desc": "Sherrod Brown, who represented Ohio in the Senate for almost two decades until he lost reelection in 2024, was sworn in early to return to the Senate.",
+   "url": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
+   "at": "2026-12-15T15:05:31+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Coyote grief study's federal funding pulled over alleged \"inhumane\" tactics",
+   "desc": "Federal funding for a study examining grief in coyotes has been terminated after the U.S. Department of Agriculture pulled its support from the project.",
+   "url": "https://www.cbsnews.com/news/funding-coyote-grief-study-pulled-usda-national-science-foundation-inhumane-tactics/",
+   "at": "2026-12-15T15:01:49+00:00"
+  },
+  {
    "source": "New York Times",
-   "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
-   "desc": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
-   "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
-   "at": "2026-12-15T13:09:15+00:00"
+   "title": "Why Homeless People in This Twin City Are Going Into Hiding",
+   "desc": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
+   "url": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
+   "at": "2026-12-15T15:01:38+00:00"
   },
   {
    "source": "New York Times",
    "title": "Here’s the latest.",
    "desc": "",
    "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/heres-the-latest",
-   "at": "2026-12-15T13:08:28+00:00"
+   "at": "2026-12-15T15:00:49+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Easy holiday meals you can make that the whole family will love",
+   "desc": "Chef and bestselling author Caroline Chambers joins \"CBS Mornings\" to share some of her favorite stress-free holiday recipes.",
+   "url": "https://www.cbsnews.com/video/easy-holiday-meals-you-can-make-that-the-whole-family-will-love/",
+   "at": "2026-12-15T14:55:59+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Tips for handling the holiday mental load from a board-certified psychiatrist",
+   "desc": "Dr. Sue Varma, a board-certified psychiatrist, joins \"CBS Mornings\" to discuss ways people can navigate holiday stress.",
+   "url": "https://www.cbsnews.com/video/tips-for-handling-the-holiday-mental-load-from-a-board-certified-psychiatrist/",
+   "at": "2026-12-15T14:52:25+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "2 hurt after hammer attack in Rockefeller Center subway station, police say",
+   "desc": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+   "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
+   "at": "2026-12-15T14:51:00+00:00"
   },
   {
    "source": "CNBC",
-   "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
-   "desc": "A CNBC poll found 71% of registered voters saw or expected higher holiday gift prices. Among those planning to spend more, 46% cited higher costs as the reason.",
-   "url": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
-   "at": "2026-12-15T12:58:42+00:00"
+   "title": "The economy isn't doing Main Street many favors",
+   "desc": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+   "at": "2026-12-15T14:45:59+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Senators press airlines over refunds for canceled flights",
+   "desc": "Lawmakers push airlines for information amid rising flight disruptions and traveler complaints about not receiving prompt refunds.",
+   "url": "https://www.cbsnews.com/news/airlines-automatic-flight-refunds-warren/",
+   "at": "2026-12-15T14:45:31+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "desc": "Tesla said European Union countries had voted in favor of its assisted driving.",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "at": "2026-12-15T14:43:54+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Banned Nvidia chips now powering some Chinese defense projects",
+   "desc": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
+   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+   "at": "2026-12-15T14:43:32+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+   "desc": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+   "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+   "at": "2026-12-15T14:43:24+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Lawmakers race to finish defense, college sports, surveillance bills",
+   "desc": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought bills.",
+   "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
+   "at": "2026-12-15T14:39:16+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+   "desc": "Perimeter Compute announced $41 million in seed funding to expand. The company essentially turns offices, hotels and warehouses into mini data centers.",
+   "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+   "at": "2026-12-15T14:34:41+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "desc": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+   "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "at": "2026-12-15T14:28:59+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "We're buying more of a newer position as the market enters oversold territory",
+   "desc": "Our discipline dictates that when the S&P Oscillator breaches the minus-4% threshold, we look for some buy opportunities.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
+   "at": "2026-12-15T14:27:57+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+   "desc": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+   "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "at": "2026-12-15T14:25:53+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "desc": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "at": "2026-12-15T14:20:51+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "3 injured after 2 planes collide at John F. Kennedy airport",
+   "desc": "Three injuries were reported after two plane tails made contact with each other on a taxiway at John F. Kennedy Airport, police said.",
+   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+   "at": "2026-12-15T14:20:29+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Chipotle faces backlash over use of nonstick equipment",
+   "desc": "Chipotle announced it is removing nonstick equipment from its kitchens after facing online backlash for how it changed the way the food tasted. Kelly O'Grady reports.",
+   "url": "https://www.cbsnews.com/video/chipotle-faces-backlash-over-use-of-nonstick-equipment/",
+   "at": "2026-12-15T14:12:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+   "desc": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
+   "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+   "at": "2026-12-15T14:11:38+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
+   "desc": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
+   "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+   "at": "2026-12-15T14:08:20+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "desc": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "at": "2026-12-15T14:07:49+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "desc": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+   "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "at": "2026-12-15T13:58:16+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
+   "desc": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and longtime employees.",
+   "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
+   "at": "2026-12-15T13:47:40+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "desc": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+   "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "at": "2026-12-15T13:46:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+   "desc": "Canada’s inflation slowed to 2.4% in November as gasoline prices fell, strengthening the case for the Bank of Canada to hold rates steady on Jan. 27.",
+   "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+   "at": "2026-12-15T13:43:57+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "desc": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+   "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "at": "2026-12-15T13:40:37+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Strong reactions follow newly released surveillance video of Jacky Liang's subway attack",
+   "desc": "Newly released New York City subway surveillance video was played in court Monday, and shows the interactions leading up to the deadly beating of Brooklyn chef Jacky Liang. Shanelle Kaul and Caroline Polisi have more.",
+   "url": "https://www.cbsnews.com/video/strong-reactions-follow-newly-released-surveillance-video-of-jacky-liangs-subway-attack/",
+   "at": "2026-12-15T13:30:52+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+   "desc": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+   "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+   "at": "2026-12-15T13:30:01+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Pilot Who Dropped Political Leaflets Over Cuba Is Arrested in Florida",
+   "desc": "Steven Mylrea, 37, was detained Saturday. The authorities said he had failed to identify himself to sheriff’s deputies and walked onto a highway after a run-in at a Waffle House.",
+   "url": "https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested-florida.html",
+   "at": "2026-12-15T13:11:37+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
+   "desc": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
+   "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
+   "at": "2026-12-15T13:09:15+00:00"
   },
   {
    "source": "CNBC",
@@ -45,41 +255,6 @@
    "at": "2026-12-15T12:24:43+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Raccoon kills baby at Florida daycare; 2 charged, including deputy",
-   "desc": "Cynthia and Robert Roe are both charged with aggravated manslaughter of a child and child neglect with great bodily harm or disfigurement.",
-   "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
-   "at": "2026-12-15T12:24:04+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "desc": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
-   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "at": "2026-12-15T12:13:43+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-   "desc": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
-   "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-   "at": "2026-12-15T12:00:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-   "desc": "Tesla said European Union countries had voted in favor of its assisted driving.",
-   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-   "at": "2026-12-15T11:56:54+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
-   "desc": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
-   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-   "at": "2026-12-15T11:43:19+00:00"
-  },
-  {
    "source": "NPR",
    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
    "desc": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
@@ -87,25 +262,11 @@
    "at": "2026-12-15T11:30:00+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Banned Nvidia chips now powering some Chinese defense projects",
-   "desc": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
-   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
-   "at": "2026-12-15T11:14:05+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
    "desc": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
    "at": "2026-12-15T11:11:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-   "desc": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-   "at": "2026-12-15T11:00:01+00:00"
   },
   {
    "source": "CNBC",
@@ -120,13 +281,6 @@
    "desc": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
    "at": "2026-12-15T10:16:20+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-   "desc": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
-   "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-   "at": "2026-12-15T10:15:42+00:00"
   },
   {
    "source": "New York Times",
@@ -144,24 +298,10 @@
   },
   {
    "source": "New York Times",
-   "title": "Why Homeless People in This Twin City Are Going Into Hiding",
-   "desc": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
-   "url": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
-   "at": "2026-12-15T10:02:04+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
    "desc": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.",
    "url": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
    "at": "2026-12-15T10:01:44+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-   "desc": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
-   "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-   "at": "2026-12-15T10:00:01+00:00"
   },
   {
    "source": "NPR",
@@ -234,25 +374,11 @@
    "at": "2026-12-15T08:31:53+00:00"
   },
   {
-   "source": "NPR",
-   "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
-   "desc": "Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fraud.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
-   "at": "2026-12-15T08:21:29+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
    "desc": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
    "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
    "at": "2026-12-15T04:27:50+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "desc": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "at": "2026-12-15T03:30:00+00:00"
   },
   {
    "source": "New York Times",
@@ -368,20 +494,6 @@
   },
   {
    "source": "New York Times",
-   "title": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses",
-   "desc": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career.",
-   "url": "https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html",
-   "at": "2026-12-14T23:27:12+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Congress juggles major legislation on key issues in final days",
-   "desc": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought bills.",
-   "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
-   "at": "2026-12-14T23:20:51+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
    "desc": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.",
    "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
@@ -480,31 +592,10 @@
   },
   {
    "source": "CNBC",
-   "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-   "desc": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
-   "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-   "at": "2026-12-14T21:18:33+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-   "desc": "Principal Financial Group on Monday said customers can now log in and view their accounts after an outage lasting more than one week.",
-   "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
-   "at": "2026-12-14T21:13:44+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Should you skip your employer's 401(k)? Here's what financial planners say",
    "desc": "The recent Principal outage may have some savers questioning their 401(k) plan administrator. Money pros say it's probably still worth contributing.",
    "url": "https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html",
    "at": "2026-12-14T21:13:38+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
-   "desc": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and longtime employees.",
-   "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
-   "at": "2026-12-14T21:08:00+00:00"
   },
   {
    "source": "CBS News",
@@ -514,32 +605,11 @@
    "at": "2026-12-14T20:40:38+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
-   "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
-   "at": "2026-12-14T20:12:53+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-   "desc": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
-   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-   "at": "2026-12-14T20:12:47+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Maps and charts show record number of measles cases in U.S. this year",
    "desc": "CBS News has been tracking a record number of measles cases and outbreaks around the country in 2026. The majority of cases are among those who haven't been vaccinated.",
    "url": "https://www.cbsnews.com/news/measles-outbreak-us-map-2026/",
    "at": "2026-12-14T19:57:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "desc": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "at": "2026-12-14T19:41:38+00:00"
   },
   {
    "source": "CBS News",
@@ -557,80 +627,10 @@
   },
   {
    "source": "New York Times",
-   "title": "Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered",
-   "desc": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
-   "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
-   "at": "2026-12-14T19:24:10+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms",
    "desc": "The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
    "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
    "at": "2026-12-14T19:18:57+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
-   "desc": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
-   "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
-   "at": "2026-12-14T19:14:02+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Entire police force resigns after bodycam shows woman's arrest",
-   "desc": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
-   "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/",
-   "at": "2026-12-14T18:56:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "SpaceX shares are hitting kids' Trump Accounts. Here's what to know.",
-   "desc": "SpaceX shares gifted by SpaceX executive Gwynne Shotwell are starting to hit kids' Trump Accounts. Here's when the other two shares will arrive.",
-   "url": "https://www.cbsnews.com/news/spacex-shares-deposited-trump-accounts/",
-   "at": "2026-12-14T18:19:17+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
-   "desc": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
-   "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
-   "at": "2026-12-14T18:07:08+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Repaying student loans? You have until year-end for a rate cut.",
-   "desc": "Savings will vary depending on the size of a borrower's loan, the repayment timeline and the original interest rate.",
-   "url": "https://www.cbsnews.com/news/student-loan-autopay-rate-reduction-deadline/",
-   "at": "2026-12-14T18:06:37+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "What Is the G20?",
-   "desc": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
-   "at": "2026-12-14T17:00:22+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Ohio confirms teen measles death, its 1st fatal case in decades",
-   "desc": "A 17-year-old died in Ohio from health complications of measles, the state's health director said Monday.",
-   "url": "https://www.cbsnews.com/news/ohio-teen-dies-measles-complications-first-death-decades/",
-   "at": "2026-12-14T16:43:39+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
-   "desc": "President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
-   "at": "2026-12-14T16:30:24+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Supreme Court rejects cases over Ten Commandments in schools",
-   "desc": "The Supreme Court turned away a pair of cases over state laws that require the Ten Commandments to be displayed in every public school classroom.",
-   "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/",
-   "at": "2026-12-14T16:12:45+00:00"
   }
  ]
 }

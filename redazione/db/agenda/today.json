@@ -1,21 +1,162 @@
 {
  "date": "2026-12-15",
- "asOf": "2026-12-15T07:28:00+01:00",
+ "asOf": "2026-12-15T12:11:22+01:00",
  "items": [
-  {"time": "08:00", "country": "Regno Unito", "currency": "GBP", "event": "Tasso di disoccupazione", "expected": "4,6%", "previous": "4,6%", "actual": "", "impact": "alto"},
-  {"time": "08:00", "country": "Regno Unito", "currency": "GBP", "event": "Retribuzioni medie, tre mesi su anno", "expected": "3,4%", "previous": "3,6%", "actual": "", "impact": "medio"},
-  {"time": "11:00", "country": "Eurozona", "currency": "EUR", "event": "Produzione industriale, variazione mensile", "expected": "-0,1%", "previous": "0,2%", "actual": "", "impact": "medio"},
-  {"time": "11:00", "country": "Eurozona", "currency": "EUR", "event": "Fiducia degli analisti Zew", "expected": "23,3", "previous": "26,5", "actual": "", "impact": "basso"},
-  {"time": "11:00", "country": "Germania", "currency": "EUR", "event": "Fiducia degli analisti Zew", "expected": "31,5", "previous": "35,6", "actual": "", "impact": "basso"},
-  {"time": "13:00", "country": "Stati Uniti", "currency": "USD", "event": "Discorso di Bowman, membro del Fomc della Fed", "expected": "", "previous": "", "actual": "", "impact": "basso"},
-  {"time": "14:30", "country": "Stati Uniti", "currency": "USD", "event": "Prezzi alla produzione, variazione mensile", "expected": "-0,1%", "previous": "0,3%", "actual": "", "impact": "alto"},
-  {"time": "14:30", "country": "Stati Uniti", "currency": "USD", "event": "Prezzi alla produzione di fondo, variazione mensile", "expected": "0,2%", "previous": "0,3%", "actual": "", "impact": "alto"},
-  {"time": "14:30", "country": "Stati Uniti", "currency": "USD", "event": "Indice Empire State, manifattura", "expected": "10,4", "previous": "7,8", "actual": "", "impact": "basso"},
-  {"time": "17:15", "country": "Stati Uniti", "currency": "USD", "event": "Secondo giorno del G20 a Doral, in Florida", "expected": "", "previous": "", "actual": "", "impact": "basso"},
-  {"time": "19:15", "country": "Stati Uniti", "currency": "USD", "event": "Discorso di Williams, membro del Fomc della Fed", "expected": "", "previous": "", "actual": "", "impact": "basso"},
-  {"time": "20:20", "country": "Canada", "currency": "CAD", "event": "Discorso di Macklem, governatore della Banca del Canada", "expected": "", "previous": "", "actual": "", "impact": "medio"}
+  {
+   "time": "08:00",
+   "country": "Regno Unito",
+   "currency": "GBP",
+   "event": "Tasso di disoccupazione",
+   "expected": "4,6%",
+   "previous": "4,6%",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "08:00",
+   "country": "Regno Unito",
+   "currency": "GBP",
+   "event": "Retribuzioni medie, tre mesi su anno",
+   "expected": "3,4%",
+   "previous": "3,6%",
+   "actual": "",
+   "impact": "medio"
+  },
+  {
+   "time": "08:00",
+   "country": "Germania",
+   "currency": "EUR",
+   "event": "Prezzi all'ingrosso, variazione mensile",
+   "expected": "0,5%",
+   "previous": "0,4%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "11:00",
+   "country": "Eurozona",
+   "currency": "EUR",
+   "event": "Produzione industriale, variazione mensile",
+   "expected": "-0,1%",
+   "previous": "0,2%",
+   "actual": "",
+   "impact": "medio"
+  },
+  {
+   "time": "11:00",
+   "country": "Eurozona",
+   "currency": "EUR",
+   "event": "Fiducia degli analisti Zew",
+   "expected": "23,3",
+   "previous": "26,5",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "11:00",
+   "country": "Germania",
+   "currency": "EUR",
+   "event": "Fiducia degli analisti Zew",
+   "expected": "31,5",
+   "previous": "35,6",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "13:00",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Discorso di Bowman, membro del Fomc della Fed",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "14:15",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Occupazione Adp, dato settimanale",
+   "expected": "",
+   "previous": "9 mila",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "14:30",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Prezzi alla produzione, variazione mensile",
+   "expected": "-0,1%",
+   "previous": "0,3%",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "14:30",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Prezzi alla produzione di fondo, variazione mensile",
+   "expected": "0,2%",
+   "previous": "0,3%",
+   "actual": "",
+   "impact": "alto"
+  },
+  {
+   "time": "14:30",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Indice Empire State, manifattura",
+   "expected": "10,4",
+   "previous": "7,8",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "17:15",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Secondo giorno del G20 a Doral, in Florida",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "19:15",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Discorso di Williams, membro del Fomc della Fed",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "20:20",
+   "country": "Canada",
+   "currency": "CAD",
+   "event": "Discorso di Macklem, governatore della Banca del Canada",
+   "expected": "",
+   "previous": "",
+   "actual": "",
+   "impact": "medio"
+  },
+  {
+   "time": "22:00",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Acquisti esteri di titoli a lungo termine (Tic)",
+   "expected": "164,2 mld",
+   "previous": "155,3 mld",
+   "actual": "",
+   "impact": "basso"
+  }
  ],
  "sources": [
-  {"name": "Calendario macroeconomico GERICO (Forex Factory)", "url": "https://www.forexfactory.com/calendar"}
+  {
+   "name": "Calendario macroeconomico GERICO (Forex Factory)",
+   "url": "https://www.forexfactory.com/calendar"
+  }
  ]
 }

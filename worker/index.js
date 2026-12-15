@@ -5,12 +5,14 @@
 // Segreti (impostazioni del Worker su Cloudflare, mai nel repository):
 //   ADMIN_TOKEN  il codice che Riccardo scrive una volta in /admin, dopo l'accesso con la sua passkey: da lì il suo
 //                account è l'amministratore e il segreto si può togliere
+//   RESEND_API_KEY  la chiave del servizio che manda la mail della domenica (worker/mail.js); senza, l'iscrizione è spenta
 //   STATS_SALT   la chiave da cui nasce il sale di ogni giorno per contare i visitatori unici (hash dell'IP che non
 //                si può rifare il giorno dopo); senza, i visitatori unici non si contano
 import SCHEMA from "./schema.sql";
 import ADMIN_HTML from "./admin.html";
 import { verificaIscrizione, verificaAccesso, ErrorePasskey, ALGORITMI, b64u, casuali, sha256 } from "./webauthn.js";
-import { avvia } from "./orari.js";
+import { avvia, quandoRoma } from "./orari.js";
+import { SITO, scegliStorie, mailConferma, mailDomenica, pagina as paginaMail, resend, mittente } from "./mail.js";
 import { creaYahoo } from "./yahoo.js";
 
 const COOKIE = "__Host-gerico_s";
@@ -204,7 +206,7 @@ async function io(c) {
   const avvio = c.url.searchParams.has("admin") ? await senzaAdmin(c) : undefined;
   if (!s) {
     // un cookie che non vale più si toglie
-    return json({ attivo: true, utente: null, avvio }, 200, leggiCookie(c.request, COOKIE) ? { "Set-Cookie": cookieVia() } : undefined);
+    return json({ attivo: true, utente: null, avvio, mail: !!c.env.RESEND_API_KEY }, 200, leggiCookie(c.request, COOKIE) ? { "Set-Cookie": cookieVia() } : undefined);
   }
   const extra = {};
   const st = [];
@@ -217,7 +219,7 @@ async function io(c) {
     s.utente.ultimo = c.ora;
   }
   if (st.length) await c.db.batch(st);
-  return json({ attivo: true, utente: profilo(s.utente), avvio }, 200, extra);
+  return json({ attivo: true, utente: profilo(s.utente), avvio, mail: !!c.env.RESEND_API_KEY }, 200, extra);
 }
 
 async function registraOpzioni(c) {
@@ -462,6 +464,8 @@ const STORIA = /^[a-z0-9][a-z0-9-]{0,150}$/;
 // da dove arriva una visita: il nome del sito di provenienza (solo quello, mai l'indirizzo intero), raggruppato. «diretto»:
 // senza provenienza (indirizzo scritto, preferiti, app che non la dicono, come WhatsApp)
 const FONTI = [
+  // gli assistenti prima dei motori dello stesso gruppo: gemini.google.com non è la ricerca di Google
+  [/(^|\.)gemini\.google\.com$/, "gemini"], [/(^|\.)copilot\.microsoft\.com$/, "copilot"], [/(^|\.)search\.brave\.com$/, "brave"],
   [/(^|\.)news\.google\./, "google-news"], [/(^|\.)google\./, "google"], [/(^|\.)bing\.com$/, "bing"], [/(^|\.)duckduckgo\.com$/, "duckduckgo"],
   [/(^|\.)yahoo\./, "yahoo"], [/(^|\.)ecosia\.org$/, "ecosia"], [/(^|\.)qwant\.com$/, "qwant"], [/(^|\.)instagram\.com$/, "instagram"],
   [/(^|\.)(facebook\.com|fb\.me|messenger\.com)$/, "facebook"], [/(^|\.)(whatsapp\.com|wa\.me)$/, "whatsapp"], [/(^|\.)(t\.co|x\.com|twitter\.com)$/, "x"],
@@ -765,12 +769,71 @@ async function pulizia(env) {
     env.DB.prepare("DELETE FROM provenienze WHERE giorno < ?1").bind(vecchio),
     env.DB.prepare("DELETE FROM letture WHERE giorno < ?1").bind(vecchio),
     env.DB.prepare("DELETE FROM segnalazioni WHERE creata < ?1").bind(ora - 180 * 864e5),
+    env.DB.prepare("DELETE FROM mail WHERE stato = 'attesa' AND creata < ?1").bind(ora - 7 * 864e5),
     env.DB.prepare("DELETE FROM esclusi WHERE scade < ?1").bind(ora),
     env.DB.prepare("DELETE FROM giorni WHERE giorno < ?1").bind(vecchio)
   ]);
 }
 
 // ---------- smistamento ----------
+// ---------- la mail della domenica (worker/mail.js) ----------
+const TOKEN_MAIL = /^[A-Za-z0-9_-]{32}$/;
+async function mailIscrivi(c) {
+  if (!c.env.RESEND_API_KEY) throw new Fallito(503, "mail-spenta");
+  await c.limite("mail", 5);
+  await c.limite("mail", 200, true);
+  const b = await c.corpo(1000);
+  const email = pulisci(b.email || "").toLowerCase(), lingua = b.l === "en" ? "en" : "it";
+  if (!email || email.length > 160 || !EMAIL.test(email)) throw new Fallito(400, "email");
+  const r = await c.db.prepare("SELECT token, stato, creata FROM mail WHERE email = ?1").bind(email).first();
+  // chi è già iscritto, o ha chiesto la conferma da meno di dieci minuti, non riceve un'altra mail (e la risposta è la
+  // stessa: da qui non si scopre chi è iscritto)
+  if (r && (r.stato === "attivo" || c.ora - r.creata < 10 * 60000)) return json({ ok: true });
+  const token = r ? r.token : b64u(casuali(24));
+  await c.db.prepare("INSERT INTO mail (email, token, stato, lingua, creata) VALUES (?1, ?2, 'attesa', ?3, ?4) ON CONFLICT (email) DO UPDATE SET creata = ?4, lingua = ?3")
+    .bind(email, token, lingua, c.ora).run();
+  const m = mailConferma(`${SITO}/api/mail/conferma?t=${token}`);
+  try { await resend(c.env, "emails", { from: mittente(c.env), to: [email], subject: m.subject, html: m.html, text: m.text }); }
+  catch (e) { throw new Fallito(502, "invio"); }
+  return json({ ok: true });
+}
+async function mailConferma_(c) {
+  const t = c.url.searchParams.get("t") || "";
+  const r = TOKEN_MAIL.test(t) ? await c.db.prepare("UPDATE mail SET stato = 'attivo', confermata = ?2 WHERE token = ?1 RETURNING email").bind(t, c.ora).first() : null;
+  if (!r) return paginaMail("Link non valido", "Questo link non vale più: forse è scaduto. Puoi iscriverti di nuovo dalla prima pagina di GERICO.", 404);
+  return paginaMail("Iscrizione confermata", "Da domenica prossima ricevi le storie più lette della settimana. In ogni mail c'è il link per smettere.");
+}
+async function mailVia(c) {
+  const t = c.url.searchParams.get("t") || "";
+  if (TOKEN_MAIL.test(t)) await c.db.prepare("DELETE FROM mail WHERE token = ?1").bind(t).run();
+  return paginaMail("Non ricevi più la mail", "Abbiamo tolto il tuo indirizzo: non ti scriveremo più. Se cambi idea, ti puoi iscrivere di nuovo dalla prima pagina.");
+}
+// la domenica alle 9 di Roma (e alle 9:15 e 9:30, se alle 9 non è partita): una mail a ogni iscritto confermato
+async function mailDellaDomenica(env, ms) {
+  if (!env.DB || !env.RESEND_API_KEY) return;
+  await prepara(env.DB);
+  const oggi = giornoRoma(ms);
+  const fatta = await env.DB.prepare("SELECT 1 AS x FROM invii WHERE giorno = ?1").bind(oggi).first();
+  if (fatta) return;
+  const iscritti = (await env.DB.prepare("SELECT email, token FROM mail WHERE stato = 'attivo' ORDER BY confermata").all()).results || [];
+  const archivio = await (await env.ASSETS.fetch(new Request(SITO + "/data/archivio.json"))).json();
+  const lette = (await env.DB.prepare("SELECT storia, SUM(n) AS n FROM letture WHERE giorno >= ?1 GROUP BY storia").bind(spostaGiorno(oggi, -7)).all()).results || [];
+  const storie = scegliStorie(archivio, Object.fromEntries(lette.map((x) => [x.storia, x.n])), oggi);
+  // si segna prima di mandare: se due minuti si sovrappongono, parte una volta sola
+  const presa = await env.DB.prepare("INSERT OR IGNORE INTO invii (giorno, n, quando) VALUES (?1, 0, ?2) RETURNING giorno").bind(oggi, Date.now()).first();
+  if (!presa || !storie.length || !iscritti.length) return;
+  let mandate = 0;
+  for (let i = 0; i < iscritti.length; i += 100) {
+    const lotto = iscritti.slice(i, i + 100).map((x) => {
+      const via = `${SITO}/api/mail/via?t=${x.token}`, m = mailDomenica(storie, oggi, via);
+      return { from: mittente(env), to: [x.email], subject: m.subject, html: m.html, text: m.text, headers: { "List-Unsubscribe": `<${via}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } };
+    });
+    try { await resend(env, "emails/batch", lotto); mandate += lotto.length; }
+    catch (e) { await annotaErrore(env.DB, { tipo: "worker", messaggio: "Mail della domenica: " + String((e && e.message) || e).slice(0, 200), file: "mail", riga: 0, pagina: "domenica" }, Date.now()); break; }
+  }
+  await env.DB.prepare("UPDATE invii SET n = ?2 WHERE giorno = ?1").bind(oggi, mandate).run();
+}
+
 const ROTTE = {
   "GET /api/io": io,
   "POST /api/registra/opzioni": registraOpzioni,
@@ -788,6 +851,10 @@ const ROTTE = {
   "POST /api/visita": visita,
   "POST /api/errore": errore,
   "POST /api/segnala": segnala,
+  "POST /api/mail/iscrivi": mailIscrivi,
+  "GET /api/mail/conferma": mailConferma_,
+  "GET /api/mail/via": mailVia,
+  "POST /api/mail/via": mailVia,
   "POST /api/admin/segnalazione": adminSegnalazione,
   "POST /api/admin/errore": adminErrore,
   "POST /api/admin/attiva": adminAttiva,
@@ -807,7 +874,8 @@ async function api(request, env, ctx) {
   const fn = ROTTE[request.method + " " + via];
   if (!fn) return json({ errore: PERCORSI.has(via) ? "metodo" : "non-trovato" }, PERCORSI.has(via) ? 405 : 404);
   if (!env.DB) return json({ errore: "non-attivi" }, 503);
-  if (request.method !== "GET" && !stessaOrigine(c)) return json({ errore: "origine" }, 403);
+  // la disiscrizione con un clic arriva dal programma di posta (RFC 8058), non da una pagina di GERICO: il codice basta
+  if (request.method !== "GET" && !stessaOrigine(c) && via !== "/api/mail/via") return json({ errore: "origine" }, 403);
   try {
     await prepara(env.DB);
     return await fn(c);
@@ -834,5 +902,11 @@ export default {
     }));
     // (event.cron «pulizia» serve alle prove in locale)
     if ((d.getUTCHours() === 2 && d.getUTCMinutes() === 17) || event.cron === "pulizia") ctx.waitUntil(pulizia(env));
+    const roma = quandoRoma(ms);
+    if (roma.g === 0 && roma.h === 9 && [0, 15, 30].includes(roma.m)) {
+      ctx.waitUntil(mailDellaDomenica(env, ms).catch(async (e) => {
+        try { await annotaErrore(env.DB, { tipo: "worker", messaggio: "Mail della domenica: " + String((e && e.message) || e).slice(0, 200), file: "mail", riga: 0, pagina: "domenica" }, Date.now()); } catch (x) { /* niente */ }
+      }));
+    }
   }
 };

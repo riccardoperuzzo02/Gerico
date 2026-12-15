@@ -2776,6 +2776,9 @@
     };
     // la risposta di /api/io: chi sei per il Worker
     const applica = (d, primoQui) => {
+      // il Worker dice anche se la mail della domenica è attiva: si ricorda per la scheda, così il riquadro c'è a ogni pagina
+      try { sessionStorage.setItem("gerico.mail", d && d.mail ? "1" : "0"); } catch (e) { /* niente */ }
+      mail();
       const prima = G.ls.get(K, null);
       if (!d || !d.utente) {
         if (prima || io) {
@@ -2979,7 +2982,7 @@
         '<form class="conto-form" novalidate>' +
         '<label class="conto-campo"><span>' + L("Il nome da mostrare", "Display name") + '</span><input name="nome" required maxlength="40" autocomplete="nickname" autocapitalize="words" spellcheck="false"></label>' +
         '<label class="conto-campo"><span>' + L("Email", "Email") + " <small>" + L("(facoltativa)", "(optional)") + '</small></span><input name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" spellcheck="false"></label>' +
-        '<p class="conto-nota">' + L("L'email la vede solo Riccardo, che cura GERICO, per sapere chi è iscritto. Nessuna newsletter, nessuna email.", "Only Riccardo, who edits GERICO, sees the email, to know who has signed up. No newsletters, no emails.") + "</p>" +
+        '<p class="conto-nota">' + L("L'email la vede solo Riccardo, che cura GERICO, per sapere chi è iscritto. Non la usiamo per scriverti.", "Only Riccardo, who edits GERICO, sees the email, to know who has signed up. We don't use it to write to you.") + "</p>" +
         '<button type="submit" class="conto-b primario">' + L("Crea l'account con una passkey", "Create the account with a passkey") + "</button>" +
         '<p class="conto-err" role="alert"></p></form>' +
         '<p class="conto-nota">' + L("Si entra con Face ID, Touch ID, l'impronta o il codice del telefono: nessuna password. ", "You sign in with Face ID, Touch ID, your fingerprint or your phone's passcode: no password. ") +
@@ -3232,9 +3235,42 @@
       const d = (e && e.detail) || {};
       if (d.on && !d.sync && !d.annullato && G.CONTI && !G.percorso.primaVolta()) proponi();
     });
+    // la mail della domenica: un riquadro in fondo alla prima pagina, solo se il Worker la manda davvero
+    const mail = () => {
+      let attiva = false;
+      try { attiva = sessionStorage.getItem("gerico.mail") === "1"; } catch (e) { /* niente */ }
+      const foot = document.querySelector("footer.foot");
+      if (!attiva || G.current !== "home" || !foot || document.querySelector(".mail-dom")) return;
+      const box = document.createElement("section");
+      box.className = "mail-dom";
+      box.setAttribute("aria-labelledby", "mail-dom-h");
+      box.innerHTML = '<div class="wrap mail-dom-in"><div><h2 id="mail-dom-h">' + L("La mail della domenica", "The Sunday email") + "</h2>" +
+        "<p>" + L("Ogni domenica mattina le storie più lette della settimana. Niente pubblicità, ti cancelli con un clic.", "Every Sunday morning, the week's most read stories (in Italian). No ads, unsubscribe in one click.") + "</p></div>" +
+        '<form novalidate><label class="sr-only" for="mail-dom-e">Email</label><input id="mail-dom-e" name="email" type="email" required maxlength="160" autocomplete="email" inputmode="email" spellcheck="false" placeholder="' +
+        L("La tua email", "Your email") + '"><button type="submit">' + L("Iscriviti", "Sign up") + "</button></form>" +
+        '<p class="mail-dom-nota" role="status"></p></div>';
+      foot.before(box);
+      const form = box.querySelector("form"), nota = box.querySelector("[role=status]"), btn = form.querySelector("button");
+      form.addEventListener("submit", async (ev) => {
+        ev.preventDefault();
+        const email = form.email.value.trim();
+        if (!email || !form.email.checkValidity()) { nota.textContent = L("L'email non sembra giusta: controllala.", "The email doesn't look right: check it."); form.email.focus(); return; }
+        btn.disabled = true;
+        try {
+          await api("mail/iscrivi", { email, l: G.en ? "en" : "it" });
+          nota.textContent = L("Controlla la posta: ti abbiamo scritto per confermare.", "Check your inbox: we've sent you a confirmation link.");
+          form.reset();
+        } catch (e) {
+          const c = (e && e.message) || "";
+          nota.textContent = c === "email" ? L("L'email non sembra giusta: controllala.", "The email doesn't look right: check it.")
+            : c === "troppi-tentativi" ? spiega(e) : L("Non è andata: riprova tra poco.", "That didn't work: try again shortly.");
+        } finally { btn.disabled = false; }
+      });
+    };
     const pagina = () => {
       if (!G.CONTI) return;
       visita();
+      mail();
       if (G.ls.get(K, null)) { chiedi().catch(() => {}); return; }
       // senza il promemoria nel browser si chiede lo stesso al server, una volta per scheda: se il cookie dell'accesso c'è
       // ancora, si resta dentro senza rifare l'accesso

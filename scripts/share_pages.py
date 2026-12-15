@@ -571,8 +571,9 @@ def riga_lista(x, con_giorno=True):
             (f'<span class="arch-s">{E(x["s"])}</span>' if x.get("s") else "") + "</a></li>")
 
 
-def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco):
+def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco, ld_in_piu=None):
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": base + path, "inLanguage": "it",
+          **(ld_in_piu or {}),
           "isPartOf": {"@type": "WebSite", "name": "GERICO", "url": base + "/"},
           "mainEntity": {"@type": "ItemList", "numberOfItems": len(elenco),
                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{base}/s/{x['id']}"} for i, x in enumerate(elenco[:100])]}}
@@ -607,11 +608,17 @@ def pagine_archivio(site, base, v, indice):
         scrivi_se_cambia(os.path.join(site, "archivio-" + m + ".html"), testo)
         indirizzi.append((f"/archivio-{m}", ultima(lista)))
     for k, (nome, lista) in temi.items():
-        corpo = '<ul class="arch-l">' + "".join(riga_lista(x) for x in lista) + "</ul>"
-        n = len(lista)
-        testo = pagina_lista(base, v, f"/tema/{k}", f"{nome}, tutte le storie", f"Le storie di GERICO su {nome}, dalla più recente, ognuna scritta confrontando le testate.",
+        # chi cerca un tema scrive «… ultime notizie»: in testa l'ultima storia con la data, poi le altre
+        prima, n, agg = lista[0], len(lista), ultima(lista)
+        g = giorno_di(agg)
+        corpo = (f'<section class="tema-ultima" aria-label="L\'ultima storia"><p class="tema-agg">Aggiornato '
+                 f'<time datetime="{E(agg)}">{E(giorno_lungo(g) if g else agg)}</time></p><ul class="arch-l">{riga_lista(prima)}</ul></section>' +
+                 (f'<h2 class="blk-h">Le storie prima</h2><ul class="arch-l">' + "".join(riga_lista(x) for x in lista[1:]) + "</ul>" if n > 1 else ""))
+        desc = short(f"Le ultime notizie su {nome}: {prima['t']}. " + (f"{n} storie di GERICO, dalla più recente." if n > 1 else ""), 160)
+        testo = pagina_lista(base, v, f"/tema/{k}", f"{nome}: ultime notizie", desc,
                              nome, (f"Le {n} storie" if n > 1 else "La storia") + " di GERICO su questo tema, dalla più recente. Ognuna è scritta confrontando quello che dicono le testate.",
-                             corpo, [("Prima pagina", "/"), ("Archivio", "/archivio"), (nome, "")], lista)
+                             corpo, [("Prima pagina", "/"), ("Archivio", "/archivio"), (nome, "")], lista,
+                             {"dateModified": agg, "about": {"@type": "Thing", "name": nome}})
         scrivi_se_cambia(os.path.join(site, "tema", k + ".html"), testo)
         indirizzi.append((f"/tema/{k}", ultima(lista)))
     # l'archivio: i mesi, i temi e gli ultimi sette giorni

@@ -26,7 +26,24 @@ G.page("admin", async function (P) {
   const FONTE = {
     diretto: L("Diretto o da un'app", "Direct or from an app"), google: "Google", "google-news": "Google News", bing: "Bing", duckduckgo: "DuckDuckGo", yahoo: "Yahoo",
     ecosia: "Ecosia", qwant: "Qwant", instagram: "Instagram", facebook: "Facebook", whatsapp: "WhatsApp", x: "X", linkedin: "LinkedIn", telegram: "Telegram",
-    reddit: "Reddit", threads: "Threads", chatgpt: "ChatGPT", perplexity: "Perplexity", claude: "Claude"
+    reddit: "Reddit", threads: "Threads", chatgpt: "ChatGPT", perplexity: "Perplexity", claude: "Claude",
+    gemini: "Gemini", copilot: "Copilot", brave: "Brave"
+  };
+  // le provenienze per gruppo: per vedere in un colpo se il lavoro sulla ricerca e sulle AI porta gente
+  const GRUPPI = [
+    [L("Motori di ricerca", "Search engines"), ["google", "google-news", "bing", "duckduckgo", "yahoo", "ecosia", "qwant", "brave"]],
+    [L("Assistenti AI", "AI assistants"), ["chatgpt", "perplexity", "claude", "gemini", "copilot"]],
+    ["Social", ["instagram", "facebook", "whatsapp", "x", "linkedin", "telegram", "reddit", "threads"]],
+    [L("Diretto o da un'app", "Direct or from an app"), ["diretto"]]
+  ];
+  const perGruppo = (righe) => {
+    const somme = GRUPPI.map(([nome]) => ({ k: nome, n: 0 }));
+    const altri = { k: L("Altri siti", "Other sites"), n: 0 };
+    for (const x of righe) {
+      const i = GRUPPI.findIndex(([, chiavi]) => chiavi.includes(x.k));
+      (i < 0 ? altri : somme[i]).n += x.n;
+    }
+    return somme.concat(altri).filter((x) => x.n > 0).sort((a, b) => b.n - a.n);
   };
   const LINGUA = { it: "Italiano", en: "English" };
   const DISP = { telefono: L("Telefono", "Phone"), tablet: "Tablet", computer: L("Computer", "Computer") };
@@ -365,6 +382,7 @@ G.page("admin", async function (P) {
       classifica(L("Paese scelto", "Chosen country"), d.paesi, (k) => G.flag(k) + " " + esc(G.paeseNome(k))) +
       classifica(L("Lingua", "Language"), d.lingue, (k) => esc(LINGUA[k] || k)) +
       classifica(L("Dispositivo", "Device"), d.dispositivi, (k) => esc(DISP[k] || k)) +
+      classifica(L("Da dove arrivano, per gruppo", "Where they come from, by group"), perGruppo(d.provenienze || []), esc) +
       classifica(L("Da dove arrivano", "Where they come from"), d.provenienze || [], (k) => esc(FONTE[k] || k)) +
       classifica(L("Le storie più lette", "Most read stories"), d.letture || [], (k) => '<a href="/s/' + esc(k) + '">' + esc(titolo(k)) + "</a>") +
       '</div><p class="ad-nota">' + L("Le visite si contano senza cookie e senza salvare indirizzi IP; i visitatori unici con un hash che cambia ogni giorno.", "Visits are counted without cookies and without storing IP addresses; unique visitors with a hash that changes every day.") + "</p></section>";

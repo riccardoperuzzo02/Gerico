@@ -14,7 +14,7 @@ import time
 from pathlib import Path
 
 import pytest
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 SITO = Path(__file__).resolve().parent.parent / "site"
 CHROME = "/usr/bin/google-chrome"
@@ -258,3 +258,40 @@ def test_link_salta_si_legge_anche_col_mouse_sopra(browser, base, pagina, schema
     assert sopra
     pg.close()
     assert _contrasto(colore, fondo) >= 4.5, (colore, fondo)
+
+
+def _prima_pagina_con_mail(browser, base, attiva, risposta=None):
+    pg = browser.new_page(viewport={"width": 390, "height": 800})
+    pg.route("**/api/io*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps({"attivo": True, "utente": None, "mail": attiva})))
+    pg.route("**/api/visita", lambda r: r.fulfill(status=204))
+    if risposta:
+        pg.route("**/api/mail/iscrivi", lambda r: r.fulfill(status=risposta[0], content_type="application/json", body=json.dumps(risposta[1])))
+    pg.goto(base + "/index.html")
+    pg.wait_for_function("document.readyState === 'complete' && !/intro/.test(document.documentElement.className)")
+    return pg
+
+
+def test_mail_della_domenica_spenta_non_si_vede(browser, base):
+    pg = _prima_pagina_con_mail(browser, base, False)
+    pg.wait_for_timeout(600)
+    assert pg.locator(".mail-dom").count() == 0
+    pg.close()
+
+
+def test_mail_della_domenica_ci_si_iscrive(browser, base):
+    pg = _prima_pagina_con_mail(browser, base, True, (200, {"ok": True}))
+    box = pg.locator(".mail-dom")
+    expect(box).to_be_visible()
+    box.locator("input[type=email]").fill("anna@example.com")
+    box.locator("button[type=submit]").click()
+    expect(box.locator("[role=status]")).to_contain_text("Controlla la posta")
+    pg.close()
+
+
+def test_mail_della_domenica_email_sbagliata(browser, base):
+    pg = _prima_pagina_con_mail(browser, base, True, (400, {"errore": "email"}))
+    box = pg.locator(".mail-dom")
+    box.locator("input[type=email]").fill("anna@example.com")
+    box.locator("button[type=submit]").click()
+    expect(box.locator("[role=status]")).to_contain_text("email")
+    pg.close()

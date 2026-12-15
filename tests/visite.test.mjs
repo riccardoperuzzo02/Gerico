@@ -65,3 +65,10 @@ test("la stessa persona sui due indirizzi, lo stesso giorno, è un visitatore so
   assert.equal(conta(env, "visite"), 2);
   assert.equal(conta(env, "unici"), 1);
 });
+
+test("chi arriva dagli assistenti AI si distingue dai motori di ricerca", async () => {
+  const env = nuovoEnv();
+  for (const r of ["gemini.google.com", "copilot.microsoft.com", "search.brave.com", "www.google.it", "chatgpt.com"]) await visita(env, NUOVO, CHROME, { r });
+  const fonti = env.DB.sqlite.prepare("SELECT fonte FROM provenienze ORDER BY fonte").all().map((x) => x.fonte);
+  assert.deepEqual(fonti, ["brave", "chatgpt", "copilot", "gemini", "google"]);
+});

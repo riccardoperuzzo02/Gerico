@@ -105,3 +105,20 @@ CREATE TABLE IF NOT EXISTS esclusi (
   creato INTEGER NOT NULL,
   scade INTEGER NOT NULL
 );
+
+-- migrazione 4: la mail della domenica. L'email di chi si iscrive (con o senza account), un codice per confermare e
+-- per disiscriversi, lo stato (attesa finché non conferma, poi attivo). Le iscrizioni non confermate si cancellano
+-- dopo 7 giorni. invii: le domeniche in cui la mail è già partita, perché non parta due volte
+CREATE TABLE IF NOT EXISTS mail (
+  email TEXT PRIMARY KEY,
+  token TEXT NOT NULL UNIQUE,
+  stato TEXT NOT NULL,
+  lingua TEXT NOT NULL DEFAULT 'it',
+  creata INTEGER NOT NULL,
+  confermata INTEGER
+);
+CREATE TABLE IF NOT EXISTS invii (
+  giorno TEXT PRIMARY KEY,
+  n INTEGER NOT NULL,
+  quando INTEGER NOT NULL
+);

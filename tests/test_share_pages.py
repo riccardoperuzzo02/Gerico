@@ -301,3 +301,16 @@ def test_la_storia_dentro_gerico_non_si_indicizza():
     # altrimenti ogni storia avrebbe una copia (o una pagina vuota «Una storia») tra i risultati
     head = (Path(__file__).resolve().parent.parent / "site" / "storia.html").read_text(encoding="utf-8").split("</head>")[0]
     assert '<meta name="robots" content="noindex, follow">' in head
+
+
+def test_pagina_del_tema_dice_le_ultime_notizie(sito):
+    # chi cerca un tema scrive «ucraina ultime notizie»: il titolo lo dice, la descrizione parte dall'ultima storia,
+    # in testa c'è l'ultima storia con la data e i dati strutturati hanno la data di modifica
+    share_pages.main(str(sito))
+    html = leggi(sito / "tema" / "ucraina.html")
+    assert "<title>Ucraina: ultime notizie · GERICO</title>" in html
+    desc = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
+    assert desc.startswith("Le ultime notizie su Ucraina") and TITOLO_LUNGO[:40] in desc and len(desc) <= 160
+    assert 'class="tema-ultima"' in html and '<time datetime="2026-12-07T13:21:16+01:00">' in html
+    ld = jsonld(html, "CollectionPage")
+    assert ld["dateModified"] == "2026-12-07T13:21:16+01:00" and ld["about"]["name"] == "Ucraina"

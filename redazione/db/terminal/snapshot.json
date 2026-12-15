@@ -1,17 +1,64 @@
 {
- "asOf": "2026-12-15T07:28:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
+ "asOf": "2026-12-15T18:46:39+01:00",
+ "label": "Chiusura delle Borse europee",
  "indices": [
-  {"code": "USA", "index": "S&P 500", "chg": -1.2, "time": "22:00", "note": "", "story": "2026-12-15-us-wall-street-calo-banche-tassi"},
-  {"code": "ITA", "index": "FTSE MIB", "chg": 0.04, "time": "17:35", "note": "", "story": ""},
-  {"code": "DEU", "index": "DAX", "chg": 0.3, "time": "17:35", "note": "", "story": ""},
-  {"code": "FRA", "index": "CAC 40", "chg": -0.1, "time": "17:35", "note": "", "story": ""},
-  {"code": "GBR", "index": "FTSE 100", "chg": -0.2, "time": "17:35", "note": "", "story": ""},
-  {"code": "NLD", "index": "AEX", "chg": 0.1, "time": "17:35", "note": "", "story": ""}
+  {
+   "code": "USA",
+   "index": "S&P 500",
+   "chg": -1.2,
+   "time": "22:00",
+   "note": "",
+   "story": "2026-12-15-us-wall-street-calo-banche-tassi"
+  },
+  {
+   "code": "ITA",
+   "index": "FTSE MIB",
+   "chg": -1.16,
+   "time": "chiusura",
+   "note": "",
+   "story": ""
+  },
+  {
+   "code": "DEU",
+   "index": "DAX",
+   "chg": -0.85,
+   "time": "chiusura",
+   "note": "",
+   "story": ""
+  },
+  {
+   "code": "FRA",
+   "index": "CAC 40",
+   "chg": -1.12,
+   "time": "chiusura",
+   "note": "",
+   "story": ""
+  },
+  {
+   "code": "GBR",
+   "index": "FTSE 100",
+   "chg": -1.42,
+   "time": "chiusura",
+   "note": "",
+   "story": ""
+  },
+  {
+   "code": "NLD",
+   "index": "AEX",
+   "chg": 0.1,
+   "time": "17:35",
+   "note": "",
+   "story": ""
+  }
  ],
  "sources": [
-  {"name": "La Nación (Ap), How major US stock indexes fared Monday 12/14/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"},
-  {"name": "ANSA, Borsa: l'Europa conclude incerta, Londra -0,2% (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-conclude-incerta-londra-02_dbb3495e-407f-49e9-a45f-4a16f7c88eb3.html"},
-  {"name": "ANSA, Borsa: Milano chiude in marginale rialzo, Ftse Mib +0,04% (14 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-milano-chiude-in-marginale-rialzo-ftse-mib-004_2b7b7bff-1794-49f6-a679-78bca5fe3223.html"}
+  {
+   "name": "ANSA, Borsa: l'Europa chiude in calo, tra timori per l'Ia e banche centrali (15 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_edb196dd-6514-4813-acb0-3289ba6b60ae.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude in calo con le banche, scivola Cucinelli (15 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-chiude-in-calo-con-le-banche-scivola-cucinelli_dccb28a4-f4c9-472c-b1b7-d4f0bfa54289.html"
+  }
  ]
 }

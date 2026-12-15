@@ -1,7 +1,105 @@
 {
  "code": "US",
- "asOf": "2026-12-15T09:17:35+00:00",
+ "asOf": "2026-12-15T11:17:36+00:00",
  "items": [
+  {
+   "source": "CBS News",
+   "title": "Banned Nvidia chips now powering some Chinese defense projects",
+   "desc": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
+   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+   "at": "2026-12-15T11:14:05+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+   "desc": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+   "at": "2026-12-15T11:11:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "desc": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "at": "2026-12-15T11:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Read the email threatening to end the Lakers' TV deal",
+   "desc": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+   "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+   "at": "2026-12-15T10:29:23+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "desc": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "at": "2026-12-15T10:16:20+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+   "desc": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+   "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "at": "2026-12-15T10:15:42+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
+   "desc": "The chip maker’s chief executive, Jensen Huang, did not join the festivities. Heads of state and other tech executives attended, including Elon Musk and Sam Altman.",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+   "at": "2026-12-15T10:04:04+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Data Center Wars Coming to the Early States of 2028 Democratic Primary",
+   "desc": "Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html",
+   "at": "2026-12-15T10:02:13+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Why Homeless People in This Twin City Are Going Into Hiding",
+   "desc": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
+   "url": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
+   "at": "2026-12-15T10:02:04+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
+   "desc": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.",
+   "url": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
+   "at": "2026-12-15T10:01:44+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "desc": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+   "url": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "at": "2026-12-15T10:00:01+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+   "desc": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+   "at": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+   "desc": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+   "at": "2026-12-15T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "desc": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+   "at": "2026-12-15T09:30:15+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
@@ -11,9 +109,9 @@
   },
   {
    "source": "NPR",
-   "title": "NEWSBRIEF: G20, COMEY PROSECUTION FAILS, SCOTUS 10 COMMANDMENTS",
+   "title": "Morning news brief",
    "desc": "Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6075964/newsbrief-g20-comey-prosecution-fails-scotus-10-commandments",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief",
    "at": "2026-12-15T09:08:35+00:00"
   },
   {
@@ -35,7 +133,7 @@
    "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
    "desc": "The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.",
    "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
-   "at": "2026-12-15T08:45:52+00:00"
+   "at": "2026-12-15T08:45:53+00:00"
   },
   {
    "source": "NPR",
@@ -66,20 +164,6 @@
    "at": "2026-12-15T08:21:29+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Treasury yields steady as traders brace for wholesale inflation data",
-   "desc": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-   "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-   "at": "2026-12-15T07:26:04+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "desc": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
-   "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "at": "2026-12-15T04:43:03+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
    "desc": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
@@ -87,25 +171,11 @@
    "at": "2026-12-15T04:27:50+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
-   "desc": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. The state Supreme Court indicated it was prepared to reject his request to commute death sentences for more than half of them.",
-   "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
-   "at": "2026-12-15T03:36:39+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
    "desc": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
    "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "at": "2026-12-15T03:30:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Read the email threatening to end the Lakers' TV deal",
-   "desc": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
-   "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-   "at": "2026-12-15T03:17:51+00:00"
   },
   {
    "source": "New York Times",
@@ -130,17 +200,10 @@
   },
   {
    "source": "New York Times",
-   "title": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
-   "desc": "The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
-   "at": "2026-12-15T01:18:39+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "The Universities Coming Out Ahead Under Trump",
    "desc": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
    "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
-   "at": "2026-12-15T01:00:11+00:00"
+   "at": "2026-12-15T01:00:12+00:00"
   },
   {
    "source": "CBS News",
@@ -197,6 +260,13 @@
    "desc": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
    "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
    "at": "2026-12-15T00:30:14+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+   "desc": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+   "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+   "at": "2026-12-15T00:06:26+00:00"
   },
   {
    "source": "New York Times",
@@ -494,13 +564,6 @@
   },
   {
    "source": "New York Times",
-   "title": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
-   "desc": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
-   "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
-   "at": "2026-12-14T18:08:04+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
    "desc": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
    "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
@@ -542,13 +605,6 @@
    "at": "2026-12-14T16:12:45+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "What to Know About the G20 Meeting of World Leaders",
-   "desc": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
-   "at": "2026-12-14T15:49:10+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
    "desc": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
@@ -575,62 +631,6 @@
    "desc": "President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term.",
    "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html",
    "at": "2026-12-14T14:45:38+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-   "desc": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-   "at": "2026-12-14T14:33:06+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-   "desc": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
-   "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-   "at": "2026-12-14T14:32:45+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "desc": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
-   "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "at": "2026-12-14T14:21:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
-   "desc": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
-   "at": "2026-12-14T14:04:20+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Family of skier killed in avalanche claims guides ignored warnings",
-   "desc": "The avalanche near Donner Summit was the nation's deadliest in nearly half a century.",
-   "url": "https://www.cbsnews.com/news/skier-killed-california-avalanche-family-lawsuit/",
-   "at": "2026-12-14T13:54:14+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "As G20 Takes Place in Doral, Residents Fear Increased ICE Presence",
-   "desc": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
-   "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
-   "at": "2026-12-14T13:32:33+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "desc": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "at": "2026-12-14T13:08:20+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.",
-   "desc": "A group of artists and public figures reframed Emmett Till’s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.",
-   "url": "https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html",
-   "at": "2026-12-14T13:03:55+00:00"
   }
  ]
 }

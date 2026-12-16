@@ -1,27 +1,132 @@
 {
  "code": "US",
- "asOf": "2026-12-16T11:17:35+00:00",
+ "asOf": "2026-12-16T13:17:36+00:00",
  "items": [
   {
-   "source": "CBS News",
-   "title": "Senate panel seeks years' worth of intel on tech diversion to China",
-   "desc": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips and tech to China.",
-   "url": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
-   "at": "2026-12-16T11:00:02+00:00"
+   "source": "New York Times",
+   "title": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
+   "desc": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
+   "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+   "at": "2026-12-16T13:08:42+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+   "desc": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+   "at": "2026-12-16T13:00:03+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+   "desc": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+   "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+   "at": "2026-12-16T13:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "desc": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "at": "2026-12-16T12:55:28+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+   "desc": "Rory McIlroy will team up with golf course architect Gil Hanse to design a new championship course for the 2031 Ryder Cup at Camiral on Spain's Costa Brava.",
+   "url": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
+   "at": "2026-12-16T12:53:55+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "desc": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "at": "2026-12-16T12:48:14+00:00"
   },
   {
    "source": "CNBC",
    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
    "desc": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
    "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "at": "2026-12-16T11:00:02+00:00"
+   "at": "2026-12-16T12:44:33+00:00"
   },
   {
    "source": "CNBC",
-   "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
-   "desc": "Even Americans who use AI regularly are worried about what the tech means for their futures, reflecting broader economic anxieties partly tied to inflation.",
-   "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
-   "at": "2026-12-16T10:30:01+00:00"
+   "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+   "desc": "AstraZeneca is betting up to $11 billion on Rhythm’s drugs for rare forms of obesity, a far smaller market than the one driving today’s boom in GLP-1 drugs.",
+   "url": "https://www.cnbc.com/2026/12/16/astrazeneca-deal-obesity-rhythm-glp1.html",
+   "at": "2026-12-16T12:35:53+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Soldier who made $400,000 on Maduro bet takes the stand",
+   "desc": "Gannon Ken Van Dyke placed bets on the downfall of former Venezuelan leader Nicolás Maduro before joining the raid that resulted in Maduro's capture.",
+   "url": "https://www.cbsnews.com/news/us-army-specialist-bet-maduro-downfall-testifies/",
+   "at": "2026-12-16T12:35:15+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+   "desc": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+   "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+   "at": "2026-12-16T12:21:39+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Outlet shopping 101: How to tell if you're really getting a deal",
+   "desc": "Many holiday shoppers are heading to the outlets hunting for a bargain. CBS News hit the discount stores and found that \"deals\" aren't always what they're cracked up to be.",
+   "url": "https://www.cbsnews.com/news/holiday-shopping-2026-outlet-deals/",
+   "at": "2026-12-16T12:00:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "The mortgage market is 'frozen,' says MBA economist",
+   "desc": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
+   "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+   "at": "2026-12-16T12:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "desc": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "at": "2026-12-16T12:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+   "desc": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+   "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+   "at": "2026-12-16T12:00:01+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
+   "desc": "The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
+   "url": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
+   "at": "2026-12-16T11:45:27+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
+   "desc": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
+   "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+   "at": "2026-12-16T11:35:24+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+   "desc": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
+   "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+   "at": "2026-12-16T11:35:20+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Senate panel seeks years' worth of intel on tech diversion to China",
+   "desc": "The leaders of the Senate Intelligence Committee are asking the director of national intelligence for documents related to the diversion of U.S. AI chips and tech to China.",
+   "url": "https://www.cbsnews.com/news/senate-intelligence-tech-chip-diversion-china/",
+   "at": "2026-12-16T11:00:02+00:00"
   },
   {
    "source": "CNBC",
@@ -46,24 +151,31 @@
   },
   {
    "source": "New York Times",
-   "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
-   "desc": "The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
-   "url": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
-   "at": "2026-12-16T10:06:48+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Is Turning Point USA at Its Own Turning Point?",
    "desc": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/is-turning-point-usa-at-its-own-turning-point.html",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
    "at": "2026-12-16T10:03:36+00:00"
   },
   {
    "source": "NPR",
    "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-   "desc": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top",
+   "desc": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top.",
    "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
    "at": "2026-12-16T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+   "desc": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in January.",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+   "at": "2026-12-16T09:09:36+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Speaker Mike Johnson delivers farewell speech",
+   "desc": "Mike Johnson delivered his final floor speech as speaker of the House, using the occasion to reflect on an extraordinary three years in which he held the role.",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+   "at": "2026-12-16T09:04:12+00:00"
   },
   {
    "source": "NPR",
@@ -88,31 +200,10 @@
   },
   {
    "source": "CNBC",
-   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-   "desc": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
-   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "at": "2026-12-16T07:58:06+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
    "desc": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
    "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
    "at": "2026-12-16T07:26:47+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "desc": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "at": "2026-12-16T07:25:17+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
-   "desc": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
-   "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
-   "at": "2026-12-16T07:15:03+00:00"
   },
   {
    "source": "NPR",
@@ -141,13 +232,6 @@
    "desc": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
    "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
    "at": "2026-12-16T04:18:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-   "desc": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
-   "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
-   "at": "2026-12-16T03:48:29+00:00"
   },
   {
    "source": "CNBC",
@@ -465,13 +549,6 @@
    "at": "2026-12-15T23:33:08+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
-   "desc": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
-   "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
-   "at": "2026-12-15T23:30:07+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "12/15: CBS Evening News",
    "desc": "Agent charged with murder of Alex Pretti; Trump, Xi having dinner in Florida.",
@@ -528,20 +605,6 @@
    "at": "2026-12-15T22:37:17+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-   "desc": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
-   "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
-   "at": "2026-12-15T22:25:03+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Medicaid recipients fear losing coverage as work requirement looms",
-   "desc": "As states prepare to implement new Medicaid eligibility rules, critics say administrative hurdles could leave Americans without health insurance.",
-   "url": "https://www.cbsnews.com/news/medicaid-work-requirements-paperwork-coverage-risks/",
-   "at": "2026-12-15T22:16:22+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Why Haven’t There Been Charges in the Shooting of Renee Good?",
    "desc": "State officials said Tuesday that their investigation of the killing of Ms. Good during immigration protests in January was not complete.",
@@ -568,69 +631,6 @@
    "desc": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
    "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
    "at": "2026-12-15T21:48:51+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-   "desc": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
-   "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-   "at": "2026-12-15T21:46:32+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Pennsylvania Will Join the National Voucher Program Dividing Democrats",
-   "desc": "Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.",
-   "url": "https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html",
-   "at": "2026-12-15T21:39:28+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
-   "desc": "The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.",
-   "url": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
-   "at": "2026-12-15T21:32:56+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
-   "desc": "In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.",
-   "url": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
-   "at": "2026-12-15T21:04:38+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "For Alex Pretti’s Parents, a Moment That Took Months to Arrive",
-   "desc": "Michael and Susan Pretti, who live in Colorado, had long sought from the authorities details of their son’s death.",
-   "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-family-minnesota.html",
-   "at": "2026-12-15T20:53:47+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Have High Costs Damped Your Holiday Plans?",
-   "desc": "A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.",
-   "url": "https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html",
-   "at": "2026-12-15T20:40:38+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "The Times Pages You Couldn’t Throw Away",
-   "desc": "To mark 175 years of the paper, editors asked readers to dig through their own archives. Here’s what they saw.",
-   "url": "https://www.nytimes.com/2026/12/15/us/times-papers-archive-175.html",
-   "at": "2026-12-15T20:35:09+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "desc": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "at": "2026-12-15T20:34:26+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Ken Paff Has Died. A Lifelong Labor Organizer, He Sought to Reform the Teamsters.",
-   "desc": "College educated with a degree in physics, Mr. Paff joined the blue-collar work force and organized others to oust old-guard union leaders. He died at 80.",
-   "url": "https://www.nytimes.com/2026/12/15/us/ken-paff-dead.html",
-   "at": "2026-12-15T20:34:01+00:00"
   }
  ]
 }

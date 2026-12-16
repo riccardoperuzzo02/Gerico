@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-16T07:29:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Wall Street ha chiuso in calo martedì: Dow Jones -1,6%, S&P 500 -1,3%, Nasdaq -0,9%. Le Borse europee avevano perso tra lo 0,9% e l'1,4%. Stamattina Hong Kong chiude a -0,78% e Tokyo, dopo un'apertura a -1,35%, recupera.",
+ "asOf": "2026-12-16T13:22:00+01:00",
+ "label": "Dati di metà giornata",
+ "summary": "Le Borse europee scambiano in calo a mezzogiorno, in attesa della Bce di giovedì: Milano -0,5%, Parigi -1,1%, Francoforte -0,9%, Londra -0,7%. Wall Street aveva chiuso martedì in calo, con il Dow Jones a -1,6%.",
  "classes": [
   {
    "key": "indici",
@@ -10,10 +10,10 @@
     {"name": "Dow Jones", "chg": -1.6, "value": "47.713,51", "note": "New York, chiusura di martedì 15 dicembre; quinto calo di fila", "why": "Hanno pesato le banche e i timori sui tassi.", "story": "2026-12-16-us-wall-street-chiude-calo-dow-1-6"},
     {"name": "S&P 500", "chg": -1.3, "value": "6.893,46", "note": "New York, chiusura di martedì 15 dicembre", "why": "JPMorgan ha abbassato l'obiettivo a 7.700 punti.", "story": "2026-12-16-us-wall-street-chiude-calo-dow-1-6"},
     {"name": "Nasdaq Composite", "chg": -0.9, "value": "23.106,43", "note": "New York, chiusura di martedì 15 dicembre", "why": "Nvidia ha perso oltre il 3%.", "story": "2026-12-16-us-nvidia-huang-congresso-minimo-annuo"},
-    {"name": "Ftse Mib", "chg": -1.16, "value": "n.d.", "note": "Milano, chiusura di martedì 15 dicembre", "why": "Hanno pesato le banche.", "story": ""},
-    {"name": "Dax", "chg": -0.85, "value": "n.d.", "note": "Francoforte, chiusura di martedì 15 dicembre", "why": "Timori per gli investimenti nell'intelligenza artificiale e attesa per le banche centrali.", "story": ""},
-    {"name": "Cac 40", "chg": -1.12, "value": "n.d.", "note": "Parigi, chiusura di martedì 15 dicembre", "why": "", "story": ""},
-    {"name": "Ftse 100", "chg": -1.42, "value": "n.d.", "note": "Londra, chiusura di martedì 15 dicembre", "why": "", "story": ""},
+    {"name": "Ftse Mib", "chg": -0.5, "value": "n.d.", "note": "Milano, alle 12:00 di mercoledì 16 dicembre", "why": "Attesa per la riunione della Bce di giovedì; il lusso è debole.", "story": ""},
+    {"name": "Dax", "chg": -0.9, "value": "n.d.", "note": "Francoforte, alle 12:00 di mercoledì 16 dicembre", "why": "Attesa per la Bce.", "story": ""},
+    {"name": "Cac 40", "chg": -1.1, "value": "n.d.", "note": "Parigi, alle 12:00 di mercoledì 16 dicembre; la peggiore tra le grandi Borse europee", "why": "Pesa il lusso.", "story": ""},
+    {"name": "Ftse 100", "chg": -0.7, "value": "n.d.", "note": "Londra, alle 12:00 di mercoledì 16 dicembre", "why": "", "story": ""},
     {"name": "Nikkei 225", "chg": -0.3, "value": "n.d.", "note": "Tokyo, alle 7:20 di mercoledì 16 dicembre; in apertura -1,35%", "why": "Pesano i timori su tassi alti più a lungo e i dubbi sui rendimenti dell'intelligenza artificiale.", "story": ""},
     {"name": "Hang Seng", "chg": -0.78, "value": "n.d.", "note": "Hong Kong, chiusura di mercoledì 16 dicembre", "why": "", "story": ""}
    ],
@@ -24,7 +24,11 @@
    "label": "Azioni",
    "items": [
     {"name": "Nvidia", "chg": -3.0, "value": "n.d.", "note": "New York, chiusura di martedì 15 dicembre; oltre -3%, minimo dell'anno", "why": "Il Congresso interroga l'amministratore delegato Jensen Huang.", "story": "2026-12-16-us-nvidia-huang-congresso-minimo-annuo"},
-    {"name": "Oracle", "value": "n.d.", "note": "New York, martedì 15 dicembre; in rialzo dopo i conti", "why": "Nuovi contratti da 42 miliardi di dollari con grandi gestori di cloud.", "story": ""}
+    {"name": "Oracle", "value": "n.d.", "note": "New York, martedì 15 dicembre; in rialzo dopo i conti", "why": "Nuovi contratti da 42 miliardi di dollari con grandi gestori di cloud.", "story": ""},
+    {"name": "Stm", "chg": 5, "value": "n.d.", "note": "Milano, alle 12:00 di mercoledì 16 dicembre", "why": "Ha ampliato l'intesa strategica con Amazon Web Services.", "story": ""},
+    {"name": "Cucinelli", "chg": -7, "value": "n.d.", "note": "Milano, alle 12:00 di mercoledì 16 dicembre", "why": "Debolezza del settore del lusso.", "story": ""},
+    {"name": "EssilorLuxottica", "chg": -4, "value": "157 €", "note": "Parigi, alle 12:00 di mercoledì 16 dicembre", "why": "Jefferies ha tagliato le stime.", "story": ""},
+    {"name": "Inwit", "chg": -3, "value": "7,45 €", "note": "Milano, alle 12:00 di mercoledì 16 dicembre", "why": "Gli azionisti di controllo lanceranno un'Opa per il delisting.", "story": ""}
    ],
    "note": ""
   },
@@ -32,7 +36,7 @@
    "key": "obbligazioni",
    "label": "Titoli di Stato",
    "items": [
-    {"name": "Spread Btp-Bund", "value": "101 punti", "note": "Chiusura di martedì 15 dicembre; lunedì 102", "why": "", "story": ""},
+    {"name": "Spread Btp-Bund", "value": "101 punti", "note": "Alle 12:00 di mercoledì 16 dicembre, stabile su martedì", "why": "", "story": ""},
     {"name": "Btp 10 anni", "value": "4,12%", "note": "Chiusura di martedì 15 dicembre; lunedì 4,11%", "why": "", "story": ""}
    ],
    "note": "Nessun dato verificato sui rendimenti di Bund e Treasury in questo aggiornamento."
@@ -40,14 +44,16 @@
   {
    "key": "valute",
    "label": "Valute",
-   "items": [],
-   "note": "Nessun dato verificato in questo aggiornamento"
+   "items": [
+    {"name": "EUR/USD", "chg": -0.5, "value": "1,071", "note": "Alle 12:00 di mercoledì 16 dicembre", "why": "", "story": ""}
+   ],
+   "note": ""
   },
   {
    "key": "materie",
    "label": "Materie prime",
    "items": [
-    {"name": "Gas TTF", "value": "71,25 €/MWh", "note": "Chiusura di martedì 15 dicembre; lunedì 69,7 €", "why": "", "story": ""}
+    {"name": "Gas TTF", "chg": -4, "value": "68 €/MWh", "note": "Alle 12:00 di mercoledì 16 dicembre; martedì 71,25 €", "why": "", "story": ""}
    ],
    "note": "Nessuna quotazione verificata per Brent, Wti e oro in questo aggiornamento."
   },
@@ -59,6 +65,7 @@
   }
  ],
  "sources": [
+  {"name": "ANSA, Borsa: l'Europa in calo attende la Bce, Milano -0,5% (16 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-in-calo-attende-la-bce-milano-05_27ac0eb4-af71-42bf-9f14-9d9ed9aa61c7.html"},
   {"name": "La Nación (Ap), How major US stock indexes fared Tuesday 12/15/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/"},
   {"name": "ANSA, Borsa: l'Europa chiude in calo, tra timori per l'Ia e banche centrali (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_edb196dd-6514-4813-acb0-3289ba6b60ae.html"},
   {"name": "ANSA, Borsa: Milano chiude in calo con le banche, scivola Cucinelli (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-chiude-in-calo-con-le-banche-scivola-cucinelli_dccb28a4-f4c9-472c-b1b7-d4f0bfa54289.html"},

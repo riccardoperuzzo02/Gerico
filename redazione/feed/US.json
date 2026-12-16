@@ -1,20 +1,62 @@
 {
  "code": "US",
- "asOf": "2026-12-16T07:17:40+00:00",
+ "asOf": "2026-12-16T09:17:40+00:00",
  "items": [
   {
+   "source": "NPR",
+   "title": "Morning news brief",
+   "desc": "",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+   "at": "2026-12-16T09:03:06+00:00"
+  },
+  {
    "source": "New York Times",
-   "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
-   "desc": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
-   "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
-   "at": "2026-12-16T07:15:02+00:00"
+   "title": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
+   "desc": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
+   "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
+   "at": "2026-12-16T09:01:49+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "F.B.I. Is Investigating Tasering of 70-Year-Old Woman in Oklahoma",
+   "desc": "Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.",
+   "url": "https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html",
+   "at": "2026-12-16T08:34:42+00:00"
   },
   {
    "source": "CNBC",
    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
    "desc": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
    "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "at": "2026-12-16T07:10:07+00:00"
+   "at": "2026-12-16T07:58:06+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+   "desc": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+   "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+   "at": "2026-12-16T07:34:44+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+   "desc": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+   "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+   "at": "2026-12-16T07:26:47+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "desc": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "at": "2026-12-16T07:25:17+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in California",
+   "desc": "The chips were stored in two tractor-trailers, the police said, describing the heist as the work of a sophisticated criminal syndicate.",
+   "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+   "at": "2026-12-16T07:15:03+00:00"
   },
   {
    "source": "NPR",
@@ -38,25 +80,11 @@
    "at": "2026-12-16T05:02:25+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
-   "desc": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
-   "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-   "at": "2026-12-16T05:00:22+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "2 hurt after hammer attack in NYC subway station, police say",
    "desc": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
    "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
    "at": "2026-12-16T04:18:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "desc": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "at": "2026-12-16T04:13:32+00:00"
   },
   {
    "source": "New York Times",
@@ -108,13 +136,6 @@
    "at": "2026-12-16T02:54:56+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-   "desc": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
-   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-   "at": "2026-12-16T02:54:29+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Alex Pretti’s Fatal Encounter With Immigration Agents: A Second-by-Second Account",
    "desc": "The criminal complaint against Jesus Ochoa, one of the agents who shot Alex Pretti in January, details the cascade of events that unfolded over a short period of time.",
@@ -127,13 +148,6 @@
    "desc": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”",
    "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
    "at": "2026-12-16T02:47:48+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "F.B.I. Investigating Tasering of 70-Year-Old Woman in Oklahoma",
-   "desc": "Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.",
-   "url": "https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html",
-   "at": "2026-12-16T02:35:08+00:00"
   },
   {
    "source": "New York Times",
@@ -570,13 +584,6 @@
    "at": "2026-12-15T20:25:57+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Trump Holds Power to Decide Future of an Agency Related to Civil Rights Era",
-   "desc": "Congress stalled for months on renewing the mandate for a board releasing records from unresolved civil rights-era cases.",
-   "url": "https://www.nytimes.com/2026/12/15/us/civil-rights-cold-cases-review-board-congress-trump.html",
-   "at": "2026-12-15T20:14:08+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
    "desc": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
@@ -624,13 +631,6 @@
    "desc": "Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.",
    "url": "https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html",
    "at": "2026-12-15T19:38:11+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Johnson says he leaves with \"no regrets\" in final speech as speaker",
-   "desc": "Rep. Mike Johnson delivered his final address as House speaker on Tuesday, capping his time leading the chamber through what he called \"more than three of the most consequential years of our nation's history.\"",
-   "url": "https://www.cbsnews.com/news/mike-johnson-no-regrets-final-speech-house-speaker/",
-   "at": "2026-12-15T19:26:01+00:00"
   }
  ]
 }

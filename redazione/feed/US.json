@@ -1,34 +1,496 @@
 {
  "code": "US",
- "asOf": "2026-12-15T21:17:35+00:00",
+ "asOf": "2026-12-16T05:17:34+00:00",
  "items": [
   {
-   "source": "New York Times",
-   "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
-   "desc": "In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.",
-   "url": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
-   "at": "2026-12-15T21:04:38+00:00"
+   "source": "CBS News",
+   "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
+   "desc": "Prosecutors in New Mexico have refiled child sexual abuse charges against actor Timothy Busfield about two months after similar charges were dismissed by a judge.",
+   "url": "https://www.cbsnews.com/news/timothy-busfield-child-sexual-abuse-charges-refiled-new-mexico/",
+   "at": "2026-12-16T05:02:25+00:00"
   },
   {
    "source": "CNBC",
-   "title": "Oracle pops 10% as analysts applaud earnings momentum",
-   "desc": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
-   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-   "at": "2026-12-15T21:01:02+00:00"
+   "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+   "desc": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+   "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+   "at": "2026-12-16T05:00:22+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "2 hurt after hammer attack in NYC subway station, police say",
+   "desc": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
+   "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
+   "at": "2026-12-16T04:18:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "desc": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "at": "2026-12-16T04:13:32+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
+   "desc": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
+   "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+   "at": "2026-12-16T03:48:29+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+   "desc": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+   "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+   "at": "2026-12-16T03:40:23+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "5 Takeaways on the Charges in Alex Pretti’s Death",
+   "desc": "Minnesota prosecutors charged a Border Patrol agent with second-degree murder in the fatal January shooting of Mr. Pretti, a nurse and U.S. citizen.",
+   "url": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
+   "at": "2026-12-16T03:30:53+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms",
+   "desc": "Gov. Andy Beshear of Kentucky, a Democrat expected to run for president, gathered more than 100 potential supporters for a strategy session this week in his home state.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html",
+   "at": "2026-12-16T03:24:47+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Pretti Case Will Be a Battle Over State vs. Federal Rights",
+   "desc": "The criminal case against an agent who fatally shot Alex Pretti confronts one of the toughest challenges for a prosecutor.",
+   "url": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html",
+   "at": "2026-12-16T03:16:51+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+   "desc": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+   "at": "2026-12-16T03:09:34+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage",
+   "desc": "The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.",
+   "url": "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
+   "at": "2026-12-16T03:05:47+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Hiker Survives a Frigid Night Lost on Colorado’s Tallest Mountain",
+   "desc": "When he awoke the next morning, surprised to be alive, Aidan Albidrez made his way to a home, broke in and called for help.",
+   "url": "https://www.nytimes.com/2026/12/15/us/colorado-lost-hiker-survives-mount-elbert.html",
+   "at": "2026-12-16T02:54:56+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "desc": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "at": "2026-12-16T02:54:29+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Alex Pretti’s Fatal Encounter With Immigration Agents: A Second-by-Second Account",
+   "desc": "The criminal complaint against Jesus Ochoa, one of the agents who shot Alex Pretti in January, details the cascade of events that unfolded over a short period of time.",
+   "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-jesus-ochoa-shooting-timeline.html",
+   "at": "2026-12-16T02:53:30+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
+   "desc": "President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
+   "at": "2026-12-16T02:47:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "F.B.I. Investigating Tasering of 70-Year-Old Woman in Oklahoma",
+   "desc": "Turmoil over the stop of Linda Mattox, seen repeatedly shot with a Taser by an officer in Howe, Okla., led to the mass resignation of the town’s four-member police department.",
+   "url": "https://www.nytimes.com/2026/12/15/us/70-year-old-woman-tased-oklahoma-fbi-investigation.html",
+   "at": "2026-12-16T02:35:08+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him",
+   "desc": "Seven ultraprogressive incoming lawmakers said they had changed their minds about Representative Hakeem Jeffries, despite having won no concessions from him since his nomination to be speaker.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html",
+   "at": "2026-12-16T02:30:43+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "5 Takeaways From the G20 Summit",
+   "desc": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+   "at": "2026-12-16T02:13:49+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War",
+   "desc": "His assertion came after world leaders said in no uncertain terms at the event that ending the war was the Russian president’s decision to make.",
+   "url": "https://www.nytimes.com/2026/12/15/us/trump-zelensky-ukraine-war-russia-g20.html",
+   "at": "2026-12-16T02:12:45+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+   "desc": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "at": "2026-12-16T02:03:40+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Border Patrol agent charged with murder in Alex Pretti's death",
+   "desc": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities in Minneapolis in less than three weeks.",
+   "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
+   "at": "2026-12-16T02:01:01+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "House passes sweeping college sports overhaul on 2nd try",
+   "desc": "The House passed a revised bill that would overhaul college sports by regulating the flood of cash that has entered the field, after lawmakers rejected an earlier version.",
+   "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
+   "at": "2026-12-16T01:47:23+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Here's how big a pay hike most U.S. workers can expect in 2027",
+   "desc": "Pay raises in 2027 are likely to be similar to this year's merit increases, according to a recent survey of employers' compensation plans.",
+   "url": "https://www.cbsnews.com/news/2027-pay-raises-mercer-survey-compensation-budgets/",
+   "at": "2026-12-16T01:46:51+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "desc": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+   "at": "2026-12-16T01:30:39+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "U.S. planning to send troops to Guantanamo Bay for training",
+   "desc": "The Pentagon is planning to move potentially hundreds of troops to the U.S. naval base at Guantanamo Bay over the next few weeks to conduct training exercises, two U.S. officials said.",
+   "url": "https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/",
+   "at": "2026-12-16T01:28:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+   "desc": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
+   "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+   "at": "2026-12-16T01:16:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Minnesotans React to Murder Charges in Alex Pretti Shooting",
+   "desc": "Minneapolis residents expressed relief and raised questions about accountability after a federal agent was charged in the fatal shooting of Alex Pretti.",
+   "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-shooting-murder-charge-minnesota-reaction.html",
+   "at": "2026-12-16T01:02:39+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "3 injured after 2 planes collide at John F. Kennedy airport",
+   "desc": "Three injuries were reported after two plane tails made contact with each other on a taxiway at John F. Kennedy International Airport, authorities said.",
+   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+   "at": "2026-12-16T00:49:30+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "FDA approves blood test that can look for cancer in healthy people",
+   "desc": "Grail Inc.'s Galleri becomes the first test ever cleared by the Food and Drug Administration to screen for dozens of types of cancer with a single blood draw.",
+   "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+   "at": "2026-12-16T00:46:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "A Visual Analysis Revealed Fatal Decisions in the Pretti Shooting",
+   "desc": "Alex Pretti suffered 10 gunshot wounds when he was killed by federal agents in January, according to charges filed by prosecutors.",
+   "url": "https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html",
+   "at": "2026-12-16T00:44:54+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Morgan State University offers 10-year-old pre-admission after he became its youngest donor",
+   "desc": "A 10-year-old kid from Baltimore had such a good time at the Morgan State University math and science camp that he's been donating 20% of his allowance to help it grow. Now, the school is offering him pre-admission. Tony Dokoupil has the story.",
+   "url": "https://www.cbsnews.com/video/morgan-state-university-offers-10-year-old-pre-admission-became-youngest-donor/",
+   "at": "2026-12-16T00:42:30+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Supreme Court won't intervene in fight over transgender athlete policy",
+   "desc": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
+   "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
+   "at": "2026-12-16T00:42:00+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
+   "desc": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
+   "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
+   "at": "2026-12-16T00:41:36+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Nevada first responders execute daring rescue minutes before fire erupts out of tunnel",
+   "desc": "Nevada police responded to a fiery, multi-vehicle crash inside a tunnel on Friday, rushing through smoke to rescue at least one trapped driver and lead others to safety. Carter Evans has the details.",
+   "url": "https://www.cbsnews.com/video/nevada-first-responders-execute-daring-rescue-minutes-before-fire-erupts-out-of-tunnel/",
+   "at": "2026-12-16T00:40:17+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Raccoon mauls baby at unlicensed Florida daycare, police say",
+   "desc": "A four-month-old baby was killed on Tuesday by what police say was a pet raccoon, allowed to roam freely inside a Florida daycare. Mark Strassmann reports.",
+   "url": "https://www.cbsnews.com/video/raccoon-mauls-baby-unlicensed-florida-daycare-police-say/",
+   "at": "2026-12-16T00:37:24+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Large winter storm sweeps Midwest, causing vehicle crashes across Indiana",
+   "desc": "With less than a week to go until the official start of winter, the West is experiencing snow as another storm moves into the Central U.S. Skyler Henry has more.",
+   "url": "https://www.cbsnews.com/video/large-winter-storm-sweeps-midwest-causing-vehicle-crashes-across-indiana/",
+   "at": "2026-12-16T00:28:49+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "2 jets collide on JFK International Airport tarmac in \"very expensive fender bender\"",
+   "desc": "The Federal Aviation Administration is investigating why two jets collided outside a terminal on Tuesday at New York's John F. Kennedy International Airport. Tom Hanson has more.",
+   "url": "https://www.cbsnews.com/video/2-jets-collide-jfk-international-airport-tarmac-very-expensive-fender-bender/",
+   "at": "2026-12-16T00:26:41+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "San Francisco road rage confrontation turns deadly",
+   "desc": "An off-duty Customs and Border Protection officer fatally shot a 50-year-old woman following a road rage incident, San Francisco police said. Jonathan Vigliotti reports.",
+   "url": "https://www.cbsnews.com/video/san-francisco-road-rage-confrontation-turns-deadly/",
+   "at": "2026-12-16T00:24:00+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Trump says he and Xi will \"talk about things in order to avoid problems\"",
+   "desc": "President Trump and Chinese President Xi Jinping have sat shoulder to shoulder in South Florida for two days at the G20 Summit. Ed O'Keefe has more details.",
+   "url": "https://www.cbsnews.com/video/trump-says-he-xi-talk-things-avoid-problems/",
+   "at": "2026-12-16T00:22:41+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Nationwide arrest warrant out for agent charged with Alex Pretti's murder",
+   "desc": "A federal Border Patrol agent was charged with murder on Tuesday for the shooting of Alex Pretti earlier this year in Minneapolis. It was the first time an agent has been charged with shooting someone on duty during the Trump administration's massive immigration crackdown. Jonah Kaplan has more details.",
+   "url": "https://www.cbsnews.com/video/nationwide-arrest-warrant-out-agent-charged-alex-prettis-murder/",
+   "at": "2026-12-16T00:20:46+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Infant Dies After Raccoon Attack at Unregistered Day Care Center in Florida",
+   "desc": "The child, a 4-month-old girl, had just been fed and was left alone in a bedroom when she was attacked by the raccoon, who was kept as a pet.",
+   "url": "https://www.nytimes.com/2026/12/15/us/baby-dead-raccoon-attack-florida.html",
+   "at": "2026-12-16T00:20:12+00:00"
   },
   {
    "source": "New York Times",
    "title": "Here’s the latest.",
    "desc": "",
    "url": "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/heres-the-latest",
-   "at": "2026-12-15T21:00:37+00:00"
+   "at": "2026-12-16T00:13:02+00:00"
   },
   {
    "source": "New York Times",
-   "title": "Here’s the latest.",
-   "desc": "",
-   "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/heres-the-latest",
-   "at": "2026-12-15T20:56:52+00:00"
+   "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+   "desc": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+   "at": "2026-12-16T00:12:24+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "State Prosecutions of Federal Agents Face Legal and Practical Hurdles",
+   "desc": "Shootings by federal agents during the immigration crackdown have prompted outrage, but no agent has been charged by the Justice Department with unlawful use of force.",
+   "url": "https://www.nytimes.com/2026/12/15/us/federal-agents-ice-prosecutions.html",
+   "at": "2026-12-16T00:09:23+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case",
+   "desc": "In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html",
+   "at": "2026-12-16T00:03:10+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Why This G20 Summit Is Unprecedented",
+   "desc": "The G20 summit is being held on President Trump’s private properties, in an untraditional arrangement. Our White House correspondent Katie Rogers describes the scene in Florida.",
+   "url": "https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html",
+   "at": "2026-12-15T23:54:10+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "No charges filed in shooting of teen killed while camping",
+   "desc": "Santa Rosa County Sheriff Bob Johnson said that no criminal charges will be filed in the death of Carey Vinson, 19, after interviewing four men identified as persons of interest last month.",
+   "url": "https://www.cbsnews.com/news/carey-vinson-florida-camping-shooting-no-charges/",
+   "at": "2026-12-15T23:54:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Rubio and Witkoff Appear Split on Russia’s Intentions for Ukraine",
+   "desc": "The president’s son-in-law, Jared Kushner, and a top diplomat, Steve Witkoff, insist Russia wants peace, setting them apart from some in the Trump administration.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-advisers-split-ukraine.html",
+   "at": "2026-12-15T23:52:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What Comes Next in the Case Against Jesus Ochoa?",
+   "desc": "Two other cases filed by Hennepin County prosecutors against federal agents offer potential clues.",
+   "url": "https://www.nytimes.com/2026/12/15/us/jesus-ochoa-pretti-shooting-case.html",
+   "at": "2026-12-15T23:50:27+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Trump says he thinks Putin wants to make a deal, but not Zelenskyy",
+   "desc": "President Trump told reporters he believes Putin wants to make a deal to end the war in Ukraine, while Zelenskyy does not, citing his \"gut,\" rather than any evidence.",
+   "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
+   "at": "2026-12-15T23:36:33+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Justice Dept. Says It Continues to Investigate Pretti’s Killing",
+   "desc": "The investigation, which the department announced in January, has so far yielded few results, and officials have sought to downplay its significance.",
+   "url": "https://www.nytimes.com/2026/12/15/us/minnesota-charges-doj.html",
+   "at": "2026-12-15T23:35:26+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Alex Pretti Was a Nurse and Legal Gun Owner Who Had Protested ICE",
+   "desc": "Mr. Pretti, a U.S. citizen raised in Wisconsin, was fatally shot by federal agents in January in Minneapolis. “He was a happy guy,” a colleague said shortly after the killing.",
+   "url": "https://www.nytimes.com/2026/12/15/us/alex-pretti-nurse-ice-protest.html",
+   "at": "2026-12-15T23:33:08+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+   "desc": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+   "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+   "at": "2026-12-15T23:30:07+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "12/15: CBS Evening News",
+   "desc": "Agent charged with murder of Alex Pretti; Trump, Xi having dinner in Florida.",
+   "url": "https://www.cbsnews.com/video/121526-cbs-evening-news/",
+   "at": "2026-12-15T23:30:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+   "desc": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
+   "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+   "at": "2026-12-15T23:05:19+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Why U.S. resources to fight the worst wildfires could shrink even more",
+   "desc": "Records show firefighting crews assigned to some of the year's largest or most destructive wildfires submitted requests for resources that were denied thousands of times.",
+   "url": "https://www.cbsnews.com/news/crews-fighting-wildfires-denied-help-thousands-times-resources/",
+   "at": "2026-12-15T22:59:34+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Grand jury rejects latest James Comey indictment",
+   "desc": "This was the latest move by the Justice Department to criminally charge former FBI Director James Comey.",
+   "url": "https://www.cbsnews.com/news/grand-jury-rejects-james-comey-indictment/",
+   "at": "2026-12-15T22:57:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
+   "desc": "President Trump is racing to get some of his favored projects through bureaucratic hoops before the new year, when Democrats will take over the House and Senate.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
+   "at": "2026-12-15T22:49:07+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey",
+   "desc": "It was part of a broader pattern of failure by the department, which under President Trump has struggled in its efforts to obtain indictments involving his priorities.",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
+   "at": "2026-12-15T22:39:43+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "BBC lawyers to question Trump under oath next month in defamation case",
+   "desc": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "at": "2026-12-15T22:37:17+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+   "desc": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
+   "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+   "at": "2026-12-15T22:25:03+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Medicaid recipients fear losing coverage as work requirement looms",
+   "desc": "As states prepare to implement new Medicaid eligibility rules, critics say administrative hurdles could leave Americans without health insurance.",
+   "url": "https://www.cbsnews.com/news/medicaid-work-requirements-paperwork-coverage-risks/",
+   "at": "2026-12-15T22:16:22+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Why Haven’t There Been Charges in the Shooting of Renee Good?",
+   "desc": "State officials said Tuesday that their investigation of the killing of Ms. Good during immigration protests in January was not complete.",
+   "url": "https://www.nytimes.com/2026/12/15/us/renee-good-shooting-charges.html",
+   "at": "2026-12-15T22:13:43+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+   "desc": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "at": "2026-12-15T22:06:56+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Government faces rash of cyberattacks fueled by \"dirt cheap\" AI",
+   "desc": "Cybersecurity experts say government agencies are rich in consumer data, making them prime targets for attack.",
+   "url": "https://www.cbsnews.com/news/ai-cyberattacks-government-agencies-unemployment-systems/",
+   "at": "2026-12-15T21:55:07+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+   "desc": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
+   "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+   "at": "2026-12-15T21:48:51+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+   "desc": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
+   "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+   "at": "2026-12-15T21:46:32+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Pennsylvania Will Join the National Voucher Program Dividing Democrats",
+   "desc": "Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.",
+   "url": "https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html",
+   "at": "2026-12-15T21:39:28+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
+   "desc": "The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.",
+   "url": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
+   "at": "2026-12-15T21:32:56+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas",
+   "desc": "In a case filed in May, the Trump administration questioned the authority of state prosecutors, and the agent made no effort to turn himself in.",
+   "url": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
+   "at": "2026-12-15T21:04:38+00:00"
   },
   {
    "source": "New York Times",
@@ -38,32 +500,11 @@
    "at": "2026-12-15T20:53:47+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-   "desc": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
-   "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-   "at": "2026-12-15T20:49:39+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Have High Costs Damped Your Holiday Plans?",
    "desc": "A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.",
    "url": "https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html",
    "at": "2026-12-15T20:40:38+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Border Patrol agent charged in shooting death of Alex Pretti",
-   "desc": "Jesus Ochoa, 44, is charged with second-degree murder in Pretti's killing, which was the second fatal shooting of a U.S. citizen by federal authorities in Minneapolis in less than three weeks.",
-   "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
-   "at": "2026-12-15T20:38:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Pet raccoon kills baby at Florida daycare; 2 charged, including deputy",
-   "desc": "Cynthia and Robert Roe are both facing multiple charges, including aggravated manslaughter of a child and child neglect.",
-   "url": "https://www.cbsnews.com/news/raccoon-kills-baby-girl-home-daycare-florida-deputy-wife-charged/",
-   "at": "2026-12-15T20:35:53+00:00"
   },
   {
    "source": "New York Times",
@@ -115,13 +556,6 @@
    "at": "2026-12-15T20:14:08+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Trump set to hold press conference following G20",
-   "desc": "President Trump is set to hold a press conference at the conclusion of the G20 summit of world leaders in Miami.",
-   "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/",
-   "at": "2026-12-15T20:11:36+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
    "desc": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
@@ -134,13 +568,6 @@
    "desc": "Minnesota prosecutors said the immigration agent they charged with second-degree murder fired eight shots at Alex Pretti, striking him at least twice in the back.",
    "url": "https://www.nytimes.com/2026/12/15/us/jesus-ochoa-agent-minnesota.html",
    "at": "2026-12-15T20:05:57+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Alex Pretti was a nurse and legal gun owner who had protested ICE.",
-   "desc": "Photographs and personal items belonging to Alex Pretti displayed at a news conference in October in Minneapolis.",
-   "url": "https://www.nytimes.com/live/2026/12/15/us/alex-pretti-minnesota-ice/alex-pretti-was-a-nurse-and-legal-gun-owner-who-had-protested-ice",
-   "at": "2026-12-15T20:01:11+00:00"
   },
   {
    "source": "New York Times",
@@ -161,14 +588,14 @@
    "title": "Two Agents Shot Alex Pretti. Why Has Only One Been Charged?",
    "desc": "State officials have cited missing evidence and a lack of cooperation from the Justice Department as the central reason prosecutors have yet to charge the second agent.",
    "url": "https://www.nytimes.com/2026/12/15/us/agents-raymundo-gutierrez-alex-pretti.html",
-   "at": "2026-12-15T19:53:59+00:00"
+   "at": "2026-12-15T19:54:00+00:00"
   },
   {
    "source": "New York Times",
    "title": "A U.N. panel accuses Putin of directing the indoctrination of Ukrainians in occupied areas.",
    "desc": "A celebration of Russia’s National Flag Day last year in Mariupol, a Russian-occupied city in Ukraine. Russia has been accused of coercing Ukrainian children in the territories it occupies into a system of education based on Russian state propaganda.",
    "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit/a-un-panel-accuses-putin-of-directing-the-indoctrination-of-ukrainians-in-occupied-areas",
-   "at": "2026-12-15T19:48:46+00:00"
+   "at": "2026-12-15T19:48:47+00:00"
   },
   {
    "source": "New York Times",
@@ -176,20 +603,6 @@
    "desc": "Mary Moriarty has brought cases against federal agents that could test the bounds of legal immunity for immigration officials.",
    "url": "https://www.nytimes.com/2026/12/15/us/mary-moriarty-prosecutor-minnesota-pretti.html",
    "at": "2026-12-15T19:38:11+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-   "desc": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
-   "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
-   "at": "2026-12-15T19:37:12+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-   "desc": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
-   "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-   "at": "2026-12-15T19:27:27+00:00"
   },
   {
    "source": "CBS News",
@@ -213,424 +626,11 @@
    "at": "2026-12-15T19:13:23+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
-   "desc": "There's little you can do to prevent a 401(k) outage like the one at Principal, but experts say you can take steps to limit the financial fallout.",
-   "url": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
-   "at": "2026-12-15T19:10:30+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
    "desc": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
    "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
    "at": "2026-12-15T19:10:20+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
-   "desc": "Splitting up core stock market exposure between domestic and world ETFs like Vanguard's VTI and VXUS can lead to tax savings, but don't expect a windfall.",
-   "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
-   "at": "2026-12-15T19:09:55+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Banned Nvidia chips now powering some Chinese defense projects",
-   "desc": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
-   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
-   "at": "2026-12-15T19:07:24+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-   "desc": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-   "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-   "at": "2026-12-15T19:05:34+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Why Homeless People in This Twin City Are Going Into Hiding",
-   "desc": "As officials in St. Paul, Minn., sweep the city’s last large homeless encampment, many residents are wondering where they have left to go.",
-   "url": "https://www.nytimes.com/2026/12/15/us/st-paul-minnesota-homeless-camps-sweeps.html",
-   "at": "2026-12-15T18:46:17+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Arkansas Chief Justice Breaks Silence on Bar Exam-Rigging Scandal",
-   "desc": "The chief justice, Karen Baker, defended the rights of the former court administrator at the center of the scandal in an overnight social media post.",
-   "url": "https://www.nytimes.com/2026/12/15/us/arkansas-chief-justice-bar-exam-rigging-scandal.html",
-   "at": "2026-12-15T18:45:10+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-   "desc": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-   "at": "2026-12-15T18:28:58+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Karen Read, Acquitted in Boyfriend’s Death, Settles Suits Against Police",
-   "desc": "Ms. Read argued at her criminal trial that investigators had conspired to frame her for murder in the death of John O’Keefe.",
-   "url": "https://www.nytimes.com/2026/12/15/us/karen-read-police-lawsuit-settlement.html",
-   "at": "2026-12-15T18:23:37+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Pennsylvania Will Join the National Voucher Program Dividing Democrats",
-   "desc": "Gov. Josh Shapiro said his state would opt into President Trump’s federal scholarship program, joining other Democrats over opposition from some on the left.",
-   "url": "https://www.nytimes.com/2026/12/15/us/pennsylvania-trump-national-federal-scholarship-program.html",
-   "at": "2026-12-15T18:17:57+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Entire police force resigns after bodycam shows woman's arrest",
-   "desc": "Disturbing body camera footage of a traffic stop in Oklahoma led a rural town's police force to resign after the video showed an officer pepper-spraying and tasering a 70-year-old woman.",
-   "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning/",
-   "at": "2026-12-15T18:12:14+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-   "desc": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
-   "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-   "at": "2026-12-15T18:04:42+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight",
-   "desc": "As world leaders meet, power players in finance and other fields are packing parallel events that showcase Miami as a growing center of gravity for the ultrarich.",
-   "url": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html",
-   "at": "2026-12-15T17:52:22+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine",
-   "desc": "Anthropic, OpenAI and Meta said recruiters in Russia were using their platforms to trick young men in Africa and elsewhere to fight in Ukraine.",
-   "url": "https://www.nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
-   "at": "2026-12-15T17:46:42+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "U.S. agrees to sell Turkey F-35s, Trump says",
-   "desc": "Turkey has been banned from the F-35 program since 2019.",
-   "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/",
-   "at": "2026-12-15T17:30:29+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "A Delicate Question for G20 Leaders: Where to Stay in Florida?",
-   "desc": "The G20 summit is taking place at the Trump National Doral in Florida, President Trump’s golf resort near Miami. That has put some visiting leaders on the spot.",
-   "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-doral-resort-leaders-stay.html",
-   "at": "2026-12-15T17:26:25+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-   "desc": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
-   "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-   "at": "2026-12-15T17:26:04+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "An Ad Campaign Urges Democrats Not to Be the Anti-Data-Center Party",
-   "desc": "Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.",
-   "url": "https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html",
-   "at": "2026-12-15T17:16:16+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Trump puts himself at the center of G20 in Miami",
-   "desc": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-   "at": "2026-12-15T17:01:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "The economy isn't doing Main Street many favors",
-   "desc": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
-   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "at": "2026-12-15T17:00:32+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "desc": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
-   "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-   "at": "2026-12-15T16:54:45+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
-   "desc": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
-   "at": "2026-12-15T16:53:24+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
-   "desc": "The Los Angeles Lakers responded to Charter's threat of shutting down the team's regional sports network with a letter accusing the company of possible \"theft.\"",
-   "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
-   "at": "2026-12-15T16:53:22+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "DOJ channels Trump to warn court of \"harm and death\" without arch",
-   "desc": "\"[I]f the Courts do not allow this Arch (a Military necessity long planned in different forms), ongoing and developing threats will subject the public to dramatic risks of harm and death,\" the filing said.",
-   "url": "https://www.cbsnews.com/news/trump-justice-department-arch-construction-appeals-court/",
-   "at": "2026-12-15T16:45:55+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Senators press airlines over refunds for canceled flights",
-   "desc": "Lawmakers push airlines for information amid rising flight disruptions and traveler complaints about not receiving prompt refunds.",
-   "url": "https://www.cbsnews.com/news/airlines-automatic-flight-refunds-warren/",
-   "at": "2026-12-15T16:38:44+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "2 hurt after hammer attack in Rockefeller Center subway station, police say",
-   "desc": "A Brooklyn man has been charged after allegedly attacking two people with a hammer inside a New York City subway station, police said.",
-   "url": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
-   "at": "2026-12-15T16:35:57+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
-   "desc": "Sherrod Brown, who represented Ohio in the Senate for almost two decades until he lost reelection in 2024, was sworn in early to return to the Senate.",
-   "url": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
-   "at": "2026-12-15T16:20:27+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "3 injured after 2 planes collide at John F. Kennedy airport",
-   "desc": "Three injuries were reported after two plane tails made contact with each other on a taxiway at John F. Kennedy International Airport, authorities said.",
-   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-   "at": "2026-12-15T16:17:20+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-   "desc": "Perimeter Compute announced $41 million in seed funding to expand. The company essentially turns offices, hotels and warehouses into mini data centers.",
-   "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-   "at": "2026-12-15T16:17:11+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-   "desc": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
-   "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-   "at": "2026-12-15T16:13:49+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Heavy storms continue, causing flooding",
-   "desc": "Heavy rain and snow throughout the East and Midwest are wreaking havoc on communities and are set to continue Tuesday. Skyler Henry reports.",
-   "url": "https://www.cbsnews.com/video/heavy-storms-continue-causing-flooding/",
-   "at": "2026-12-15T15:53:48+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-   "desc": "As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
-   "url": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
-   "at": "2026-12-15T15:52:18+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "desc": "The company specifically cited a $5 billion year-over-year revenue hit next year from the loss of exclusivity of certain older products.",
-   "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "at": "2026-12-15T15:45:20+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "desc": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "at": "2026-12-15T15:45:12+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump and Modi Make a Show of Camaraderie After 2 Tense Years",
-   "desc": "President Trump and Prime Minister Narendra Modi of India announced a resolution to lengthy trade negotiations at the G20 summit.",
-   "url": "https://www.nytimes.com/2026/12/15/us/modi-trump-trade-deal-g20-india.html",
-   "at": "2026-12-15T15:35:41+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Rev. Jeff Hood Fights for Death Row Inmates, But Some Say He Hurts the Cause",
-   "desc": "Rev. Jeff Hood has attended 17 executions as part of his advocacy against the death penalty. But his stances are too extreme even for some on his side of the issue.",
-   "url": "https://www.nytimes.com/2026/12/15/us/jeff-hood-death-penalty-executions.html",
-   "at": "2026-12-15T15:35:22+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Coyote grief study's federal funding pulled over alleged \"inhumane\" tactics",
-   "desc": "Federal funding for a study examining grief in coyotes has been terminated after the U.S. Department of Agriculture pulled its support from the project.",
-   "url": "https://www.cbsnews.com/news/funding-coyote-grief-study-pulled-usda-national-science-foundation-inhumane-tactics/",
-   "at": "2026-12-15T15:28:38+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Here's how big a pay hike most U.S. workers can expect in 2027",
-   "desc": "Pay raises in 2027 are likely to be similar to this year's merit increases, according to a recent survey of employers' compensation plans.",
-   "url": "https://www.cbsnews.com/news/2027-pay-raises-mercer-survey-compensation-budgets/",
-   "at": "2026-12-15T15:19:41+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Easy holiday meals you can make that the whole family will love",
-   "desc": "Chef and bestselling author Caroline Chambers joins \"CBS Mornings\" to share some of her favorite stress-free holiday recipes.",
-   "url": "https://www.cbsnews.com/video/easy-holiday-meals-you-can-make-that-the-whole-family-will-love/",
-   "at": "2026-12-15T14:55:59+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Tips for handling the holiday mental load from a board-certified psychiatrist",
-   "desc": "Dr. Sue Varma, a board-certified psychiatrist, joins \"CBS Mornings\" to discuss ways people can navigate holiday stress.",
-   "url": "https://www.cbsnews.com/video/tips-for-handling-the-holiday-mental-load-from-a-board-certified-psychiatrist/",
-   "at": "2026-12-15T14:52:25+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Lawmakers race to finish defense, college sports, surveillance bills",
-   "desc": "Several key pieces of legislation remain in flux this week as Congress hurtles toward the end of the year, with only days left to approve long-sought bills.",
-   "url": "https://www.cbsnews.com/news/congress-legislation-ndaa-fisa-college-sports/",
-   "at": "2026-12-15T14:39:16+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Chipotle faces backlash over use of nonstick equipment",
-   "desc": "Chipotle announced it is removing nonstick equipment from its kitchens after facing online backlash for how it changed the way the food tasted. Kelly O'Grady reports.",
-   "url": "https://www.cbsnews.com/video/chipotle-faces-backlash-over-use-of-nonstick-equipment/",
-   "at": "2026-12-15T14:12:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-   "desc": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
-   "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-   "at": "2026-12-15T13:58:16+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Warren Buffett leaves Berkshire HQ workers at least $100K each",
-   "desc": "The billionaire's will leaves $100 million to his wife, while his three kids will each get $20 million. He also provided gifts for his assistant and longtime employees.",
-   "url": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
-   "at": "2026-12-15T13:47:40+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
-   "desc": "Canada’s inflation slowed to 2.4% in November as gasoline prices fell, strengthening the case for the Bank of Canada to hold rates steady on Jan. 27.",
-   "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
-   "at": "2026-12-15T13:43:57+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Strong reactions follow newly released surveillance video of Jacky Liang's subway attack",
-   "desc": "Newly released New York City subway surveillance video was played in court Monday, and shows the interactions leading up to the deadly beating of Brooklyn chef Jacky Liang. Shanelle Kaul and Caroline Polisi have more.",
-   "url": "https://www.cbsnews.com/video/strong-reactions-follow-newly-released-surveillance-video-of-jacky-liangs-subway-attack/",
-   "at": "2026-12-15T13:30:52+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-   "desc": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
-   "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-   "at": "2026-12-15T13:30:01+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Pilot Who Dropped Political Leaflets Over Cuba Is Arrested in Florida",
-   "desc": "Steven Mylrea, 37, was detained Saturday. The authorities said he had failed to identify himself to sheriff’s deputies and walked onto a highway after a run-in at a Waffle House.",
-   "url": "https://www.nytimes.com/2026/12/15/us/steven-mylrea-canadian-pilot-cuba-arrested-florida.html",
-   "at": "2026-12-15T13:11:37+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
-   "desc": "A CNBC poll found 71% of registered voters saw or expected higher holiday gift prices. Among those planning to spend more, 46% cited higher costs as the reason.",
-   "url": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
-   "at": "2026-12-15T12:58:42+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
-   "desc": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
-   "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
-   "at": "2026-12-15T12:45:08+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-   "desc": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
-   "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-   "at": "2026-12-15T12:31:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-   "desc": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
-   "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
-   "at": "2026-12-15T12:24:43+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-   "desc": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-   "at": "2026-12-15T11:11:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-   "desc": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "at": "2026-12-15T10:16:20+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
-   "desc": "The chip maker’s chief executive, Jensen Huang, did not join the festivities. Heads of state and other tech executives attended, including Elon Musk and Sam Altman.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
-   "at": "2026-12-15T10:04:04+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-   "desc": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-   "at": "2026-12-15T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-   "desc": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-   "at": "2026-12-15T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-   "desc": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars",
-   "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-   "at": "2026-12-15T09:30:15+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats",
-   "desc": "The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
-   "at": "2026-12-15T08:45:53+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
-   "desc": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
-   "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
-   "at": "2026-12-15T04:27:50+00:00"
   }
  ]
 }

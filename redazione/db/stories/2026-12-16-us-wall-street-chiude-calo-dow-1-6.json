@@ -1,0 +1,40 @@
+{
+ "title": "Wall Street chiude in calo, Dow Jones -1,6% al quinto ribasso di fila",
+ "figure": {"value": "-1,6%", "label": "il calo del Dow Jones martedì a Wall Street"},
+ "section": "mercati",
+ "rank": 4,
+ "status": "live",
+ "summary": "L'S&P 500 perde l'1,3% e il Nasdaq lo 0,9%, con le banche in calo e Nvidia sotto di oltre il 3%. Le Borse europee avevano chiuso in ribasso e Tokyo apre in calo dell'1,35%.",
+ "article": "Wall Street ha chiuso martedì 15 dicembre in calo. L'indice S&P 500 ha perso l'1,3% a 6.893,46 punti, il Dow Jones l'1,6% a 47.713,51 punti, il Nasdaq Composite lo 0,9% a 23.106,43 punti e il Russell 2000, che raggruppa le piccole imprese, l'1,3% a 2.585,55 punti. Per il Dow Jones è il quinto calo consecutivo.\n\nIn mattinata i prezzi alla produzione americani di novembre erano scesi dello 0,1% sul mese, contro attese di un calo dello 0,2%, secondo l'ufficio statistico del lavoro. Il calo dell'energia ha pesato sul dato, mentre i costi dei servizi sono saliti: per questo l'inflazione potrebbe restare alta e resta incerta la linea della Federal Reserve. Il presidente della Fed di New York, John Williams, ha indicato altri rialzi dei tassi e ha parlato dell'effetto dell'intelligenza artificiale.\n\nA pesare sono state le banche: il settore finanziario ha ceduto circa l'1,3% e American Express ha perso il 2,4%. Nvidia ha chiuso in calo di oltre il 3%, su un nuovo minimo dell'anno, dopo le notizie sul suo amministratore delegato Jensen Huang. Oracle è salita dopo i conti, con nuovi contratti da 42 miliardi di dollari con grandi gestori di cloud, tra cui Google e Meta. Tra gli analisti, JPMorgan ha abbassato l'obiettivo sull'S&P 500 a 7.700 punti e Jefferies lo ha ridotto a 8.200 da 9.000.\n\nIn Europa le Borse avevano chiuso in ribasso per i timori sugli investimenti nell'intelligenza artificiale e in attesa delle banche centrali. Londra ha perso l'1,42%, Milano l'1,16%, Parigi l'1,12% e Francoforte lo 0,85%. Lo spread tra Btp e Bund è sceso a 101 punti. Mercoledì mattina la Borsa di Tokyo ha aperto in calo dell'1,35%, tra i timori sui tassi alti per più tempo e i dubbi sui rendimenti dell'intelligenza artificiale.\n\nGiovedì è attesa la decisione della Banca centrale europea sui tassi.",
+ "facts": [
+  {"text": "L'S&P 500 ha chiuso martedì a 6.893,46 punti, in calo dell'1,3%.", "who": ["Borsa di New York"]},
+  {"text": "Il Dow Jones ha perso l'1,6% a 47.713,51 punti, il quinto calo di fila.", "who": ["Borsa di New York"]},
+  {"text": "I prezzi alla produzione americani di novembre sono scesi dello 0,1% sul mese.", "who": ["Ufficio statistico del lavoro americano"]},
+  {"text": "Le Borse europee hanno chiuso in calo: Londra -1,42%, Milano -1,16%, Parigi -1,12%, Francoforte -0,85%.", "who": ["Borse europee"]},
+  {"text": "JPMorgan ha abbassato l'obiettivo sull'S&P 500 a 7.700 punti.", "who": ["JPMorgan"]}
+ ],
+ "view": "Si può dire con certezza quanto hanno perso gli indici e che il calo ha coinvolto banche e tecnologia. Le cause, tassi più alti per più tempo e dubbi sul ritorno degli investimenti nell'intelligenza artificiale, sono le letture degli operatori e degli analisti citati, non fatti verificati.\n\nPer i prossimi giorni contano la decisione della Banca centrale europea di giovedì e i dati americani su inflazione e lavoro. Il calo dell'S&P 500 e del Dow Jones arriva dopo una serie di ribassi, senza che le fonti indichino un singolo evento scatenante. Questo non è un consiglio di investimento.",
+ "open": [
+  "Quanta parte del calo dipende dalle prospettive sui tassi e quanta dai dubbi sull'intelligenza artificiale?",
+  "I mercati asiatici estenderanno il calo mercoledì?"
+ ],
+ "sources": [
+  {"name": "La Nación (Ap)", "kind": "agenzia", "country": "Argentina", "area": "Stati Uniti", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/", "angle": "I livelli di chiusura degli indici di Wall Street del 15 dicembre.", "date": "2026-12-15"},
+  {"name": "Teleborsa", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.teleborsa.it/News/2026/12/15/wall-street-in-rosso-nonostante-la-tenuta-del-tech-col-balzo-di-oracle-dopo-i-conti-221.html", "angle": "I prezzi alla produzione, i titoli più mossi e i tagli agli obiettivi di JPMorgan e Jefferies.", "date": "2026-12-15"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_edb196dd-6514-4813-acb0-3289ba6b60ae.html", "angle": "Le chiusure delle Borse europee e i motivi del calo.", "date": "2026-12-15"},
+  {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html", "angle": "Le parole del presidente della Fed di New York sui rialzi dei tassi e sull'effetto dell'intelligenza artificiale.", "date": "2026-12-15"}
+ ],
+ "firstSeen": "2026-12-16T07:28:00+01:00",
+ "updated": "2026-12-16T07:28:00+01:00",
+ "change": "",
+ "tags": ["Wall Street", "Fed", "Intelligenza artificiale", "Borse"],
+ "themes": ["borse-ia"],
+ "places": ["US"],
+ "city": {"name": "New York", "lat": 40.71, "lon": -74.01},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-16T07:28:00+01:00", "text": "Prima notizia: Wall Street chiude in calo, Dow Jones -1,6%."}
+ ],
+ "prev": "2026-12-15-us-wall-street-calo-banche-tassi"
+}

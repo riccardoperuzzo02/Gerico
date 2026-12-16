@@ -1,100 +1,21 @@
 {
- "asOf": "2026-12-15T18:46:39+01:00",
- "label": "Chiusura delle Borse europee",
- "summary": "Le Borse europee chiudono in calo per i timori sugli investimenti nell'intelligenza artificiale e in attesa delle banche centrali: Londra -1,42%, Milano -1,16%, Parigi -1,12%, Francoforte -0,85%. Lo spread Btp-Bund scende a 101 punti e il gas TTF sale a 71,25 euro al megawattora.",
+ "asOf": "2026-12-16T07:29:00+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
+ "summary": "Wall Street ha chiuso in calo martedì: Dow Jones -1,6%, S&P 500 -1,3%, Nasdaq -0,9%. Le Borse europee avevano perso tra lo 0,9% e l'1,4%. Stamattina Hong Kong chiude a -0,78% e Tokyo, dopo un'apertura a -1,35%, recupera.",
  "classes": [
   {
    "key": "indici",
    "label": "Indici",
    "items": [
-    {
-     "name": "Dow Jones",
-     "chg": -1.0,
-     "value": "48.499,55",
-     "note": "New York, chiusura di lunedì 14 dicembre",
-     "why": "Hanno pesato le banche e i timori di altri rialzi dei tassi della Fed.",
-     "story": "2026-12-15-us-wall-street-calo-banche-tassi"
-    },
-    {
-     "name": "S&P 500",
-     "chg": -1.2,
-     "value": "6.984,58",
-     "note": "New York, chiusura di lunedì 14 dicembre",
-     "why": "Era salito di quasi l'1% in mattinata, poi ha ceduto i guadagni.",
-     "story": "2026-12-15-us-wall-street-calo-banche-tassi"
-    },
-    {
-     "name": "Nasdaq Composite",
-     "chg": -1.2,
-     "value": "23.308,75",
-     "note": "New York, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": "2026-12-15-us-wall-street-calo-banche-tassi"
-    },
-    {
-     "name": "Ftse Mib",
-     "chg": -1.16,
-     "value": "n.d.",
-     "note": "Milano, chiusura di martedì 15 dicembre",
-     "why": "Hanno pesato le banche, da Intesa a Mps; in rialzo Leonardo e Fincantieri.",
-     "story": ""
-    },
-    {
-     "name": "Dax",
-     "chg": -0.85,
-     "value": "n.d.",
-     "note": "Francoforte, chiusura di martedì 15 dicembre",
-     "why": "Timori per la tenuta degli investimenti nell'intelligenza artificiale e attesa per le banche centrali.",
-     "story": ""
-    },
-    {
-     "name": "Cac 40",
-     "chg": -1.12,
-     "value": "n.d.",
-     "note": "Parigi, chiusura di martedì 15 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Ftse 100",
-     "chg": -1.42,
-     "value": "n.d.",
-     "note": "Londra, chiusura di martedì 15 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Aex",
-     "chg": 0.1,
-     "value": "n.d.",
-     "note": "Amsterdam, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Ibex 35",
-     "chg": -0.1,
-     "value": "n.d.",
-     "note": "Madrid, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Nikkei 225",
-     "chg": -0.61,
-     "value": "n.d.",
-     "note": "Tokyo, apertura di martedì 15 dicembre",
-     "why": "Pesa il settore tecnologico, in attesa dei dati sull'inflazione americana.",
-     "story": ""
-    },
-    {
-     "name": "Hang Seng",
-     "chg": -0.68,
-     "value": "n.d.",
-     "note": "Hong Kong, alle 6:20 di martedì 15 dicembre",
-     "why": "",
-     "story": ""
-    }
+    {"name": "Dow Jones", "chg": -1.6, "value": "47.713,51", "note": "New York, chiusura di martedì 15 dicembre; quinto calo di fila", "why": "Hanno pesato le banche e i timori sui tassi.", "story": "2026-12-16-us-wall-street-chiude-calo-dow-1-6"},
+    {"name": "S&P 500", "chg": -1.3, "value": "6.893,46", "note": "New York, chiusura di martedì 15 dicembre", "why": "JPMorgan ha abbassato l'obiettivo a 7.700 punti.", "story": "2026-12-16-us-wall-street-chiude-calo-dow-1-6"},
+    {"name": "Nasdaq Composite", "chg": -0.9, "value": "23.106,43", "note": "New York, chiusura di martedì 15 dicembre", "why": "Nvidia ha perso oltre il 3%.", "story": "2026-12-16-us-nvidia-huang-congresso-minimo-annuo"},
+    {"name": "Ftse Mib", "chg": -1.16, "value": "n.d.", "note": "Milano, chiusura di martedì 15 dicembre", "why": "Hanno pesato le banche.", "story": ""},
+    {"name": "Dax", "chg": -0.85, "value": "n.d.", "note": "Francoforte, chiusura di martedì 15 dicembre", "why": "Timori per gli investimenti nell'intelligenza artificiale e attesa per le banche centrali.", "story": ""},
+    {"name": "Cac 40", "chg": -1.12, "value": "n.d.", "note": "Parigi, chiusura di martedì 15 dicembre", "why": "", "story": ""},
+    {"name": "Ftse 100", "chg": -1.42, "value": "n.d.", "note": "Londra, chiusura di martedì 15 dicembre", "why": "", "story": ""},
+    {"name": "Nikkei 225", "chg": -0.3, "value": "n.d.", "note": "Tokyo, alle 7:20 di mercoledì 16 dicembre; in apertura -1,35%", "why": "Pesano i timori su tassi alti più a lungo e i dubbi sui rendimenti dell'intelligenza artificiale.", "story": ""},
+    {"name": "Hang Seng", "chg": -0.78, "value": "n.d.", "note": "Hong Kong, chiusura di mercoledì 16 dicembre", "why": "", "story": ""}
    ],
    "note": ""
   },
@@ -102,62 +23,8 @@
    "key": "azioni",
    "label": "Azioni",
    "items": [
-    {
-     "name": "Stellantis",
-     "chg": -6,
-     "value": "2,92 €",
-     "note": "Milano, chiusura di lunedì 14 dicembre",
-     "why": "Il gruppo ferma nove stabilimenti nordamericani nel primo trimestre 2027.",
-     "story": "2026-12-15-us-stellantis-stop-nove-stabilimenti"
-    },
-    {
-     "name": "Ferrari",
-     "chg": -2.8,
-     "value": "369 €",
-     "note": "Milano, chiusura di lunedì 14 dicembre",
-     "why": "Barclays ha abbassato il giudizio e Frédéric Vasseur ha lasciato la guida della scuderia.",
-     "story": ""
-    },
-    {
-     "name": "Amplifon",
-     "chg": 4,
-     "value": "circa 13 €",
-     "note": "Milano, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Pirelli",
-     "chg": 2.5,
-     "value": "n.d.",
-     "note": "Milano, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "UniCredit",
-     "chg": 0.9,
-     "value": "n.d.",
-     "note": "Milano, chiusura di lunedì 14 dicembre",
-     "why": "S&P ha alzato il rating a «A», due livelli sopra quello dell'Italia.",
-     "story": ""
-    },
-    {
-     "name": "Fincantieri",
-     "chg": -2.4,
-     "value": "n.d.",
-     "note": "Milano, chiusura di lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Nvidia",
-     "chg": -3.1,
-     "value": "123,62 $",
-     "note": "New York, chiusura di lunedì 14 dicembre; minimo dal maggio 2025",
-     "why": "Ha azzerato il rialzo seguito al ritorno di Jensen Huang come amministratore delegato.",
-     "story": "2026-12-15-us-nvidia-minimi-oracle-ia"
-    }
+    {"name": "Nvidia", "chg": -3.0, "value": "n.d.", "note": "New York, chiusura di martedì 15 dicembre; oltre -3%, minimo dell'anno", "why": "Il Congresso interroga l'amministratore delegato Jensen Huang.", "story": "2026-12-16-us-nvidia-huang-congresso-minimo-annuo"},
+    {"name": "Oracle", "value": "n.d.", "note": "New York, martedì 15 dicembre; in rialzo dopo i conti", "why": "Nuovi contratti da 42 miliardi di dollari con grandi gestori di cloud.", "story": ""}
    ],
    "note": ""
   },
@@ -165,58 +32,24 @@
    "key": "obbligazioni",
    "label": "Titoli di Stato",
    "items": [
-    {
-     "name": "Spread Btp-Bund",
-     "value": "101 punti",
-     "note": "Chiusura di martedì 15 dicembre; lunedì 102",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Btp 10 anni",
-     "value": "4,12%",
-     "note": "Chiusura di martedì 15 dicembre; lunedì 4,11%",
-     "why": "",
-     "story": ""
-    }
+    {"name": "Spread Btp-Bund", "value": "101 punti", "note": "Chiusura di martedì 15 dicembre; lunedì 102", "why": "", "story": ""},
+    {"name": "Btp 10 anni", "value": "4,12%", "note": "Chiusura di martedì 15 dicembre; lunedì 4,11%", "why": "", "story": ""}
    ],
    "note": "Nessun dato verificato sui rendimenti di Bund e Treasury in questo aggiornamento."
   },
   {
    "key": "valute",
    "label": "Valute",
-   "items": [
-    {
-     "name": "EUR/USD",
-     "chg": -0.3,
-     "value": "1,075",
-     "note": "Lunedì 14 dicembre, a fine seduta europea",
-     "why": "",
-     "story": ""
-    }
-   ],
-   "note": "Nessun dato verificato sulle altre valute in questo aggiornamento."
+   "items": [],
+   "note": "Nessun dato verificato in questo aggiornamento"
   },
   {
    "key": "materie",
    "label": "Materie prime",
    "items": [
-    {
-     "name": "Wti",
-     "value": "circa 78 $",
-     "note": "New York, lunedì 14 dicembre",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Gas TTF",
-     "value": "71,25 €/MWh",
-     "note": "Chiusura di martedì 15 dicembre; lunedì 69,7 €",
-     "why": "Secondo il lancio del mattino pesa anche il timore per il danneggiamento di una nave cisterna.",
-     "story": ""
-    }
+    {"name": "Gas TTF", "value": "71,25 €/MWh", "note": "Chiusura di martedì 15 dicembre; lunedì 69,7 €", "why": "", "story": ""}
    ],
-   "note": "Nessuna quotazione verificata per Brent e oro in questo aggiornamento."
+   "note": "Nessuna quotazione verificata per Brent, Wti e oro in questo aggiornamento."
   },
   {
    "key": "cripto",
@@ -226,65 +59,14 @@
   }
  ],
  "sources": [
-  {
-   "name": "ANSA, Borsa: l'Europa chiude in calo, tra timori per l'Ia e banche centrali (15 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_edb196dd-6514-4813-acb0-3289ba6b60ae.html"
-  },
-  {
-   "name": "ANSA, Borsa: Milano chiude in calo con le banche, scivola Cucinelli (15 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-chiude-in-calo-con-le-banche-scivola-cucinelli_dccb28a4-f4c9-472c-b1b7-d4f0bfa54289.html"
-  },
-  {
-   "name": "ANSA, Lo spread tra Btp e Bund chiude in calo a 101 punti (15 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/lo-spread-tra-btp-e-bund-chiude-in-calo-a-101-punti_4f87f17a-b370-4e2d-bfb8-4e49c215ead6.html"
-  },
-  {
-   "name": "ANSA, Il prezzo del gas sale a 71,25 euro al megawattora (15 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/il-prezzo-del-gas-sale-a-7125-euro-al-megawattora_01e380b9-63a0-43ac-b2b1-910d28887404.html"
-  },
-  {
-   "name": "ANSA, Borsa: Milano amplia il calo, Ftse Mib -1,13% (15 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/borsa-milano-amplia-il-calo-ftse-mib-113_50347786-6f61-4777-ada8-3c5ba945c15d.html"
-  },
-  {
-   "name": "ANSA, I futures su gas risalgono a 71,36 euro (15 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/i-futures-su-gas-risalgono-a-7136-euro_0b36c9ca-a476-41f6-a217-228267bec05d.html"
-  },
-  {
-   "name": "La Nación (Ap), How major US stock indexes fared Monday 12/14/2026",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"
-  },
-  {
-   "name": "ANSA, Borsa: l'Europa piatta con Wall Street, scivolano Stellantis e Ferrari (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-piatta-con-wall-street-scivolano-stellantis-e-ferrari_05da142a-555c-4572-b034-4c86dbc6f668.html"
-  },
-  {
-   "name": "ANSA, Borsa: l'Europa conclude incerta, Londra -0,2% (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-leuropa-conclude-incerta-londra-02_dbb3495e-407f-49e9-a45f-4a16f7c88eb3.html"
-  },
-  {
-   "name": "ANSA, Borsa: Milano chiude in marginale rialzo, Ftse Mib +0,04% (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/borsa-milano-chiude-in-marginale-rialzo-ftse-mib-004_2b7b7bff-1794-49f6-a679-78bca5fe3223.html"
-  },
-  {
-   "name": "ANSA, Lo spread tra Btp e Bund chiude calmo a 102 punti base (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/lo-spread-tra-btp-e-bund-chiude-calmo-a-102-punti-base_ab047460-0ce5-4988-9c8d-3d4b313ecc85.html"
-  },
-  {
-   "name": "ANSA, Il gas scivola (-6%) sotto i 70 euro al Megawattora (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/il-gas-scivola-6-sotto-i-70-euro-al-megawattora_77f973ef-56ab-4b58-b2f9-37c125acebf3.html"
-  },
-  {
-   "name": "ANSA, S&P alza il rating di UniCredit a «A» (14 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/14/sp-alza-il-rating-di-unicredit-a-a-due-livelli-sopra-quello-italiano_f36ecf86-7484-41d6-8b08-d176454f1957.html"
-  },
-  {
-   "name": "ANSA, Borsa: Tokyo, apertura in ribasso (-0,61%) (15 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-tokyo-apertura-in-ribasso-061_f88ca234-c2c7-4734-8857-4ceaa7b0b3f9.html"
-  },
-  {
-   "name": "CNBC, Nvidia stock erases gains since Jensen Huang's return (14 dicembre)",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
-  }
+  {"name": "La Nación (Ap), How major US stock indexes fared Tuesday 12/15/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/"},
+  {"name": "ANSA, Borsa: l'Europa chiude in calo, tra timori per l'Ia e banche centrali (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_edb196dd-6514-4813-acb0-3289ba6b60ae.html"},
+  {"name": "ANSA, Borsa: Milano chiude in calo con le banche, scivola Cucinelli (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/borsa-milano-chiude-in-calo-con-le-banche-scivola-cucinelli_dccb28a4-f4c9-472c-b1b7-d4f0bfa54289.html"},
+  {"name": "ANSA, Lo spread tra Btp e Bund chiude in calo a 101 punti (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/lo-spread-tra-btp-e-bund-chiude-in-calo-a-101-punti_4f87f17a-b370-4e2d-bfb8-4e49c215ead6.html"},
+  {"name": "ANSA, Il prezzo del gas sale a 71,25 euro al megawattora (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/il-prezzo-del-gas-sale-a-7125-euro-al-megawattora_01e380b9-63a0-43ac-b2b1-910d28887404.html"},
+  {"name": "ANSA, Nvidia dimezza la capitalizzazione dai massimi storici (15 dicembre)", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_7443500c-528c-46fb-8c4b-6ba53f0b0aa7.html"},
+  {"name": "Teleborsa, Wall Street in rosso nonostante la tenuta del tech (15 dicembre)", "url": "https://www.teleborsa.it/News/2026/12/15/wall-street-in-rosso-nonostante-la-tenuta-del-tech-col-balzo-di-oracle-dopo-i-conti-221.html"},
+  {"name": "ANSA, Borsa: Tokyo, apertura in ribasso (-1,35%) (16 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_859e03b4-7fbe-410e-a31b-a007c343c0c6.html"},
+  {"name": "Teleborsa, notizie sulle Borse asiatiche del 16 dicembre su borsaitaliana.it", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-16-dicembre-2026-1_2026-12-16_TLB-BIT.html"}
  ]
 }

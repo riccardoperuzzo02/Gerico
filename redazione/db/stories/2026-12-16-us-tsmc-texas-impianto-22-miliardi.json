@@ -1,0 +1,36 @@
+{
+ "title": "Tsmc costruirà in Texas un impianto di microchip da 22,6 miliardi di dollari",
+ "figure": {"value": "22,6 mld $", "label": "l'investimento previsto per l'impianto in Texas"},
+ "section": "tecnologia",
+ "rank": 8,
+ "status": "live",
+ "summary": "Lo ha annunciato il governatore uscente del Texas, Greg Abbott. Secondo documenti depositati dalla società in autunno, l'accordo non è ancora definitivo e dipende dagli sgravi fiscali locali.",
+ "article": "Il produttore taiwanese di microchip Tsmc investirà oltre 22,6 miliardi di dollari in un impianto nel sud-est del Texas. Lo ha annunciato mercoledì 16 dicembre il governatore uscente dello stato, Greg Abbott, in una nota in cui dice che il progetto avrà «un impatto generazionale» e creerà migliaia di posti di lavoro. Secondo Abbott, rafforzerà la sicurezza nazionale e la catena di approvvigionamento interna degli Stati Uniti.\n\nNon ci sono, al momento, dichiarazioni dirette di Tsmc né dell'amministrazione federale. A fine novembre la stampa di settore aveva riferito, citando un documento depositato da una controllata della società presso l'ufficio del controllore dello stato, di un progetto da 22,6 miliardi nella contea di Brazos. L'impianto produrrebbe chip logici con tecnologia a 2 nanometri o più avanzata, per intelligenza artificiale, calcolo ad alte prestazioni e telefoni; la società prevede 757 dipendenti nel 2028 e 2.099 nel 2030.\n\nSecondo quegli stessi documenti, la domanda di sgravi sulle imposte sugli immobili è un fattore decisivo per la scelta. La richiesta non equivale a una decisione definitiva d'investimento: il terreno non risultava ancora acquistato e gli accordi non erano vincolanti. Servono anche le approvazioni del distretto scolastico locale e del governatore. Le fonti indicano come possibile data di completamento il 2031; l'Arizona resta un sito concorrente indicato nel documento.",
+ "facts": [
+  {"text": "Tsmc investirà oltre 22,6 miliardi di dollari in un impianto nel sud-est del Texas.", "who": ["Greg Abbott"]},
+  {"text": "Abbott dice che il progetto creerà migliaia di posti di lavoro e rafforzerà la catena di approvvigionamento americana.", "who": ["Greg Abbott"]},
+  {"text": "L'impianto produrrebbe chip a 2 nanometri o più avanzati.", "who": ["Documenti depositati da Tsmc"]},
+  {"text": "Il progetto dipende da sgravi fiscali locali e da approvazioni non ancora ottenute.", "who": ["Documenti depositati da Tsmc"]}
+ ],
+ "view": "Con certezza si può dire che il governatore ha annunciato l'investimento e che Tsmc non ha ancora commentato. Non si sa se gli sgravi e le approvazioni necessarie siano già arrivati.\n\nPer il settore conta dove sorgono gli impianti di produzione avanzata dei chip. Da guardare: una conferma della società e la decisione sugli sgravi fiscali.",
+ "open": [
+  "Tsmc confermerà l'investimento e con quali tempi?",
+  "Gli sgravi fiscali locali e le approvazioni sono state concessi?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/tsmc-costruira-in-texas-un-maxi-impianto-per-i-microchip-da-226-miliardi_dfa2fba8-dc98-4d56-897b-1ad9c7a5b897.html", "angle": "L'annuncio del governatore Abbott e le sue parole su posti di lavoro e sicurezza nazionale.", "date": "2026-12-16"},
+  {"name": "TrendForce", "kind": "sito specializzato", "country": "Taiwan", "area": "Asia", "url": "https://www.trendforce.com/news/2026/11/24/news-tsmc-reportedly-eyes-us22-6b-fab-for-2nm-and-beyond-in-brazos/", "angle": "Il progetto nella contea di Brazos con tecnologia a 2 nanometri, i dipendenti previsti e il completamento al 2031.", "date": "2026-11-24"}
+ ],
+ "firstSeen": "2026-12-16T07:29:00+01:00",
+ "updated": "2026-12-16T07:29:00+01:00",
+ "change": "",
+ "tags": ["Semiconduttori", "Tsmc", "Stati Uniti"],
+ "themes": [],
+ "places": ["US", "TW"],
+ "city": {"name": "Contea di Brazos", "lat": 30.66, "lon": -96.3},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-16T07:29:00+01:00", "text": "Prima notizia: Tsmc costruirà in Texas un impianto da 22,6 miliardi di dollari."}
+ ]
+}

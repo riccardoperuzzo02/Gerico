@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: tre ricerche (prezzi alla produzione Usa, disoccupazione del Regno Unito, Empire State) hanno dato solo dati di anni passati, niente di oggi. Agenda già completa (15 voci)."
   },
   "lastPublish": {
-    "at": "2026-12-15T18:47:00+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (249 parole); titoli.py: nessun titolo nel database; controlla: 2 cose da sistemare."
+    "at": "2026-12-16T07:31:06+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 13 brevi copiate; riepilogo.py: riepilogo copiato (248 parole); titoli.py: nessun titolo nel database; cancellate 10 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-15T13:21:01+01:00",
+  "lastRun": "2026-12-16T07:30:10+01:00",
   "marketsRun": {
     "at": "2026-12-15T18:46:39+01:00",
     "esito": "Aggiornati Ftse Mib (-1,16%), Dax (-0,85%), Cac 40 (-1,12%), Ftse 100 (-1,42%), spread Btp-Bund (101), Btp 10 anni (4,12%) e gas TTF (71,25), chiusura del 15 dicembre da ANSA. Aex, Smi, Ibex, Bund, euro/dollaro e Brent non trovati; agenda: nessun dato nuovo nelle pagine aperte."
@@ -25,26 +25,31 @@
     "Times of Israel",
     "Domani",
     "Il Sole 24 Ore",
-    "Avvenire"
+    "Avvenire",
+    "Arab News",
+    "Axios",
+    "Money.it",
+    "TrendForce",
+    "La Nación (Ap)"
   ],
   "paesiRun": {
     "at": "2026-12-15T09:52:18+01:00",
     "esito": "US 3 nuove (Comey, Dieci comandamenti, Lisa Cook)/0/3 archiviate (Louisiana, golf, Milwaukee); GB 2 nuove (rapporto Casey, difesa)/0/0; FR 2 nuove (date delle presidenziali, multe a CNews)/0/1 archiviata; DE 2 nuove (diritto di locazione, trattati sui media in Sassonia-Anhalt)/0/1 archiviata; ES 1 nuova (Vox nel passaggio di poteri, prev incontro Sánchez-Feijóo)/0/2 archiviate. Articoli aperti per Usa (CNBC, CBS), Francia (franceinfo, France 24); GB, DE, ES e parte di US da feed con due o tre testate perché Sky, Tagesschau, Spiegel, El Mundo e 20minutos non si aprono."
   },
   "quality": {
-    "articlesDiscarded": 4,
-    "articlesRead": 12,
-    "at": "2026-12-15T13:21:01+01:00",
-    "factsChecked": 0,
-    "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 0,
-    "storiesUpdated": 1
+    "articlesDiscarded": 6,
+    "articlesRead": 42,
+    "at": "2026-12-16T07:30:10+01:00",
+    "factsChecked": 12,
+    "factsCorrected": 1,
+    "storiesArchived": 13,
+    "storiesNew": 13,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 33
+  "storiesLive": 36
 }

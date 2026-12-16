@@ -1,0 +1,40 @@
+{
+ "title": "India: salgono a 18 i morti nella miniera di Chinakuri, soccorsi con l'esercito",
+ "figure": {"value": "18", "label": "i morti accertati nella miniera, secondo i funzionari"},
+ "section": "mondo",
+ "rank": 6,
+ "status": "live",
+ "summary": "Dopo l'esplosione di domenica, i funzionari locali parlano di almeno 18 morti. I soccorritori trovano gas tossici e poca ventilazione e dicono in forma riservata che le possibilità di trovare sopravvissuti sono scarse.",
+ "article": "Sono almeno 18 i minatori morti nella miniera di carbone di Chinakuri, nel Bengala Occidentale, in India, dopo l'esplosione di domenica. Lo dicono i funzionari locali: 17 corpi sono stati recuperati tra martedì sera e mercoledì 16 dicembre, e altri venivano riportati in superficie. Le autorità indicano che almeno 50 persone erano rimaste intrappolate; il giorno dopo l'esplosione parlavano di 48.\n\nLa miniera, la Chinakuri numero 3 vicino ad Asansol, nel bacino di Raniganj, è gestita da Eastern Coalfields, controllata del gruppo pubblico Coal India, con un partner privato. Secondo Ponnambalam S, un funzionario del distretto, i corpi sono in stato di forte decomposizione e sono stati inviati a un ospedale universitario per l'identificazione. I soccorritori affrontano gas tossici, scarsa ventilazione e detriti nei tunnel; secondo gli esperti il monossido di carbonio è oltre 40 volte il limite consentito e alcuni soccorritori si sono sentiti male. In forma riservata, i soccorritori dicono che le possibilità di trovare sopravvissuti sono scarse.\n\nUna squadra dell'esercito si è unita alle ricerche mercoledì. Il capo del governo del Bengala Occidentale, Suvendu Adhikari, dice che è atteso anche un gruppo di esperti dall'Australia. La causa dell'esplosione non è stata resa nota; una prima ipotesi indicava un accumulo di metano.\n\nLe morti nelle miniere indiane sono quasi raddoppiate dal 2022, secondo i dati citati, e un sindacato chiede di porre fine alle miniere gestite da privati, mentre il settore aumenta la capacità.",
+ "facts": [
+  {"text": "Almeno 18 minatori sono morti nella miniera di Chinakuri dopo l'esplosione di domenica.", "who": ["Funzionari locali", "Eastern Coalfields"]},
+  {"text": "Almeno 50 persone erano rimaste intrappolate, secondo le autorità.", "who": ["Autorità del Bengala Occidentale"]},
+  {"text": "Il monossido di carbonio è oltre 40 volte il limite consentito.", "who": ["Esperti"]},
+  {"text": "Una squadra dell'esercito si è unita ai soccorsi.", "who": ["Autorità del Bengala Occidentale"]},
+  {"text": "La causa dell'esplosione non è stata resa nota.", "who": ["Autorità del Bengala Occidentale"]}
+ ],
+ "view": "Il bilancio è provvisorio e può salire. Con certezza si può dire che l'esplosione c'è stata, che ci sono almeno 18 morti e che le condizioni sotto terra rendono i soccorsi molto lenti.\n\nPer capire le responsabilità serviranno la causa accertata e le ispezioni sulla gestione della miniera, due cose che le fonti non indicano ancora. Da guardare: il bilancio finale e l'esito dell'indagine.",
+ "open": [
+  "Quanti minatori mancano ancora all'appello?",
+  "Qual è la causa dell'esplosione?",
+  "Che cosa accerteranno le ispezioni sulla gestione della miniera?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/india-coal-mine-blast-death-toll-rises-to-8-army-joins-rescue-effort", "angle": "Il bilancio di 18 morti, le condizioni dei soccorsi e le dichiarazioni dei funzionari.", "date": "2026-12-16"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/esplosione-in-una-miniera-di-carbone-in-india-due-morti_19186d9b-cda2-4916-83af-9593a22fcf3f.html", "angle": "Il contesto del primo giorno: i 48 intrappolati e i due lavoratori morti dopo il salvataggio.", "date": "2026-12-14"},
+  {"name": "Al Jazeera", "kind": "quotidiano online", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion", "angle": "Il primo giorno: circa quaranta minatori temuti intrappolati.", "date": "2026-12-14"}
+ ],
+ "firstSeen": "2026-12-16T07:29:00+01:00",
+ "updated": "2026-12-16T07:29:00+01:00",
+ "change": "",
+ "tags": ["India", "Miniere", "Incidenti"],
+ "themes": [],
+ "places": ["IN"],
+ "city": {"name": "Chinakuri", "lat": 23.72, "lon": 86.88},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-16T07:29:00+01:00", "text": "Prima notizia: salgono a 18 i morti nella miniera di Chinakuri."}
+ ],
+ "prev": "2026-12-14-in-bengala-miniera-chinakuri-48-intrappolati"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-16-gb-fca-abbandona-schema-risarcimenti-auto",
+  "title": "Regno Unito: l'Fca abbandona lo schema di risarcimenti sui prestiti auto",
+  "figure": {"value": "9,1 mld £", "label": "valore dello schema di risarcimenti abbandonato"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.51, "lon": -0.1},
+  "rank": 201,
+  "summary": "Lo schema da 9,1 miliardi di sterline era pensato per milioni di automobilisti. Ora i pagamenti rischiano di slittare.",
+  "article": "Martedì la Financial Conduct Authority (Fca), l'autorità britannica che vigila sui servizi finanziari, ha annunciato di aver abbandonato lo schema da 9,1 miliardi di sterline pensato per risarcire chi ha ricevuto prestiti per l'auto con condizioni scorrette. L'Fca dice di aver trovato altre incongruenze nei dati usati per calcolare quanto avrebbero dovuto pagare le banche e che non difenderà più i ricorsi presentati contro lo schema.\n\nSono circa 19 milioni i reclami interessati e il risarcimento medio previsto era di circa 829 sterline per ogni contratto giudicato scorretto. Per una parte degli automobilisti il pagamento potrebbe ora arrivare più tardi.\n\nIl passo indietro segue gli errori che l'Fca aveva ammesso a fine novembre nel calcolo dello schema, quando aveva chiesto a Barclays di sospendere le offerte di risarcimento. I critici dell'autorità lo hanno definito un «imbarazzo totale». Non è ancora chiaro quale procedura sostituirà lo schema né quando potranno arrivare i primi pagamenti.",
+  "facts": [
+    {"text": "L'Fca ha abbandonato lo schema da 9,1 miliardi di sterline e non difenderà più i ricorsi contro di esso.", "who": ["Financial Conduct Authority"]},
+    {"text": "Il motivo sono altre incongruenze nei dati usati per calcolare i risarcimenti dovuti dalle banche.", "who": ["Financial Conduct Authority"]},
+    {"text": "I reclami interessati sono circa 19 milioni, con un risarcimento medio stimato di 829 sterline per contratto.", "who": ["Stime riportate dalla stampa britannica"]}
+  ],
+  "view": "Si può dire con certezza che lo schema non esiste più nella forma annunciata e che il motivo è un errore nei dati dell'autorità. Non si sa che cosa lo sostituirà né se gli importi cambieranno.\n\nPer milioni di automobilisti la questione è quando e quanto riceveranno. Da guardare: il nuovo piano dell'Fca, la risposta delle banche e le cause dei clienti.",
+  "open": [
+    "Quale procedura sostituirà lo schema e con quali tempi?",
+    "Gli importi dei risarcimenti cambieranno?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/business/2026/dec/15/uk-motor-finance-compensation-scheme-ditched-fca", "angle": "L'Fca abbandona lo schema dopo le incongruenze nei dati; le critiche di «imbarazzo totale».", "at": "2026-12-15T16:06:15+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994", "angle": "Possibili ritardi nei pagamenti per una parte degli automobilisti.", "at": "2026-12-15T07:31:00+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo", "angle": "Stima di 19 milioni di reclami e risarcimento medio di 829 sterline.", "at": "2026-12-15T16:46:39+00:00"}
+  ],
+  "firstSeen": "2026-12-16T09:49:15+01:00",
+  "updated": "2026-12-16T09:49:15+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-16T09:49:15+01:00", "text": "Prima notizia: l'Fca abbandona lo schema di risarcimenti per i prestiti auto."}
+  ],
+  "tags": ["Regno Unito", "Economia", "Consumatori"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

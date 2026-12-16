@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-16-fr-lecornu-nuove-mozioni-spese-bilancio",
+  "prev": "2026-12-14-fr-lecornu-quattro-mozioni-sfiducia-bilancio",
+  "title": "Francia: la sinistra presenta altre quattro mozioni sulle spese del bilancio",
+  "figure": {"value": "4", "label": "mozioni di sfiducia della sinistra in esame mercoledì"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.32},
+  "rank": 303,
+  "summary": "Anche questa volta il Rn non le voterà. Il governo ha ancora due ricorsi al 49.3 da fare, sui testi nel loro insieme.",
+  "article": "L'Assemblea nazionale esamina da mercoledì mattina alle 9 altre quattro mozioni di sfiducia presentate dalla sinistra contro il governo di Sébastien Lecornu, il primo ministro francese. Riguardano il ricorso all'articolo 49.3 della Costituzione, che fa passare una legge senza voto, sulla parte spese del bilancio dello Stato e di quello della Sicurezza sociale.\n\nLe mozioni hanno pochissime probabilità di essere approvate, perché non dovrebbero avere il sostegno del Rassemblement national, l'estrema destra. Anche l'Udr, il gruppo alleato del Rn, ha annunciato che non voterà la sfiducia, senza per questo approvare il testo.\n\nSe le mozioni cadranno, Lecornu dovrebbe usare altre due volte il 49.3, sull'insieme dei due bilanci. La sinistra ha detto che si opporrà. Le ultime mozioni dovrebbero essere esaminate venerdì.",
+  "facts": [
+    {"text": "Quattro nuove mozioni di sfiducia della sinistra sono in esame mercoledì dalle 9 all'Assemblea nazionale.", "who": ["Assemblea nazionale"]},
+    {"text": "Il Rn non dovrebbe sostenerle, e l'Udr ha annunciato che non voterà la sfiducia.", "who": ["Rassemblement national", "Udr"]},
+    {"text": "Se falliscono, il governo dovrebbe usare il 49.3 altre due volte, sull'insieme dei due bilanci.", "who": ["Governo francese"]},
+    {"text": "Le ultime mozioni dovrebbero essere esaminate venerdì.", "who": ["Assemblea nazionale"]}
+  ],
+  "view": "Si può dire con certezza che le mozioni sono in aula e che senza il Rn la maggioranza richiesta non c'è. Il risultato dei voti non era noto alla stesura.\n\nIl bilancio avanza a ogni passaggio grazie all'astensione dell'estrema destra. Da guardare: i due 49.3 ancora da usare e le mozioni di venerdì.",
+  "open": [
+    "Quanti voti otterranno le mozioni?",
+    "Il Rn manterrà la sua posizione sui prossimi 49.3?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html", "angle": "Le quattro mozioni, la posizione di Rn e Udr e i prossimi 49.3.", "at": "2026-12-16T06:33:59+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-apres-sa-condamnation_6821351_823448.html", "angle": "Le mozioni riguardano la parte spese del bilancio dello Stato e della Sicurezza sociale.", "at": "2026-12-16T05:13:29+00:00"}
+  ],
+  "firstSeen": "2026-12-16T09:49:15+01:00",
+  "updated": "2026-12-16T09:49:15+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-16T09:49:15+01:00", "text": "Prima notizia: altre quattro mozioni di sfiducia sulle spese del bilancio."}
+  ],
+  "tags": ["Francia", "Conti pubblici", "Parlamento"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

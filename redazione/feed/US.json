@@ -1,20 +1,230 @@
 {
  "code": "US",
- "asOf": "2026-12-17T13:17:34+00:00",
+ "asOf": "2026-12-17T15:17:42+00:00",
  "items": [
   {
+   "source": "New York Times",
+   "title": "U.S. Population Grows at Lowest Rate in History, Census Numbers Show",
+   "desc": "The low number was fueled by a plunge in immigration. For the first time since the 1930s, more people left the country than arrived.",
+   "url": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
+   "at": "2026-12-17T15:15:15+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Watch Live: Lutnick testifies at Senate hearing on Nvidia scandal",
+   "desc": "Both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
+   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+   "at": "2026-12-17T15:12:36+00:00"
+  },
+  {
    "source": "CNBC",
-   "title": "European Central Bank follows Fed with interest rate hike",
+   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "desc": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+   "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+   "at": "2026-12-17T15:11:08+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Here’s the latest.",
    "desc": "",
+   "url": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest",
+   "at": "2026-12-17T15:09:57+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "desc": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "at": "2026-12-17T13:15:41+00:00"
+   "at": "2026-12-17T15:09:51+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "How to prevent a Christmas tree fire in your home",
+   "desc": "A Christmas tree can add some holiday joy to a home, but in rare instances, it can also catch fire. Kris Van Cleave shares fire safety tips.",
+   "url": "https://www.cbsnews.com/video/how-to-prevent-a-christmas-tree-fire-in-your-home/",
+   "at": "2026-12-17T15:07:29+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+   "desc": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+   "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+   "at": "2026-12-17T15:04:28+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+   "desc": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+   "at": "2026-12-17T15:03:36+00:00"
   },
   {
    "source": "CNBC",
    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
    "desc": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
    "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "at": "2026-12-17T13:11:58+00:00"
+   "at": "2026-12-17T15:02:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+   "desc": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+   "at": "2026-12-17T15:00:04+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Report lays out final minutes before plane's fatal nosedive",
+   "desc": "The National Transportation Safety Board released a preliminary report on the deadly Learjet plane crash in Florida.",
+   "url": "https://www.cbsnews.com/video/report-lays-out-final-minutes-before-planes-fatal-nosedive/",
+   "at": "2026-12-17T14:53:57+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "desc": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "at": "2026-12-17T14:39:23+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+   "desc": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+   "at": "2026-12-17T14:35:00+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Letitia James probing Nvidia over Jensen Huang, Megaspeed",
+   "desc": "The AG's office subpoenaed Nvidia in November for documents that could help determine what the company knew about Huang's actions.",
+   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
+   "at": "2026-12-17T14:34:29+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "desc": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "at": "2026-12-17T14:32:08+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "desc": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+   "at": "2026-12-17T14:30:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+   "desc": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
+   "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+   "at": "2026-12-17T14:25:44+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Google to pay $1 billion over kids' privacy, offer AI-free search",
+   "desc": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
+   "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+   "at": "2026-12-17T14:21:51+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Pilot of missing NH plane believed to have left country",
+   "desc": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+   "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+   "at": "2026-12-17T14:17:32+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What’s in the Epstein Bill Trump Vetoed?",
+   "desc": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html",
+   "at": "2026-12-17T14:15:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
+   "desc": "CNBC is launching the Inside Wealth Calendar — your guide to the most intriguing events on the global wealth circuit in 2027.",
+   "url": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
+   "at": "2026-12-17T14:11:33+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Proptech funding falls in 2026, but construction is a clear winner",
+   "desc": "Venture capital investment in property technology fell sharply in 2026, but construction tech attracted funding support.",
+   "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+   "at": "2026-12-17T14:04:29+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+   "desc": "Nvidia is up big premarket, and Micron reports earnings tonight.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "at": "2026-12-17T14:04:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+   "desc": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "at": "2026-12-17T13:53:21+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "desc": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "at": "2026-12-17T13:51:23+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
+   "desc": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
+   "at": "2026-12-17T13:47:30+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "desc": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+   "at": "2026-12-17T13:46:42+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Trump expected to meet with new Israeli prime minister, sources say",
+   "desc": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+   "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+   "at": "2026-12-17T13:45:39+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+   "desc": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+   "at": "2026-12-17T13:35:41+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+   "desc": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+   "at": "2026-12-17T13:34:55+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "desc": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "at": "2026-12-17T13:27:23+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+   "desc": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "at": "2026-12-17T13:22:18+00:00"
   },
   {
    "source": "CBS News",
@@ -24,60 +234,11 @@
    "at": "2026-12-17T13:10:36+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-   "desc": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-   "at": "2026-12-17T13:06:30+00:00"
-  },
-  {
    "source": "CNBC",
-   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-   "desc": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "at": "2026-12-17T13:06:02+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
-   "desc": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.",
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-   "at": "2026-12-17T13:00:21+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "New York City Council votes on delivery bill Amazon has fought for months",
-   "desc": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "at": "2026-12-17T12:54:45+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-   "desc": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
-   "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-   "at": "2026-12-17T12:49:14+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-   "desc": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "at": "2026-12-17T12:48:31+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
-   "desc": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-   "at": "2026-12-17T12:45:58+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Pilot of missing NH plane believed to have left country",
-   "desc": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-   "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
-   "at": "2026-12-17T12:28:08+00:00"
+   "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+   "desc": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
+   "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+   "at": "2026-12-17T12:55:01+00:00"
   },
   {
    "source": "CNBC",
@@ -102,23 +263,9 @@
   },
   {
    "source": "CNBC",
-   "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-   "desc": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "at": "2026-12-17T12:00:01+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
    "desc": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
    "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "at": "2026-12-17T12:00:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-   "desc": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
-   "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
    "at": "2026-12-17T12:00:01+00:00"
   },
   {
@@ -143,13 +290,6 @@
    "at": "2026-12-17T11:08:12+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Howard Lutnick to testify at Senate hearing on Nvidia chip scandal",
-   "desc": "As lawmakers probe Nvidia, both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
-   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-   "at": "2026-12-17T11:00:03+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
    "desc": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
@@ -172,31 +312,10 @@
   },
   {
    "source": "New York Times",
-   "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
-   "desc": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.",
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
-   "at": "2026-12-17T10:04:24+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Is a Gun Control Law Making This Synagogue Less Safe?",
    "desc": "At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a new county law was passed.",
    "url": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
    "at": "2026-12-17T10:03:11+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-   "desc": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-   "at": "2026-12-17T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "How the head of the federal prison system is trying to fix a staffing crisis",
-   "desc": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-   "at": "2026-12-17T10:00:00+00:00"
   },
   {
    "source": "NPR",
@@ -214,6 +333,20 @@
   },
   {
    "source": "NPR",
+   "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
+   "desc": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+   "at": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+   "desc": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+   "at": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
    "title": "Morning news brief",
    "desc": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case.",
    "url": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
@@ -225,13 +358,6 @@
    "desc": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
    "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "at": "2026-12-17T08:56:23+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-   "desc": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-   "at": "2026-12-17T08:37:04+00:00"
   },
   {
    "source": "CNBC",
@@ -259,21 +385,7 @@
    "title": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
    "desc": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
    "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
-   "at": "2026-12-17T07:34:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-   "desc": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
-   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-   "at": "2026-12-17T07:29:23+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-   "desc": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
-   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
-   "at": "2026-12-17T05:52:57+00:00"
+   "at": "2026-12-17T07:34:01+00:00"
   },
   {
    "source": "NPR",
@@ -283,32 +395,11 @@
    "at": "2026-12-17T05:26:09+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "desc": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "at": "2026-12-17T05:07:40+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "desc": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "at": "2026-12-17T03:52:12+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "House passes aviation safety bill nearly 2 years after midair crash",
    "desc": "The ROTOR Act aims to address systemic aviation safety issues that were spotlighted as a result of the 2025 midair collision between an Army helicopter and American Airlines jet.",
    "url": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
    "at": "2026-12-17T03:47:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-   "desc": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
-   "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-   "at": "2026-12-17T03:40:41+00:00"
   },
   {
    "source": "New York Times",
@@ -340,24 +431,10 @@
   },
   {
    "source": "CNBC",
-   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-   "desc": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-   "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-   "at": "2026-12-17T01:34:16+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
    "desc": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
    "at": "2026-12-17T01:22:57+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-   "desc": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
-   "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-   "at": "2026-12-17T01:14:18+00:00"
   },
   {
    "source": "CBS News",
@@ -507,13 +584,6 @@
    "at": "2026-12-16T22:11:21+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-   "desc": "The pullback comes as Starbucks CEO Brian Niccol is increasingly confident about the company's trajectory after more than two years at the helm",
-   "url": "https://www.cnbc.com/investingclub/2026/12/16/cramer-starbucks-is-a-buy-as-shares-slide-and-business-momentum-builds.html",
-   "at": "2026-12-16T22:08:35+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "12/16: The Takeout with Major Garrett",
    "desc": "New New York Times report on Jensen Huang's affairs; last day for Trump to sign new Epstein files bill.",
@@ -561,76 +631,6 @@
    "desc": "A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.",
    "url": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
    "at": "2026-12-16T20:52:12+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "4 states sue AI companies to halt \"high-risk AI models\"",
-   "desc": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
-   "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
-   "at": "2026-12-16T20:44:29+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
-   "desc": "Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.",
-   "url": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
-   "at": "2026-12-16T20:39:23+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "National Park Service will allow guns in public areas",
-   "desc": "Gun owners can now legally carry their firearms into public facilities at national parks, as long as the parks are located in areas where state and local laws would allow it.",
-   "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/",
-   "at": "2026-12-16T20:20:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-   "desc": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
-   "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-   "at": "2026-12-16T19:40:34+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Woman fired over Charlie Kirk posts reaches $400K settlement",
-   "desc": "Pam Owens, 79, was among many people who lost their jobs or faced other backlash due to comments or posts they made in the wake of Kirk's death.",
-   "url": "https://www.cbsnews.com/news/tennessee-woman-fired-charlie-kirk-posts-settlement/",
-   "at": "2026-12-16T19:39:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Could AI Break The Internet?",
-   "desc": "This month, the NSA and some of the biggest tech companies in the world warned that advances in AI could threaten the cryptography that protects everything from our bank accounts to our text messages. At the same time, a wave of hacks has hit state agencies, airports, and major companies. Ian Miers, computer science professor at University of Maryland, separates what AI is really capable of when it comes to cryptography, and whether you should take cash out, stock the basement, or just hope the wrong people don't panic.",
-   "url": "https://www.cbsnews.com/video/could-ai-break-internet/",
-   "at": "2026-12-16T19:00:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Google to pay $1 billion over kids' privacy, offer AI-free search",
-   "desc": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
-   "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
-   "at": "2026-12-16T18:32:56+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Letitia James probing Nvidia over Jensen Huang, Megaspeed",
-   "desc": "The AG's office subpoenaed Nvidia in November for documents that could help determine what the company knew about Huang's actions.",
-   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
-   "at": "2026-12-16T18:16:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-   "desc": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
-   "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-   "at": "2026-12-16T17:57:28+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
-   "desc": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
-   "at": "2026-12-16T17:32:11+00:00"
   }
  ]
 }

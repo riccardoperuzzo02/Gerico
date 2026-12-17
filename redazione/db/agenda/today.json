@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "asOf": "2026-12-17T12:11:00+01:00",
+ "asOf": "2026-12-17T15:41:25+01:00",
  "items": [
   {
    "time": "01:30",
@@ -89,7 +89,7 @@
    "event": "Bce, decisione sui tassi (rifinanziamento principale)",
    "expected": "2,90%",
    "previous": "2,65%",
-   "actual": "",
+   "actual": "2,90%",
    "impact": "alto"
   },
   {
@@ -167,6 +167,10 @@
   {
    "name": "Forex Factory, calendario della settimana",
    "url": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "name": "Ansa, la Bce alza i tassi di un quarto di punto al 2,75%",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html"
   }
  ]
 }

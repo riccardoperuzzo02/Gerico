@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-17-gb-bbc-canone-universale-150-sterline",
+  "title": "Regno Unito: il governo propone 150 sterline a famiglia per finanziare la Bbc",
+  "figure": {"value": "£150", "label": "all'anno per famiglia dal 2028, contro le 180 sterline di oggi"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.51, "lon": -0.13},
+  "rank": 201,
+  "summary": "Il canone attuale da 180 sterline sarebbe sostituito da una «licenza nazionale» pagata da tutte le famiglie. Prevista una tariffa ridotta per le più povere.",
+  "article": "Il governo britannico ha presentato un libro bianco sul futuro della Bbc che sostituisce l'attuale canone con una «licenza nazionale per i media», pagata da ogni famiglia: 150 sterline all'anno dal 2028. Lo ha detto la ministra della Cultura, Lisa Nandy. Oggi il canone costa 180 sterline e lo pagano 23 milioni di famiglie. Sarebbe il primo taglio nella storia della tariffa.\n\nNandy ha detto che le famiglie più povere pagherebbero 100 sterline. Con l'eccezione del presidente, nominato dal governo, la Bbc non avrebbe più membri del consiglio di nomina politica. Il documento prevede anche di spostare la sede centrale fuori da Londra e un obiettivo di efficienza per dimostrare il valore della spesa.\n\nIl primo ministro, Andy Burnham, ha detto di volere stipendi più bassi per alcuni dirigenti e conduttori della Bbc, senza che l'azienda rinunci ai programmi di grande richiamo. Il direttore generale, Matt Brittin, ha accolto con favore il piano e ha detto che la Bbc deve «reinventare» il modo in cui serve il pubblico. Secondo le notizie di stampa, l'azienda non ha partecipato alle ultime discussioni e sta ancora calcolando se il nuovo sistema le convenga.\n\nI dettagli della riforma e i passaggi in Parlamento non sono ancora noti.",
+  "facts": [
+    {"text": "Dal 2028 ogni famiglia pagherebbe 150 sterline all'anno, contro le 180 del canone attuale pagato da 23 milioni di famiglie.", "who": ["Lisa Nandy, ministra della Cultura"]},
+    {"text": "Le famiglie più povere pagherebbero 100 sterline.", "who": ["Lisa Nandy, ministra della Cultura"]},
+    {"text": "Il libro bianco prevede di spostare la sede della Bbc fuori da Londra e di togliere i membri del consiglio di nomina politica, tranne il presidente.", "who": ["Governo britannico"]},
+    {"text": "Il direttore generale della Bbc, Matt Brittin, ha accolto con favore il piano.", "who": ["Matt Brittin, direttore generale della Bbc"]}
+  ],
+  "view": "Si può dire con certezza che il governo ha proposto un nuovo modello di finanziamento con una tariffa più bassa e uguale per tutti. Non si sa ancora quanto incasserebbe la Bbc e come verrebbe applicato.\n\nLa proposta cambia chi paga e come, e tocca la governance dell'azienda. Da guardare: i calcoli della Bbc sulle entrate, la legge necessaria e le reazioni dell'opposizione.",
+  "open": [
+    "Quanto incasserebbe la Bbc rispetto a oggi?",
+    "Chi sarà esentato dalla licenza?",
+    "Con quali tempi arriverà la legge in Parlamento?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee", "angle": "La licenza da 150 sterline dal 2028 e le stime ancora in corso dentro la Bbc.", "at": "2026-12-16T18:42:04+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko", "angle": "Il piano illustrato dalla ministra e il commento del direttore generale Brittin.", "at": "2026-12-16T21:27:42+00:00"}
+  ],
+  "firstSeen": "2026-12-17T09:49:00+01:00",
+  "updated": "2026-12-17T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-17T09:49:00+01:00", "text": "Prima notizia: il governo propone una licenza da 150 sterline a famiglia per la Bbc."}
+  ],
+  "tags": ["Regno Unito", "Media", "Governo"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

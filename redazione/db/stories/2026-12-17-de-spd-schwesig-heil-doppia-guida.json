@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-17-de-spd-schwesig-heil-doppia-guida",
+  "title": "Germania: la Spd propone Schwesig e Heil come co-presidenti",
+  "figure": {"value": "Metà gennaio", "label": "il congresso della Spd decide sulla nuova guida"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.38},
+  "rank": 401,
+  "prev": "2026-12-16-de-spd-presidio-cerca-co-presidente-merz-klingbeil",
+  "summary": "Il congresso del partito decide a metà gennaio. Nella Cdu-Csu c'è chi teme più scontri nel governo.",
+  "article": "La presidenza e la direzione della Spd, il partito socialdemocratico tedesco, hanno nominato all'unanimità Hubertus Heil, ex ministro del Lavoro, come co-presidente accanto a Manuela Schwesig, la presidente del Land del Meclemburgo-Pomerania Anteriore. Lo riferiscono i resoconti sulla riunione di mercoledì sera. L'ultima parola spetta a un congresso federale del partito, a metà gennaio.\n\nSecondo le anticipazioni sul documento che Schwesig porterà al congresso, il programma prevede misure contro il caro vita, due anni senza obblighi di rendicontazione per le imprese e un'offerta di collaborazione ai partiti dell'Unione. Nel partito conservatore del cancelliere Friedrich Merz, la Cdu, e nella sua alleata bavarese, la Csu, si prevedono più contrasti. Qualcuno, secondo i resoconti, giudica possibile anche la rottura della coalizione.\n\nLa economista Monika Schnitzer, membro del consiglio dei «saggi» dell'economia, ha detto che con il cambio al vertice della Spd una grande riforma delle pensioni diventa meno probabile. Ha avvertito del rischio che la coalizione non regga.\n\nIl nuovo vertice non è ancora eletto e il suo peso nel governo si vedrà solo dopo il congresso.",
+  "facts": [
+    {"text": "Presidenza e direzione della Spd hanno nominato Hubertus Heil all'unanimità come co-presidente accanto a Manuela Schwesig.", "who": ["Spd"]},
+    {"text": "Il congresso federale della Spd decide sulla nuova guida a metà gennaio.", "who": ["Spd"]},
+    {"text": "La bozza del programma di Schwesig prevede due anni senza obblighi di rendicontazione per le imprese.", "who": ["Bozza del documento del partito"]},
+    {"text": "Monika Schnitzer, economista del consiglio dei saggi, dice che una grande riforma delle pensioni è meno probabile.", "who": ["Monika Schnitzer"]}
+  ],
+  "view": "Si può dire con certezza che la Spd ha scelto la coppia da proporre e che il voto del congresso è a metà gennaio. Le previsioni sulla tenuta della coalizione sono opinioni, non fatti.\n\nLa guida del partito di governo cambia mentre sono aperti i dossier su pensioni e conti. Da guardare: il programma che sarà votato, la risposta di Merz e le prime mosse della nuova direzione.",
+  "open": [
+    "Il congresso confermerà la coppia a metà gennaio?",
+    "Che posizione prenderà il governo di Merz sul programma della Spd?",
+    "La riforma delle pensioni verrà rinviata?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html", "angle": "La nomina all'unanimità di Heil e la data del congresso.", "at": "2026-12-16T21:37:14+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-wie-gefaehrlich-die-designierte-spd-chefin-fuer-die-koalition-ist-a-3a26aecc-62c0-4c66-804f-00e820ce68b3", "angle": "Le preoccupazioni nell'Unione, che prevede più scontri e non esclude la rottura.", "at": "2026-12-17T07:02:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/monika-schnitzer-wirtschaftsweise-rentenreform-spd-manuela-schwesig", "angle": "Il giudizio di Schnitzer sulla riforma delle pensioni.", "at": "2026-12-17T04:34:57+00:00"}
+  ],
+  "firstSeen": "2026-12-17T09:49:00+01:00",
+  "updated": "2026-12-17T09:49:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-17T09:49:00+01:00", "text": "Prima notizia: la Spd propone Schwesig e Heil come nuova guida del partito."}
+  ],
+  "tags": ["Germania", "Spd", "Coalizione"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

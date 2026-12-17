@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: due ricerche (vendite al dettaglio Usa, inflazione del Regno Unito) hanno dato solo dati di mesi passati, niente di oggi. Agenda già completa (16 voci)."
   },
   "lastPublish": {
-    "at": "2026-12-16T18:47:04+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (248 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-17T07:27:05+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (243 parole); titoli.py: nessun titolo nel database; cancellate 7 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-16T13:23:00+01:00",
+  "lastRun": "2026-12-17T07:26:00+01:00",
   "marketsRun": {
     "at": "2026-12-16T18:46:41+01:00",
     "esito": "Aggiornati Ftse Mib (-0,87%), Dax (-1,27%), Cac 40 (-1,37%), Ftse 100 (-1,02%), spread Btp-Bund (103), Btp 10 anni (4,13%) e gas TTF (67,74), chiusura del 16 dicembre da ANSA. Aex, Smi, Bund, euro/dollaro e Brent non trovati; agenda: nessun dato nuovo nelle pagine aperte."
@@ -37,19 +37,19 @@
     "esito": "US 1 nuova (Pretti, agente accusato)/0/1 archiviata; GB 1 nuova (Fca abbandona lo schema sui prestiti auto)/0/2 archiviate; FR 2 nuove (Le Pen in Cassazione, nuove mozioni su Lecornu con prev)/0/1 archiviata; DE 1 nuova (Spd co-presidente, prev)/0/1 archiviata; ES 1 nuova (caso Kitchen)/0/0. Articoli aperti solo per US (CBS, CNBC) e FR (franceinfo); GB, DE, ES da feed con due o tre testate perché Sky, Guardian, Tagesschau, El Mundo e 20minutos non si aprono."
   },
   "quality": {
-    "articlesDiscarded": 2,
-    "articlesRead": 24,
-    "at": "2026-12-16T13:23:00+01:00",
-    "factsChecked": 4,
-    "factsCorrected": 1,
-    "storiesArchived": 0,
-    "storiesNew": 2,
-    "storiesUpdated": 1
+    "articlesDiscarded": 3,
+    "articlesRead": 28,
+    "at": "2026-12-17T07:26:00+01:00",
+    "factsChecked": 6,
+    "factsCorrected": 0,
+    "storiesArchived": 9,
+    "storiesNew": 4,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 39
+  "storiesLive": 34
 }

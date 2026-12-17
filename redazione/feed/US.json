@@ -1,7 +1,140 @@
 {
  "code": "US",
- "asOf": "2026-12-17T11:17:39+00:00",
+ "asOf": "2026-12-17T13:17:34+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "European Central Bank follows Fed with interest rate hike",
+   "desc": "",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "at": "2026-12-17T13:15:41+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "desc": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+   "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "at": "2026-12-17T13:11:58+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Key hearing set for man who was on brink of execution 3 times",
+   "desc": "Richard Glossip received nine separate execution dates and three \"last meals\" in Oklahoma before his murder conviction was thrown out in 2025.",
+   "url": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/",
+   "at": "2026-12-17T13:10:36+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "desc": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+   "at": "2026-12-17T13:06:30+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "desc": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "at": "2026-12-17T13:06:02+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
+   "desc": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+   "at": "2026-12-17T13:00:21+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "desc": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "at": "2026-12-17T12:54:45+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+   "desc": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+   "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+   "at": "2026-12-17T12:49:14+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+   "desc": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "at": "2026-12-17T12:48:31+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+   "desc": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+   "at": "2026-12-17T12:45:58+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Pilot of missing NH plane believed to have left country",
+   "desc": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+   "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+   "at": "2026-12-17T12:28:08+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+   "desc": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+   "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "at": "2026-12-17T12:17:23+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+   "desc": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+   "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+   "at": "2026-12-17T12:13:24+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
+   "desc": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
+   "url": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
+   "at": "2026-12-17T12:10:27+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+   "desc": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+   "at": "2026-12-17T12:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+   "desc": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+   "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+   "at": "2026-12-17T12:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "desc": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "at": "2026-12-17T12:00:01+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "How to stop trying to fix yourself and unlock contentment",
+   "desc": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+   "at": "2026-12-17T12:00:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+   "desc": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+   "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+   "at": "2026-12-17T11:40:02+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
@@ -10,32 +143,11 @@
    "at": "2026-12-17T11:08:12+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
-   "desc": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-   "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-   "at": "2026-12-17T11:05:28+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Howard Lutnick to testify at Senate hearing on Nvidia chip scandal",
    "desc": "As lawmakers probe Nvidia, both Democrats and Republicans on the Senate Banking Committee are expected to grill Commerce Secretary Howard Lutnick.",
    "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
    "at": "2026-12-17T11:00:03+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "New York City Council votes on delivery bill Amazon has fought for months",
-   "desc": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "at": "2026-12-17T11:00:01+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-   "desc": "Sen. Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China.",
-   "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-   "at": "2026-12-17T10:57:12+00:00"
   },
   {
    "source": "CNBC",
@@ -50,20 +162,6 @@
    "desc": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
    "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
    "at": "2026-12-17T10:22:33+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-   "desc": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-   "at": "2026-12-17T10:13:08+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-   "desc": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
-   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "at": "2026-12-17T10:07:29+00:00"
   },
   {
    "source": "NPR",
@@ -81,30 +179,16 @@
   },
   {
    "source": "New York Times",
-   "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
-   "desc": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
-   "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-   "at": "2026-12-17T10:03:13+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Is a Gun Control Law Making This Synagogue Less Safe?",
    "desc": "At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a new county law was passed.",
    "url": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
    "at": "2026-12-17T10:03:11+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
-   "desc": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
-   "url": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
-   "at": "2026-12-17T10:00:09+00:00"
-  },
-  {
    "source": "NPR",
-   "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-   "desc": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+   "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+   "desc": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
    "at": "2026-12-17T10:00:00+00:00"
   },
   {
@@ -116,16 +200,16 @@
   },
   {
    "source": "NPR",
-   "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
-   "desc": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+   "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+   "desc": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
    "at": "2026-12-17T10:00:00+00:00"
   },
   {
    "source": "NPR",
-   "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
-   "desc": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+   "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+   "desc": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
    "at": "2026-12-17T10:00:00+00:00"
   },
   {
@@ -234,13 +318,6 @@
    "at": "2026-12-17T03:35:06+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Pilot of missing NH plane believed to have left country",
-   "desc": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
-   "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
-   "at": "2026-12-17T02:31:19+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
    "desc": "The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.",
@@ -263,13 +340,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "desc": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-   "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "at": "2026-12-17T01:39:29+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
    "desc": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
    "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
@@ -284,13 +354,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-   "desc": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
-   "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
-   "at": "2026-12-17T01:16:01+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
    "desc": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
    "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
@@ -302,13 +365,6 @@
    "desc": "Minnesota Vikings wide receiver Justin Jefferson hosted a fashion show at the Fairview Masonic Children’s University Hospital in Minneapolis. Tony Dokoupil has the story.",
    "url": "https://www.cbsnews.com/video/vikings-star-justin-jefferson-hosts-fashion-show-at-minneapolis-childrens-hospital/",
    "at": "2026-12-17T00:59:58+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-   "desc": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-   "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "at": "2026-12-17T00:52:38+00:00"
   },
   {
    "source": "New York Times",
@@ -423,27 +479,6 @@
    "at": "2026-12-16T23:14:02+00:00"
   },
   {
-   "source": "NPR",
-   "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-   "desc": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-   "at": "2026-12-16T22:57:06+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-   "desc": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-   "at": "2026-12-16T22:52:15+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-   "desc": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
-   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-   "at": "2026-12-16T22:45:46+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Alaska closes probe into 2 Dan Sullivans, finding no evidence of crime",
    "desc": "Alaska law enforcement officials found no evidence of criminal wrongdoing after a weekslong investigation into how two people with the same name ended up on the ballot in the state's Senate election.",
@@ -514,13 +549,6 @@
    "at": "2026-12-16T21:10:11+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-   "desc": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
-   "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
-   "at": "2026-12-16T21:00:15+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
    "desc": "Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.",
@@ -570,13 +598,6 @@
    "at": "2026-12-16T19:39:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-   "desc": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
-   "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-   "at": "2026-12-16T19:02:28+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Could AI Break The Internet?",
    "desc": "This month, the NSA and some of the biggest tech companies in the world warned that advances in AI could threaten the cryptography that protects everything from our bank accounts to our text messages. At the same time, a wave of hacks has hit state agencies, airports, and major companies. Ian Miers, computer science professor at University of Maryland, separates what AI is really capable of when it comes to cryptography, and whether you should take cash out, stock the basement, or just hope the wrong people don't panic.",
@@ -605,32 +626,11 @@
    "at": "2026-12-16T17:57:28+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Supreme Court won't intervene in fight over transgender athlete policy",
-   "desc": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
-   "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
-   "at": "2026-12-16T17:53:05+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
    "desc": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.",
    "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
    "at": "2026-12-16T17:32:11+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
-   "desc": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits and individuals.",
-   "url": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/",
-   "at": "2026-12-16T17:24:03+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
-   "desc": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-   "at": "2026-12-16T17:13:29+00:00"
   }
  ]
 }

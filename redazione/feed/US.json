@@ -1,20 +1,62 @@
 {
  "code": "US",
- "asOf": "2026-12-17T07:17:37+00:00",
+ "asOf": "2026-12-17T09:17:35+00:00",
  "items": [
   {
-   "source": "New York Times",
-   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-   "desc": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-   "at": "2026-12-17T07:02:55+00:00"
+   "source": "CNBC",
+   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "desc": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+   "at": "2026-12-17T08:56:23+00:00"
   },
   {
    "source": "New York Times",
    "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
    "desc": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
    "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-   "at": "2026-12-17T06:38:15+00:00"
+   "at": "2026-12-17T08:37:04+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+   "desc": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+   "at": "2026-12-17T08:03:11+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "desc": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+   "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "at": "2026-12-17T08:01:06+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
+   "desc": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+   "at": "2026-12-17T07:40:31+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
+   "desc": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+   "at": "2026-12-17T07:37:53+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
+   "desc": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
+   "at": "2026-12-17T07:34:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+   "desc": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "at": "2026-12-17T07:29:23+00:00"
   },
   {
    "source": "CNBC",
@@ -43,27 +85,6 @@
    "desc": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
    "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
    "at": "2026-12-17T05:07:40+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Congress Passes Sweeping Bill to Prevent Midair Collisions",
-   "desc": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
-   "at": "2026-12-17T04:40:58+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
-   "desc": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
-   "at": "2026-12-17T04:37:24+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
-   "desc": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-   "at": "2026-12-17T04:31:15+00:00"
   },
   {
    "source": "CNBC",
@@ -500,13 +521,6 @@
    "at": "2026-12-16T19:39:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-   "desc": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-   "at": "2026-12-16T19:15:44+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Could AI Break The Internet?",
    "desc": "This month, the NSA and some of the biggest tech companies in the world warned that advances in AI could threaten the cryptography that protects everything from our bank accounts to our text messages. At the same time, a wave of hacks has hit state agencies, airports, and major companies. Ian Miers, computer science professor at University of Maryland, separates what AI is really capable of when it comes to cryptography, and whether you should take cash out, stock the basement, or just hope the wrong people don't panic.",
@@ -519,13 +533,6 @@
    "desc": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
    "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
    "at": "2026-12-16T18:37:36+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-   "desc": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-   "at": "2026-12-16T18:35:10+00:00"
   },
   {
    "source": "CBS News",
@@ -591,13 +598,6 @@
    "at": "2026-12-16T16:45:02+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-   "desc": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
-   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-   "at": "2026-12-16T16:39:42+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Long-lost ship found fully intact nearly 150 years later in Lake Superior",
    "desc": "A long-lost ship from 1880 was found in \"remarkably good condition\" on Lake Superior, the Great Lakes Shipwreck Historical Society (GLSHS) announced Wednesday, closing a nearly 150-year-old mystery.",
@@ -619,18 +619,18 @@
    "at": "2026-12-16T15:27:07+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "China’s Glowing Review of the Trump-Xi Dinner Masks a Complicated Reality",
-   "desc": "Beijing’s statement lauded the relationship between the leaders and did not mention A.I. or chip sales. The White House has not released its own read-out of the dinner.",
-   "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html",
-   "at": "2026-12-16T14:06:03+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "What does 2027 hold for the economy? Experts predict 6 key issues.",
    "desc": "The economy kept growing in 2026, but many Americans weren't feeling it. Here's what consumers, businesses and investors can expect in 2027.",
    "url": "https://www.cbsnews.com/news/us-economy-2027-outlook-inflation-jobs-housing/",
    "at": "2026-12-16T13:20:18+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "desc": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "at": "2026-12-16T12:55:28+00:00"
   }
  ]
 }

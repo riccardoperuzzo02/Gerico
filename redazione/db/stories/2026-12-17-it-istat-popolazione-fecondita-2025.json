@@ -1,0 +1,36 @@
+{
+ "title": "Istat: la popolazione scende a 58,9 milioni, 1,14 figli per donna",
+ "section": "italia",
+ "rank": 21,
+ "status": "live",
+ "summary": "Nel 2025 le nascite sono state 355.772 e i decessi 653.950. I flussi dall'estero compensano in gran parte il calo naturale.",
+ "article": "Secondo i dati dell'Istat sul 2025, al 31 dicembre i residenti in Italia erano 58.907.354, 36.110 in meno rispetto a un anno prima. Il numero di figli per donna è sceso a 1,14 dall'1,18 del 2024, il valore più basso mai registrato.\n\nLe nascite sono state 355.772, in calo del 3,8% sul 2024, contro 653.950 decessi: il saldo naturale è di circa meno 298 mila persone. Il saldo migratorio con l'estero è positivo per 303.223, con 463.178 arrivi (più 2,6%) e 159.955 partenze (meno 15,3%).\n\nL'età media è di 47,1 anni. Gli over 65 sono il 25,2% della popolazione e gli under 14 l'11,6%. La speranza di vita alla nascita è di 81,8 anni per gli uomini e 85,7 per le donne. Gli stranieri residenti sono 5.491.167, il 9,3% del totale.\n\nLa popolazione cresce solo nel Nord-Ovest (più 1,3 per mille) e nel Nord-Est (più 0,9), mentre il Sud cala del 3,1 per mille. Perdono abitanti 4.631 Comuni, il 58,6% del totale.",
+ "facts": [
+  {"text": "I residenti al 31 dicembre 2025 erano 58.907.354, 36.110 in meno rispetto a fine 2024.", "who": ["Istat"]},
+  {"text": "Il numero di figli per donna è 1,14, nuovo minimo storico, contro 1,18 del 2024.", "who": ["Istat"]},
+  {"text": "Nel 2025 ci sono state 355.772 nascite e 653.950 decessi.", "who": ["Istat"]},
+  {"text": "Il saldo migratorio con l'estero è di più 303.223 persone.", "who": ["Istat"]},
+  {"text": "Gli over 65 sono il 25,2% della popolazione e l'età media è di 47,1 anni.", "who": ["Istat"]}
+ ],
+ "view": "Si può dire con certezza che nel 2025 il calo naturale è stato in gran parte coperto dall'immigrazione e che la fecondità è ai livelli più bassi mai misurati. Resta aperto quanto durerà l'effetto delle migrazioni sul totale.\n\nI numeri pesano su scuole, pensioni e sanità, che dipendono dalla struttura per età. Da guardare: le stime Istat sul 2026 e le misure del governo su natalità e lavoro.",
+ "open": [
+  "Il saldo migratorio resterà abbastanza alto da tenere stabile la popolazione?",
+  "Quali misure del governo sulla natalità sono attese nel 2027?"
+ ],
+ "sources": [
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/istat-italia-piu-vecchia-e-al-minimo-storico-di-figli-per-donna_1c57ea04-0822-44c6-8155-7f19bc252e50.html", "angle": "I dati Istat sul 2025: residenti, nascite, migrazioni e differenze territoriali.", "date": "2026-12-17"},
+  {"name": "Istat", "kind": "istituzione", "country": "Italia", "area": "Italia", "url": "https://www.istat.it/comunicato-stampa/indicatori-demografici-anno-2025/", "angle": "Il comunicato sugli indicatori demografici del 2025, che dà già il valore di 1,14 figli per donna.", "date": "2026-03-31"}
+ ],
+ "firstSeen": "2026-12-17T13:22:00+01:00",
+ "updated": "2026-12-17T13:22:00+01:00",
+ "change": "",
+ "tags": ["Istat", "Demografia", "Natalità"],
+ "themes": [],
+ "places": ["IT"],
+ "figure": {"value": "1,14", "label": "figli per donna in Italia nel 2025"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-17T13:22:00+01:00", "text": "Prima notizia: l'Istat dice che nel 2025 i figli per donna sono scesi a 1,14."}
+ ]
+}

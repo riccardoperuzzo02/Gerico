@@ -4,10 +4,10 @@
     "esito": "Nessun risultato trovato: due ricerche (occupati e disoccupazione in Australia, indice ifo) hanno dato solo dati di mesi passati, niente di oggi. Agenda già completa (15 voci)."
   },
   "lastPublish": {
-    "at": "2026-12-17T12:11:12+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (243 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-17T13:22:57+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (243 parole); titoli.py: nessun titolo nel database; cancellate 1 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-17T07:26:00+01:00",
+  "lastRun": "2026-12-17T13:22:00+01:00",
   "marketsRun": {
     "at": "2026-12-16T18:46:41+01:00",
     "esito": "Aggiornati Ftse Mib (-0,87%), Dax (-1,27%), Cac 40 (-1,37%), Ftse 100 (-1,02%), spread Btp-Bund (103), Btp 10 anni (4,13%) e gas TTF (67,74), chiusura del 16 dicembre da ANSA. Aex, Smi, Bund, euro/dollaro e Brent non trovati; agenda: nessun dato nuovo nelle pagine aperte."
@@ -37,19 +37,19 @@
     "esito": "US 2 nuove (legge sulla sicurezza aerea, ricorso Carroll)/0/3 archiviate; GB 1 nuova (Bbc, licenza da 150 sterline dal feed)/0/2 archiviate; FR 0 nuove/0/2 archiviate; DE 1 nuova (Spd Schwesig-Heil, dal feed, con prev)/0/2 archiviate; ES 0/0/0. Francia e Spagna senza nuove storie per limiti di tempo e perché le fonti si aprono poco; Germania, Tagesschau e Zeit non si aprono."
   },
   "quality": {
-    "articlesDiscarded": 3,
-    "articlesRead": 28,
-    "at": "2026-12-17T07:26:00+01:00",
-    "factsChecked": 6,
+    "articlesDiscarded": 0,
+    "articlesRead": 16,
+    "at": "2026-12-17T13:22:00+01:00",
+    "factsChecked": 4,
     "factsCorrected": 0,
-    "storiesArchived": 9,
+    "storiesArchived": 1,
     "storiesNew": 4,
-    "storiesUpdated": 0
+    "storiesUpdated": 2
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 34
+  "storiesLive": 32
 }

@@ -1,21 +1,84 @@
 {
- "asOf": "2026-12-17T07:24:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Wall Street ha chiuso in forte rialzo trainata dai titoli dell'intelligenza artificiale: S&P 500 +1,2%, Nasdaq +1,5%. Le Borse europee avevano chiuso in calo e Tokyo sale in mattinata, mentre Hong Kong perde quasi il 2%. Oggi decidono Bce e Banca d'Inghilterra.",
+ "asOf": "2026-12-17T18:46:35+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Le Borse europee hanno chiuso in rialzo: Milano è la migliore con +2,04%, Francoforte sale dell'1,42%. Spingono chip, banche e petroliferi; lo spread Btp-Bund scende a 100,8 punti.",
  "classes": [
   {
    "key": "indici",
    "label": "Indici",
    "items": [
-    {"name": "Dow Jones", "chg": 0.4, "value": "47.916,42", "note": "New York, chiusura di mercoledì 16 dicembre", "why": "", "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"},
-    {"name": "S&P 500", "chg": 1.2, "value": "6.974,08", "note": "New York, chiusura di mercoledì 16 dicembre; miglior seduta dal giorno dopo il Ringraziamento", "why": "Trainano i titoli dell'intelligenza artificiale.", "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"},
-    {"name": "Nasdaq Composite", "chg": 1.5, "value": "23.448,50", "note": "New York, chiusura di mercoledì 16 dicembre; torna positivo da inizio anno", "why": "Salgono Micron, Nvidia e i titoli dei chip.", "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"},
-    {"name": "Ftse Mib", "chg": -0.87, "value": "n.d.", "note": "Milano, chiusura di mercoledì 16 dicembre", "why": "Pesano Stellantis, Cucinelli e Moncler; bene Stm.", "story": ""},
-    {"name": "Dax", "chg": -1.27, "value": "n.d.", "note": "Francoforte, chiusura di mercoledì 16 dicembre", "why": "Attesa per le banche centrali e timori sull'Ia.", "story": ""},
-    {"name": "Cac 40", "chg": -1.37, "value": "n.d.", "note": "Parigi, chiusura di mercoledì 16 dicembre; la peggiore tra le grandi Borse europee", "why": "Pesa il lusso.", "story": ""},
-    {"name": "Ftse 100", "chg": -1.02, "value": "n.d.", "note": "Londra, chiusura di mercoledì 16 dicembre", "why": "", "story": ""},
-    {"name": "Nikkei 225", "chg": 2.57, "value": "n.d.", "note": "Tokyo, alle 3:50 di giovedì 17 dicembre; in apertura +0,8%", "why": "Spingono semiconduttori e intelligenza artificiale.", "story": ""},
-    {"name": "Hang Seng", "chg": -1.97, "value": "n.d.", "note": "Hong Kong, alle 6:20 di giovedì 17 dicembre", "why": "", "story": ""}
+    {
+     "name": "Dow Jones",
+     "chg": 0.4,
+     "value": "47.916,42",
+     "note": "New York, chiusura di mercoledì 16 dicembre",
+     "why": "",
+     "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"
+    },
+    {
+     "name": "S&P 500",
+     "chg": 1.2,
+     "value": "6.974,08",
+     "note": "New York, chiusura di mercoledì 16 dicembre; miglior seduta dal giorno dopo il Ringraziamento",
+     "why": "Trainano i titoli dell'intelligenza artificiale.",
+     "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"
+    },
+    {
+     "name": "Nasdaq Composite",
+     "chg": 1.5,
+     "value": "23.448,50",
+     "note": "New York, chiusura di mercoledì 16 dicembre; torna positivo da inizio anno",
+     "why": "Salgono Micron, Nvidia e i titoli dei chip.",
+     "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"
+    },
+    {
+     "name": "Ftse Mib",
+     "chg": 2.04,
+     "value": "49.244",
+     "note": "Milano, chiusura di giovedì 17 dicembre",
+     "why": "Bene Technoprobe, Stm, banche e petroliferi.",
+     "story": ""
+    },
+    {
+     "name": "Dax",
+     "chg": 1.42,
+     "value": "25.175",
+     "note": "Francoforte, chiusura di giovedì 17 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Cac 40",
+     "chg": 0.77,
+     "value": "8.074",
+     "note": "Parigi, chiusura di giovedì 17 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Ftse 100",
+     "chg": 0.95,
+     "value": "10.596",
+     "note": "Londra, chiusura di giovedì 17 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Nikkei 225",
+     "chg": 2.57,
+     "value": "n.d.",
+     "note": "Tokyo, alle 3:50 di giovedì 17 dicembre; in apertura +0,8%",
+     "why": "Spingono semiconduttori e intelligenza artificiale.",
+     "story": ""
+    },
+    {
+     "name": "Hang Seng",
+     "chg": -1.97,
+     "value": "n.d.",
+     "note": "Hong Kong, alle 6:20 di giovedì 17 dicembre",
+     "why": "",
+     "story": ""
+    }
    ],
    "note": ""
   },
@@ -23,11 +86,46 @@
    "key": "azioni",
    "label": "Azioni",
    "items": [
-    {"name": "Stm", "chg": 6.3, "value": "n.d.", "note": "Milano, chiusura di mercoledì 16 dicembre", "why": "Ha ampliato l'intesa strategica con Amazon Web Services.", "story": ""},
-    {"name": "Stellantis", "chg": -9, "value": "n.d.", "note": "Milano, chiusura di mercoledì 16 dicembre", "why": "Indiscrezioni sui pagamenti ai fornitori.", "story": ""},
-    {"name": "Cucinelli", "chg": -8.9, "value": "n.d.", "note": "Milano, chiusura di mercoledì 16 dicembre", "why": "Un attacco informatico, che secondo l'azienda non ha avuto effetti sull'operatività.", "story": ""},
-    {"name": "SanDisk", "chg": 7.7, "value": "n.d.", "note": "New York, a metà seduta di mercoledì 16 dicembre", "why": "Rialzo dei titoli legati all'intelligenza artificiale.", "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"},
-    {"name": "Rocket Lab", "chg": -11, "value": "n.d.", "note": "New York, a metà seduta di mercoledì 16 dicembre", "why": "", "story": ""}
+    {
+     "name": "Stm",
+     "chg": 6.3,
+     "value": "n.d.",
+     "note": "Milano, chiusura di mercoledì 16 dicembre",
+     "why": "Ha ampliato l'intesa strategica con Amazon Web Services.",
+     "story": ""
+    },
+    {
+     "name": "Stellantis",
+     "chg": -9,
+     "value": "n.d.",
+     "note": "Milano, chiusura di mercoledì 16 dicembre",
+     "why": "Indiscrezioni sui pagamenti ai fornitori.",
+     "story": ""
+    },
+    {
+     "name": "Cucinelli",
+     "chg": -8.9,
+     "value": "n.d.",
+     "note": "Milano, chiusura di mercoledì 16 dicembre",
+     "why": "Un attacco informatico, che secondo l'azienda non ha avuto effetti sull'operatività.",
+     "story": ""
+    },
+    {
+     "name": "SanDisk",
+     "chg": 7.7,
+     "value": "n.d.",
+     "note": "New York, a metà seduta di mercoledì 16 dicembre",
+     "why": "Rialzo dei titoli legati all'intelligenza artificiale.",
+     "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"
+    },
+    {
+     "name": "Rocket Lab",
+     "chg": -11,
+     "value": "n.d.",
+     "note": "New York, a metà seduta di mercoledì 16 dicembre",
+     "why": "",
+     "story": ""
+    }
    ],
    "note": ""
   },
@@ -35,9 +133,27 @@
    "key": "obbligazioni",
    "label": "Titoli di Stato",
    "items": [
-    {"name": "Spread Btp-Bund", "value": "103 punti", "note": "Chiusura di mercoledì 16 dicembre; martedì 101", "why": "", "story": ""},
-    {"name": "Btp 10 anni", "value": "4,13%", "note": "Chiusura di mercoledì 16 dicembre; martedì 4,12%", "why": "", "story": ""},
-    {"name": "Treasury 10 anni", "value": "4,89%", "note": "New York, mercoledì 16 dicembre, in rialzo", "why": "", "story": ""}
+    {
+     "name": "Spread Btp-Bund",
+     "value": "100,8 punti",
+     "note": "Chiusura di giovedì 17 dicembre; mercoledì 103",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Btp 10 anni",
+     "value": "4,13%",
+     "note": "Chiusura di mercoledì 16 dicembre; martedì 4,12%",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Treasury 10 anni",
+     "value": "4,89%",
+     "note": "New York, mercoledì 16 dicembre, in rialzo",
+     "why": "",
+     "story": ""
+    }
    ],
    "note": "Nessun dato verificato sul rendimento del Bund in questo aggiornamento."
   },
@@ -51,9 +167,29 @@
    "key": "materie",
    "label": "Materie prime",
    "items": [
-    {"name": "Wti", "value": "78,59 $", "note": "New York, chiusura di mercoledì 16 dicembre, in deciso rialzo", "why": "", "story": ""},
-    {"name": "Brent", "value": "oltre 85 $", "note": "Mercoledì 16 dicembre, in giornata", "why": "", "story": ""},
-    {"name": "Gas TTF", "chg": -4.9, "value": "67,74 €/MWh", "note": "Chiusura di mercoledì 16 dicembre, minimo da agosto; martedì 71,25 €", "why": "", "story": ""}
+    {
+     "name": "Wti",
+     "chg": 4.28,
+     "value": "81,69 $",
+     "note": "New York, giovedì 17 dicembre, in rialzo",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Brent",
+     "value": "oltre 85 $",
+     "note": "Mercoledì 16 dicembre, in giornata",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Gas TTF",
+     "chg": -4.9,
+     "value": "67,74 €/MWh",
+     "note": "Chiusura di mercoledì 16 dicembre, minimo da agosto; martedì 71,25 €",
+     "why": "",
+     "story": ""
+    }
    ],
    "note": "Nessuna quotazione verificata per l'oro in questo aggiornamento."
   },
@@ -65,13 +201,49 @@
   }
  ],
  "sources": [
-  {"name": "La Nación (Ap), How major US stock indexes fared Wednesday 12/16/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/"},
-  {"name": "Teleborsa, Tonica Wall Street sostenuta dal tech (16 dicembre)", "url": "http://www.teleborsa.it/News/2026/12/16/tonica-wall-street-265.html"},
-  {"name": "ANSA, Borsa: l'Europa chiude in calo tra banche centrali e timori per l'Ia (16 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-chiude-in-calo-tra-banche-centrali-e-timori-per-lia_a02d79ef-2828-4028-9d00-12fcfce7851c.html"},
-  {"name": "ANSA, Borsa: Milano chiude in calo con l'Europa, scivolano Stellantis e Cucinelli (16 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html"},
-  {"name": "ANSA, Il petrolio chiude in deciso rialzo a New York a 78,59 dollari (16 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html"},
-  {"name": "ANSA, Il prezzo del gas scende a 67,74 euro (16 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html"},
-  {"name": "ANSA, Borsa: Tokyo, apertura in rialzo (+0,81%) (17 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_e651bcca-8201-4539-a68b-c559b36f95e6.html"},
-  {"name": "Teleborsa, notizie sulle Borse asiatiche del 17 dicembre su borsaitaliana.it", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-17-dicembre-2026-1_2026-12-17_TLB-BIT.html"}
+  {
+   "name": "ANSA, Borsa: Europa positiva in chiusura, Parigi +0,77%, Londra +0,95% (17 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-europa-positiva-in-chiusura-parigi-077-londra-095_130ebe35-6e06-46e5-81b9-e8737b9c39e4.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano regina d'Europa (+2,04%), brillano Technoprobe ed Stm (17 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html"
+  },
+  {
+   "name": "ANSA, Lo spread tra Btp e Bund chiude in calo a 100,8 punti (17 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/lo-spread-tra-btp-e-bund-decennali-tedeschi-chiude-in-calo-a-1008-punti_9ff1e756-7a7b-4671-b7cb-18b444885ec1.html"
+  },
+  {
+   "name": "La Nación (Ap), How major US stock indexes fared Wednesday 12/16/2026",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/"
+  },
+  {
+   "name": "Teleborsa, Tonica Wall Street sostenuta dal tech (16 dicembre)",
+   "url": "http://www.teleborsa.it/News/2026/12/16/tonica-wall-street-265.html"
+  },
+  {
+   "name": "ANSA, Borsa: l'Europa chiude in calo tra banche centrali e timori per l'Ia (16 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-chiude-in-calo-tra-banche-centrali-e-timori-per-lia_a02d79ef-2828-4028-9d00-12fcfce7851c.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude in calo con l'Europa, scivolano Stellantis e Cucinelli (16 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html"
+  },
+  {
+   "name": "ANSA, Il petrolio chiude in deciso rialzo a New York a 78,59 dollari (16 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html"
+  },
+  {
+   "name": "ANSA, Il prezzo del gas scende a 67,74 euro (16 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html"
+  },
+  {
+   "name": "ANSA, Borsa: Tokyo, apertura in rialzo (+0,81%) (17 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_e651bcca-8201-4539-a68b-c559b36f95e6.html"
+  },
+  {
+   "name": "Teleborsa, notizie sulle Borse asiatiche del 17 dicembre su borsaitaliana.it",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-17-dicembre-2026-1_2026-12-17_TLB-BIT.html"
+  }
  ]
 }

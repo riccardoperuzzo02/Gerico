@@ -1,17 +1,64 @@
 {
- "asOf": "2026-12-17T07:24:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
+ "asOf": "2026-12-17T18:46:35+01:00",
+ "label": "Chiusura delle Borse europee",
  "indices": [
-  {"code": "USA", "index": "S&P 500", "chg": 1.2, "time": "22:00", "note": "", "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"},
-  {"code": "JPN", "index": "Nikkei 225", "chg": 2.57, "time": "03:50", "note": "Dato delle 3:50, seduta di giovedì in corso", "story": ""},
-  {"code": "ITA", "index": "FTSE MIB", "chg": -0.87, "time": "17:53", "note": "", "story": ""},
-  {"code": "DEU", "index": "DAX", "chg": -1.27, "time": "17:53", "note": "", "story": ""},
-  {"code": "FRA", "index": "CAC 40", "chg": -1.37, "time": "17:53", "note": "", "story": ""},
-  {"code": "GBR", "index": "FTSE 100", "chg": -1.02, "time": "17:53", "note": "", "story": ""}
+  {
+   "code": "USA",
+   "index": "S&P 500",
+   "chg": 1.2,
+   "time": "22:00",
+   "note": "",
+   "story": "2026-12-17-us-wall-street-rimbalzo-ia-nasdaq"
+  },
+  {
+   "code": "JPN",
+   "index": "Nikkei 225",
+   "chg": 2.57,
+   "time": "03:50",
+   "note": "Dato delle 3:50, seduta di giovedì in corso",
+   "story": ""
+  },
+  {
+   "code": "ITA",
+   "index": "FTSE MIB",
+   "chg": 2.04,
+   "time": "18:39",
+   "note": "Chiusura",
+   "story": ""
+  },
+  {
+   "code": "DEU",
+   "index": "DAX",
+   "chg": 1.42,
+   "time": "17:50",
+   "note": "Chiusura",
+   "story": ""
+  },
+  {
+   "code": "FRA",
+   "index": "CAC 40",
+   "chg": 0.77,
+   "time": "17:50",
+   "note": "Chiusura",
+   "story": ""
+  },
+  {
+   "code": "GBR",
+   "index": "FTSE 100",
+   "chg": 0.95,
+   "time": "17:50",
+   "note": "Chiusura",
+   "story": ""
+  }
  ],
  "sources": [
-  {"name": "La Nación (Ap), How major US stock indexes fared Wednesday 12/16/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-12162026-nid16122026/"},
-  {"name": "ANSA, Borsa: l'Europa chiude in calo tra banche centrali e timori per l'Ia (16 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-chiude-in-calo-tra-banche-centrali-e-timori-per-lia_a02d79ef-2828-4028-9d00-12fcfce7851c.html"},
-  {"name": "Teleborsa, notizie sulle Borse asiatiche del 17 dicembre su borsaitaliana.it", "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-17-dicembre-2026-1_2026-12-17_TLB-BIT.html"}
+  {
+   "name": "ANSA, Borsa: Europa positiva in chiusura, Parigi +0,77%, Londra +0,95% (17 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-europa-positiva-in-chiusura-parigi-077-londra-095_130ebe35-6e06-46e5-81b9-e8737b9c39e4.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano regina d'Europa (+2,04%), brillano Technoprobe ed Stm (17 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_cdc6804e-02b6-4a40-87ee-5d993698f29f.html"
+  }
  ]
 }

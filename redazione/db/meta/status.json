@@ -4,10 +4,10 @@
     "esito": "Trovato 1 risultato: Bce, tasso di rifinanziamento principale al 2,90% (Ansa). Bank of England non trovata (nessuna notizia di oggi). Agenda già completa (16 voci)."
   },
   "lastPublish": {
-    "at": "2026-12-17T18:46:48+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (243 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-18T07:28:01+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 14 brevi copiate; riepilogo.py: riepilogo copiato (249 parole); titoli.py: nessun titolo nel database; cancellate 8 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-17T13:22:00+01:00",
+  "lastRun": "2026-12-18T07:27:00+01:00",
   "marketsRun": {
     "at": "2026-12-17T18:46:35+01:00",
     "esito": "Aggiornati Ftse Mib (+2,04%), Dax (+1,42%), Cac 40 (+0,77%), Ftse 100 (+0,95%), spread Btp-Bund (100,8) e Wti (81,69 $), chiusura del 17 dicembre da ANSA. Aex, Smi, Bund, Btp, euro/dollaro, Brent e gas non trovati; agenda: nessun dato nuovo."
@@ -38,18 +38,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 16,
-    "at": "2026-12-17T13:22:00+01:00",
+    "articlesRead": 28,
+    "at": "2026-12-18T07:27:00+01:00",
     "factsChecked": 4,
-    "factsCorrected": 0,
-    "storiesArchived": 1,
-    "storiesNew": 4,
-    "storiesUpdated": 2
+    "factsCorrected": 1,
+    "storiesArchived": 16,
+    "storiesNew": 8,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 32
+  "storiesLive": 24
 }

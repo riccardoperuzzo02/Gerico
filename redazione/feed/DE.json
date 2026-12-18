@@ -1,7 +1,70 @@
 {
  "code": "DE",
- "asOf": "2026-12-18T11:17:39+00:00",
+ "asOf": "2026-12-18T13:17:41+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "AfD-Verbotsantrag: Bundesrat beschließt Prüfung von AfD-Verbotsverfahren",
+   "desc": "Die Landesregierungen wollen ein AfD-Verbotsverfahren prüfen lassen. Im Bundesrat sprach sich eine klare Mehrheit für einen entsprechenden Antrag aus.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/bundesrat-beschliesst-pruefung-von-afd-verbotsverfahren",
+   "at": "2026-12-18T12:35:03+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Maximilian Krah: AfD-Politiker Krah hat Russlands Ex-Präsidenten Medwedew getroffen",
+   "desc": "In Moskau hat der AfD-Bundestagsabgeordnete Maximilian Krah mit dem früheren russischen Staatschef Medwedew gesprochen. Auch weitere deutsche Politiker waren vor Ort.",
+   "url": "https://www.zeit.de/politik/2026-12/maximilian-krah-afd-moskau-dmitri-medwedew-brics-gxe",
+   "at": "2026-12-18T12:31:13+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
+   "desc": "Der Bundesrat hat für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Zwölf der 16 Bundesländer stimmten für einen entsprechenden Entschließungsantrag.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
+   "at": "2026-12-18T12:25:41+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
+   "desc": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
+   "at": "2026-12-18T12:25:31+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
+   "desc": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
+   "at": "2026-12-18T12:21:59+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Sachsen: Landtag hebt Immunität von zwei AfD-Abgeordneten auf",
+   "desc": "AfD-Mann Jörg Dornau soll ein Ausfuhrverbot nach Belarus umgangen haben, seinem Parteikollegen Heiko Gumprecht wird Beleidigung vorgeworfen. Nun hat das Parlament in Dresden den Weg für die Strafverfolgung freigemacht.",
+   "url": "https://www.spiegel.de/politik/deutschland/sachsen-landtag-hebt-immunitaet-von-zwei-afd-abgeordneten-auf-a-872f4b3f-ae80-4a06-9207-cd874f6c46b3",
+   "at": "2026-12-18T11:52:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Entscheidungen im Bundesrat: Bundesrat stimmt Spritpreisdeckel und Energiegesetzen zu",
+   "desc": "Der Bundesrat verabschiedete in seiner letzten Sitzung in diesem Jahr unter anderem die EEG-Novelle. Der Spritpreisdeckel kommt zudem ab Januar.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe",
+   "at": "2026-12-18T11:43:30+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Gadi Eisenkot: Der Anti-Netanjahu",
+   "desc": "Israel hat eine neue Regierung. Kann der neue Premier Gadi Eisenkot das traumatisierte Land in neue, bessere Zeiten führen? Die Chancen stehen nicht schlecht.",
+   "url": "https://www.zeit.de/politik/2026-12/gadi-eisenkot-israel-premierminister-benjamin-netanjahu",
+   "at": "2026-12-18T11:34:18+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Bundesrat stimmt für Kommission, die AfD-Verbot prüfen soll",
+   "desc": "Eine Arbeitsgruppe von Bund und Ländern soll die Chancen eines Verbots der AfD ausloten, dafür hat der Bundesrat mit großer Mehrheit votiert. Nur ein Bundesland hat neben Sachsen-Anhalt mit »Nein« gestimmt.",
+   "url": "https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-kommission-die-afd-verbot-pruefen-soll-a-87f1e547-f3d2-4961-abf1-e0048267dcbc",
+   "at": "2026-12-18T11:16:00+00:00"
+  },
   {
    "source": "Der Spiegel",
    "title": "Deutsche Bahn: Ende des Glyphosat-Verzichts an Gleisen nach Angstkampagne",
@@ -18,15 +81,8 @@
   },
   {
    "source": "Die Zeit",
-   "title": "Entscheidungen im Bundesrat: Bundesrat stimmt Spritpreisdeckel ab Januar zu",
-   "desc": "Tankstellen müssen sich ab Januar an einen Höchstpreis für Kraftstoffe halten. In seiner letzten Sitzung im laufenden Jahr stimmte der Bundesrat dem Spritpreisdeckel zu.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/spritpreisdeckel-benzinpreis-diesel-bundeskartellamt-bundesrat-gxe",
-   "at": "2026-12-18T10:45:27+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Bundesrat zu AfD-Verbotsverfahren: Manuela Schwesig sieht »zunehmende Radikalisierung« der AfD",
-   "desc": "Der Bundesrat hat über die Einsetzung einer Arbeitsgruppe diskutiert, die ein AfD-Verbotsverfahren prüfen soll. Manuela Schwesig griff dabei den Kurs der AfD offen an.",
+   "title": "Bundesrat zu AfD-Verbotsverfahren: Ministerpräsidenten warnen vor »zunehmender Radikalisierung« der AfD",
+   "desc": "Mehrere Länderchefs haben im Bundesrat den Kurs der AfD angegriffen und für die Prüfung eines AfD-Verbots plädiert. AfD-Ministerpräsident Ulrich Siegmund lehnte das ab.",
    "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bundesrat-bund-laender-arbeitsgruppe-verbotsverfahren-daniel-guenther-manuela-schwesig",
    "at": "2026-12-18T10:35:59+00:00"
   },
@@ -71,13 +127,6 @@
    "desc": "Russlands Truppen sind in eine Siedlung südöstlich von Nowopawliwka vorgedrungen. Die Ukraine hat indes offenbar zwei Dörfer nordöstlich der Stadt Charkiw befreit.",
    "url": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell",
    "at": "2026-12-18T09:01:31+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
-   "desc": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
-   "at": "2026-12-18T08:16:14+00:00"
   },
   {
    "source": "Tagesschau",
@@ -192,32 +241,11 @@
    "at": "2026-12-18T03:51:55+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Menschenhandel: Menschenhandel soll mit strengerem Gesetz geahndet werden",
-   "desc": "Ein vom Bundestag beschlossenes Gesetz sieht härtere Strafen für Personen vor, die von Menschenhandel profitieren. Es gilt auch bei Nagelstudios oder Baustellen.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/menschenhandel-ausbeutung-gesetz-bundestag-eu-richtlinie",
-   "at": "2026-12-18T02:40:16+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Antisemitischer Terroranschlag in Sydney: Untersuchungskommission sieht Juden in Australien in Gefahr",
-   "desc": "Ein Jahr nach dem Anschlag in Sydney hat eine Untersuchungskommission ihren Bericht vorgestellt. Sie sieht Juden im Land »erheblich bedroht«.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/anschlag-bondi-beach-sydney-bericht-sajid-naveed-akram",
-   "at": "2026-12-18T02:38:31+00:00"
-  },
-  {
    "source": "Tagesschau",
    "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
    "desc": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
    "at": "2026-12-18T02:03:27+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Proteste in Israel: Erneut Ausschreitungen bei Anti-Regierungs-Demos in Israel",
-   "desc": "Zehn Menschen sollen bei Kundgebungen in mehreren israelischen Städten festgenommen worden sein. Unter den Demonstrierenden waren auch ehemalige Regierungsmitglieder.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-gadi-eisenkot-jerusalem-itamar-ben-gvir",
-   "at": "2026-12-18T01:49:58+00:00"
   },
   {
    "source": "Tagesschau",
@@ -323,55 +351,6 @@
    "desc": "Das Parlament und ein Großteil der Ministerien arbeitet seit Jahrzehnten in Berlin. Doch der frühere Regierungssitz am Rhein wird nicht abgeschrieben – auch wenn regelmäßig Kritik laut wird.",
    "url": "https://www.spiegel.de/politik/deutschland/bonn-mehr-als-27-jahre-nach-dem-regierungsumzug-will-der-bund-die-stadt-staerken-a-670afff5-88ac-4c3d-890e-35f07f4a4ced",
    "at": "2026-12-17T15:07:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "AfD: Prominente fordern in offenem Brief sofortige Vorbereitung von Verbotsverfahren",
-   "desc": "Mehrere Bundesländer wollen eine Bund-Länder-Arbeitsgruppe zur Prüfung eines möglichen AfD-Verbotsverfahrens einsetzen. Prominente – darunter etwa Daniel Brühl, Hape Kerkeling und Luisa Neubauer – machen Druck.",
-   "url": "https://www.spiegel.de/politik/deutschland/afd-prominente-fordern-in-offenem-brief-sofortige-vorbereitung-von-verbotsverfahren-a-ddab2113-a533-4a13-a5da-b8b87b5b494d",
-   "at": "2026-12-17T14:09:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Frankreich: EVP-Chef Weber wirft Grünen Doppelmoral im Umgang mit Le Pen vor",
-   "desc": "Frankreichs Grüne machen mit ihrer Unterstützung für den Linksaußen Jean-Luc Mélenchon einen Sieg der Rechtspopulistin Marine Le Pen wahrscheinlicher. Die deutschen Grünen distanzieren sich.",
-   "url": "https://www.spiegel.de/politik/deutschland/frankreich-evp-chef-weber-wirft-gruenen-doppelmoral-im-umgang-mit-le-pen-vor-a-b86c1df1-c909-42fc-be50-b6520885cf92",
-   "at": "2026-12-17T14:07:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
-   "desc": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-   "at": "2026-12-17T12:52:34+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
-   "desc": "Schnelleres Internet für Deutschland: Der Bundestag hat eine Reform beschlossen, die den Ausbau von Glasfaser und Mobilfunk beschleunigen soll. Dafür sollen unter anderem Genehmigungsverfahren verkürzt und Bürokratie abgebaut werden.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
-   "at": "2026-12-17T12:48:15+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle",
-   "desc": "Die Zahl der Grippefälle hat sich binnen einer Woche fast verdoppelt, auch Corona-Infektionen nehmen deutlich zu. Das RKI sieht Anzeichen für den Beginn einer Grippewelle.",
-   "url": "https://www.tagesschau.de/inland/gesellschaft/grippewelle-112.html",
-   "at": "2026-12-17T12:39:37+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
-   "desc": "Die Bundesregierung hatte eine \"Migrationswende\" angekündigt. Nun soll auch künftig der Schutzstatus von syrischen Frauen und Familien überprüft werden - für Menschen, die teilweise seit mehr als zehn Jahren hier leben. Von I. Schayani und S. Govedarica.",
-   "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
-   "at": "2026-12-17T12:38:59+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
-   "desc": "Der Bundesrat befasst sich morgen mit einer Initiative zur Prüfung der Voraussetzungen eines AfD-Verbotsantrags. Unterzeichnern eines offenen Briefs geht das nicht weit genug. Sie fordern einen sofortigen Antrag.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html",
-   "at": "2026-12-17T11:23:16+00:00"
   }
  ]
 }

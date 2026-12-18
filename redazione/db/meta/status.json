@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: vendite al dettaglio del Regno Unito non ancora trovate nelle fonti. Aggiunte 2 voci (fiducia imprese Belgio, indice anticipatore Usa); agenda a 14 voci."
   },
   "lastPublish": {
-    "at": "2026-12-18T12:11:25+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 14 brevi copiate; riepilogo.py: riepilogo copiato (249 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
+    "at": "2026-12-18T13:21:51+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (249 parole); titoli.py: nessun titolo nel database; cancellate 1 storie archiviate da più di 7 giorni; controlla: 1 cose da sistemare."
   },
-  "lastRun": "2026-12-18T07:27:00+01:00",
+  "lastRun": "2026-12-18T13:22:00+01:00",
   "marketsRun": {
     "at": "2026-12-17T18:46:35+01:00",
     "esito": "Aggiornati Ftse Mib (+2,04%), Dax (+1,42%), Cac 40 (+0,77%), Ftse 100 (+0,95%), spread Btp-Bund (100,8) e Wti (81,69 $), chiusura del 17 dicembre da ANSA. Aex, Smi, Bund, Btp, euro/dollaro, Brent e gas non trovati; agenda: nessun dato nuovo."
@@ -38,12 +38,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 28,
-    "at": "2026-12-18T07:27:00+01:00",
-    "factsChecked": 4,
-    "factsCorrected": 1,
-    "storiesArchived": 16,
-    "storiesNew": 8,
+    "articlesRead": 14,
+    "at": "2026-12-18T13:22:00+01:00",
+    "factsChecked": 6,
+    "factsCorrected": 0,
+    "storiesArchived": 0,
+    "storiesNew": 3,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -51,5 +51,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 24
+  "storiesLive": 30
 }

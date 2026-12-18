@@ -1,0 +1,36 @@
+{
+ "title": "Lampedusa: almeno 14 migranti morti in un naufragio, tra loro sei bambini",
+ "figure": {"value": "14", "label": "i morti accertati nel naufragio"},
+ "section": "italia",
+ "rank": 16,
+ "status": "live",
+ "summary": "Il gommone, partito dalla Libia, si è schiantato contro gli scogli. Trentadue persone sono state soccorse e tre risultano disperse.",
+ "article": "Almeno 14 migranti sono morti nella notte tra giovedì e venerdì 18 dicembre al largo di Lampedusa, quando il gommone su cui viaggiavano ha raggiunto la costa. Tra le vittime ci sono otto donne e sei bambini, secondo i soccorritori. Altre 32 persone, tutte adulte, sono state salvate e tre risultano disperse, cercate dai vigili del fuoco.\n\nÈ il naufragio più grave vicino all'isola da aprile, quando furono recuperati 19 corpi. Secondo l'Organizzazione internazionale per le migrazioni, dall'inizio dell'anno sono oltre 1.200 i morti e i dispersi sulla rotta del Mediterraneo centrale.\n\nI sopravvissuti dicono che il gommone è partito mercoledì mattina da Zuara, in Libia, con 49 persone a bordo. Vengono da Etiopia, Ghana, Nigeria, Sudan e Somalia. Alcuni raccontano di aver pagato tra 700 e 6.000 euro. Il gommone si sarebbe schiantato contro gli scogli di Cala Maluk, vicino alla Porta d'Europa. Quattro corpi sono arrivati a riva trascinati dalla corrente, altri dieci sono stati recuperati in mare. Alcuni superstiti sono stati portati in un centro medico.\n\nIl sindaco di Lampedusa, Filippo Mannino, ha parlato di «uno strazio» e ha detto di aver visto sulla spiaggia i corpi di tre bambini. Giorgia Linardi, portavoce della ong Sea-Watch, afferma che tutti i minori a bordo risultano morti o dispersi. La Guardia di Finanza raccoglie le testimonianze dei superstiti per ricostruire il viaggio.",
+ "facts": [
+  {"text": "Almeno 14 migranti sono morti, tra cui otto donne e sei bambini.", "who": ["Reuters", "Il Post"]},
+  {"text": "Trentadue persone sono state salvate e tre risultano disperse.", "who": ["Reuters", "Il Post"]},
+  {"text": "Il gommone è partito da Zuara, in Libia, con 49 persone a bordo.", "who": ["Reuters", "Il Post"]},
+  {"text": "Dall'inizio dell'anno oltre 1.200 morti e dispersi nel Mediterraneo centrale.", "who": ["Reuters", "Il Post"]}
+ ],
+ "view": "Il bilancio di almeno 14 morti è confermato dai soccorritori, mentre restano da definire il numero dei dispersi e la dinamica esatta dell'impatto.\n\nDa guardare: l'esito delle ricerche dei tre dispersi e le indagini sul viaggio e su chi lo ha organizzato.",
+ "open": [
+  "Quante persone sono ancora disperse?",
+  "Come ha fatto il gommone ad arrivare fino agli scogli senza essere intercettato?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/four-dead-32-survivors-from-migrant-shipwreck-off-italy-s-lampedusa-ansa-says", "angle": "Bilancio, provenienza dei migranti e dichiarazioni del sindaco.", "date": "2026-12-18"},
+  {"name": "Il Post", "kind": "testata", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/18/lampedusa-naufragio-migranti-mori/", "angle": "Dinamica dell'impatto, costi del viaggio e voce di Sea-Watch.", "date": "2026-12-18"}
+ ],
+ "firstSeen": "2026-12-18T13:21:00+01:00",
+ "updated": "2026-12-18T13:21:00+01:00",
+ "change": "",
+ "tags": ["Migranti", "Lampedusa", "Mediterraneo"],
+ "themes": [],
+ "places": ["IT", "LY"],
+ "city": {"name": "Lampedusa", "lat": 35.5, "lon": 12.6},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-18T13:21:00+01:00", "text": "Prima notizia: naufragio a Lampedusa, almeno 14 morti."}
+ ]
+}

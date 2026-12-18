@@ -3727,3 +3727,9 @@ html.nuova .mail-dom-nota:empty { display: none; }
 @media (min-width: 900px) { html.nuova .mail-dom-nota { grid-column: 2; } }
 @media (prefers-color-scheme: dark) { html.nuova:not([data-theme="light"]) .mail-dom { border-color: rgb(255 255 255 / 0.14); } html.nuova:not([data-theme="light"]) .mail-dom input { border-color: rgb(255 255 255 / 0.14); } }
 html.nuova[data-theme="dark"] .mail-dom, html.nuova[data-theme="dark"] .mail-dom input { border-color: rgb(255 255 255 / 0.14); }
+
+/* gestionale: la settimana a confronto (18 dicembre) */
+.ad-h3 { margin: 20px 0 6px; font-size: 1rem; }
+.ad-sett { margin: 12px 0 0; padding-left: 1.25rem; display: grid; gap: 4px; }
+.ad-sett li { font-variant-numeric: tabular-nums; }
+.ad-sett a { overflow-wrap: anywhere; }

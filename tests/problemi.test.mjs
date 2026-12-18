@@ -64,3 +64,22 @@ test("gli orari riprovano dopo una pausa quando GitHub ha un guasto passeggero",
     assert.ok(viste[1] - viste[0] >= 25 && viste[2] - viste[1] >= 55, JSON.stringify(viste.map((t) => t - viste[0])));
   } finally { globalThis.fetch = prima; }
 });
+
+test("il gestionale confronta gli ultimi sette giorni con i sette prima", async () => {
+  const admin = await amministratore();
+  const oggi = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date());
+  const giorno = (k) => new Date(Date.parse(oggi + "T12:00:00Z") + k * 864e5).toISOString().slice(0, 10);
+  const db = env.DB.sqlite;
+  for (const x of ["visite", "provenienze", "letture", "giorni"]) db.exec("DELETE FROM " + x);
+  const v = db.prepare("INSERT INTO visite (giorno, pagina, paese, lingua, dispositivo, n) VALUES (?, 'storia', 'IT', 'it', 'telefono', ?)");
+  v.run(giorno(-1), 30); v.run(giorno(-6), 10); v.run(giorno(-9), 20); v.run(giorno(0), 99);
+  db.prepare("INSERT INTO giorni (giorno, unici) VALUES (?, ?), (?, ?)").run(giorno(-2), 12, giorno(-10), 8);
+  db.prepare("INSERT INTO provenienze (giorno, fonte, n) VALUES (?, 'google', 9), (?, 'google', 3), (?, 'chatgpt', 2)").run(giorno(-1), giorno(-8), giorno(-3));
+  db.prepare("INSERT INTO letture (giorno, storia, n) VALUES (?, 'a-storia', 7), (?, 'b-storia', 2), (?, 'vecchia', 50)").run(giorno(-1), giorno(-2), giorno(-12));
+  const s = (await chiama("GET", "admin/dati", undefined, admin)).d.settimana;
+  // oggi non conta (la giornata non è finita): sette giorni pieni contro i sette prima
+  assert.equal(s.dal, giorno(-7)); assert.equal(s.al, giorno(-1));
+  assert.deepEqual([s.visite, s.visitePrima, s.unici, s.uniciPrima], [40, 20, 12, 8]);
+  assert.deepEqual(s.fonti.map((x) => ({ ...x })), [{ k: "google", ora: 9, prima: 3 }, { k: "chatgpt", ora: 2, prima: 0 }]);
+  assert.deepEqual(s.storie.map((x) => ({ ...x })), [{ k: "a-storia", n: 7 }, { k: "b-storia", n: 2 }]);
+});

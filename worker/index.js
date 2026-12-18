@@ -459,7 +459,7 @@ async function mieiDati(c) {
 }
 
 // ---------- conteggi: visite e errori delle pagine, senza cookie e senza IP ----------
-const PAGINE = new Set(["prima-pagina", "storia", "terminal", "come-funziona", "privacy", "glossario", "collabora"]);
+const PAGINE = new Set(["prima-pagina", "storia", "terminal", "come-funziona", "privacy", "glossario", "collabora", "tema", "archivio", "pensiero"]);
 const STORIA = /^[a-z0-9][a-z0-9-]{0,150}$/;
 // da dove arriva una visita: il nome del sito di provenienza (solo quello, mai l'indirizzo intero), raggruppato. «diretto»:
 // senza provenienza (indirizzo scritto, preferiti, app che non la dicono, come WhatsApp)
@@ -541,24 +541,49 @@ async function visita(c) {
   const b = await c.corpo(1000);
   const p = String(b.p || ""), paese = String(b.c || ""), lingua = String(b.l || ""), disp = String(b.d || "");
   if (!PAGINE.has(p) || !/^[A-Z]{2}$/.test(paese) || !["it", "en"].includes(lingua) || !DISPOSITIVI.has(disp)) throw new Fallito(400, "visita");
-  if (robot(c.request) || await dellAmministratore(c)) return vuota();
+  // la provenienza arriva solo con la prima pagina di una visita; la storia, con le pagine delle storie
+  await conta(c, { p, paese, lingua, disp, fonte: typeof b.r === "string" ? fonteDi(b.r) : "", storia: p === "storia" && typeof b.s === "string" ? b.s : "" });
+  return vuota();
+}
+// una visita: la conta /api/visita (pagine con lo script) o il Worker quando consegna una pagina statica
+async function conta(c, { p, paese, lingua, disp, fonte, storia }) {
+  if (robot(c.request) || await dellAmministratore(c)) return;
   const giorno = giornoRoma(c.ora);
   const chi = await impronta(c.request, c.env, giorno, true);
-  if (!tetto("v" + chi, 60)) return vuota();
+  if (!tetto("v" + chi, 60)) return;
   const st = [c.db.prepare("INSERT INTO visite (giorno, pagina, paese, lingua, dispositivo, n) VALUES (?1, ?2, ?3, ?4, ?5, 1) ON CONFLICT (giorno, pagina, paese, lingua, dispositivo) DO UPDATE SET n = n + 1")
     .bind(giorno, p, paese, lingua, disp)];
-  // la provenienza arriva solo con la prima pagina di una visita; la storia, con le pagine delle storie
-  if (typeof b.r === "string") {
-    const fonte = fonteDi(b.r);
-    if (fonte) st.push(c.db.prepare("INSERT INTO provenienze (giorno, fonte, n) VALUES (?1, ?2, 1) ON CONFLICT (giorno, fonte) DO UPDATE SET n = n + 1").bind(giorno, fonte));
-  }
-  if (p === "storia" && typeof b.s === "string" && STORIA.test(b.s)) {
-    st.push(c.db.prepare("INSERT INTO letture (giorno, storia, n) VALUES (?1, ?2, 1) ON CONFLICT (giorno, storia) DO UPDATE SET n = n + 1").bind(giorno, b.s));
+  if (fonte) st.push(c.db.prepare("INSERT INTO provenienze (giorno, fonte, n) VALUES (?1, ?2, 1) ON CONFLICT (giorno, fonte) DO UPDATE SET n = n + 1").bind(giorno, fonte));
+  if (storia && STORIA.test(storia)) {
+    st.push(c.db.prepare("INSERT INTO letture (giorno, storia, n) VALUES (?1, ?2, 1) ON CONFLICT (giorno, storia) DO UPDATE SET n = n + 1").bind(giorno, storia));
   }
   if (c.env.STATS_SALT) st.push(c.db.prepare("INSERT OR IGNORE INTO unici (giorno, hash) VALUES (?1, ?2)").bind(giorno, chi));
   await c.db.batch(st);
   if (c.ora - ultimaPulizia > 3600000) { ultimaPulizia = c.ora; c.ctx.waitUntil(pulizia(c.env).catch(() => {})); }
-  return vuota();
+}
+
+// ---------- le pagine statiche (storie, temi, archivio, pensieri) non hanno script: la visita la conta il Worker
+// quando le consegna, dalla richiesta stessa. Sono le pagine dove arriva chi viene da Google o da un link condiviso ----------
+const STATICHE = [
+  [/^\/(en\/)?s\/([a-z0-9][a-z0-9-]{0,150})(\.html)?\/?$/, "storia"],
+  [/^\/(en\/)?tema\/[a-z0-9-]{1,80}(\.html)?\/?$/, "tema"],
+  [/^\/(en\/)?archivio(-[0-9]{4}-[0-9]{2})?(\.html)?\/?$/, "archivio"],
+  [/^\/(en\/)?pensiero\/[0-9]{4}-[0-9]{2}-[0-9]{2}(\.html)?\/?$/, "pensiero"]
+];
+const dispositivoDi = (ua) => /iPad|Tablet|Android(?!.*Mobile)/i.test(ua) ? "tablet" : /Mobi|iPhone|Android/i.test(ua) ? "telefono" : "computer";
+async function contaStatica(request, env, ctx, pagina, m) {
+  // le anteprime del browser e i link aperti «in sottofondo» non sono visite
+  if (request.method !== "GET" || /prefetch|prerender/i.test(request.headers.get("Sec-Purpose") || request.headers.get("Purpose") || "")) return;
+  const c = contesto(request, env, ctx);
+  await prepara(c.db);
+  let fonte = "diretto";
+  const ref = request.headers.get("Referer");
+  if (ref) { try { fonte = fonteDi(new URL(ref).hostname); } catch (e) { fonte = ""; } }
+  // il paese no: la privacy promette quello scelto nel sito, non quello della connessione, e qui non c'è una scelta
+  await conta(c, {
+    p: pagina, paese: "XX", lingua: m[1] ? "en" : "it",
+    disp: dispositivoDi(request.headers.get("User-Agent") || ""), fonte, storia: pagina === "storia" ? m[2] : ""
+  });
 }
 
 const firmaErrore = async (e) => (await sha256hex([e.tipo, e.messaggio, e.file, e.riga].join("|"))).slice(0, 32);
@@ -644,6 +669,7 @@ async function adminDati(c) {
   const visiteDal = /^\d{4}-\d{2}-\d{2}$/.test(vd) ? vd : "";
   const dalV = visiteDal > dal ? visiteDal : dal;
   const rete = await impRete(c.env, c.request);
+  const s7 = spostaGiorno(oggi, -7), s14 = spostaGiorno(oggi, -14);
   const q = (sql, ...a) => c.db.prepare(sql).bind(...a);
   const r = await c.db.batch([
     q("SELECT COUNT(*) AS n FROM utenti"),
@@ -660,7 +686,12 @@ async function adminDati(c) {
     q("SELECT storia AS k, SUM(n) AS n FROM letture WHERE giorno >= ?1 GROUP BY storia ORDER BY n DESC LIMIT 25", dalV),
     q("SELECT id, storia, testo, lingua, creata, letta FROM segnalazioni ORDER BY letta, creata DESC LIMIT 200"),
     q("SELECT scade FROM esclusi WHERE hash = ?1 AND scade > ?2", rete, c.ora),
-    q("SELECT COUNT(*) AS n FROM esclusi WHERE scade > ?1", c.ora)
+    q("SELECT COUNT(*) AS n FROM esclusi WHERE scade > ?1", c.ora),
+    // la settimana: gli ultimi sette giorni pieni (oggi no, non è finito) contro i sette prima
+    q("SELECT (SELECT COALESCE(SUM(n), 0) FROM visite WHERE giorno >= ?1 AND giorno < ?2) AS v, (SELECT COALESCE(SUM(n), 0) FROM visite WHERE giorno >= ?3 AND giorno < ?1) AS vp, " +
+      "(SELECT COALESCE(SUM(unici), 0) FROM giorni WHERE giorno >= ?1 AND giorno < ?2) AS u, (SELECT COALESCE(SUM(unici), 0) FROM giorni WHERE giorno >= ?3 AND giorno < ?1) AS up", s7, oggi, s14),
+    q("SELECT fonte AS k, SUM(CASE WHEN giorno >= ?1 THEN n ELSE 0 END) AS ora, SUM(CASE WHEN giorno < ?1 THEN n ELSE 0 END) AS prima FROM provenienze WHERE giorno >= ?3 AND giorno < ?2 GROUP BY fonte ORDER BY ora DESC, prima DESC LIMIT 40", s7, oggi, s14),
+    q("SELECT storia AS k, SUM(n) AS n FROM letture WHERE giorno >= ?1 AND giorno < ?2 GROUP BY storia ORDER BY n DESC LIMIT 5", s7, oggi)
   ]);
   const righe = (i) => r[i].results || [];
   const iscrittiGiorno = {};
@@ -681,8 +712,15 @@ async function adminDati(c) {
     const contato = g >= dalV;
     serie.push({ giorno: g, iscritti: iscrittiGiorno[g] || 0, visite: contato ? visite[g] || 0 : null, unici: c.env.STATS_SALT && contato ? unici[g] || 0 : null });
   }
+  const sett = righe(r.length - 3)[0] || {};
+  const settimana = {
+    dal: s7, al: spostaGiorno(oggi, -1), visite: sett.v || 0, visitePrima: sett.vp || 0, unici: sett.u || 0, uniciPrima: sett.up || 0,
+    fonti: righe(r.length - 2), storie: righe(r.length - 1),
+    // dal 18 dicembre 2026 si contano anche le pagine statiche: un confronto a cavallo di quel giorno sale per il conteggio
+    conteggioNuovo: s14 < "2026-12-18" && oggi > "2026-12-18", parziale: !!visiteDal && visiteDal > s14
+  };
   return json({
-    ora: c.ora, oggi, giorni,
+    ora: c.ora, oggi, giorni, settimana,
     segreti: { adminToken: !!c.env.ADMIN_TOKEN, statsSalt: !!c.env.STATS_SALT, githubAvvio: !!c.env.GITHUB_AVVIO },
     iscritti: { totale: (righe(0)[0] || {}).n || 0, elenco },
     serie,
@@ -892,7 +930,10 @@ export default {
     const p = new URL(request.url).pathname;
     if (p === "/admin" || p === "/admin/" || p === "/admin.html") return paginaAdmin(request, env);
     if (p === "/api" || p.startsWith("/api/")) return api(request, env, ctx);
-    return env.ASSETS.fetch(request);
+    const r = await env.ASSETS.fetch(request);
+    const statica = r.status === 200 && env.DB && STATICHE.find(([re]) => re.test(p));
+    if (statica) ctx.waitUntil(contaStatica(request, env, ctx, statica[1], p.match(statica[0])).catch(() => {}));
+    return r;
   },
   // ogni minuto: gli orari dei workflow di GitHub (worker/orari.js); alle 2:17 UTC la pulizia del database
   async scheduled(event, env, ctx) {

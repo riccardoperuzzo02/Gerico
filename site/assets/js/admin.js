@@ -21,7 +21,7 @@ G.page("admin", async function (P) {
   if (!PERIODI.includes(giorni)) giorni = 30;
   let turno = 0;
 
-  const PAGINA = { "prima-pagina": L("Prima pagina", "Front page"), storia: L("Storie", "Stories"), terminal: "Terminal", "come-funziona": L("Come funziona", "How it works"), privacy: "Privacy", glossario: L("Glossario", "Glossary"), collabora: L("Collabora", "Collaborate") };
+  const PAGINA = { "prima-pagina": L("Prima pagina", "Front page"), storia: L("Storie", "Stories"), terminal: "Terminal", "come-funziona": L("Come funziona", "How it works"), privacy: "Privacy", glossario: L("Glossario", "Glossary"), collabora: L("Collabora", "Collaborate"), tema: L("Pagine dei temi", "Topic pages"), archivio: L("Archivio", "Archive"), pensiero: L("Pensieri del giorno", "Thoughts of the day") };
   // da dove arrivano le visite: i nomi dei siti raggruppati dal Worker; gli altri siti col loro nome
   const FONTE = {
     diretto: L("Diretto o da un'app", "Direct or from an app"), google: "Google", "google-news": "Google News", bing: "Bing", duckduckgo: "DuckDuckGo", yahoo: "Yahoo",
@@ -285,6 +285,41 @@ G.page("admin", async function (P) {
   };
 
   // una classifica: righe con il nome, il numero e una barra sottile, la più lunga in cima
+  // la settimana: gli ultimi sette giorni pieni contro i sette prima, e cosa guardare. Le osservazioni sono regole
+  // semplici sui numeri, non opinioni: servono a capire dove mettere le mani
+  const variaz = (ora, prima) => !prima ? (ora ? L("nuovo", "new") : "=") : (ora >= prima ? "+" : "−") + Math.round(Math.abs(ora - prima) / prima * 100) + "%";
+  const settimana = (s) => {
+    if (!s) return "";
+    const gruppiOra = perGruppo(s.fonti.map((x) => ({ k: x.k, n: x.ora }))), gruppiPrima = perGruppo(s.fonti.map((x) => ({ k: x.k, n: x.prima })));
+    const primaDi = (k) => (gruppiPrima.find((x) => x.k === k) || { n: 0 }).n;
+    const totOra = gruppiOra.reduce((a, x) => a + x.n, 0);
+    const note = [];
+    if (s.conteggioNuovo) note.push(L("Dal 18 dicembre si contano anche le storie, i temi, l'archivio e i pensieri aperti da un link o da Google (prima no): il confronto con la settimana prima sale per questo, non per i lettori.",
+      "Since 18 December stories, topics, archive and thoughts opened from a link or from Google are counted too (before they weren't): the comparison rises because of this, not because of readers."));
+    if (s.parziale) note.push(L("Una parte della settimana prima è prima del giorno da cui conti le visite: il confronto vale poco.", "Part of the previous week is before the day you count visits from: the comparison means little."));
+    if (!s.conteggioNuovo && s.visitePrima >= 20 && s.visite < s.visitePrima * 0.8) {
+      const giu = gruppiPrima.map((x) => ({ k: x.k, d: x.n - ((gruppiOra.find((y) => y.k === x.k) || { n: 0 }).n) })).sort((a, b) => b.d - a.d)[0];
+      note.push(L("Le visite calano: ", "Visits are falling: ") + variaz(s.visite, s.visitePrima) + (giu && giu.d > 0 ? L(". Il calo più forte è da «", ". The biggest drop is from «") + giu.k + L("» (", "» (") + "−" + n(giu.d) + ")." : "."));
+    }
+    const ricerca = gruppiOra.find((x) => x.k === L("Motori di ricerca", "Search engines"));
+    if (totOra >= 10 && (!ricerca || ricerca.n / totOra < 0.15)) note.push(L("Dai motori di ricerca arriva meno di un lettore su sette: in Search Console guarda «Pagine» (quante storie sono indicizzate) e «Risultati di ricerca».",
+      "Fewer than one reader in seven comes from search engines: in Search Console check «Pages» (how many stories are indexed) and «Search results»."));
+    const ai = gruppiOra.find((x) => x.k === L("Assistenti AI", "AI assistants"));
+    if (ai) note.push(L("Gli assistenti AI ti hanno portato ", "AI assistants brought you ") + n(ai.n) + L(" lettori questa settimana.", " readers this week."));
+    const lette = s.storie.reduce((a, x) => a + x.n, 0);
+    if (s.storie[0] && lette >= 10 && s.storie[0].n / lette > 0.4) note.push(L("Una storia sola ha fatto quasi metà delle letture delle prime cinque: guarda da dove arrivava, è il tipo di storia che funziona.",
+      "One story alone made almost half of the top five's reads: check where its readers came from, that's the kind of story that works."));
+    return '<section class="ad-sec" aria-labelledby="ad-h-sett"><h2 id="ad-h-sett">' + L("La settimana", "The week") + "</h2>" +
+      '<p class="ad-nota">' + L("Dal ", "From ") + esc(giornoTxt(s.dal, true)) + L(" al ", " to ") + esc(giornoTxt(s.al, true)) + L(", contro i sette giorni prima", ", against the seven days before") + "</p>" +
+      '<div class="ad-tiles">' +
+      tessera(L("Visite", "Visits"), n(s.visite), variaz(s.visite, s.visitePrima) + L(" (prima ", " (before ") + n(s.visitePrima) + ")") +
+      tessera(L("Persone diverse", "Different people"), n(s.unici), variaz(s.unici, s.uniciPrima) + L(" (prima ", " (before ") + n(s.uniciPrima) + ")") + "</div>" +
+      (gruppiOra.length || gruppiPrima.length ? '<ul class="ad-sett">' + gruppiOra.concat(gruppiPrima.filter((x) => !gruppiOra.some((y) => y.k === x.k)).map((x) => ({ k: x.k, n: 0 })))
+        .map((x) => "<li><b>" + esc(x.k) + "</b> " + n(x.n) + ' <span class="ad-nota">' + variaz(x.n, primaDi(x.k)) + "</span></li>").join("") + "</ul>" : "") +
+      (s.storie.length ? '<h3 class="ad-h3">' + L("Le più lette", "Most read") + '</h3><ol class="ad-sett">' + s.storie.map((x) => '<li><a href="/s/' + esc(x.k) + '">' + esc(titoli[x.k] || x.k) + "</a> " + n(x.n) + "</li>").join("") + "</ol>" : "") +
+      (note.length ? '<h3 class="ad-h3">' + L("Cosa guardare", "What to look at") + "</h3>" + note.map((x) => '<p class="ad-avviso">' + esc(x) + "</p>").join("") : "") +
+      "</section>";
+  };
   const classifica = (titolo, righe, nome) => {
     const tot = righe.reduce((a, r) => a + r.n, 0), max = Math.max(1, ...righe.map((r) => r.n));
     return '<div class="ad-rank"><h3>' + esc(titolo) + "</h3>" + (righe.length ? '<ol class="ad-rl">' + righe.slice(0, 12).map((r) => '<li><span class="ad-rk">' + nome(r.k) + '</span><span class="ad-rv">' + n(r.n) +
@@ -372,6 +407,7 @@ G.page("admin", async function (P) {
       tessera(L("Visite oggi", "Visits today"), oggi.visite === null || oggi.visite === undefined ? "—" : n(oggi.visite), n(periodo) + L(" nel periodo", " in the period")) +
       tessera(L("Problemi nelle ultime 24 ore", "Problems in the last 24 hours"), n(recenti), recenti ? L("errori diversi", "distinct errors") : L("nessun errore", "no errors")) +
       tessera(L("Segnalazioni da leggere", "Reports to read"), n(daLeggere), segn.length ? n(segn.length) + L(" in tutto", " in total") : L("nessuna", "none")) + "</div>";
+    h += settimana(d.settimana);
     h += '<section class="ad-sec" aria-labelledby="ad-h-aff"><h2 id="ad-h-aff">' + L("Affluenza", "Traffic") + "</h2>" +
       (d.visiteDal ? '<p class="ad-nota">' + L("Visite contate dal ", "Visits counted from ") + esc(giornoTxt(d.visiteDal, true)) + L(" (si cambia in «Le tue visite»).", " (change it in «Your visits»).") + "</p>" : "") +
       (serieV.length ? (d.segreti.statsSalt ? colonne(serieV, "unici", L("Visitatori unici al giorno", "Unique visitors per day"), L("visitatori", "visitors")) : "") +
@@ -379,7 +415,7 @@ G.page("admin", async function (P) {
         : '<p class="ad-nota">' + L("Ancora niente da mostrare: le visite si contano dal ", "Nothing to show yet: visits are counted from ") + esc(giornoTxt(d.visiteDal, true)) + ".</p>") +
       '<div class="ad-ranks">' +
       classifica(L("Pagine", "Pages"), d.pagine, (k) => esc(PAGINA[k] || k)) +
-      classifica(L("Paese scelto", "Chosen country"), d.paesi, (k) => G.flag(k) + " " + esc(G.paeseNome(k))) +
+      classifica(L("Paese scelto", "Chosen country"), d.paesi, (k) => k === "XX" ? L("Nessuno (storie aperte da un link)", "None (stories opened from a link)") : G.flag(k) + " " + esc(G.paeseNome(k))) +
       classifica(L("Lingua", "Language"), d.lingue, (k) => esc(LINGUA[k] || k)) +
       classifica(L("Dispositivo", "Device"), d.dispositivi, (k) => esc(DISP[k] || k)) +
       classifica(L("Da dove arrivano, per gruppo", "Where they come from, by group"), perGruppo(d.provenienze || []), esc) +

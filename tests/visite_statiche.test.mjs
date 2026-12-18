@@ -1,0 +1,83 @@
+// Le pagine statiche (storie /s/ e /en/s/, temi, archivio, pensieri) non hanno JavaScript: la visita la conta il Worker
+// quando consegna la pagina, con le stesse regole di /api/visita (niente cookie, niente robot, un'impronta del giorno).
+// Sono le pagine dove arriva chi viene da Google o da un link condiviso. Uso: node --test tests/*.test.mjs
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { register } from "node:module";
+import { d1 } from "./aiuti/d1.mjs";
+
+register("./aiuti/testo.mjs", import.meta.url);
+const worker = (await import("../worker/index.js")).default;
+
+const SITO = "https://gericonews.com";
+const IPHONE = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1";
+const MAC = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
+const DB = d1();
+const assets = { fetch: async (r) => new URL(r.url).pathname.includes("non-esiste") ? new Response("nulla", { status: 404 }) : new Response("<html>pagina</html>", { headers: { "Content-Type": "text/html" } }) };
+const nuovoEnv = () => {
+  for (const x of ["visite", "provenienze", "letture", "unici"]) { try { DB.sqlite.exec("DELETE FROM " + x); } catch (e) { /* non ancora creata */ } }
+  return { DB, ASSETS: assets, STATS_SALT: "prova" };
+};
+let n = 0;
+async function apri(env, via, { ua = IPHONE, ref, metodo = "GET", paese = "IT", altro = {} } = {}) {
+  const req = new Request(SITO + via, { method: metodo, headers: Object.assign({ "User-Agent": ua, "CF-Connecting-IP": "10.7.0." + (++n % 250) }, ref ? { Referer: ref } : {}, altro) });
+  Object.defineProperty(req, "cf", { value: { country: paese } });
+  const attese = [];
+  const r = await worker.fetch(req, env, { waitUntil: (p) => attese.push(p) });
+  await Promise.all(attese);
+  return r;
+}
+const righe = (sql) => DB.sqlite.prepare(sql).all().map((x) => ({ ...x }));
+
+test("chi apre una storia da Google viene contato, con la storia e da dove arriva", async () => {
+  const env = nuovoEnv();
+  const r = await apri(env, "/s/2026-12-17-bce-tassi", { ref: "https://www.google.com/" });
+  assert.equal(r.status, 200);
+  assert.equal(await r.text(), "<html>pagina</html>");
+  assert.deepEqual(righe("SELECT pagina, paese, lingua, dispositivo, n FROM visite"), [{ pagina: "storia", paese: "XX", lingua: "it", dispositivo: "telefono", n: 1 }]);
+  assert.deepEqual(righe("SELECT fonte, n FROM provenienze"), [{ fonte: "google", n: 1 }]);
+  assert.deepEqual(righe("SELECT storia, n FROM letture"), [{ storia: "2026-12-17-bce-tassi", n: 1 }]);
+  assert.equal(righe("SELECT * FROM unici").length, 1);
+});
+
+test("le storie in inglese, i temi, l'archivio e i pensieri si contano come pagine loro", async () => {
+  const env = nuovoEnv();
+  await apri(env, "/en/s/2026-12-17-bce-tassi", { ua: MAC, paese: "GB" });
+  await apri(env, "/tema/bce", { ua: MAC });
+  await apri(env, "/archivio", { ua: MAC });
+  await apri(env, "/pensiero/2026-12-17", { ua: MAC });
+  assert.deepEqual(righe("SELECT pagina, paese, lingua, dispositivo FROM visite ORDER BY pagina"), [
+    { pagina: "archivio", paese: "XX", lingua: "it", dispositivo: "computer" },
+    { pagina: "pensiero", paese: "XX", lingua: "it", dispositivo: "computer" },
+    { pagina: "storia", paese: "XX", lingua: "en", dispositivo: "computer" },
+    { pagina: "tema", paese: "XX", lingua: "it", dispositivo: "computer" }
+  ]);
+  // il paese della connessione non si usa (la privacy promette solo quello scelto nel sito); chi arriva senza
+  // provenienza è «diretto»
+  assert.deepEqual(righe("SELECT fonte, n FROM provenienze"), [{ fonte: "diretto", n: 4 }]);
+});
+
+test("passando da una pagina di GERICO all'altra non si conta una provenienza nuova", async () => {
+  const env = nuovoEnv();
+  await apri(env, "/s/2026-12-17-bce-tassi", { ref: SITO + "/archivio" });
+  assert.equal(righe("SELECT * FROM visite").length, 1);
+  assert.equal(righe("SELECT * FROM provenienze").length, 0);
+});
+
+test("robot, anteprime, richieste HEAD e pagine che non esistono non si contano", async () => {
+  const env = nuovoEnv();
+  await apri(env, "/s/2026-12-17-bce-tassi", { ua: "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" });
+  await apri(env, "/s/2026-12-17-bce-tassi", { ua: "" });
+  await apri(env, "/s/2026-12-17-bce-tassi", { metodo: "HEAD" });
+  await apri(env, "/s/2026-12-17-bce-tassi", { altro: { "Sec-Purpose": "prefetch" } });
+  const r = await apri(env, "/s/non-esiste");
+  assert.equal(r.status, 404);
+  assert.equal(righe("SELECT * FROM visite").length, 0);
+});
+
+test("Cloudflare manda queste pagine al Worker prima di servirle", () => {
+  const toml = readFileSync(new URL("../wrangler.toml", import.meta.url), "utf8");
+  const primo = toml.match(/run_worker_first\s*=\s*\[([^\]]*)\]/)[1];
+  for (const p of ["/s/*", "/en/s/*", "/tema/*", "/archivio", "/pensiero/*"]) assert.ok(primo.includes(`"${p}"`), p);
+});

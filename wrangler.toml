@@ -1,5 +1,6 @@
 # Pubblicazione su Cloudflare. Le pagine sono i file statici di site/, serviti senza passare dal Worker.
-# Il Worker (worker/index.js) risponde solo a /api/* (account, preferenze, visite, errori) e a /admin (il gestionale).
+# Il Worker (worker/index.js) risponde a /api/* (account, preferenze, visite, errori) e a /admin (il gestionale), e conta
+# le visite alle pagine statiche (storie, temi, archivio, pensieri) prima di consegnarle.
 # Il nome deve restare uguale al nome del progetto su Cloudflare. Nessuna chiave qui: i segreti ADMIN_TOKEN e STATS_SALT
 # stanno nelle impostazioni del Worker su Cloudflare (Settings, Variables and Secrets).
 name = "gerico"
@@ -16,7 +17,8 @@ routes = [{ pattern = "gericonews.com", custom_domain = true }]
 directory = "./site"
 binding = "ASSETS"
 not_found_handling = "404-page"
-run_worker_first = ["/api/*", "/admin", "/admin/*", "/admin.html"]
+# anche le pagine statiche passano dal Worker, che conta la visita (non hanno script) e poi le consegna così come sono
+run_worker_first = ["/api/*", "/admin", "/admin/*", "/admin.html", "/s/*", "/en/s/*", "/tema/*", "/archivio", "/archivio.html", "/archivio-*", "/pensiero/*"]
 
 # il database degli account e dei conteggi: D1 «gerico», creato nel pannello di Cloudflare
 [[d1_databases]]

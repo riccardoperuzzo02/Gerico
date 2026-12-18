@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-18-de-bundesrat-afd-gruppo-lavoro-dobrindt",
+  "title": "Germania: dieci Länder chiedono un gruppo di lavoro sul divieto dell'AfD",
+  "figure": {"value": "10", "label": "i Länder che chiedono il gruppo di lavoro sul divieto dell'AfD"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.38},
+  "rank": 402,
+  "summary": "Il ministro dell'Interno Dobrindt è contrario e propone un altro organismo. Si discute se un'eventuale richiesta di divieto avrebbe possibilità di successo.",
+  "article": "Venerdì il Bundesrat, la camera che rappresenta i Länder, discute un'iniziativa di dieci Länder per creare con il governo federale un gruppo di lavoro che valuti le possibilità di un procedimento di divieto contro l'AfD, Alternative für Deutschland, il partito di estrema destra. Dieci Länder si sono detti favorevoli.\n\nIl ministro dell'Interno federale, Alexander Dobrindt, si è espresso di nuovo contro il gruppo misto tra governo e Länder. Propone invece un organismo diverso, un gremio di esperti sui partiti fedeli alla Costituzione.\n\nLe fonti lette non spiegano come sia composto il gremio proposto, né quanti voti servano al Bundesrat per approvare l'iniziativa. Un eventuale divieto di partito è deciso dalla Corte costituzionale federale, su richiesta del governo, del Bundestag o del Bundesrat.",
+  "facts": [
+    {"text": "Dieci Länder chiedono di istituire con il governo federale un gruppo di lavoro sul divieto dell'AfD.", "who": ["Länder tedeschi"]},
+    {"text": "Dobrindt è contrario e propone un altro organismo.", "who": ["Alexander Dobrindt"]},
+    {"text": "Il Bundesrat discute l'iniziativa venerdì.", "who": ["Bundesrat"]}
+  ],
+  "view": "Si può dire con certezza che la discussione riguarda solo la creazione di un gruppo che valuti le prospettive di un procedimento, non la richiesta di divieto. Il Bundesrat e il ministro non sono d'accordo sullo strumento.\n\nLa questione è se ci sia un percorso giuridico praticabile, e la risposta passa dalla Corte costituzionale. Da guardare: il voto del Bundesrat e la proposta di Dobrindt.",
+  "open": [
+    "Il Bundesrat approverà l'iniziativa?",
+    "Come sarebbe composto l'organismo proposto da Dobrindt?",
+    "Un procedimento di divieto avrebbe possibilità di successo?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html", "angle": "Iniziativa dei dieci Länder e controproposta di Dobrindt.", "at": "2026-12-18T02:03:27+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/verfassungstreue-parteien-expertengremium-alexander-dobrindt", "angle": "Dobrindt contrario al gruppo misto e proposta di un altro gremio.", "at": "2026-12-18T01:25:47+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/alexander-dobrindt-innenminister-schlaegt-neues-vorgehen-bei-pruefung-von-afd-verbotsantrag-vor-a-23071cf1-ed48-4f4c-8127-c7f75a95db10", "angle": "Piano dei Länder per esaminare una richiesta di divieto e idea alternativa del ministro.", "at": "2026-12-17T18:52:00+00:00"}
+  ],
+  "firstSeen": "2026-12-18T09:51:00+01:00",
+  "updated": "2026-12-18T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-18T09:51:00+01:00", "text": "Prima notizia: il Bundesrat discute il gruppo di lavoro sul divieto dell'AfD."}
+  ],
+  "tags": ["Germania", "Partiti", "Giustizia"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-18-fr-sncf-deragliamento-polt-castex",
+  "title": "Francia: il presidente della Sncf parla di danni gravi sulla linea Parigi-Tolosa",
+  "figure": {"value": "200 km", "label": "i chilometri di binari danneggiati secondo il presidente della Sncf"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Montauban", "lat": 44.02, "lon": 1.35},
+  "rank": 302,
+  "summary": "Dopo il deragliamento di un treno di prova il 10 dicembre i danni riguardano 200 chilometri di binari. Si parla di una riapertura completa dal 29 dicembre.",
+  "article": "Giovedì il presidente della Sncf, Jean Castex, ha parlato di «danni molto gravi» su 200 chilometri di binari della linea Intercités Parigi-Tolosa, detta Polt, dopo il deragliamento di un treno di prova. Lo ha detto a Cahors, definendosi «estremamente dispiaciuto» per i problemi che la linea accumula da anni.\n\nIl convoglio, una rame Oxygène costruita dalla spagnola Caf, è deragliato il 10 dicembre nei pressi di Montauban, nel Tarn-et-Garonne. Secondo le prime ipotesi un telaio si sarebbe deformato e avrebbe colpito i binari mentre il treno viaggiava a circa 100 chilometri orari. Non risultano feriti: il treno era vuoto e i tecnici a bordo sono rimasti illesi. Il punto esatto è indicato in modo diverso, tra Cahors e Montauban.\n\nIl ministero dei Trasporti ha ordinato tre inchieste, e Castex dice di non averne ancora le conclusioni. I collaudi sono sospesi. Per i viaggiatori, secondo gli avvisi sull'interruzione, la linea dovrebbe riaprire fino a Tolosa dal 29 dicembre, con i treni di nuovo in servizio tra Brive e Cahors dal 22. Tra il 2018 e il 2026 sulla linea sono stati investiti 1,9 miliardi di euro, e altri 600 milioni circa sono previsti entro il 2030.\n\nLa messa in servizio delle nuove rame, prevista per l'estate 2027, è già in forte ritardo. La Sncf dice che farà il possibile per rispettarla.",
+  "facts": [
+    {"text": "Castex parla di danni molto gravi su 200 chilometri di binari della linea Parigi-Tolosa.", "who": ["Jean Castex"]},
+    {"text": "Il deragliamento della rame Oxygène è avvenuto il 10 dicembre, senza feriti.", "who": ["Sncf"]},
+    {"text": "Il ministero dei Trasporti ha ordinato tre inchieste.", "who": ["Ministero dei Trasporti"]},
+    {"text": "La riapertura completa fino a Tolosa è indicata dal 29 dicembre.", "who": ["Sncf Réseau"]},
+    {"text": "Sulla linea sono stati investiti 1,9 miliardi di euro tra il 2018 e il 2026.", "who": ["Sncf"]}
+  ],
+  "view": "Si può dire con certezza che un incidente durante un collaudo ha danneggiato un tratto lungo della linea e che sono in corso tre inchieste. La causa non è stata accertata e la durata dell'interruzione non è confermata ufficialmente.\n\nLa linea soffre di ritardi e guasti da anni, e il guasto pesa sulle nuove rame, già in ritardo. Da guardare: gli esiti delle inchieste, la data di riapertura e il calendario delle nuove rame.",
+  "open": [
+    "Qual è la causa del deragliamento?",
+    "La linea riaprirà davvero il 29 dicembre?",
+    "Le nuove rame entreranno in servizio nell'estate 2027?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/economie/transports/sncf/apres-le-deraillement-d-une-rame-d-essai-sur-la-ligne-paris-toulouse-jean-castex-parle-de-degats-tres-importants-sur-200-km-de-voies_8334219.html", "angle": "Parole di Castex, danni su 200 km, inchieste, investimenti.", "at": "2026-12-17T22:58:45+00:00"},
+    {"name": "L'Echo Touristique", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lechotouristique.com/transport/ligne-polt-pourquoi-le-deraillement-d-un-train-oxygene-perturbe-le-trafic-jusqu-a-fin-decembre", "angle": "Interruzione del traffico fino a fine dicembre dopo il deragliamento.", "at": "2026-12-17T12:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-18T09:51:00+01:00",
+  "updated": "2026-12-18T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-18T09:51:00+01:00", "text": "Prima notizia: danni gravi sulla linea Parigi-Tolosa dopo il deragliamento di un treno di prova."}
+  ],
+  "tags": ["Francia", "Trasporti", "Infrastrutture"],
+  "themes": [],
+  "places": ["FR", "ES"],
+  "divergences": [],
+  "notCovered": []
+}

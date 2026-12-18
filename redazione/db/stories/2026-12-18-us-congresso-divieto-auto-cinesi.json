@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-18-us-congresso-divieto-auto-cinesi",
+  "title": "Stati Uniti: il Congresso approva il divieto di vendere auto cinesi",
+  "figure": {"value": "405-7", "label": "il voto finale della Camera"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.89, "lon": -77.04},
+  "rank": 104,
+  "summary": "La legge vieta per almeno 15 anni i veicoli progettati o prodotti in Cina, Russia, Iran e Corea del Nord. Ora attende la firma del presidente.",
+  "article": "Giovedì la Camera dei rappresentanti ha approvato in via definitiva il Connected Vehicle Security Act of 2026, che vieta negli Stati Uniti la vendita di veicoli progettati o prodotti principalmente in Cina, Russia, Iran e Corea del Nord. Il voto è stato di 405 a favore e 7 contrari. Mercoledì sera il Senato aveva approvato il testo all'unanimità, dopo alcune modifiche.\n\nIl divieto dura almeno fino al 2042. Il dipartimento del Commercio può concedere esenzioni e prorogarlo. Per i veicoli completi le restrizioni scatterebbero dal 1° gennaio, mentre per il software di connettività e di guida automatizzata i tempi sono separati. Le auto cinesi sono già di fatto assenti dal mercato americano per i dazi molto alti.\n\nLe modifiche del Senato hanno alzato di cinque punti la soglia di proprietà o controllo da parte di paesi ostili, che sarà del 25% entro il 2029 e del 20% dal 2030. Con la versione precedente rischiava l'esclusione Mercedes-Benz, che ha circa il 20% di capitale cinese. Il sindacato dei lavoratori dell'auto (Uaw) e le associazioni dell'industria hanno accolto la legge con favore. Il senatore repubblicano Rand Paul ha definito la soglia un «grosso problema» e alcuni oppositori sostengono che la misura limiti concorrenza e innovazione. Il ministero degli Esteri cinese ha promesso di difendere gli interessi delle sue aziende e accusa Washington di politicizzare il commercio.\n\nIl senatore Bernie Moreno prevede che il presidente Donald Trump firmi la legge, forse già lunedì. La Casa Bianca non ha ancora commentato. Le esportazioni cinesi di veicoli sono passate da circa 960.000 nel 2020 a una previsione di 11,7 milioni quest'anno.",
+  "facts": [
+    {"text": "La Camera ha approvato il testo con 405 voti a favore e 7 contrari; il Senato lo aveva approvato all'unanimità mercoledì.", "who": ["Camera dei rappresentanti", "Senato degli Stati Uniti"]},
+    {"text": "Il divieto riguarda veicoli di Cina, Russia, Iran e Corea del Nord e dura almeno fino al 2042, con esenzioni possibili.", "who": ["Congresso degli Stati Uniti", "Dipartimento del Commercio"]},
+    {"text": "La soglia di proprietà estera sarà del 25% entro il 2029 e del 20% dal 2030.", "who": ["Senato degli Stati Uniti"]},
+    {"text": "Pechino promette di tutelare le sue aziende e accusa Washington di politicizzare il commercio.", "who": ["Ministero degli Esteri cinese"]}
+  ],
+  "view": "Si può dire con certezza che il Congresso ha approvato il testo con una maggioranza amplissima e che serve solo la firma del presidente. Pesa poco sul mercato di oggi, dove le auto cinesi non arrivano già per i dazi.\n\nLa legge fissa però per legge un divieto che finora dipendeva da decisioni dell'esecutivo, e riguarda anche il software dei veicoli connessi. Da guardare: la firma di Trump, le esenzioni del Commercio e la risposta di Pechino.",
+  "open": [
+    "Quando firmerà Trump?",
+    "Il Commercio concederà esenzioni?",
+    "Come risponderà la Cina?"
+  ],
+  "sources": [
+    {"name": "CNBC", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html", "angle": "Voti, contenuto del divieto, soglie di proprietà, reazioni di industria e Cina.", "at": "2026-12-17T19:58:18+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Europa", "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html", "angle": "Conferma il voto del Congresso e ricorda che le auto cinesi sono già escluse dai dazi.", "at": "2026-12-17T22:50:13+00:00"}
+  ],
+  "firstSeen": "2026-12-18T09:51:00+01:00",
+  "updated": "2026-12-18T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-18T09:51:00+01:00", "text": "Prima notizia: il Congresso approva il divieto di vendere auto cinesi."}
+  ],
+  "tags": ["Stati Uniti", "Commercio", "Congresso"],
+  "themes": [],
+  "places": ["US", "CN"],
+  "divergences": [],
+  "notCovered": []
+}

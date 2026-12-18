@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-18-gb-iran-spie-giornalisti-condannati",
+  "title": "Regno Unito: due iraniani condannati per aver spiato giornalisti a Londra",
+  "figure": {"value": "9 anni", "label": "la pena più alta, per Mostafa Sepahvand"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.51, "lon": -0.13},
+  "rank": 203,
+  "summary": "Le condanne sono di nove e di quattro anni. I due sorvegliavano i giornalisti di una tv in lingua persiana critica con Teheran.",
+  "article": "Giovedì un tribunale britannico ha condannato due cittadini iraniani per aver sorvegliato a Londra, per conto dei Guardiani della rivoluzione, giornalisti di Iran International, una televisione in lingua persiana critica verso il governo di Teheran. Mostafa Sepahvand, 41 anni, è stato condannato a nove anni. Farhad Javadi Manesh, 46, a quattro anni. Erano stati giudicati colpevoli il mese scorso.\n\nSecondo le accuse, la sorveglianza è andata avanti da agosto 2024 a marzo 2025. I Guardiani della rivoluzione sono il corpo militare d'élite dell'Iran. Un'indagine del servizio di sicurezza interno, l'MI5, ha fermato quello che viene descritto come un piano contro i giornalisti.\n\nLe fonti disponibili non riportano al momento commenti del governo iraniano né dettagli sul procedimento oltre alle pene e alle date.",
+  "facts": [
+    {"text": "Mostafa Sepahvand, 41 anni, è stato condannato a nove anni; Farhad Javadi Manesh, 46, a quattro.", "who": ["Tribunale britannico"]},
+    {"text": "I due sono stati giudicati colpevoli il mese scorso di aver assistito i Guardiani della rivoluzione nel Regno Unito.", "who": ["Tribunale britannico"]},
+    {"text": "La sorveglianza dei giornalisti di Iran International è durata da agosto 2024 a marzo 2025.", "who": ["Tribunale britannico"]}
+  ],
+  "view": "Si può dire con certezza che due uomini sono stati condannati per aver sorvegliato giornalisti a Londra per conto dei Guardiani della rivoluzione. Le fonti lette non riportano la risposta di Teheran né i dettagli del piano.\n\nIl caso riguarda la sicurezza dei giornalisti in esilio nel Regno Unito. Da guardare: eventuali ricorsi e le misure del governo britannico verso l'Iran.",
+  "open": [
+    "Come ha risposto il governo iraniano?",
+    "I due ricorreranno in appello?",
+    "Il governo britannico adotterà nuove misure contro l'Iran?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists", "angle": "Nomi, età, pene e periodo della sorveglianza.", "at": "2026-12-18T01:34:24+00:00"},
+    {"name": "BBC", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o", "angle": "Conferma la condanna e il ruolo dell'MI5 nel fermare il piano.", "at": "2026-12-17T18:28:09+00:00"}
+  ],
+  "firstSeen": "2026-12-18T09:51:00+01:00",
+  "updated": "2026-12-18T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-18T09:51:00+01:00", "text": "Prima notizia: condannati due iraniani per aver spiato giornalisti a Londra."}
+  ],
+  "tags": ["Regno Unito", "Giustizia", "Sicurezza"],
+  "themes": [],
+  "places": ["GB", "IR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-18-de-bundestag-riservisti-esercitazioni-obbligatorie",
+  "title": "Germania: il Bundestag rende obbligatorie le esercitazioni per i riservisti",
+  "figure": {"value": "200.000", "label": "i riservisti previsti entro il 2033"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.38},
+  "rank": 403,
+  "summary": "Cade il principio della doppia volontarietà: i riservisti potranno essere chiamati anche in tempo di pace. L'obiettivo è portare la riserva ad almeno 200.000 persone entro il 2033.",
+  "article": "Il Bundestag, il parlamento federale tedesco, ha approvato una legge che rende possibile obbligare i riservisti della Bundeswehr, le forze armate, a partecipare alle esercitazioni. Il testo abolisce il principio della «doppia volontarietà», per cui finora servivano il consenso del riservista e quello del datore di lavoro. Gli obblighi valgono anche in tempo di pace.\n\nLa legge fissa un obiettivo: portare la riserva ad almeno 200.000 persone entro il 2033. Il provvedimento rafforza la capacità del paese di mobilitare personale addestrato in caso di crisi, in un quadro in cui la Germania aumenta la spesa militare e il personale della Nato.\n\nLe fonti lette non riportano il risultato del voto né le posizioni dei partiti, e non spiegano come saranno scelti i riservisti da chiamare, per quanto tempo né con quali tutele per i datori di lavoro. Il testo deve ora passare dal Bundesrat, la camera dei Länder.",
+  "facts": [
+    {"text": "Il Bundestag ha approvato la legge che consente di obbligare i riservisti alle esercitazioni.", "who": ["Bundestag"]},
+    {"text": "La legge elimina il principio della doppia volontarietà.", "who": ["Bundestag"]},
+    {"text": "La riserva deve salire ad almeno 200.000 persone entro il 2033.", "who": ["Bundestag"]}
+  ],
+  "view": "Si può dire con certezza che il parlamento ha approvato la legge e che i riservisti potranno essere obbligati anche in tempo di pace. Mancano il risultato del voto, le regole di selezione e l'esito del passaggio al Bundesrat.\n\nLa legge sposta la riserva da base volontaria a obbligo, e riguarda anche i datori di lavoro. Da guardare: il voto del Bundesrat, i decreti attuativi e la risposta delle imprese.",
+  "open": [
+    "Con quale maggioranza è stata approvata?",
+    "Come saranno scelti i riservisti da chiamare?",
+    "Quando il Bundesrat esaminerà il testo?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html", "angle": "Esercitazioni obbligatorie e obiettivo di 200.000 riservisti entro il 2033.", "at": "2026-12-18T00:07:46+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/bundeswehr-reserve-gesetz-wehruebung-reservisten-doppelte-freiwilligkeit-nato", "angle": "Fine della doppia volontarietà e obblighi anche in tempo di pace.", "at": "2026-12-17T23:27:34+00:00"}
+  ],
+  "firstSeen": "2026-12-18T09:51:00+01:00",
+  "updated": "2026-12-18T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-18T09:51:00+01:00", "text": "Prima notizia: il Bundestag approva le esercitazioni obbligatorie per i riservisti."}
+  ],
+  "tags": ["Germania", "Difesa", "Bundestag"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

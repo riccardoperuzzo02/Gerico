@@ -1,7 +1,14 @@
 {
  "code": "DE",
- "asOf": "2026-12-19T05:17:39+00:00",
+ "asOf": "2026-12-19T07:17:38+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Abschiebung aus den USA: US-Regierung ermöglicht Abschiebung tausender Somalier",
+   "desc": "Die US-Regierung will mehr als 4.000 somalische Einwanderer ohne dauerhaften Aufenthaltsstatus abschieben. Somalier sind seit Langem im Visier von Präsident Trump.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/abschiebung-usa-somalia-marco-rubio-fluechtlinge",
+   "at": "2026-12-19T06:02:15+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "Haushaltssperre für Sachsen-Anhalt: AfD in Sachsen-Anhalt – wann wird sparen politisch?",
@@ -38,13 +45,6 @@
    "at": "2026-12-19T04:00:25+00:00"
   },
   {
-   "source": "Tagesschau",
-   "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
-   "desc": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
-   "at": "2026-12-19T03:31:37+00:00"
-  },
-  {
    "source": "Die Zeit",
    "title": "UN-Generalsekretär: UN-Sicherheitsrat findet keine Nachfolge für Generalsekretär Guterres",
    "desc": "António Guterres räumt in elf Tagen seinen Posten als UN-Generalsekretär. Der Sicherheitsrat ist sich über seine Nachfolge uneins. Nun wird eine Übergangslösung erwogen.",
@@ -75,7 +75,7 @@
   {
    "source": "Tagesschau",
    "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-   "desc": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+   "desc": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
    "at": "2026-12-18T23:02:23+00:00"
   },
@@ -176,13 +176,6 @@
    "desc": "Im Januar soll die CSU-Politikerin Aigner von der Bundesversammlung in das höchste Amt im Staat gewählt werden. In einem Brief loben die Spitzen der Koalitionsparteien und der Grünen ihren »klaren Kompass«.",
    "url": "https://www.spiegel.de/politik/deutschland/ilse-aigner-ist-nun-auch-offiziell-kandidatin-fuer-das-amt-der-bundespraesidentin-a-fd5da770-2e64-4374-a5ab-888ae098318d",
    "at": "2026-12-18T16:44:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Farm Bill: US-Senat verabschiedet Agrargesetz",
-   "desc": "Der US-Senat hat einen Gesetzentwurf zur Erhöhung der staatlichen Unterstützung für Landwirte beschlossen. Die Abstimmung beendet einen jahrelangen Streit um das Gesetz.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/agrargesetz-usa-senat-donald-trump-landwirtschaft-ernaehrungshilfeprogramm-gxe",
-   "at": "2026-12-18T16:38:24+00:00"
   },
   {
    "source": "Tagesschau",
@@ -316,48 +309,6 @@
    "desc": "Kann dieses Treffen Bewegung in festgefahrene diplomatische Bemühungen bringen? Außenminister Wadephul empfängt heute seine Amtskollegen im Format E4-R4. Was sich hinter dem Kürzel verbirgt und was das Treffen bringen soll. Von Christina Nagel.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
    "at": "2026-12-18T08:14:40+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Seda Başay-Yıldız: Linke will NSU-Opfer-Anwältin als Bundespräsidentin",
-   "desc": "Als Anwältin der NSU-Opfer wurde Seda Başay-Yıldız bekannt. Nun schickt die Linke sie ins Rennen um die Nachfolge von Bundespräsident Frank-Walter Steinmeier. Ihre Aussichten sind äußerst gering.",
-   "url": "https://www.spiegel.de/politik/deutschland/seda-basay-yildiz-linke-will-nsu-opfer-anwaeltin-als-bundespraesidentin-a-8cb3cc8d-9504-455e-8845-f652e5e19b62",
-   "at": "2026-12-18T06:51:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
-   "desc": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
-   "at": "2026-12-18T06:32:50+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Bundeswehr: Reservisten können künftig zu Wehrübungen verpflichtet werden",
-   "desc": "Die Reserve der Bundeswehr soll gestärkt werden. Mit einem neuen Gesetz hat der Bundestag nun Pflichtübungen für Reservisten beschlossen. Damit wird das Prinzip der doppelten Freiwilligkeit abgeschafft.",
-   "url": "https://www.spiegel.de/politik/deutschland/bundeswehr-bundestag-beschliesst-pflichtuebungen-fuer-reservisten-a-0fdace72-2e89-4514-a8ab-183e0b4554a3",
-   "at": "2026-12-18T06:21:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "NSU-Opfer-Anwältin Başay-Yıldız kandidiert für Steinmeier-Nachfolge",
-   "desc": "Seda Başay-Yıldız wurde als Anwältin der NSU-Opfer bekannt. Nun nominiert Die Linke die Hessin als Kandidatin für das Amt der Bundespräsidentin. In der ARD spricht sie über ihre Kandidatur. Von Alexander Budweg.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
-   "at": "2026-12-18T06:19:15+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Bundestag: Abgeordnete von Die Linke und AfD fehlen am häufigsten",
-   "desc": "Andere Verpflichtungen, Krankheit: Bei Abstimmungen im Bundestag sind nur selten alle Abgeordneten anwesend. Die mit Abstand meisten Fehltage hatte in diesem Jahr ein Parlamentarier der AfD.",
-   "url": "https://www.spiegel.de/politik/deutschland/bundestag-abgeordnete-von-die-linke-und-afd-fehlen-am-haeufigsten-a-d7960b90-5d62-4069-a9b8-566563f57043",
-   "at": "2026-12-18T05:56:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Silvester: Tierschutzbeauftragte Silvia Breher fordert strengere Regeln fürs Böllern",
-   "desc": "»So kann das nicht weitergehen«: Die Tierschutzbeauftragte der Bundesregierung beklagt das Leid von Tieren zum Jahreswechsel. Die CDU-Politikerin Silvia Breher spricht sich für Einschränkungen bei Privatfeuerwerk aus.",
-   "url": "https://www.spiegel.de/politik/deutschland/silvester-tierschutzbeauftragte-silvia-breher-fordert-strengere-regeln-fuers-boellern-a-a7dccb4b-5d37-4308-9b2a-6738b575183a",
-   "at": "2026-12-18T05:22:00+00:00"
   }
  ]
 }

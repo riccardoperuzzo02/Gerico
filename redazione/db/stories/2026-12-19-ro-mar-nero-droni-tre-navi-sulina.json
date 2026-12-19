@@ -1,0 +1,38 @@
+{
+ "title": "Mar Nero: droni colpiscono tre navi mercantili vicino al porto romeno di Sulina",
+ "section": "mondo",
+ "rank": 9,
+ "status": "live",
+ "summary": "Una petroliera ha preso fuoco e il suo comandante è disperso. Bucarest parla di «escalation irresponsabile» e Mosca accusa Kiev di aumentare le tensioni.",
+ "article": "Tre navi mercantili sono state colpite da droni venerdì 18 dicembre nel Mar Nero, vicino al porto romeno di Sulina, alla foce del Danubio. Una petroliera con bandiera panamense, la Oris Sofi, ha preso fuoco: dei 14 membri dell'equipaggio tutti sono stati soccorsi tranne il comandante, che risulta disperso.\n\nSecondo le autorità romene gli attacchi sono arrivati in due ondate, una nel pomeriggio e due in serata. Le navi erano dirette a porti sul Danubio, due in Ucraina e uno in Romania. Oltre alla petroliera, che navigava vuota dalla Turchia verso Izmail, sono state colpite il cargo GMA Sultan, con bandiera del Togo, e la portacontainer Queen B II, con bandiera di Cipro, il cui equipaggio non ha chiesto aiuto. Il canale di Sulina è diventato la via principale per gli esportatori ucraini.\n\nIl ministro della Difesa romeno, Stefan-Radu Oprea, ha detto che erano stati registrati sette bersagli aerei e che i residenti della contea di Tulcea sono stati allertati. Sono intervenuti mezzi di soccorso, un elicottero Black Hawk e due caccia F-16. Le autorità di Bucarest non hanno indicato da dove siano partiti i droni. Il ministero degli Esteri romeno ha parlato di «un'altra escalation irresponsabile» e ha detto che le azioni della Russia hanno conseguenze dirette sulla sicurezza della Romania. Il ministero degli Esteri russo, invece, accusa Kiev di far salire le tensioni nel Mar Nero.\n\nEpisodi simili sono già avvenuti: in ottobre due petroliere hanno preso fuoco vicino alla foce del canale, e il 14 novembre altre tre navi sono state colpite. Il giorno prima, il ministero della Difesa romeno aveva detto di aver sventato più tentativi di sabotaggio coordinati dalla Russia dalla fine di novembre.",
+ "facts": [
+  {"text": "Tre navi mercantili sono state colpite da droni venerdì vicino a Sulina, in Romania.", "who": ["Al Jazeera", "Reuters", "Kyiv Independent"]},
+  {"text": "La petroliera Oris Sofi ha preso fuoco e il comandante è disperso.", "who": ["Al Jazeera", "Reuters"]},
+  {"text": "Il ministero degli Esteri romeno parla di «escalation irresponsabile» e punta sulla Russia.", "who": ["Kyiv Independent"]},
+  {"text": "Il ministero degli Esteri russo accusa Kiev di aumentare le tensioni nel Mar Nero.", "who": ["Reuters"]}
+ ],
+ "view": "Si può dire con certezza che tre navi sono state colpite e che un comandante manca all'appello. Non è stato detto da chi siano partiti i droni: Bucarest indica la Russia in modo indiretto, Mosca accusa Kiev.\n\nIl canale di Sulina è la via d'uscita dell'export ucraino e confina con un paese della Nato. Da guardare: la risposta formale di Bucarest, le ricerche del comandante e se gli attacchi si ripetono nelle stesse acque.",
+ "open": [
+  "Da dove sono stati lanciati i droni e chi li ha lanciati?",
+  "Che fine ha fatto il comandante della Oris Sofi?",
+  "Quali danni hanno riportato la GMA Sultan e la Queen B II?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "testata", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing", "angle": "Dinamica degli attacchi, nomi e bandiere delle navi, dichiarazioni del ministro Oprea.", "date": "2026-12-18"},
+  {"name": "Kyiv Independent", "kind": "testata", "country": "Ucraina", "area": "Ucraina e Russia", "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/", "angle": "Posizione del ministero degli Esteri romeno sull'attacco.", "date": "2026-12-18"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/romania-searching-for-missing-captain-of-cargo-ship", "angle": "Versione della Romania sulle tre navi colpite e sulle ricerche del comandante.", "date": "2026-12-18"}
+ ],
+ "firstSeen": "2026-12-19T07:20:18+01:00",
+ "updated": "2026-12-19T07:20:18+01:00",
+ "change": "",
+ "tags": ["Ucraina", "Mar Nero", "Romania"],
+ "themes": ["ucraina"],
+ "figure": {"value": "3 navi", "label": "le navi mercantili colpite dai droni in una sera"},
+ "places": ["RO", "UA", "RU"],
+ "city": {"name": "Sulina", "lat": 45.16, "lon": 29.66},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-19T07:20:18+01:00", "text": "Prima notizia: droni colpiscono tre navi vicino a Sulina."}
+ ]
+}

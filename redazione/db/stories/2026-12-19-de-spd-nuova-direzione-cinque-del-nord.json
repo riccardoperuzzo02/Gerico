@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-19-de-spd-nuova-direzione-cinque-del-nord",
+  "title": "Germania: la Spd presenta la nuova direzione, cinque politici del Nord",
+  "figure": {"value": "5", "label": "i politici del Nord nella nuova direzione della Spd"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.38},
+  "rank": 404,
+  "prev": "2026-12-17-de-spd-schwesig-heil-doppia-guida",
+  "summary": "Manuela Schwesig e Hubertus Heil guideranno il partito se il congresso li eleggerà. Il nuovo vertice manda segnali di conciliazione.",
+  "article": "Venerdì 18 dicembre la Spd, il partito socialdemocratico tedesco, ha presentato in pubblico la futura direzione: cinque politici del Nord della Germania, con Manuela Schwesig, presidente del Land del Meclemburgo-Pomerania Anteriore, e Hubertus Heil, ex ministro del Lavoro, come doppia guida. Non sono ancora stati eletti: l'ultima parola spetta al congresso federale di metà gennaio.\n\nLa presentazione arriva alla fine di una settimana turbolenta per il partito, che governa con il cancelliere Friedrich Merz. La Spd dice che la squadra deve portarla fuori dalla crisi. Il nuovo vertice ha mandato segnali di conciliazione.\n\nSchwesig si è già comportata da presidente del partito, pur non essendo ancora stata eletta. Ha detto di essere contenta del suo team di «uomini forti» e, secondo i resoconti, ha chiarito cosa il cancelliere deve aspettarsi. Nell'Unione, secondo i resoconti dei giorni scorsi, c'è chi teme più contrasti nella coalizione.\n\nIl programma e la linea verso il governo si vedranno dopo il congresso.",
+  "facts": [
+    {"text": "La Spd ha presentato la futura direzione: cinque politici del Nord della Germania.", "who": ["Spd"]},
+    {"text": "Schwesig e Heil sono la doppia guida proposta, in attesa dell'elezione al congresso di metà gennaio.", "who": ["Spd"]},
+    {"text": "Schwesig ha parlato di un team di «uomini forti».", "who": ["Manuela Schwesig"]}
+  ],
+  "view": "Si può dire con certezza che la Spd ha presentato la squadra e che l'elezione spetta al congresso. Cosa Schwesig intenda dire al cancelliere resta riportato solo dai resoconti e non è verificato qui.\n\nLa Spd cerca una guida compatta mentre è al governo con Merz. Da guardare: il programma che arriverà al congresso e la risposta dell'Unione ai segnali del nuovo vertice.",
+  "open": [
+    "Cosa si aspetta il cancelliere dal nuovo vertice secondo Schwesig?",
+    "Verso chi sono rivolti i segnali di conciliazione?"
+  ],
+  "sources": [
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/spd-spitze-fuenf-norddeutsche-sollen-die-partei-aus-der-krise-fuehren-a-5b288396-7d82-4bd6-a666-83bf4802e141", "angle": "Cinque del Nord presentati dopo una settimana turbolenta, con Schwesig a dare il tono.", "at": "2026-12-18T19:13:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/neue-spd-doppelspitze-hubertus-heil-manuela-schwesig", "angle": "Schwesig si comporta già da presidente e parla di un team di uomini forti.", "at": "2026-12-18T17:43:05+00:00"}
+  ],
+  "firstSeen": "2026-12-19T09:50:47+01:00",
+  "updated": "2026-12-19T09:50:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-19T09:50:47+01:00", "text": "Prima notizia: la Spd presenta la nuova direzione di cinque politici del Nord."}
+  ],
+  "tags": ["Germania", "Spd", "Coalizione"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

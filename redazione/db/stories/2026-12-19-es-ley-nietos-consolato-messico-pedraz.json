@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-19-es-ley-nietos-consolato-messico-pedraz",
+  "title": "Spagna: un giudice indaga sul consolato in Messico per la legge sui nipoti",
+  "figure": {"value": "117.226", "label": "le domande di cittadinanza ricevute dal consolato prima del voto"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.69},
+  "rank": 502,
+  "summary": "Secondo le denunce, le date di alcune domande di cittadinanza sarebbero state alterate per farle rientrare nei termini prima del voto del 29 novembre.",
+  "article": "Venerdì 18 dicembre il giudice Santiago Pedraz, dell'Audiencia Nacional (il tribunale centrale spagnolo), ha aperto un'indagine su presunte irregolarità nel consolato di Spagna a Città del Messico nell'applicazione della cosiddetta «legge dei nipoti», la norma sulla cittadinanza per i discendenti di spagnoli.\n\nSecondo le denunce, le date di alcune domande presentate fuori termine sarebbero state modificate con il correttore, per farle risultare in tempo prima delle elezioni politiche del 29 novembre. Il giudice valuta i possibili reati di falsità in atto pubblico, prevaricazione amministrativa e infedeltà nella custodia di documenti. Gli stessi reati, secondo i resoconti, sono quelli che vede la Procura nei fatti denunciati.\n\nLe querele sono state presentate da Vox, dall'associazione Iustitia Europa e dall'associazione Eleuteria. Secondo i dati resi noti dopo il voto, il consolato di Città del Messico ha ricevuto 117.226 domande di cittadinanza prima delle elezioni. Il tema è legato al censimento elettorale dei residenti all'estero, che ha segnato la campagna.\n\nLe fonti non indicano persone indagate. L'inchiesta è all'inizio.",
+  "facts": [
+    {"text": "Il giudice Pedraz ha aperto un'indagine sul consolato di Spagna a Città del Messico.", "who": ["Santiago Pedraz, Audiencia Nacional"]},
+    {"text": "Le denunce parlano di date di domande di cittadinanza modificate con il correttore per farle rientrare nei termini.", "who": ["Vox", "Iustitia Europa"]},
+    {"text": "Il consolato ha ricevuto 117.226 domande di cittadinanza prima delle elezioni del 29 novembre.", "who": ["Dati sulle domande di cittadinanza"]},
+    {"text": "Il giudice valuta falsità in atto pubblico, prevaricazione amministrativa e infedeltà nella custodia di documenti.", "who": ["Santiago Pedraz, Audiencia Nacional"]}
+  ],
+  "view": "Si può dire con certezza che un giudice ha aperto un'indagine su denunce di Vox e di due associazioni. Le accuse di alterazione delle date sono ancora ipotesi da verificare.\n\nIl caso unisce la cittadinanza per discendenza e il voto dei residenti all'estero. Da guardare: gli atti raccolti dal giudice, i nomi di eventuali indagati e gli effetti sul censimento elettorale.",
+  "open": [
+    "Chi è indagato nel consolato?",
+    "Quante domande sarebbero state alterate?",
+    "Quanti voti dall'estero riguardano queste domande?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html", "angle": "Le denunce di Vox, Iustitia Europa ed Eleuteria e le 117.226 domande ricevute.", "at": "2026-12-18T09:29:54+00:00"},
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-18/la-audiencia-nacional-abre-diligencias-por-irregularidades-en-la-aplicacion-de-la-ley-de-nietos-en-el-consulado-de-mexico.html", "angle": "Le date delle domande sarebbero state falsificate per farle passare come presentate nei termini.", "at": "2026-12-18T08:02:23+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html", "angle": "La Procura vede nei fatti denunciati possibili falsità, prevaricazione e infedeltà nella custodia di documenti.", "at": "2026-12-18T09:03:35+00:00"}
+  ],
+  "firstSeen": "2026-12-19T09:50:47+01:00",
+  "updated": "2026-12-19T09:50:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-19T09:50:47+01:00", "text": "Prima notizia: un giudice indaga sul consolato in Messico per la legge sui nipoti."}
+  ],
+  "tags": ["Spagna", "Giustizia", "Cittadinanza"],
+  "themes": [],
+  "places": ["ES", "MX"],
+  "divergences": [],
+  "notCovered": []
+}

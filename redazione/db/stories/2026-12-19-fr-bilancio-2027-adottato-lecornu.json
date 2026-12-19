@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-19-fr-bilancio-2027-adottato-lecornu",
+  "title": "Francia: adottato il bilancio 2027, il governo Lecornu evita la sfiducia",
+  "figure": {"value": "5%", "label": "il deficit previsto per il 2027"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.31},
+  "rank": 303,
+  "summary": "Le ultime mozioni di sfiducia sono state respinte e il Rassemblement national non le ha sostenute. Le leggi prevedono quasi 60 miliardi di risparmi.",
+  "article": "Venerdì sera l'Assemblea nazionale, la camera bassa del parlamento francese, ha respinto le ultime mozioni di sfiducia contro il governo di Sébastien Lecornu, il primo ministro. Il bilancio dello Stato e quello della Sicurezza sociale per il 2027 sono stati così adottati in via definitiva. È la prima volta dal 2024 che i testi di bilancio passano prima delle feste di fine anno.\n\nLe mozioni, presentate dalla sinistra, sono rimaste lontane dalla maggioranza assoluta: ai voti ne mancavano più di cento. Il Rassemblement national, il partito della destra radicale, non le ha sostenute, e questo ha salvato il governo. Anche i socialisti hanno presentato una mozione, respinta come le altre.\n\nLe due leggi prevedono quasi 60 miliardi di euro di risparmi per portare il deficit al 5 per cento del prodotto interno lordo nel 2027. Il bonus fiscale dei pensionati scende a 1.000 euro per nucleo, da 4.439. Gli aiuti per l'alloggio (Apl) sono congelati. Le indennità di rottura del contratto di lavoro sopra i 48.000 euro saranno tassate. Il governo di Lecornu difende questa misura come «molto mirata» e dice che riguarda il 5 per cento delle somme versate.\n\nI testi devono ancora essere esaminati dal Consiglio costituzionale.",
+  "facts": [
+    {"text": "L'Assemblea nazionale ha respinto le ultime mozioni di sfiducia e i bilanci 2027 sono stati adottati in via definitiva.", "who": ["Assemblea nazionale"]},
+    {"text": "Le mozioni sono rimaste ad oltre cento voti dalla maggioranza assoluta.", "who": ["Assemblea nazionale"]},
+    {"text": "Le leggi prevedono quasi 60 miliardi di euro di risparmi per portare il deficit al 5% nel 2027.", "who": ["Governo francese"]},
+    {"text": "Il bonus fiscale dei pensionati scende a 1.000 euro per nucleo, da 4.439.", "who": ["Testo di bilancio"]}
+  ],
+  "view": "Si può dire con certezza che il governo è sopravvissuto e che i bilanci sono adottati. Il motivo politico, cioè il comportamento del Rassemblement national, è documentato; gli effetti sulle famiglie dipendono dal giudizio del Consiglio costituzionale e dalla gestione dell'anno.\n\nIl governo evita un anno di gestione provvisoria dei conti. Da guardare: la decisione del Consiglio costituzionale, le tensioni con la sinistra e il rapporto con il Rassemblement national nelle prossime votazioni.",
+  "open": [
+    "Il Consiglio costituzionale censurerà qualche misura?",
+    "Quanti voti hanno avuto esattamente le mozioni di sfiducia?",
+    "Quanto pesano le singole misure sulle famiglie?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html", "angle": "Misure principali dei bilanci, risparmi e deficit al 5%.", "at": "2026-12-18T23:04:54+00:00"},
+    {"name": "Le Monde", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html", "angle": "Respinte le ultime mozioni, adozione prima delle feste e ruolo del Rn.", "at": "2026-12-19T04:00:13+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/ausland/2026-12/frankreich-haushalt-2027-sebastien-lecornu-marine-le-pen-misstrauensvotum-staatsverschuldung", "angle": "Lecornu porta il bilancio 2027 in parlamento con l'appoggio del Rn.", "at": "2026-12-18T23:33:31+00:00"}
+  ],
+  "firstSeen": "2026-12-19T09:50:47+01:00",
+  "updated": "2026-12-19T09:50:47+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-19T09:50:47+01:00", "text": "Prima notizia: adottati i bilanci 2027, respinte le ultime mozioni di sfiducia."}
+  ],
+  "tags": ["Francia", "Conti pubblici", "Parlamento"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-20-de-afd-divieto-ozdemir-klussendorf",
+  "title": "Germania: divieto AfD, Spd e Özdemir chiedono il sostegno di Dobrindt",
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "photo": {"wiki": "de", "title": "Bundesverfassungsgericht", "alt": ""},
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.38},
+  "rank": 402,
+  "prev": "2026-12-18-de-bundesrat-afd-gruppo-lavoro-dobrindt",
+  "summary": "Il Bundesrat ha votato per il gruppo di lavoro, ma il ministro dell'Interno frena. Si cerca un compromesso tra governo federale e Länder.",
+  "article": "Dopo il voto del Bundesrat, la camera dei Länder, a favore di un gruppo di lavoro per valutare un procedimento di divieto contro l'AfD, il partito di estrema destra, il governo federale e i Länder cercano un compromesso. Il ministro dell'Interno, Alexander Dobrindt, ha frenato.\n\nCem Özdemir, il presidente del governo del Baden-Württemberg, ha detto che il conflitto si può risolvere e ha chiesto a Bund e Länder di essere disposti a un'intesa. Tim Klüssendorf, segretario generale della Spd, ha chiesto che il governo federale sostenga il gruppo di lavoro.\n\nDobrindt era contrario a un organismo misto tra governo e Länder e aveva proposto un gremio di esperti sui partiti fedeli alla Costituzione. Un divieto di partito può essere deciso solo dalla Corte costituzionale federale, su richiesta del governo, del Bundestag o del Bundesrat.\n\nNon è stata annunciata una data per la prima riunione del gruppo di lavoro.",
+  "facts": [
+    {"text": "Il Bundesrat ha votato a favore di un gruppo di lavoro sul divieto dell'AfD.", "who": ["Bundesrat"]},
+    {"text": "Dobrindt ha frenato sul gruppo di lavoro.", "who": ["Alexander Dobrindt, ministro dell'Interno"]},
+    {"text": "Özdemir ritiene il conflitto risolvibile e chiede disponibilità al compromesso.", "who": ["Cem Özdemir, Baden-Württemberg"]},
+    {"text": "La Spd chiede che il governo federale sostenga il gruppo.", "who": ["Tim Klüssendorf, Spd"]}
+  ],
+  "view": "Si può dire con certezza che il Bundesrat ha votato il gruppo di lavoro e che il ministro dell'Interno non lo sostiene. Non è noto se Dobrindt accetterà un compromesso né come sarebbe composto un organismo condiviso.\n\nLa partita è sulla procedura prima che sul merito: senza il governo federale il gruppo avrebbe un peso limitato. Da guardare: la risposta di Dobrindt e le mosse della Spd, alleata della Cdu nel governo.",
+  "open": [
+    "Dobrindt accetterà un organismo misto?",
+    "Quando si riunirà il gruppo di lavoro?",
+    "Un procedimento avrebbe possibilità di successo davanti alla Corte costituzionale?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html", "angle": "Voto del Bundesrat, freno di Dobrindt e fiducia di Özdemir in una soluzione.", "at": "2026-12-20T04:40:12+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-bund-laender-arbeitsgruppe-tim-kluessendorf-alexander-dobrindt", "angle": "La richiesta della Spd di sostenere il gruppo e l'appello di Özdemir al compromesso.", "at": "2026-12-20T01:22:01+00:00"}
+  ],
+  "firstSeen": "2026-12-20T09:48:57+01:00",
+  "updated": "2026-12-20T09:48:57+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-20T09:48:57+01:00", "text": "Prima notizia: dopo il voto del Bundesrat sull'AfD, Spd e Özdemir chiedono il sostegno di Dobrindt."}
+  ],
+  "tags": ["Germania", "Partiti", "Giustizia"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

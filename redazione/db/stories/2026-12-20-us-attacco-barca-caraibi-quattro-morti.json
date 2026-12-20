@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-20-us-attacco-barca-caraibi-quattro-morti",
+  "title": "Stati Uniti: attacco a una presunta barca di narcos nei Caraibi, 4 morti",
+  "figure": {"value": "3", "label": "gli attacchi alle barche in tre giorni"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Mar dei Caraibi", "lat": 14.5, "lon": -75.0},
+  "rank": 104,
+  "summary": "È il terzo attacco in tre giorni. I militari non hanno mostrato prove del carico di droga e parlamentari ed esperti dubitano della legittimità.",
+  "article": "L'esercito americano ha colpito sabato 19 dicembre una presunta imbarcazione di narcotrafficanti nei Caraibi e ha ucciso quattro persone, ha annunciato il Pentagono. È il terzo attacco in tre giorni contro barche nelle acque dell'America Latina.\n\nVenerdì un attacco nel Pacifico orientale ha lasciato tre sopravvissuti, recuperati dalla guardia costiera e portati in Colombia per le cure. Il Comando Sud (Southcom), che guida le operazioni, ha parlato di un «attacco cinetico letale». I militari non hanno fornito prove che le barche trasportassero droga. Secondo i conteggi della stampa americana, dal settembre 2025 gli attacchi hanno ucciso più di 220 persone.\n\nLa Casa Bianca sostiene che gli Stati Uniti siano in un «conflitto armato non internazionale» con i cartelli designati come organizzazioni terroristiche. Parlamentari ed esperti di diritto mettono in dubbio la legittimità e l'efficacia degli attacchi, e i critici li definiscono esecuzioni extragiudiziali. Le famiglie di due uomini di Trinidad hanno fatto causa sostenendo che fossero pescatori.\n\nIl governo non ha annunciato la fine delle operazioni.",
+  "facts": [
+    {"text": "Quattro persone sono morte in un attacco a una presunta barca di narcotrafficanti nei Caraibi.", "who": ["Pentagono"]},
+    {"text": "È il terzo attacco in tre giorni.", "who": ["Pentagono"]},
+    {"text": "Tre persone sono sopravvissute all'attacco di venerdì nel Pacifico orientale e sono state portate in Colombia.", "who": ["Guardia costiera americana"]},
+    {"text": "Le autorità militari non hanno fornito prove che le barche trasportassero droga.", "who": ["Southcom"]}
+  ],
+  "view": "Si può dire con certezza che il Pentagono ha annunciato l'attacco e che i morti sono quattro. Non ci sono prove pubbliche sul carico e le identità delle vittime non sono note.\n\nIl ritmo degli attacchi cresce mentre resta aperta la questione della base legale. Da guardare: le cause intentate dalle famiglie e le richieste di chiarimento del Congresso.",
+  "open": [
+    "Le barche trasportavano davvero droga?",
+    "Chi erano le quattro vittime?",
+    "Il Congresso chiederà conto della base legale degli attacchi?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/", "angle": "Annuncio del Pentagono, bilancio degli attacchi, base legale e cause delle famiglie.", "at": "2026-12-20T04:47:46+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Europa", "url": "https://www.zeit.de/politik/ausland/2026-12/us-militaer-karibik-southcom-drogenschmuggel-southern-spear", "angle": "Conferma i quattro morti e riporta le critiche di chi parla di esecuzione extragiudiziale.", "at": "2026-12-20T05:17:43+00:00"}
+  ],
+  "firstSeen": "2026-12-20T09:48:57+01:00",
+  "updated": "2026-12-20T09:48:57+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-20T09:48:57+01:00", "text": "Prima notizia: quattro morti in un nuovo attacco americano a una presunta barca di narcotrafficanti."}
+  ],
+  "tags": ["Stati Uniti", "Difesa", "Narcotraffico"],
+  "themes": [],
+  "places": ["US", "CO"],
+  "divergences": [],
+  "notCovered": []
+}

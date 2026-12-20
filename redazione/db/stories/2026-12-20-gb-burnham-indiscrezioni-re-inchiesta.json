@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-20-gb-burnham-indiscrezioni-re-inchiesta",
+  "title": "Regno Unito: Burnham chiede di fermare le indiscrezioni anonime contro il re",
+  "figure": {"value": "400", "label": "i membri del senato che Burnham vuole al posto dei Lord entro il 2030"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.14},
+  "rank": 201,
+  "prev": "2026-12-19-gb-burnham-lord-intervento-re-carlo",
+  "summary": "L'opposizione chiede un'inchiesta sulle fughe di notizie. Il governo dice di accogliere le osservazioni del palazzo sulla riforma dei Lord.",
+  "article": "Il primo ministro britannico, Andy Burnham, ha chiesto sabato 19 dicembre, tramite il suo portavoce, che le indiscrezioni anonime contro re Carlo «finiscano immediatamente». Fonti del governo avevano criticato l'intervento di Buckingham Palace sul piano per abolire la Camera dei Lord.\n\nL'opposizione chiede un'inchiesta sulle fughe di notizie e il premier, secondo le fonti, non l'ha accettata. Venerdì Yvette Cooper, del governo, aveva detto che Burnham «accoglie con favore» le osservazioni del palazzo, che fanno parte del normale dibattito, e che vuole discutere i «punti ragionevoli» sollevati e costruire consenso.\n\nIl piano prevede di sostituire i Lord con un senato delle nazioni e delle regioni di 400 membri entro il 2030, scelto in base ai voti delle elezioni politiche. Burnham dice che il Regno Unito non può essere «uno Stato museo» e che serve una democrazia moderna e rappresentativa. Il governo non ha indicato quando il parlamento voterà.",
+  "facts": [
+    {"text": "Burnham chiede che le indiscrezioni anonime contro il re finiscano immediatamente.", "who": ["Portavoce del primo ministro"]},
+    {"text": "L'opposizione chiede un'inchiesta sulle fughe di notizie.", "who": ["Opposizione"]},
+    {"text": "Il governo dice di accogliere con favore le osservazioni del palazzo.", "who": ["Yvette Cooper, governo"]},
+    {"text": "Il piano prevede un senato di 400 membri entro il 2030.", "who": ["Andy Burnham, primo ministro"]}
+  ],
+  "view": "Si può dire con certezza che il governo ha chiesto di fermare le indiscrezioni contro il re e che mantiene la riforma. Non è chiaro chi abbia parlato con la stampa né quali siano le obiezioni del palazzo, perché il testo integrale non è pubblico.\n\nLo scontro riguarda il ruolo del sovrano in una riforma costituzionale decisa da un governo eletto. Da guardare: un calendario del voto in parlamento e un eventuale nuovo intervento del palazzo.",
+  "open": [
+    "Chi ha diffuso le critiche anonime al re?",
+    "Quando voterà il parlamento sulla riforma?",
+    "Come sarà scelto il nuovo senato?"
+  ],
+  "sources": [
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately", "angle": "La richiesta di fermare le indiscrezioni e l'appello dell'opposizione per un'inchiesta.", "at": "2026-12-19T20:11:49+00:00"},
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580", "angle": "Il portavoce del premier sulle indiscrezioni non autorizzate.", "at": "2026-12-19T12:06:00+00:00"}
+  ],
+  "firstSeen": "2026-12-20T09:51:30+01:00",
+  "updated": "2026-12-20T09:51:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-20T09:51:30+01:00", "text": "Prima notizia: Burnham chiede di fermare le indiscrezioni anonime contro il re; l'opposizione vuole un'inchiesta."}
+  ],
+  "tags": ["Regno Unito", "Parlamento", "Monarchia"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

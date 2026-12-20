@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-20-us-rubio-rifugiati-somali-espulsione",
+  "title": "Stati Uniti: Rubio dichiara una minaccia i rifugiati somali, via alle espulsioni",
+  "figure": {"value": "4.400", "label": "i rifugiati somali senza green card colpiti dalla misura"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.9, "lon": -77.04},
+  "rank": 101,
+  "summary": "La misura riguarda circa 4.400 persone senza green card. Un'organizzazione per i diritti civili parla di una campagna che crea paura nelle famiglie somale.",
+  "article": "Il segretario di Stato americano, Marco Rubio, ha stabilito che i rifugiati somali ammessi negli Stati Uniti e senza residenza permanente sono una minaccia per la politica estera del paese. La decisione, presa venerdì 18 dicembre, permette di avviare la loro espulsione.\n\nLa misura riguarda circa 4.400 persone, quelle che non hanno ottenuto la green card, che si può chiedere dopo un anno di permanenza. Dal 1991 gli Stati Uniti hanno accolto oltre 150.000 rifugiati somali. Il governo non ha indicato quante persone saranno colpite. Secondo fonti citate dalla stampa americana, l'agenzia federale per l'immigrazione (Ice) ha chiesto ai servizi per la cittadinanza l'elenco dei somali che potrebbero essere arrestati; la notizia non è stata confermata dal governo.\n\nIl Dipartimento di Stato parla di «gravi conseguenze negative per la politica estera», senza dire quali, e cita la minaccia del terrorismo dalla Somalia e le difficoltà nei controlli di sicurezza. Accusa inoltre i rifugiati di pesare sull'assistenza pubblica e di inviare in patria i proventi di frodi. La Casa Bianca dice che l'atto apre la strada alla rimozione di tutti i somali con status di rifugiato. Jaylani Hussein, direttore dell'organizzazione Cair del Minnesota, ha definito la misura parte di una campagna che crea paura tra le famiglie somale.\n\nIl provvedimento segue le critiche di Donald Trump alla comunità somala del Minnesota e la fine, decisa a gennaio, della protezione temporanea per i somali. Non è stato annunciato quando potrebbero cominciare gli arresti.",
+  "facts": [
+    {"text": "Rubio ha stabilito che i rifugiati somali senza residenza permanente sono una minaccia per la politica estera americana.", "who": ["Marco Rubio, segretario di Stato"]},
+    {"text": "La misura riguarda circa 4.400 somali senza green card.", "who": ["Dipartimento di Stato"]},
+    {"text": "Il governo accusa i rifugiati di pesare sull'assistenza pubblica e di inviare in patria i proventi di frodi.", "who": ["Dipartimento di Stato", "Casa Bianca"]},
+    {"text": "Il Cair del Minnesota parla di una campagna che crea paura nelle famiglie somale.", "who": ["Jaylani Hussein, Cair Minnesota"]}
+  ],
+  "view": "Si può dire con certezza che il segretario di Stato ha firmato la decisione e che riguarda i somali senza residenza permanente. Non si sa quante persone saranno arrestate, né con quali tempi, e il governo non ha spiegato le conseguenze per la politica estera che cita.\n\nLa misura estende a un'intera nazionalità un provvedimento di espulsione e quasi certamente finirà davanti ai giudici. Da guardare: i primi arresti, i ricorsi e le risposte del Congresso.",
+  "open": [
+    "Quante persone saranno arrestate e quando?",
+    "Quali sono le conseguenze per la politica estera di cui parla il Dipartimento di Stato?",
+    "I tribunali bloccheranno la misura?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/", "angle": "Motivazioni del Dipartimento di Stato, numeri e reazione del Cair.", "at": "2026-12-19T18:28:00+00:00"},
+    {"name": "NPR", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat", "angle": "L'ordine riguarda più di 4.400 somali, indicati come minaccia di politica estera.", "at": "2026-12-19T21:00:36+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html", "angle": "La paura delle migliaia di somali ammessi dopo controlli severi.", "at": "2026-12-20T01:56:58+00:00"}
+  ],
+  "firstSeen": "2026-12-20T09:48:57+01:00",
+  "updated": "2026-12-20T09:48:57+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-20T09:48:57+01:00", "text": "Prima notizia: Rubio dichiara una minaccia i rifugiati somali senza residenza permanente."}
+  ],
+  "tags": ["Stati Uniti", "Immigrazione", "Politica estera"],
+  "themes": [],
+  "places": ["US", "SO"],
+  "divergences": [],
+  "notCovered": []
+}

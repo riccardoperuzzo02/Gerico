@@ -1,20 +1,76 @@
 {
  "code": "US",
- "asOf": "2026-12-20T19:17:41+00:00",
+ "asOf": "2026-12-20T21:17:45+00:00",
  "items": [
   {
-   "source": "CBS News",
-   "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia",
-   "desc": "GOP Sen. John Kennedy of Louisiana said that lawmakers need answers from Commerce Secretary Howard Lutnick after his Senate hearing last week.",
-   "url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
-   "at": "2026-12-20T19:08:15+00:00"
+   "source": "New York Times",
+   "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+   "desc": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+   "at": "2026-12-20T21:08:29+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "desc": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+   "at": "2026-12-20T21:03:41+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+   "desc": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+   "at": "2026-12-20T20:14:51+00:00"
   },
   {
    "source": "CNBC",
    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "desc": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "at": "2026-12-20T19:06:43+00:00"
+   "at": "2026-12-20T20:06:14+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
+   "desc": "On this \"Face the Nation with Margaret Brennan\" broadcast, Sens. John Kennedy and Bernie Sanders join Margaret Brennan.",
+   "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/",
+   "at": "2026-12-20T20:04:17+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
+   "desc": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
+   "url": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
+   "at": "2026-12-20T19:57:54+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Face the Nation: Spanberger, Gottlieb, Johnson",
+   "desc": "Missed the second half of the show? Virginia Gov. Abigail Spanberger, former FDA commissioner Dr. Scott Gottlieb and Wisconsin Health Secretary Kirsten Johnson join.",
+   "url": "https://www.cbsnews.com/video/face-the-nation-spanberger-gottlieb-johnson/",
+   "at": "2026-12-20T19:43:36+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "This week on \"Sunday Morning\" (Dec. 20)",
+   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "at": "2026-12-20T19:40:12+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "desc": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "at": "2026-12-20T19:30:58+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia",
+   "desc": "GOP Sen. John Kennedy of Louisiana said that lawmakers need answers from Commerce Secretary Howard Lutnick after his Senate hearing last week.",
+   "url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
+   "at": "2026-12-20T19:08:15+00:00"
   },
   {
    "source": "New York Times",
@@ -31,13 +87,6 @@
    "at": "2026-12-20T19:00:26+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
-   "desc": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
-   "url": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
-   "at": "2026-12-20T18:59:13+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
    "desc": "The Senate has confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
@@ -52,25 +101,11 @@
    "at": "2026-12-20T18:38:26+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
-   "desc": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-   "at": "2026-12-20T18:31:12+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Senate approves spy authority while defense bill falls short",
    "desc": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
    "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
    "at": "2026-12-20T18:30:19+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "desc": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "at": "2026-12-20T18:19:02+00:00"
   },
   {
    "source": "CNBC",
@@ -108,15 +143,8 @@
    "at": "2026-12-20T17:23:02+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "This week on \"Sunday Morning\" (Dec. 20)",
-   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-   "at": "2026-12-20T17:20:07+00:00"
-  },
-  {
    "source": "NPR",
-   "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+   "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
    "desc": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
    "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
    "at": "2026-12-20T17:02:00+00:00"
@@ -140,7 +168,7 @@
    "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
    "desc": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
    "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-   "at": "2026-12-20T16:23:06+00:00"
+   "at": "2026-12-20T16:23:07+00:00"
   },
   {
    "source": "CBS News",
@@ -169,6 +197,13 @@
    "desc": "We leave you this Sunday morning with snow geese and trumpeter swans at the Loess Bluffs National Wildlife Refuge in Missouri. Videographer: Keven Kjergaard.",
    "url": "https://www.cbsnews.com/video/nature-snow-geese-and-trumpeter-swans/",
    "at": "2026-12-20T15:30:15+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "12/20: Face The Nation",
+   "desc": "This week on \"Face the Nation with Margaret Brennan,\" Sens. John Kennedy and Bernie Sanders join after a marathon overnight Senate sprint before Democrats take control of the chamber in January. Plus, as the number of measles cases nationwide nears 10,000, Wisconsin Health Secretary Kirsten Johnson, whose state now has more infections than any other, and former FDA commissioner Dr. Scott Gottlieb join.",
+   "url": "https://www.cbsnews.com/video/122026-face-the-nation/",
+   "at": "2026-12-20T15:30:00+00:00"
   },
   {
    "source": "CBS News",
@@ -256,6 +291,13 @@
   },
   {
    "source": "CBS News",
+   "title": "12/20: Sunday Morning",
+   "desc": "Hosted by Jane Pauley. Featuring: \"Dial-a-Carol\"; gospel artist Kirk Franklin; \"Dune\" trilogy director Denis Villeneuve; movies with long running times; a Vermont Festival of Miniatures; Martha Stewart offers holiday recipes; and musical performances featuring the Young People's Chorus of New York City.",
+   "url": "https://www.cbsnews.com/video/122026-sunday-morning/",
+   "at": "2026-12-20T14:00:00+00:00"
+  },
+  {
+   "source": "CBS News",
    "title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
    "desc": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
    "url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
@@ -280,7 +322,7 @@
    "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
    "desc": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
    "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
-   "at": "2026-12-20T13:12:15+00:00"
+   "at": "2026-12-20T13:12:16+00:00"
   },
   {
    "source": "CNBC",
@@ -329,7 +371,7 @@
    "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
    "desc": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
    "url": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
-   "at": "2026-12-20T10:00:50+00:00"
+   "at": "2026-12-20T10:00:51+00:00"
   },
   {
    "source": "NPR",
@@ -400,13 +442,6 @@
    "desc": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
    "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
    "at": "2026-12-19T22:19:15+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-   "desc": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
-   "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
-   "at": "2026-12-19T19:26:14+00:00"
   }
  ]
 }

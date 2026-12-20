@@ -1,20 +1,125 @@
 {
  "code": "US",
- "asOf": "2026-12-20T17:17:38+00:00",
+ "asOf": "2026-12-20T19:17:41+00:00",
  "items": [
   {
-   "source": "NPR",
-   "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
-   "desc": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
-   "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-   "at": "2026-12-20T17:02:00+00:00"
+   "source": "CBS News",
+   "title": "Sen. Kennedy says Lutnick is \"good at dodging\" on Nvidia",
+   "desc": "GOP Sen. John Kennedy of Louisiana said that lawmakers need answers from Commerce Secretary Howard Lutnick after his Senate hearing last week.",
+   "url": "https://www.cbsnews.com/news/john-kennedy-nividia-howard-lutnick-testimony-senate/",
+   "at": "2026-12-20T19:08:15+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "desc": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "at": "2026-12-20T19:06:43+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Lake Superior Shipwreck From 1880 Is Found Intact",
+   "desc": "The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.",
+   "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
+   "at": "2026-12-20T19:03:57+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
+   "desc": "In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
+   "at": "2026-12-20T19:00:26+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
+   "desc": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
+   "url": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
+   "at": "2026-12-20T18:59:13+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
+   "desc": "The Senate has confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
+   "url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/",
+   "at": "2026-12-20T18:58:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Cancer Research Has Been Disrupted Under Trump",
+   "desc": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "at": "2026-12-20T18:38:26+00:00"
   },
   {
    "source": "New York Times",
    "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
    "desc": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
    "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-   "at": "2026-12-20T16:57:55+00:00"
+   "at": "2026-12-20T18:31:12+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Senate approves spy authority while defense bill falls short",
+   "desc": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
+   "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
+   "at": "2026-12-20T18:30:19+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "desc": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "at": "2026-12-20T18:19:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+   "desc": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+   "at": "2026-12-20T18:18:35+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "desc": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+   "at": "2026-12-20T18:18:29+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating College, Police Say",
+   "desc": "The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.",
+   "url": "https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html",
+   "at": "2026-12-20T18:09:17+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Senators Ban Sexual Relationships With Their Employees",
+   "desc": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+   "at": "2026-12-20T17:27:52+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+   "desc": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+   "at": "2026-12-20T17:23:02+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "This week on \"Sunday Morning\" (Dec. 20)",
+   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "at": "2026-12-20T17:20:07+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+   "desc": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+   "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+   "at": "2026-12-20T17:02:00+00:00"
   },
   {
    "source": "CBS News",
@@ -24,6 +129,13 @@
    "at": "2026-12-20T16:48:38+00:00"
   },
   {
+   "source": "CNBC",
+   "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+   "desc": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+   "at": "2026-12-20T16:30:02+00:00"
+  },
+  {
    "source": "New York Times",
    "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
    "desc": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
@@ -31,25 +143,11 @@
    "at": "2026-12-20T16:23:06+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Senators Ban Sexual Relationships With Their Employees",
-   "desc": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
-   "at": "2026-12-20T16:21:34+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
-   "desc": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
-   "url": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
-   "at": "2026-12-20T16:16:30+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
    "desc": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
    "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
-   "at": "2026-12-20T16:00:22+00:00"
+   "at": "2026-12-20T16:00:00+00:00"
   },
   {
    "source": "New York Times",
@@ -64,13 +162,6 @@
    "desc": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country.",
    "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
    "at": "2026-12-20T15:44:20+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "This week on \"Sunday Morning\" (Dec. 20)",
-   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-   "at": "2026-12-20T15:33:55+00:00"
   },
   {
    "source": "CBS News",
@@ -129,13 +220,6 @@
    "at": "2026-12-20T14:17:02+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "\"Dial-A-Carol\" makes holiday cheer just a phone call away",
-   "desc": "Since 1960, for one week every December, people from around the world having been calling \"Dial-A-Carol,\" and students and volunteers at the University of Illinois in Champaign have been answering requests to sing holiday songs on their 24-hour phone line. Correspondent Lee Cowan reports on a campus tradition in which students devote some of their finals week study time to spreading comfort and joy.",
-   "url": "https://www.cbsnews.com/video/dial-a-carol-makes-holiday-cheer-just-a-phone-call-away/",
-   "at": "2026-12-20T14:15:11+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
    "desc": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
@@ -143,18 +227,18 @@
    "at": "2026-12-20T14:15:01+00:00"
   },
   {
+   "source": "CBS News",
+   "title": "\"Dial-A-Carol\" makes holiday cheer just a phone call away",
+   "desc": "Since 1960, for one week every December, people from around the world have been calling \"Dial-A-Carol,\" and students and volunteers at the University of Illinois in Champaign have been answering requests to sing holiday songs on their 24-hour phone line. Correspondent Lee Cowan reports on a campus tradition in which students devote some of their finals week study time to spreading comfort and joy.",
+   "url": "https://www.cbsnews.com/video/dial-a-carol-makes-holiday-cheer-just-a-phone-call-away/",
+   "at": "2026-12-20T14:15:00+00:00"
+  },
+  {
    "source": "NPR",
    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
    "desc": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
    "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
    "at": "2026-12-20T14:12:40+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Senate approves spy authority while defense bill falls short",
-   "desc": "The Senate approved the reauthorization of a key spy authority, while failing to advance a defense policy bill in a marathon overnight session to finalize their work for the year.",
-   "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/",
-   "at": "2026-12-20T14:08:54+00:00"
   },
   {
    "source": "CBS News",
@@ -242,38 +326,10 @@
   },
   {
    "source": "New York Times",
-   "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
-   "desc": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-   "at": "2026-12-20T12:26:37+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating College, Police Say",
-   "desc": "The authorities say the man’s false claim that he had been stabbed by a Black man was a ruse to hide from his parents that he was not graduating from the University of Alabama.",
-   "url": "https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html",
-   "at": "2026-12-20T10:01:54+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-   "desc": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-   "at": "2026-12-20T10:01:24+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
    "desc": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
    "url": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
    "at": "2026-12-20T10:00:50+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "What to know about Trump Accounts — and its $1,000 gift",
-   "desc": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-   "at": "2026-12-20T10:00:00+00:00"
   },
   {
    "source": "NPR",
@@ -284,17 +340,17 @@
   },
   {
    "source": "NPR",
+   "title": "What to know about Trump Accounts — and their $1,000 gift",
+   "desc": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "at": "2026-12-20T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
    "desc": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
    "at": "2026-12-20T08:27:10+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-   "desc": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-   "at": "2026-12-20T07:56:50+00:00"
   },
   {
    "source": "NPR",
@@ -325,13 +381,6 @@
    "at": "2026-12-20T00:45:50+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Lake Superior Shipwreck From 1880 Is Found Intact",
-   "desc": "The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.",
-   "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
-   "at": "2026-12-20T00:42:41+00:00"
-  },
-  {
    "source": "NPR",
    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
    "desc": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
@@ -358,34 +407,6 @@
    "desc": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
    "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
    "at": "2026-12-19T19:26:14+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway",
-   "desc": "Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.",
-   "url": "https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html",
-   "at": "2026-12-19T18:57:12+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Pride Night uniforms no longer allowed, MLB commissioner memo says",
-   "desc": "In June, several Giants players added Bible verses to their rainbow-themed caps as San Francisco hosted its annual game celebrating LGBTQ+ fans.",
-   "url": "https://www.cbsnews.com/news/mlb-commissioner-memo-pride-night-uniforms/",
-   "at": "2026-12-19T18:30:08+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "desc": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-   "at": "2026-12-19T18:19:58+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "4 arrests made in deadly campsite shooting",
-   "desc": "Four people have been arrested in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.",
-   "url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
-   "at": "2026-12-19T17:47:50+00:00"
   }
  ]
 }

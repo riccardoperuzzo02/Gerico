@@ -1,0 +1,38 @@
+{
+  "title": "Lampedusa: almeno 19 morti nel naufragio, Piantedosi nega una sottovalutazione",
+  "figure": {"value": "19", "label": "i morti accertati dopo il naufragio, con tre dispersi"},
+  "section": "italia",
+  "rank": 4,
+  "status": "live",
+  "summary": "Sabato sono stati recuperati altri quattro corpi: le vittime sono almeno 19, tra cui nove bambini. La procura di Agrigento indaga per naufragio colposo.",
+  "article": "Il bilancio del naufragio di Lampedusa è salito ad almeno 19 morti dopo il recupero di altri quattro corpi sabato 19 dicembre. Sono nove donne, nove bambini tra i 5 e i 12 anni e un ragazzo. Secondo alcuni sopravvissuti mancano ancora tre persone, due bambini e un adulto, e le ricerche proseguono.\n\nIl gommone è partito mercoledì 16 dicembre da Zuara, in Libia, con circa 50 persone di Etiopia, Ghana, Nigeria, Sudan e Somalia, che avevano pagato tra 700 e 6.000 euro. Dopo oltre 40 ore di viaggio si è schiantato sugli scogli di Cala Maluk poco dopo la mezzanotte tra giovedì e venerdì, con il mare mosso. Lo scafo è affondato e non è stato ritrovato. Tra i sopravvissuti ci sono cinque minori soli. Nelle prime ore di sabato i bilanci erano di 17 e 18 morti.\n\nLa procura di Agrigento ha aperto un'inchiesta per naufragio colposo. Gli inquirenti valutano due ipotesi: che con lo scirocco e le onde alte oltre un metro il gommone non sia stato individuato dai radar, oppure che sia stato segnalato ma non soccorso in tempo perché i mezzi erano impegnati altrove. Nei due giorni precedenti i soccorsi erano stati dieci, con 419 persone salvate.\n\nIl ministro dell'Interno, Matteo Piantedosi, è arrivato sabato a Lampedusa. Ha negato una sottovalutazione dell'intervento, ha definito il sistema di soccorso tra i più efficienti al mondo e ha ricordato che in quelle ore erano in corso altre operazioni nella stessa area.\n\nLe organizzazioni umanitarie criticano la linea del governo. Giorgia Linardi, portavoce di Sea-Watch, dice: «Il vero bilancio del 2026 è meno arrivi e più morti». Secondo i dati del governo sono arrivate in Italia via mare circa 30.650 persone quest'anno, contro 65.640 nello stesso periodo del 2025. Sea-Watch stima quasi 1.200 morti nel Mediterraneo centrale nel 2026, come nel 2025.",
+  "facts": [
+    {"text": "I morti sono almeno 19: nove donne, nove bambini e un ragazzo; tre i dispersi secondo i sopravvissuti.", "who": ["Il Post"]},
+    {"text": "Il gommone è partito da Zuara il 16 dicembre e si è schiantato a Cala Maluk dopo la mezzanotte del 18.", "who": ["Il Post", "Reuters"]},
+    {"text": "La procura di Agrigento indaga per naufragio colposo.", "who": ["Il Post"]},
+    {"text": "Piantedosi, a Lampedusa, nega una sottovalutazione dell'intervento di soccorso.", "who": ["Il Post"]}
+  ],
+  "view": "Il numero delle vittime è cresciuto a ogni conta e non è ancora definitivo, con tre dispersi. Resta da chiarire se il gommone sia stato avvistato prima dello schianto.\n\nDa guardare nei prossimi giorni: gli atti della procura su segnalazioni e radar e le ricerche dei dispersi.",
+  "open": [
+    "Il gommone è stato avvistato o segnalato prima dello schianto?",
+    "Quanti sono i dispersi, oltre ai tre indicati dai sopravvissuti?",
+    "Perché i radar non hanno individuato l'imbarcazione, se le condizioni del mare erano la causa?"
+  ],
+  "sources": [
+    {"name": "Il Post", "kind": "testata", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/19/lampedusa-naufragio-ricostruzioni/", "angle": "Bilancio di almeno 19 morti, ricostruzione del viaggio, ipotesi sul mancato soccorso e dichiarazioni di Piantedosi.", "date": "2026-12-19"},
+    {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/two-more-migrant-bodies-recovered-off-italy-s-lampedusa-island", "angle": "Dati sugli arrivi, voci di Sea-Watch e recupero di altri corpi.", "date": "2026-12-19"}
+  ],
+  "firstSeen": "2026-12-20T07:26:00+01:00",
+  "updated": "2026-12-20T07:26:00+01:00",
+  "change": "",
+  "tags": ["Migranti", "Lampedusa", "Mediterraneo"],
+  "themes": [],
+  "places": ["IT", "LY"],
+  "city": {"name": "Lampedusa", "lat": 35.5, "lon": 12.6},
+  "divergences": [],
+  "notCovered": [],
+  "history": [
+    {"at": "2026-12-20T07:26:00+01:00", "text": "Prima notizia: almeno 19 morti nel naufragio di Lampedusa, Piantedosi nega una sottovalutazione."}
+  ],
+  "prev": "2026-12-19-it-lampedusa-naufragio-bilancio-17-morti"
+}

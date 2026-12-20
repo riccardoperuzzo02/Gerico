@@ -1,0 +1,40 @@
+{
+ "title": "Mar Nero: Bucarest abbatte un drone e accusa la Russia dell'attacco alle navi",
+ "section": "mondo",
+ "rank": 3,
+ "status": "live",
+ "summary": "Due F-16 romeni hanno abbattuto sabato un drone entrato nello spazio aereo del paese, il giorno dopo l'attacco a tre mercantili. Il presidente Dan attribuisce i droni alla Russia.",
+ "article": "Piloti romeni su F-16 hanno abbattuto sabato 19 dicembre, verso le 16, un drone che era entrato nello spazio aereo del paese sopra il Mar Nero. Lo ha annunciato il ministero della Difesa di Bucarest, che non ha indicato la provenienza del velivolo. Il giorno prima tre navi mercantili erano state colpite da droni vicino al porto di Sulina, alla foce del Danubio.\n\nIl presidente romeno, Nicusor Dan, ha detto in un incontro sulla sicurezza che i droni dell'attacco alle navi erano russi e partiti dalla Crimea, e ha parlato di «aggressione russa contro navi commerciali». Il ministero degli Esteri russo, invece, accusa Kiev di far salire le tensioni nel Mar Nero. Dan ha aggiunto che nei porti romeni sono state installate telecamere in grado di rilevare anche i droni subacquei. Non è chiaro se il drone abbattuto sabato facesse parte dello stesso attacco.\n\nVenerdì 18 dicembre una petroliera con bandiera panamense, la Oris Sofi, aveva preso fuoco: dei 14 membri dell'equipaggio tutti sono stati soccorsi tranne il comandante, che risulta disperso. Sono state colpite anche il cargo GMA Sultan, con bandiera del Togo, e la portacontainer Queen B II, con bandiera di Cipro. Il ministro della Difesa romeno, Stefan-Radu Oprea, ha detto che erano stati registrati sette bersagli aerei e che i residenti della contea di Tulcea sono stati allertati. Il ministero degli Esteri di Bucarest ha parlato di «un'altra escalation irresponsabile».\n\nLe navi erano dirette a porti sul Danubio, due in Ucraina e uno in Romania. Il canale di Sulina è diventato la via principale per gli esportatori ucraini. Episodi simili sono già avvenuti: in ottobre due petroliere hanno preso fuoco vicino alla foce del canale e il 14 novembre altre tre navi sono state colpite. Due F-16 romeni avevano già abbattuto due droni il 17 ottobre 2025.",
+ "facts": [
+  {"text": "Sabato 19 dicembre piloti romeni su F-16 hanno abbattuto un drone entrato nello spazio aereo romeno.", "who": ["Kyiv Independent"]},
+  {"text": "Venerdì tre navi mercantili sono state colpite da droni vicino a Sulina e il comandante della Oris Sofi risulta disperso.", "who": ["Al Jazeera", "Reuters", "Kyiv Independent", "Il Post"]},
+  {"text": "Il presidente Dan dice che i droni dell'attacco alle navi erano russi e partiti dalla Crimea.", "who": ["Kyiv Independent", "Il Post"]},
+  {"text": "Il ministero degli Esteri russo accusa Kiev di aumentare le tensioni nel Mar Nero.", "who": ["Reuters"]}
+ ],
+ "view": "Si può dire con certezza che tre navi sono state colpite, che un comandante manca all'appello e che la Romania ha abbattuto un drone. Sull'origine dei droni ci sono due versioni opposte, quella di Bucarest e quella di Mosca.\n\nIl canale di Sulina è la via d'uscita dell'export ucraino e confina con un paese della Nato. Da guardare: le ricerche del comandante, nuovi sconfinamenti e la risposta formale di Bucarest.",
+ "open": [
+  "Da dove sono stati lanciati i droni e chi li ha lanciati?",
+  "Che fine ha fatto il comandante della Oris Sofi?",
+  "Il drone abbattuto sabato era collegato all'attacco alle navi?"
+ ],
+ "sources": [
+  {"name": "Al Jazeera", "kind": "testata", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing", "angle": "Dinamica degli attacchi, nomi e bandiere delle navi, dichiarazioni del ministro Oprea.", "date": "2026-12-18"},
+  {"name": "Kyiv Independent", "kind": "testata", "country": "Ucraina", "area": "Ucraina e Russia", "url": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/", "angle": "Abbattimento del drone, parole del presidente Dan, precedenti nel Mar Nero.", "date": "2026-12-19"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/romania-searching-for-missing-captain-of-cargo-ship", "angle": "Versione della Romania sulle tre navi colpite e sulle ricerche del comandante.", "date": "2026-12-18"},
+  {"name": "Il Post", "kind": "testata", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/19/navi-mercantili-colpite-droni-mar-nero-romania/", "angle": "L'accusa della Romania alla Russia per l'attacco alle tre navi.", "date": "2026-12-19"}
+ ],
+ "firstSeen": "2026-12-20T07:26:00+01:00",
+ "updated": "2026-12-20T07:26:00+01:00",
+ "change": "",
+ "tags": ["Ucraina", "Mar Nero", "Romania"],
+ "themes": ["ucraina"],
+ "figure": {"value": "3 navi", "label": "le navi mercantili colpite dai droni in una sera"},
+ "places": ["RO", "UA", "RU"],
+ "city": {"name": "Sulina", "lat": 45.16, "lon": 29.66},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-20T07:26:00+01:00", "text": "Prima notizia: la Romania abbatte un drone e il presidente Dan accusa la Russia."}
+ ],
+ "prev": "2026-12-19-ro-mar-nero-droni-tre-navi-sulina"
+}

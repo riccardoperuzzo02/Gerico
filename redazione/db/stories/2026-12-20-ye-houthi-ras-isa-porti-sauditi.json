@@ -1,0 +1,36 @@
+{
+  "title": "Yemen: gli Houthi minacciano i porti sauditi dopo l'azione a Ras Isa",
+  "section": "mondo",
+  "rank": 5,
+  "status": "live",
+  "summary": "Dopo l'azione contro tre navi nel porto di Ras Isa, i ribelli Houthi dicono di aver colpito centrali elettriche a Jazan e chiedono di evacuare i porti sul Mar Rosso. Riad parla di un trasformatore in fiamme.",
+  "article": "Gli Houthi, i ribelli yemeniti alleati dell'Iran, hanno minacciato di colpire i porti sauditi sul Mar Rosso dopo un'azione della coalizione guidata dall'Arabia Saudita contro tre navi nel porto di Ras Isa, nello Yemen occidentale. Sabato il portavoce militare Yahya Saree ha detto che il gruppo ha colpito tre centrali elettriche nella regione saudita di Jazan e ha invitato lavoratori e compagnie di navigazione a lasciare i porti.\n\nLa coalizione dice di aver agito contro tre navi accusate di portare rifornimenti al porto controllato dagli Houthi, senza i permessi e aggirando il meccanismo di verifica e ispezione dell'Onu. Secondo la coalizione i ribelli usano serbatoi galleggianti per accumulare materiali per le operazioni militari. Non sono stati indicati i nomi delle navi né i danni.\n\nVenerdì il ministero dell'Energia saudita ha confermato un attacco a una centrale: un trasformatore ha preso fuoco, un piccolo numero di clienti ha perso la corrente per breve tempo e non ci sono feriti. Saree sostiene che gli attacchi abbiano causato danni estesi e blackout. Gli Houthi affermano anche di aver colpito impianti di petrolio, gas ed elettricità in altre zone dell'Arabia Saudita, compresa Riad. L'agenzia Saba, controllata dai ribelli, dice che i raid sauditi su Sanaa hanno ucciso sette persone, due delle quali donne, e ne hanno ferite 20: il dato non è verificato in modo indipendente.\n\nKuwait e Bahrein hanno condannato gli attacchi contro l'Arabia Saudita. Il Bahrein ha chiesto al Consiglio di sicurezza dell'Onu, bloccato sulla nomina del nuovo segretario generale, di intervenire.\n\nI combattimenti si sono intensificati da settembre, quando gli Houthi hanno preso aree strategiche della costa del Mar Rosso e avanzato verso lo stretto di Bab el-Mandeb, rotta importante per le esportazioni di petrolio del Golfo. Nella città di Taiz, dove gli scontri sono aumentati dal 10 dicembre, la chiusura delle ultime vie d'accesso mette a rischio più di 1,6 milioni di persone, secondo la ministra degli Esteri del governo yemenita Afrah al-Zouba.",
+  "facts": [
+    {"text": "La coalizione guidata dai sauditi dice di aver agito contro tre navi che portavano rifornimenti al porto houthi di Ras Isa.", "who": ["Al Jazeera", "Reuters"]},
+    {"text": "Gli Houthi minacciano i porti sauditi sul Mar Rosso e dicono di aver colpito tre centrali elettriche a Jazan.", "who": ["Al Jazeera", "Reuters"]},
+    {"text": "Il ministero dell'Energia saudita conferma l'attacco di venerdì a una centrale: un trasformatore in fiamme, nessun ferito.", "who": ["Al Jazeera"]},
+    {"text": "Secondo la tv e l'agenzia dei ribelli i raid sauditi su Sanaa hanno ucciso sette persone.", "who": ["Al Jazeera"]}
+  ],
+  "view": "È certo che c'è stata un'azione contro le navi a Ras Isa e che gli Houthi hanno risposto con attacchi in territorio saudita; sull'entità dei danni e sulle vittime ci sono soltanto le versioni delle parti.\n\nIl fronte si sposta sul Mar Rosso, dove passano navi e petrolio. Da guardare: nuovi attacchi ai porti, la reazione dell'Onu e la situazione di Taiz.",
+  "open": [
+    "Quali danni hanno davvero subìto le centrali di Jazan?",
+    "Chi sono gli armatori delle tre navi colpite a Ras Isa?",
+    "Il dato di sette morti a Sanaa sarà confermato da una fonte indipendente?"
+  ],
+  "sources": [
+    {"name": "Al Jazeera", "kind": "testata", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations", "angle": "Rivendicazioni houthi su Jazan, conferma di Riad, vittime a Sanaa, crisi di Taiz.", "date": "2026-12-19"},
+    {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/yemen-s-houthis-threaten-saudi-ports-after-ras-isa-operation", "angle": "Versione della coalizione su Ras Isa, appello di Saree alle compagnie di navigazione, contesto di Bab el-Mandeb.", "date": "2026-12-19"}
+  ],
+  "firstSeen": "2026-12-20T07:22:00+01:00",
+  "updated": "2026-12-20T07:22:00+01:00",
+  "change": "",
+  "tags": ["Yemen", "Arabia Saudita", "Medio Oriente"],
+  "themes": ["iran-usa"],
+  "places": ["YE", "SA", "IR"],
+  "city": {"name": "Jazan", "lat": 16.89, "lon": 42.55},
+  "divergences": [],
+  "notCovered": [],
+  "history": [
+    {"at": "2026-12-20T07:22:00+01:00", "text": "Prima notizia: gli Houthi minacciano i porti sauditi dopo Ras Isa."}
+  ]
+}

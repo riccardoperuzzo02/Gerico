@@ -1,0 +1,36 @@
+{
+  "title": "Woolworths: dopo l'attacco informatico scaffali vuoti e spesa online sospesa",
+  "section": "tecnologia",
+  "rank": 17,
+  "status": "live",
+  "summary": "Due attacchi di inizio dicembre hanno messo fuori uso gli ordini e la distribuzione della maggiore catena australiana. La spesa online resta sospesa fino al 2027.",
+  "article": "La più grande catena di supermercati australiana, Woolworths, ha scaffali vuoti e la spesa online sospesa dopo due attacchi informatici di inizio dicembre. L'azienda dice che il blocco dei sistemi automatici di ordinazione e distribuzione impedisce ai centri di gestire i volumi di prima. Nei negozi mancano frutta, verdura e carne, in alcuni anche pollame, latte e uova.\n\nIl primo attacco è stato scoperto il 4 dicembre: secondo l'azienda, qualcuno ha avuto accesso non autorizzato al database dei clienti, con i profili di circa 14 milioni di persone, metà della popolazione australiana. Il secondo, l'8 dicembre, ha colpito altri sistemi interni; per contenerlo Woolworths ha chiuso sito e app. Non è noto chi sia l'autore né se i due episodi siano collegati.\n\nLa spesa online non dovrebbe ripartire prima dell'inizio del 2027. Nei negozi fisici i pagamenti funzionano e i punti fedeltà si possono usare. Le vendite tra l'8 e il 13 dicembre sono calate di 180 milioni di dollari australiani, circa 110 milioni di euro, secondo le comunicazioni alla Borsa; un'altra stima parla di circa 115 milioni di perdite.\n\nI produttori ne risentono: un caseificio del Nuovo Galles del Sud ha buttato 10.000 litri di latte, agli allevatori di maiali è stato detto che la catena ne comprerà metà della carne prevista e ciliegie, manghi e fragole restano sulle piante. Le persone con disabilità che dipendono dalla consegna a domicilio sono tra le più colpite. Esiste il rischio che i dati rubati siano usati per truffe ai clienti.",
+  "facts": [
+    {"text": "Woolworths ha subìto due attacchi informatici, scoperti il 4 e l'8 dicembre.", "who": ["Il Post", "SBS"]},
+    {"text": "Il primo attacco ha dato accesso ai dati di circa 14 milioni di clienti.", "who": ["Il Post", "NPR"]},
+    {"text": "La spesa online resta sospesa fino all'inizio del 2027.", "who": ["Il Post", "SBS"]},
+    {"text": "Le vendite dell'8-13 dicembre sono calate di 180 milioni di dollari australiani, secondo le comunicazioni alla Borsa.", "who": ["Il Post"]}
+  ],
+  "view": "Si sa con certezza che i sistemi di distribuzione sono fuori uso e che gli scaffali sono vuoti. Non si sa chi ci sia dietro gli attacchi né quando la catena tornerà alla normalità: le stime delle perdite non coincidono.\n\nL'episodio mostra quanto una catena di fornitura dipenda dai sistemi informatici. Da guardare: la data di ripartenza della spesa online e un'eventuale rivendicazione degli autori.",
+  "open": [
+    "Chi ha compiuto gli attacchi e i due episodi sono collegati?",
+    "Quando tornerà alla normalità la distribuzione?"
+  ],
+  "sources": [
+    {"name": "Il Post", "kind": "testata", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/19/attacco-informatico-crisi-natale-australia/", "angle": "Cronologia degli attacchi, effetti sui produttori e calo delle vendite.", "date": "2026-12-19"},
+    {"name": "SBS", "kind": "testata", "country": "Australia", "area": "Asia", "url": "https://www.sbs.com.au/news/article/woolworths-online-shopping-stopped-until-2027/qx3os8veh", "angle": "Sospensione della spesa online fino al 2027.", "date": "2026-12-19"},
+    {"name": "NPR", "kind": "testata", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.kuow.org/npr-news/2026-12-15/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores", "angle": "Scaffali vuoti e blocco della spesa online dopo l'attacco.", "date": "2026-12-15"}
+  ],
+  "firstSeen": "2026-12-20T07:22:00+01:00",
+  "updated": "2026-12-20T07:22:00+01:00",
+  "change": "",
+  "tags": ["Cybersicurezza", "Australia", "Supermercati"],
+  "themes": [],
+  "places": ["AU"],
+  "figure": {"value": "14 milioni", "label": "i clienti i cui dati sono stati violati"},
+  "divergences": [],
+  "notCovered": [],
+  "history": [
+    {"at": "2026-12-20T07:22:00+01:00", "text": "Prima notizia: scaffali vuoti e spesa online sospesa da Woolworths dopo gli attacchi informatici."}
+  ]
+}

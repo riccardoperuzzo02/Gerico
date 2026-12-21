@@ -13,6 +13,8 @@ const worker = (await import("../worker/index.js")).default;
 const SITO = "https://gericonews.com";
 const IPHONE = "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1";
 const MAC = "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
+// quello che un browser vero manda quando apri una pagina (Chrome, Firefox e Safari dal 2023)
+const BROWSER = { "Sec-Fetch-Dest": "document", "Sec-Fetch-Mode": "navigate", "Accept-Language": "it-IT,it;q=0.9" };
 const DB = d1();
 const assets = { fetch: async (r) => new URL(r.url).pathname.includes("non-esiste") ? new Response("nulla", { status: 404 }) : new Response("<html>pagina</html>", { headers: { "Content-Type": "text/html" } }) };
 const nuovoEnv = () => {
@@ -21,7 +23,7 @@ const nuovoEnv = () => {
 };
 let n = 0;
 async function apri(env, via, { ua = IPHONE, ref, metodo = "GET", paese = "IT", altro = {} } = {}) {
-  const req = new Request(SITO + via, { method: metodo, headers: Object.assign({ "User-Agent": ua, "CF-Connecting-IP": "10.7.0." + (++n % 250) }, ref ? { Referer: ref } : {}, altro) });
+  const req = new Request(SITO + via, { method: metodo, headers: Object.assign({ "User-Agent": ua, "CF-Connecting-IP": "10.7.0." + (++n % 250) }, BROWSER, ref ? { Referer: ref } : {}, altro) });
   Object.defineProperty(req, "cf", { value: { country: paese } });
   const attese = [];
   const r = await worker.fetch(req, env, { waitUntil: (p) => attese.push(p) });
@@ -80,4 +82,22 @@ test("Cloudflare manda queste pagine al Worker prima di servirle", () => {
   const toml = readFileSync(new URL("../wrangler.toml", import.meta.url), "utf8");
   const primo = toml.match(/run_worker_first\s*=\s*\[([^\]]*)\]/)[1];
   for (const p of ["/s/*", "/en/s/*", "/tema/*", "/archivio", "/pensiero/*"]) assert.ok(primo.includes(`"${p}"`), p);
+});
+
+test("chi scarica la pagina senza essere un browser non si conta, anche se si presenta come Chrome", async () => {
+  // dal 18 dicembre le visite alle storie erano un centinaio al giorno mentre da Google arrivavano zero clic:
+  // programmi che scaricano le pagine (anteprime di WhatsApp, assistenti AI, scraper) passavano per lettori
+  const env = nuovoEnv();
+  const senza = { "Sec-Fetch-Dest": null, "Sec-Fetch-Mode": null, "Accept-Language": null };
+  await apri(env, "/s/2026-12-17-bce-tassi", { ua: MAC, altro: senza });
+  await apri(env, "/s/2026-12-17-bce-tassi", { altro: { "Sec-Fetch-Dest": "empty" } });
+  for (const ua of ["WhatsApp/2.24.25.78 A", "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)",
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0)", "Mozilla/5.0 (compatible; GoogleOther)",
+    "meta-externalagent/1.1", "Mozilla/5.0 (compatible; Claude-User/1.0)", "Mastodon/4.3.1 (http.rb/5.2.0)"]) {
+    await apri(env, "/s/2026-12-17-bce-tassi", { ua });
+  }
+  assert.deepEqual(righe("SELECT n FROM visite"), []);
+  // un lettore vero, invece, sì
+  await apri(env, "/s/2026-12-17-bce-tassi");
+  assert.deepEqual(righe("SELECT n FROM visite"), [{ n: 1 }]);
 });

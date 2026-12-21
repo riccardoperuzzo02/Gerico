@@ -533,7 +533,7 @@ async function dellAmministratore(c) {
 
 // i robot che eseguono il JavaScript delle pagine (Googlebot, Bingbot, le anteprime, i browser senza finestra, Lighthouse)
 // mandano la visita come un browser: dal nome che dichiarano non si contano. Senza nome, nemmeno
-const ROBOT = /bot\b|bot\/|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|python|curl|wget|node-fetch|axios|go-http|java\//i;
+const ROBOT = /bot\b|bot\/|crawl|spider|slurp|headless|lighthouse|pagespeed|preview|facebookexternalhit|embedly|python|curl|wget|node-fetch|axios|go-http|java\/|whatsapp|mastodon|iframely|googleother|google-|feedfetcher|externalagent|externalfetcher|-user\/|monitor|uptime/i;
 const robot = (request) => { const ua = request.headers.get("User-Agent") || ""; return !ua || ROBOT.test(ua); };
 
 let ultimaPulizia = 0;
@@ -574,6 +574,10 @@ const dispositivoDi = (ua) => /iPad|Tablet|Android(?!.*Mobile)/i.test(ua) ? "tab
 async function contaStatica(request, env, ctx, pagina, m) {
   // le anteprime del browser e i link aperti «in sottofondo» non sono visite
   if (request.method !== "GET" || /prefetch|prerender/i.test(request.headers.get("Sec-Purpose") || request.headers.get("Purpose") || "")) return;
+  // solo un browser vero che apre la pagina (Chrome, Firefox e Safari lo dicono così): i programmi che scaricano le
+  // pagine, anche quando si presentano come Chrome, non mandano queste intestazioni
+  const h = request.headers;
+  if (h.get("Sec-Fetch-Dest") !== "document" || h.get("Sec-Fetch-Mode") !== "navigate" || !h.get("Accept-Language")) return;
   const c = contesto(request, env, ctx);
   await prepara(c.db);
   let fonte = "diretto";

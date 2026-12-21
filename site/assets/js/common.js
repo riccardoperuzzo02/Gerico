@@ -1973,8 +1973,9 @@
             .forEach((x) => { if (x) links.appendChild(x); });
           const info = gruppo("menu-info", "opt-gerico", "GERICO", links);
           const opz = (sel) => { const x = inner.querySelector(sel); return x ? x.closest(".opt") : null; };
-          const ordine = [inner.querySelector(":scope > .grab"), inner.querySelector(":scope > .menu-head"), inner.querySelector(":scope > .cerca-menu"), leggi,
-            inner.querySelector(":scope > .paese-menu"), inner.querySelector(":scope > .interessi-menu"), inner.querySelector(":scope > .conto-menu"),
+          // il tuo account è la prima voce: entrare o crearlo si trova subito
+          const ordine = [inner.querySelector(":scope > .grab"), inner.querySelector(":scope > .menu-head"), inner.querySelector(":scope > .conto-menu"),
+            inner.querySelector(":scope > .cerca-menu"), leggi, inner.querySelector(":scope > .paese-menu"), inner.querySelector(":scope > .interessi-menu"),
             opz("[data-lang-set]"), opz("[data-theme-set]"), opz("[data-size-set]"), info].filter(Boolean);
           const altri = Array.from(inner.children).filter((x) => !ordine.includes(x));
           ordine.concat(altri).forEach((x) => inner.appendChild(x));

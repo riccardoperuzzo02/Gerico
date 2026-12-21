@@ -323,3 +323,23 @@ def test_segui_non_ripropone_l_account_a_chi_ha_detto_non_ora(browser, base):
     pg.wait_for_timeout(3500)
     assert pg.locator("dialog[open]").count() == 0
     pg.close()
+
+
+@pytest.mark.parametrize("entrato", [False, True])
+def test_nel_menu_il_tuo_account_e_la_prima_voce(browser, base, entrato):
+    # sotto l'intestazione del menu, prima della ricerca e di «Leggi»: entrare o creare l'account si trova subito
+    ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+    if entrato:
+        pg.add_init_script("localStorage.setItem('gerico.conto', JSON.stringify({nome: 'Riccardo'}))")
+    utente = {"nome": "Riccardo", "prefs": {}} if entrato else None
+    pg.route("**/api/io*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps({"attivo": True, "utente": utente})))
+    pg.route("**/api/visita", lambda r: r.fulfill(status=204))
+    pg.goto(base + "/glossario.html")
+    pg.wait_for_function("() => window.G && document.readyState === 'complete'", timeout=5000)
+    pg.locator(".menu-btn:visible").first.click()
+    pg.wait_for_selector("#menu .conto-menu", state="attached")
+    primo = pg.evaluate("() => { const x = [...document.querySelectorAll('#menu .menu-in > *')].find(e => e.offsetParent !== null && !e.matches('.grab, .menu-head')); return x && x.className; }")
+    ctx.close()
+    assert "conto-menu" in (primo or ""), primo

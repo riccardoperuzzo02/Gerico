@@ -1,21 +1,84 @@
 {
- "asOf": "2026-12-21T13:22:00+01:00",
- "label": "Dati di metà giornata",
- "summary": "Venerdì Wall Street ha chiuso in rialzo, con il Nasdaq a +1,9%. Lunedì a metà giornata Piazza Affari sale di circa l'1% e il gas ad Amsterdam cala del 7,5%, a 66,3 euro.",
+ "asOf": "2026-12-21T18:46:54+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Le Borse europee hanno chiuso in rialzo: Francoforte +1,26%, Parigi +0,82%, Londra +0,64%. Piazza Affari sale dell'1,13% e torna sopra i 50.000 punti, con Stellantis e la difesa; lo spread Btp-Bund chiude a 101 punti e il gas ad Amsterdam scende a circa 68 euro.",
  "classes": [
   {
    "key": "indici",
    "label": "Indici",
    "items": [
-    {"name": "Dow Jones", "chg": 1.23, "value": "49.574,63", "note": "New York, chiusura di venerdì 18 dicembre", "why": "Rialzo di tutti gli undici settori dello S&P 500.", "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"},
-    {"name": "S&P 500", "chg": 1.46, "value": "7.301,33", "note": "New York, chiusura di venerdì 18 dicembre", "why": "Rialzo di tutti gli undici settori; guidano Microsoft e Apple.", "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"},
-    {"name": "Nasdaq Composite", "chg": 1.92, "value": "24.888,18", "note": "New York, chiusura di venerdì 18 dicembre", "why": "Rialzo dei titoli tecnologici, con i chip in calo per Micron.", "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"},
-    {"name": "Ftse Mib", "chg": 1.0, "value": "n.d.", "note": "Milano, lunedì 21 dicembre in mattinata, circa +1%", "why": "Guidano Stellantis e Fincantieri.", "story": ""},
-    {"name": "Dax", "chg": 1.1, "value": "n.d.", "note": "Francoforte, chiusura di venerdì 18 dicembre", "why": "", "story": ""},
-    {"name": "Cac 40", "chg": 1.0, "value": "n.d.", "note": "Parigi, chiusura di venerdì 18 dicembre, circa +1%", "why": "", "story": ""},
-    {"name": "Ftse 100", "chg": 0.8, "value": "n.d.", "note": "Londra, chiusura di venerdì 18 dicembre", "why": "", "story": ""},
-    {"name": "Aex", "chg": 1.3, "value": "n.d.", "note": "Amsterdam, chiusura di venerdì 18 dicembre", "why": "", "story": ""},
-    {"name": "Nikkei 225", "chg": 1.08, "value": "61.136,86", "note": "Tokyo, apertura di lunedì 21 dicembre", "why": "Seguono il rialzo di Wall Street, tornano gli acquisti su chip e intelligenza artificiale.", "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"}
+    {
+     "name": "Dow Jones",
+     "chg": 1.23,
+     "value": "49.574,63",
+     "note": "New York, chiusura di venerdì 18 dicembre",
+     "why": "Rialzo di tutti gli undici settori dello S&P 500.",
+     "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"
+    },
+    {
+     "name": "S&P 500",
+     "chg": 1.46,
+     "value": "7.301,33",
+     "note": "New York, chiusura di venerdì 18 dicembre",
+     "why": "Rialzo di tutti gli undici settori; guidano Microsoft e Apple.",
+     "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"
+    },
+    {
+     "name": "Nasdaq Composite",
+     "chg": 1.92,
+     "value": "24.888,18",
+     "note": "New York, chiusura di venerdì 18 dicembre",
+     "why": "Rialzo dei titoli tecnologici, con i chip in calo per Micron.",
+     "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"
+    },
+    {
+     "name": "Ftse Mib",
+     "chg": 1.13,
+     "value": "50.336",
+     "note": "Milano, chiusura di lunedì 21 dicembre",
+     "why": "Torna sopra quota 50.000, con Stellantis e i titoli della difesa.",
+     "story": ""
+    },
+    {
+     "name": "Dax",
+     "chg": 1.26,
+     "value": "n.d.",
+     "note": "Francoforte, chiusura di lunedì 21 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Cac 40",
+     "chg": 0.82,
+     "value": "n.d.",
+     "note": "Parigi, chiusura di lunedì 21 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Ftse 100",
+     "chg": 0.64,
+     "value": "n.d.",
+     "note": "Londra, chiusura di lunedì 21 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Aex",
+     "chg": 1.3,
+     "value": "n.d.",
+     "note": "Amsterdam, chiusura di venerdì 18 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Nikkei 225",
+     "chg": 1.08,
+     "value": "61.136,86",
+     "note": "Tokyo, apertura di lunedì 21 dicembre",
+     "why": "Seguono il rialzo di Wall Street, tornano gli acquisti su chip e intelligenza artificiale.",
+     "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"
+    }
    ],
    "note": ""
   },
@@ -23,7 +86,14 @@
    "key": "azioni",
    "label": "Azioni",
    "items": [
-    {"name": "Micron", "chg": -6.2, "value": "n.d.", "note": "New York, chiusura di venerdì 18 dicembre", "why": "Ha avvertito che i controlli americani sull'export e la domanda debole in Cina potrebbero pesare sui ricavi.", "story": "2026-12-21-us-senato-export-chip-nvidia"}
+    {
+     "name": "Micron",
+     "chg": -6.2,
+     "value": "n.d.",
+     "note": "New York, chiusura di venerdì 18 dicembre",
+     "why": "Ha avvertito che i controlli americani sull'export e la domanda debole in Cina potrebbero pesare sui ricavi.",
+     "story": "2026-12-21-us-senato-export-chip-nvidia"
+    }
    ],
    "note": ""
   },
@@ -31,8 +101,20 @@
    "key": "obbligazioni",
    "label": "Titoli di Stato",
    "items": [
-    {"name": "Spread Btp-Bund", "value": "100 punti", "note": "Chiusura di venerdì 18 dicembre", "why": "", "story": ""},
-    {"name": "Btp 10 anni", "value": "4,18%", "note": "Rendimento, chiusura di venerdì 18 dicembre", "why": "", "story": ""}
+    {
+     "name": "Spread Btp-Bund",
+     "value": "101 punti",
+     "note": "Chiusura di lunedì 21 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Btp 10 anni",
+     "value": "4,18%",
+     "note": "Rendimento, chiusura di venerdì 18 dicembre",
+     "why": "",
+     "story": ""
+    }
    ],
    "note": "Nessun dato verificato su Bund, Oat e Treasury in questo aggiornamento."
   },
@@ -40,7 +122,13 @@
    "key": "valute",
    "label": "Valute",
    "items": [
-    {"name": "Dollaro-yen", "value": "161,70", "note": "Tokyo, lunedì 21 dicembre mattina, stabile", "why": "Dopo l'ultimo rialzo dei tassi della Banca del Giappone.", "story": ""}
+    {
+     "name": "Dollaro-yen",
+     "value": "161,70",
+     "note": "Tokyo, lunedì 21 dicembre mattina, stabile",
+     "why": "Dopo l'ultimo rialzo dei tassi della Banca del Giappone.",
+     "story": ""
+    }
    ],
    "note": "Nessun dato datato oggi su euro-dollaro e le altre valute."
   },
@@ -48,7 +136,14 @@
    "key": "materie",
    "label": "Materie prime",
    "items": [
-    {"name": "Gas TTF", "chg": -7.5, "value": "66,3 €/MWh", "note": "Amsterdam, lunedì 21 dicembre a metà giornata, contratto gennaio", "why": "Il prezzo torna ai livelli del 28 agosto.", "story": ""}
+    {
+     "name": "Gas TTF",
+     "chg": -3.3,
+     "value": "68 €/MWh",
+     "note": "Amsterdam, lunedì 21 dicembre alle 18:12, circa 68 euro; variazione rispetto a venerdì (70,3)",
+     "why": "Il prezzo scende ai livelli di fine agosto.",
+     "story": ""
+    }
    ],
    "note": "Nessuna quotazione verificata di oggi per Brent, Wti e oro."
   },
@@ -60,13 +155,49 @@
   }
  ],
  "sources": [
-  {"name": "La Nación (Ap), How major US stock indexes fared Friday (18 dicembre)", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"},
-  {"name": "EasyBourse, Wall Street termine en hausse (18 dicembre)", "url": "https://www.easybourse.com/marches/point-tendance/68771/wall-street-termine-en-hausse-pour-troisieme-seance-consecutive.html"},
-  {"name": "ANSA, Borsa: Tokyo, apertura in rialzo (+1,08%) (21 dicembre)", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_13313b5c-3060-413d-968f-b3fcaffa6da2.html"},
-  {"name": "ANSA, Borsa: Milano allunga il passo (+1%) con Stellantis e Fincantieri (21 dicembre)", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/borsa-milano-allunga-il-passo-1-con-stellantis-e-fincantieri_f4062ec2-67f9-40d3-ba36-49a47df96bf6.html"},
-  {"name": "ANSA, Il gas scende ai livelli del 28 agosto al Ttf (21 dicembre)", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-gas-scende-ai-livelli-dello-scorso-28-agosto-al-ttf-di-amsterdam_3f4d3ca8-b636-4b1f-a600-0d5bfbebc28c.html"},
-  {"name": "ANSA, Borsa: Milano chiude in rialzo, Ftse Mib +1,08% (18 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-chiude-in-rialzo-ftse-mib-108_2409d82c-6834-4b7a-a492-d401859fa53d.html"},
-  {"name": "ANSA, Borsa: l'Europa conclude in aumento, Londra +0,8% (18 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-leuropa-conclude-in-aumento-londra-08_98e27560-68b5-4df2-a433-aab752e4eb0f.html"},
-  {"name": "ANSA, Lo spread tra Btp e Bund chiude stabile a 100 punti base (18 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/lo-spread-tra-btp-e-bund-chiude-stabile-a-100-punti-base_0f270323-05af-47c5-a5a7-f158e73ed405.html"}
+  {
+   "name": "La Nación (Ap), How major US stock indexes fared Friday (18 dicembre)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+  },
+  {
+   "name": "EasyBourse, Wall Street termine en hausse (18 dicembre)",
+   "url": "https://www.easybourse.com/marches/point-tendance/68771/wall-street-termine-en-hausse-pour-troisieme-seance-consecutive.html"
+  },
+  {
+   "name": "ANSA, Borsa: Tokyo, apertura in rialzo (+1,08%) (21 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_13313b5c-3060-413d-968f-b3fcaffa6da2.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano allunga il passo (+1%) con Stellantis e Fincantieri (21 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/borsa-milano-allunga-il-passo-1-con-stellantis-e-fincantieri_f4062ec2-67f9-40d3-ba36-49a47df96bf6.html"
+  },
+  {
+   "name": "ANSA, Il gas scende ai livelli del 28 agosto al Ttf (21 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-gas-scende-ai-livelli-dello-scorso-28-agosto-al-ttf-di-amsterdam_3f4d3ca8-b636-4b1f-a600-0d5bfbebc28c.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude positiva (+1,13%) (21 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-chiude-positiva-113_ee30b3c3-75c0-4a34-a075-2c6c16b36412.html"
+  },
+  {
+   "name": "ANSA, Borsa: l'Europa termina in rialzo, Francoforte +1,26% (21 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-leuropa-termina-in-rialzo-francoforte-126_d2004982-6a5d-4ab3-906d-463726e2ac65.html"
+  },
+  {
+   "name": "ANSA, Lo spread Btp-Bund chiude in aumento a 101 punti (21 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/lo-spread-btp-bund-chiude-in-aumento-a-101-punti_2d5f26b1-561a-472c-8212-a4651fd9a807.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude in rialzo, Ftse Mib +1,08% (18 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-milano-chiude-in-rialzo-ftse-mib-108_2409d82c-6834-4b7a-a492-d401859fa53d.html"
+  },
+  {
+   "name": "ANSA, Borsa: l'Europa conclude in aumento, Londra +0,8% (18 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/borsa-leuropa-conclude-in-aumento-londra-08_98e27560-68b5-4df2-a433-aab752e4eb0f.html"
+  },
+  {
+   "name": "ANSA, Lo spread tra Btp e Bund chiude stabile a 100 punti base (18 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/18/lo-spread-tra-btp-e-bund-chiude-stabile-a-100-punti-base_0f270323-05af-47c5-a5a7-f158e73ed405.html"
+  }
  ]
 }

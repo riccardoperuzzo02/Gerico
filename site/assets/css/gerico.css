@@ -3733,3 +3733,15 @@ html.nuova[data-theme="dark"] .mail-dom, html.nuova[data-theme="dark"] .mail-dom
 .ad-sett { margin: 12px 0 0; padding-left: 1.25rem; display: grid; gap: 4px; }
 .ad-sett li { font-variant-numeric: tabular-nums; }
 .ad-sett a { overflow-wrap: anywhere; }
+
+/* archivio: i temi oltre i primi venti si aprono con un tocco (21 dicembre) */
+.arch-altri { margin-top: 12px; }
+.arch-altri > summary {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; cursor: pointer; list-style: none;
+  border: 1px solid var(--rule); font-size: 0.9375rem; font-weight: 700; color: var(--ink);
+}
+.arch-altri > summary::-webkit-details-marker { display: none; }
+.arch-altri > summary::after { content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
+.arch-altri[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+@media (prefers-reduced-motion: no-preference) { .arch-altri > summary::after { transition: transform 0.2s ease; } }
+@media (hover: hover) { .arch-altri > summary:hover { border-color: var(--ink); } }

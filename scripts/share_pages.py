@@ -54,6 +54,7 @@ TITOLO_MAX = 65
 DESC_MAX = 155
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,60}$")
 MIN_TEMA = 3  # una pagina per un tema delle storie solo da tre storie in su
+TEMI_IN_VISTA = 20  # nell'archivio i temi con più storie; gli altri sotto «Tutti i temi»
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$")
 E = html.escape
 
@@ -628,10 +629,15 @@ def pagine_archivio(site, base, v, indice):
         if g and (g in ultimi or len(ultimi) < 7):
             ultimi.setdefault(g, []).append(x)
     temi_ord = sorted(temi.items(), key=lambda kv: (-len(kv[1][1]), kv[1][0].lower()))
+    chip = lambda k, n, l: f'<li><a href="/tema/{E(k)}">{E(n)}<span>{len(l)}</span></a></li>'
     corpo = ('<section class="arch-g"><h2 class="blk-h">I mesi</h2><ul class="arch-mesi">' +
              "".join(f'<li><a href="/archivio-{m}"><b>{E(nome_mese(m))}</b><span>{len(mesi[m])} storie</span></a></li>' for m in sorted(mesi, reverse=True)) + "</ul></section>" +
              ('<section class="arch-g"><h2 class="blk-h">I temi</h2><ul class="arch-temi">' +
-              "".join(f'<li><a href="/tema/{E(k)}">{E(n)}<span>{len(l)}</span></a></li>' for k, (n, l) in temi_ord) + "</ul></section>" if temi else "") +
+              "".join(chip(k, n, l) for k, (n, l) in temi_ord[:TEMI_IN_VISTA]) + "</ul>" +
+              # gli altri si aprono con un tocco, senza script: sul telefono l'archivio non è più una parete di etichette
+              (f'<details class="arch-altri"><summary>Tutti i temi ({len(temi_ord)})</summary><ul class="arch-temi">' +
+               "".join(chip(k, n, l) for k, (n, l) in temi_ord[TEMI_IN_VISTA:]) + "</ul></details>" if len(temi_ord) > TEMI_IN_VISTA else "") +
+              "</section>" if temi else "") +
              "".join(f'<section class="arch-g"><h2 class="blk-h">{E(giorno_lungo(g).capitalize())}</h2><ul class="arch-l">' +
                      "".join(riga_lista(x, False) for x in ultimi[g]) + "</ul></section>" for g in sorted(ultimi, reverse=True)))
     testo = pagina_lista(base, v, "/archivio", "Archivio", f"Tutte le {len(storie)} storie di GERICO, mese per mese e tema per tema.", "Archivio",

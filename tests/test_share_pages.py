@@ -314,3 +314,23 @@ def test_pagina_del_tema_dice_le_ultime_notizie(sito):
     assert 'class="tema-ultima"' in html and '<time datetime="2026-12-07T13:21:16+01:00">' in html
     ld = jsonld(html, "CollectionPage")
     assert ld["dateModified"] == "2026-12-07T13:21:16+01:00" and ld["about"]["name"] == "Ucraina"
+
+
+def test_archivio_mostra_i_temi_principali_e_gli_altri_con_un_tocco(sito):
+    # con un centinaio di temi l'archivio sul telefono era una decina di schermate di etichette prima delle storie:
+    # in vista i 20 temi con più storie, gli altri dentro «Tutti i temi», che si apre senza script (e i link restano)
+    f = sito / "data" / "edition.json"
+    ed = json.loads(f.read_text(encoding="utf-8"))
+    for k in range(25):
+        for j in range(3):
+            ed["stories"].append(storia(f"2026-12-0{j + 1}-tema-{k:02d}-{j}", f"Storia {j} del tema finto numero {k:02d}, abbastanza lunga",
+                                        "Un sommario.", "Un articolo.", tags=[f"Tema finto {k:02d}"], rank=4 + k * 3 + j))
+    f.write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
+    share_pages.main(str(sito))
+    html = leggi(sito / "archivio.html")
+    parti = html.split('<details class="arch-altri">')
+    assert len(parti) == 2, "manca il riquadro «Tutti i temi»"
+    in_vista, altri = parti[0].split('<ul class="arch-temi">')[1], parti[1].split("</details>")[0]
+    assert in_vista.count('href="/tema/') == 20
+    n_altri = altri.count('href="/tema/')
+    assert n_altri > 0 and f"Tutti i temi ({20 + n_altri})" in altri

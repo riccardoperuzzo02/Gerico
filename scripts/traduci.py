@@ -131,7 +131,9 @@ def versione(nome):
 
 
 # per tradurre contano la velocità e la disponibilità sul livello gratuito più dell'ultima versione: prima questi, se ci sono
-PREFERITI = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-2.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]
+PREFERITI = ["gemini-2.5-flash", "gemini-flash-latest", "gemini-3.5-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"]
+# compaiono ancora nell'elenco dei modelli ma a ogni richiesta rispondono 404 (dicembre 2026): non si provano
+SPENTI = {"gemini-2.5-flash-lite"}
 
 
 def modelli():
@@ -147,7 +149,7 @@ def modelli():
             for m in doc.get("models") or []:
                 nome = str(m.get("name", "")).replace("models/", "")
                 metodi = m.get("supportedGenerationMethods") or []
-                if "generateContent" in metodi and "flash" in nome and not re.search(r"tts|image|audio|live|embed|thinking|native|robotics|omni|transcribe", nome):
+                if "generateContent" in metodi and "flash" in nome and nome not in SPENTI and not re.search(r"tts|image|audio|live|embed|thinking|native|robotics|omni|transcribe", nome):
                     nomi.append(nome)
             tok = doc.get("nextPageToken")
             url = API + "/models?pageSize=1000&pageToken=" + tok if tok else ""

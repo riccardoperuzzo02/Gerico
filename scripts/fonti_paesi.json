@@ -887,7 +887,7 @@
         },
         {
           "nome": "Altaveu",
-          "sito": "https://www.altaveu.com/",
+          "url": "https://www.altaveu.com/uploads/feeds/feed_altaveu_ca.xml",
           "lingua": "ca"
         }
       ]
@@ -897,11 +897,6 @@
       "en": "Liechtenstein",
       "livello": 2,
       "feed": [
-        {
-          "nome": "Vaterland",
-          "sito": "https://www.vaterland.li/",
-          "lingua": "de"
-        },
         {
           "nome": "1FL TV",
           "sito": "https://www.1fl.li/",
@@ -914,11 +909,6 @@
       "en": "Monaco",
       "livello": 2,
       "feed": [
-        {
-          "nome": "Monaco Tribune",
-          "url": "https://www.monaco-tribune.com/feed/",
-          "lingua": "fr"
-        },
         {
           "nome": "Monaco-Matin",
           "sito": "https://www.monacomatin.mc/",
@@ -975,11 +965,6 @@
       "en": "Canada",
       "livello": 2,
       "feed": [
-        {
-          "nome": "CBC",
-          "url": "https://www.cbc.ca/webfeed/rss/rss-canada",
-          "lingua": "en"
-        },
         {
           "nome": "Global News",
           "url": "https://globalnews.ca/canada/feed/",

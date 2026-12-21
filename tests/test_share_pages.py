@@ -99,7 +99,7 @@ def test_descrizione_al_massimo_155_caratteri(sito):
     share_pages.main(str(sito))
     html = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
     desc = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
-    assert len(desc) <= 155 and desc.endswith("…")
+    assert len(desc) <= 155 and (desc.endswith("…") or desc.endswith(".")), desc  # dal 21 dicembre si ferma a fine frase quando può
     og = unescape(re.search(r'<meta property="og:description" content="([^"]*)"', html).group(1))
     assert len(og) > 155
 
@@ -355,3 +355,47 @@ def test_le_pagine_vecchie_delle_storie_ricevono_segui():
     assert '<a class="segui-s" href="/?segui=Iran">Segui «Iran»</a></nav>' in nuova
     # una seconda volta non ne aggiunge un altro
     assert share_pages.aggiorna_vecchia(nuova, x, {"iran": ("Iran", [x])}, BASE).count('class="segui-s"') == 1
+
+
+def test_la_descrizione_per_google_finisce_con_una_frase_intera():
+    # nei risultati di Google una descrizione tagliata a metà frase («…ha detto che…») si legge male:
+    # se la prima frase (o le prime) ci stanno e non sono troppo corte, ci si ferma lì
+    s = ("Franco Freda, essayist and publisher of the neo-fascist far right, has died at 85. "
+         "A 2005 Court of Cassation ruling considers him among the organisers of the bombing, but he can no longer be tried.")
+    assert share_pages.descrizione(s) == "Franco Freda, essayist and publisher of the neo-fascist far right, has died at 85."
+    # una prima frase troppo lunga: si taglia come prima, con i puntini
+    lunga = "La procura di Roma indaga Adriano Galliani, candidato alla presidenza della Figc, per fatture su operazioni inesistenti legate al passaggio di Caprari al Monza nel 2021."
+    assert share_pages.descrizione(lunga) == share_pages.short(lunga, share_pages.DESC_MAX)
+    # una frase troppo corta da sola non basta: meglio tagliare la seconda
+    corta = "Il Senato approva. " + "Il testo passa con 98 voti a favore e 54 contrari dopo una seduta lunga e piena di interruzioni da parte delle opposizioni in aula, che hanno chiesto più volte la parola."
+    assert share_pages.descrizione(corta).endswith("…")
+    assert share_pages.descrizione("Breve e completa.") == "Breve e completa."
+
+
+def test_le_pagine_vecchie_prendono_la_descrizione_a_frase_intera():
+    vecchia = ('<title>Franco Freda has died</title>\n<meta name="description" content="Franco Freda, essayist and publisher of the neo-fascist '
+               'far right, has died at 85. A 2005 Court of Cassation ruling considers him among the organisers of…">\n'
+               '<meta property="og:description" content="Franco Freda, essayist and publisher of the neo-fascist far right, has died at 85. '
+               'A 2005 Court of Cassation ruling considers him among the organisers of the bombing.">')
+    nuova = share_pages.aggiorna_vecchia(vecchia, None, {}, "https://gericonews.com")
+    assert '<meta name="description" content="Franco Freda, essayist and publisher of the neo-fascist far right, has died at 85.">' in nuova
+
+
+def test_c_e_un_archivio_in_inglese_e_le_storie_inglesi_lo_collegano(sito):
+    # metà di quello che Google mostra di GERICO sono storie in inglese: chi arriva da lì non aveva un posto in inglese
+    # dove trovare le altre. /en/archivio le elenca tutte, dalla più recente
+    share_pages.main(str(sito))
+    a = leggi(sito / "en" / "archivio.html")
+    assert '<html lang="en"' in a and 'content="en_GB"' in a
+    assert f'<link rel="canonical" href="{BASE}/en/archivio">' in a
+    assert 'href="/en/s/2026-12-07-ua-cremlino"' in a and 'href="/en/s/2026-12-07-borse-inflazione"' in a
+    assert "Cerca" not in a and "Prima pagina" not in a
+    assert jsonld(a, "CollectionPage")["inLanguage"] == "en"
+    en = leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html")
+    assert 'href="/en/archivio"' in en
+    assert f"<loc>{BASE}/en/archivio</loc>" in leggi(sito / "sitemap.xml")
+    # una pagina inglese scritta prima prende il link nel piede
+    vecchia = sito / "en" / "s" / "2026-11-01-vecchia.html"
+    vecchia.write_text(en.replace('href="/en/archivio">Archive</a>', ""), encoding="utf-8")
+    share_pages.main(str(sito))
+    assert 'href="/en/archivio"' in leggi(vecchia)

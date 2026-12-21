@@ -181,6 +181,17 @@ def versione(site):
         return ""
 
 
+def descrizione(text, limit=None):
+    """la descrizione per i risultati di Google: se le prime frasi intere ci stanno (almeno 70 caratteri) ci si ferma lì,
+    perché una frase tagliata a metà si legge male; altrimenti si taglia come sempre, con i puntini"""
+    limit = limit or DESC_MAX
+    text = " ".join(str(text or "").split())
+    if len(text) <= limit:
+        return text
+    fini = [m.end() for m in re.finditer(r"[.!?](?=\s)", text[:limit + 1]) if m.end() >= 70]
+    return text[:fini[-1]] if fini else short(text, limit)
+
+
 def short(text, limit=200):
     text = " ".join(str(text or "").split())
     if len(text) <= limit:
@@ -427,7 +438,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
     bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(passi)]}
     jsonld = {"@context": "https://schema.org", "@graph": [ld, bc]}
     return PAGINA.format(lang=lingua, locale=L["locale"], title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), title_full=E(titolo),
-                         desc=E(short(s.get("summary"), DESC_MAX)), og_desc=E(short(s.get("summary"))), summary=E(" ".join(str(s.get("summary") or "").split())),
+                         desc=E(descrizione(s.get("summary"))), og_desc=E(short(s.get("summary"))), summary=E(" ".join(str(s.get("summary") or "").split())),
                          url=url, alternative=alternative(base, sid) if traduzione else "", id=sid, image=E(immagine),
                          image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',
                          published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"], menu=menu_statico(lingua),
@@ -693,7 +704,7 @@ TESTI = {
            "altre": "Other news today", "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
            "apri": "Read it in GERICO", "apri_s": "with the map, the topics to follow and the updates", "apri_q": "&amp;lang=en",
            "byline": '<p class="byline">Edited by <span class="by">R.P.</span></p>',
-           "piede": '<a href="/?lang=en">Front page</a><a href="/glossario?lang=en">Glossary</a><a href="/come-funziona?lang=en">How it works</a>'
+           "piede": '<a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a><a href="/glossario?lang=en">Glossary</a><a href="/come-funziona?lang=en">How it works</a>'
                     '<a href="/privacy?lang=en">Privacy</a><span>Not investment advice</span><span>Articles written with artificial intelligence, synthetic voice</span>'},
 }
 # nelle pagine scritte prima del 9 dicembre: i link che passano da un rimando di Cloudflare (/privacy.html → /privacy) e il
@@ -710,15 +721,60 @@ def con_menu(t):
     return re.sub(r'(<div class="wrap top-row"><a class="brand"[^>]*>GERICO</a>)(</div></header>)', lambda m: m.group(1) + menu_statico("en" if en else "it") + m.group(2), t, count=1)
 
 
+def pagina_archivio_en(site, base, v):
+    """/en/archivio: tutte le storie in inglese, dalla più recente. Chi arriva da Google su una storia in inglese trova le
+    altre senza passare dall'italiano"""
+    cartella = os.path.join(site, "en", "s")
+    elenco = []
+    for f in os.listdir(cartella) if os.path.isdir(cartella) else []:
+        if not f.endswith(".html"):
+            continue
+        t = open(os.path.join(cartella, f), encoding="utf-8").read()
+        tit = re.search(r'<meta property="og:title" content="([^"]*)">', t)
+        if not tit:
+            continue
+        quando_ = re.search(r'<meta property="article:published_time" content="([^"]*)">', t)
+        desc = re.search(r'<meta name="description" content="([^"]*)">', t)
+        elenco.append({"id": f[:-5], "t": html.unescape(tit.group(1)), "s": html.unescape(desc.group(1)) if desc else "",
+                       "d": quando_.group(1) if quando_ else f[:10]})
+    elenco.sort(key=lambda x: (x["d"], x["id"]), reverse=True)
+    righe = "".join(f'<li><a href="/en/s/{E(x["id"])}"><span class="arch-k">{E(giorno_lungo(giorno_di(x["d"]), "en"))}</span>'
+                    f'<span class="arch-t">{E(x["t"])}</span>' + (f'<span class="arch-s">{E(x["s"])}</span>' if x["s"] else "") + "</a></li>"
+                    for x in elenco)
+    titolo, desc = "All GERICO stories in English", "Every GERICO story in English, newest first: Italian and international news, with the facts, each side's view and the sources."
+    t = pagina_lista(base, v, "/en/archivio", titolo, desc, "Archive", f"{len(elenco)} stories in English, newest first.",
+                     f'<section class="arch-g"><ol class="arch-l">{righe}</ol></section>', [("GERICO", "/?lang=en"), ("Archive", None)], [])
+    # la pagina delle liste è in italiano: lingua, menu, ricerca (solo in italiano) e piede in inglese
+    t = re.sub(r'<form class="arch-cerca".*?</form>\n', "", t, flags=re.S)
+    t = t.replace('<html lang="it"', '<html lang="en"', 1).replace('content="it_IT"', 'content="en_GB"', 1).replace('"inLanguage": "it"', '"inLanguage": "en"', 1)
+    t = t.replace(menu_statico("it"), menu_statico("en"), 1).replace(TESTI["it"]["piede"], TESTI["en"]["piede"], 1)
+    t = t.replace('aria-label="Dove sei"', 'aria-label="Where you are"', 1).replace('aria-label="GERICO, prima pagina"', 'aria-label="GERICO, front page"', 1)
+    t = re.sub(r'"itemListElement": \[.*?\]\}', lambda m: m.group(0).replace(f"{base}/s/", f"{base}/en/s/"), t, count=1, flags=re.S)
+    scrivi_se_cambia(os.path.join(site, "en", "archivio.html"), t)
+    return "/en/archivio", (elenco[0]["d"] if elenco else "")
+
+
+def ripara_descrizione(t):
+    """la descrizione di una pagina scritta prima: rifatta dal testo più lungo dell'anteprima, che spesso arriva alla fine
+    della prima frase"""
+    m = re.search(r'<meta name="description" content="([^"]*)">', t)
+    og = re.search(r'<meta property="og:description" content="([^"]*)">', t)
+    if m and (len(html.unescape(m.group(1))) > DESC_MAX or m.group(1).endswith("…")):
+        # la descrizione rifatta dal testo più lungo dell'anteprima, che arriva alla fine della frase
+        nuova = descrizione(html.unescape((og or m).group(1)))
+        if nuova.endswith("…") and not og:
+            nuova = descrizione(html.unescape(m.group(1)))
+        t = t.replace(m.group(0), f'<meta name="description" content="{E(nuova)}">', 1)
+    return t
+
+
 def aggiorna_vecchia(t, x, temi, base):
     """una pagina di storia scritta con le regole di prima: il titolo senza « · GERICO» se non ci sta, la descrizione in 155
     caratteri, il percorso (GERICO › tema o mese) nei dati strutturati. x è la storia nell'indice dell'archivio"""
     m = re.search(r"<title>(.*?) · GERICO</title>", t)
     if m and len(html.unescape(m.group(1))) + len(" · GERICO") > TITOLO_MAX:
         t = t.replace(m.group(0), f"<title>{m.group(1)}</title>", 1)
-    m = re.search(r'<meta name="description" content="([^"]*)">', t)
-    if m and len(html.unescape(m.group(1))) > DESC_MAX:
-        t = t.replace(m.group(0), f'<meta name="description" content="{E(short(html.unescape(m.group(1)), DESC_MAX))}">', 1)
+    t = ripara_descrizione(t)
     # «Segui» sotto i temi della storia, che le pagine di prima non avevano
     nav = re.search(r'(<nav class="s-temi"[^>]*>.*?)</nav>', t, re.S)
     if nav and x and 'class="segui-s"' not in nav.group(1):
@@ -781,6 +837,10 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None):
             t2 = t2.replace(vecchio, nuovo)
         if fatte is in_edizione:
             t2 = aggiorna_vecchia(t2, (indice or {}).get(f[:-5]), temi, base)
+        else:
+            t2 = ripara_descrizione(t2)  # le storie in inglese: metà di quello che Google mostra di GERICO
+            if 'href="/en/archivio"' not in t2:
+                t2 = t2.replace('<a href="/?lang=en">Front page</a>', '<a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a>', 1)
         t2 = con_menu(t2)
         if 'rel="manifest"' not in t2 and "noindex" not in t2:
             t2 = t2.replace('<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">\n',
@@ -921,6 +981,7 @@ def main(site):
     ripara_foto(site, {s["id"] for s in buone}, v, en_fatte=set(inglesi), indice=per_id, temi=temi_prima)
     indice = aggiorna_archivio(site, buone, ed.get("themes"))
     extra, temi_ora = pagine_archivio(site, base, v, indice)
+    extra = list(extra) + [pagina_archivio_en(site, base, v)]
     per_id = {x["id"]: x for x in indice.get("storie") or []}
 
     # ---------- sitemap, con i campi di Google News per le storie delle ultime 48 ore ----------

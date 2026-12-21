@@ -101,3 +101,10 @@ test("chi scarica la pagina senza essere un browser non si conta, anche se si pr
   await apri(env, "/s/2026-12-17-bce-tassi");
   assert.deepEqual(righe("SELECT n FROM visite"), [{ n: 1 }]);
 });
+
+test("l'archivio in inglese si conta come archivio, in inglese, e passa dal Worker", async () => {
+  const env = nuovoEnv();
+  await apri(env, "/en/archivio", { ref: "https://www.google.com/" });
+  assert.deepEqual(righe("SELECT pagina, lingua FROM visite"), [{ pagina: "archivio", lingua: "en" }]);
+  assert.match(readFileSync(new URL("../wrangler.toml", import.meta.url), "utf8"), /"\/en\/archivio"/);
+});

@@ -18,7 +18,7 @@ directory = "./site"
 binding = "ASSETS"
 not_found_handling = "404-page"
 # anche le pagine statiche passano dal Worker, che conta la visita (non hanno script) e poi le consegna così come sono
-run_worker_first = ["/api/*", "/admin", "/admin/*", "/admin.html", "/s/*", "/en/s/*", "/tema/*", "/archivio", "/archivio.html", "/archivio-*", "/pensiero/*"]
+run_worker_first = ["/api/*", "/admin", "/admin/*", "/admin.html", "/s/*", "/en/s/*", "/tema/*", "/archivio", "/archivio.html", "/archivio-*", "/en/archivio", "/en/archivio.html", "/pensiero/*"]
 
 # il database degli account e dei conteggi: D1 «gerico», creato nel pannello di Cloudflare
 [[d1_databases]]

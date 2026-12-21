@@ -65,15 +65,19 @@ export function mailDomenica(storie, oggi, via) {
   };
 }
 
-// la pagina che si apre dopo un clic in una mail
-export function pagina(titolo, testo, stato = 200) {
+// la pagina che si apre dopo un clic in una mail. Con `azione` ({url, etichetta}) c'è un pulsante: l'azione la fa
+// lui, non l'apertura del link, perché i filtri della posta aziendale aprono da soli i link delle mail
+export function pagina(titolo, testo, stato = 200, azione = null) {
   const html = `<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">` +
     `<title>${E(titolo)} · GERICO</title><style>body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#F3F5F9;color:#1F2430;font:17px/1.5 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}` +
     `main{max-width:30rem;margin:24px;padding:28px;background:#FFF;border:1px solid rgb(15 34 94 / 0.12);border-radius:10px}b{display:block;font:700 22px Georgia,serif;color:${NAVY};letter-spacing:.04em;margin-bottom:16px}` +
     `h1{font:700 22px/1.3 Georgia,serif;margin:0 0 8px}p{margin:0 0 16px}a{color:${NAVY};font-weight:600}` +
-    `@media (prefers-color-scheme:dark){body{background:#0A1428;color:#E6E9F0}main{background:#14203A;border-color:rgb(255 255 255 / 0.12)}b,a{color:#C9D6F2}}</style></head>` +
-    `<body><main><b>GERICO</b><h1>${E(titolo)}</h1><p>${E(testo)}</p><p><a href="/">Vai alla prima pagina</a></p></main></body></html>`;
-  return new Response(html, { status: stato, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer" } });
+    `button{min-height:48px;padding:0 20px;border:0;border-radius:8px;background:${NAVY};color:#FFF;font:700 16px/1 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointer}form{margin:0 0 16px}` +
+    `@media (prefers-color-scheme:dark){body{background:#0A1428;color:#E6E9F0}main{background:#14203A;border-color:rgb(255 255 255 / 0.12)}b,a{color:#C9D6F2}button{background:#C9D6F2;color:#0A1428}}</style></head>` +
+    `<body><main><b>GERICO</b><h1>${E(titolo)}</h1><p>${E(testo)}</p>` +
+    (azione ? `<form method="post" action="${E(azione.url)}"><button type="submit">${E(azione.etichetta)}</button></form>` : "") +
+    `<p><a href="/">Vai alla prima pagina</a></p></main></body></html>`;
+  return new Response(html, { status: stato, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "same-origin" } });
 }
 
 // una chiamata a Resend: true se è andata

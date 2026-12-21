@@ -3107,11 +3107,13 @@
             '<div class="conto-chi"><span class="conto-av" aria-hidden="true">' + G.esc((Array.from(String(nota.nome))[0] || "?").toUpperCase()) + "</span><span><b>" + G.esc(nota.nome) + "</b><small>" + L("Entrato con la passkey", "Signed in with a passkey") + "</small></span></div>" +
             (nota.admin ? '<a href="/admin" data-gestionale>' + L("Gestionale", "Dashboard") + "</a>" : "") +
             '<button type="button" data-conto="codice">' + L("Entra su un altro dispositivo", "Sign in on another device") + "</button>" +
-            (passkeyOk() ? '<button type="button" data-conto="passkey">' + L("Aggiungi una passkey", "Add a passkey") + "</button>" : "") +
-            '<button type="button" data-conto="dati">' + L("I tuoi dati", "Your data") + "</button>" +
-            '<a href="/api/miei-dati" download="gerico-i-miei-dati.json">' + L("Scarica i tuoi dati", "Download your data") + "</a>" +
             '<button type="button" data-conto="esci">' + L("Esci", "Sign out") + "</button>" +
-            '<button type="button" class="rischio" data-conto="cancella">' + L("Cancella l'account", "Delete the account") + '</button></div><p class="conto-err" role="alert"></p>';
+            // le voci che servono di rado si aprono da «Gestisci l'account»: il menu resta corto anche da dentro
+            '<button type="button" class="conto-gestisci" data-conto="altro" aria-expanded="false">' + L("Gestisci l'account", "Manage the account") + "</button>" +
+            (passkeyOk() ? '<button type="button" data-conto="passkey" data-altro hidden>' + L("Aggiungi una passkey", "Add a passkey") + "</button>" : "") +
+            '<button type="button" data-conto="dati" data-altro hidden>' + L("I tuoi dati", "Your data") + "</button>" +
+            '<a href="/api/miei-dati" download="gerico-i-miei-dati.json" data-altro hidden>' + L("Scarica i tuoi dati", "Download your data") + "</a>" +
+            '<button type="button" class="rischio" data-conto="cancella" data-altro hidden>' + L("Cancella l'account", "Delete the account") + '</button></div><p class="conto-err" role="alert"></p>';
         } else {
           box.innerHTML = '<p class="opt-l" id="opt-conto">' + L("Il tuo account", "Your account") + '</p><div class="conto-cell"><p class="conto-s">' +
             (passkeyOk() ? L("Temi, paese e interessi su ogni dispositivo, con una passkey. Per leggere non serve.", "Topics, country and interests on every device, with a passkey. You don't need it to read.")
@@ -3138,6 +3140,12 @@
         if (k === "paese") { G.percorso.apri("paese"); return; }
         if (k === "interessi") { G.interessi.apri(); return; }
         if (k === "nuovo") { apri("nuovo"); return; }
+        if (k === "altro") {
+          const su = b.getAttribute("aria-expanded") !== "true";
+          b.setAttribute("aria-expanded", String(su));
+          box.querySelectorAll("[data-altro]").forEach((x) => { x.hidden = !su; });
+          return;
+        }
         if (k === "entra-codice") { entraCodice(); return; }
         if (k === "dati" || k === "cancella") { apri("dati", { cancella: k === "cancella" }); return; }
         b.disabled = true;

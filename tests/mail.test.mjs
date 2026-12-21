@@ -78,14 +78,22 @@ test("con il clic sulla conferma l'iscrizione vale; chi si riscrive non riceve u
   const env = nuovoEnv();
   await chiedi(env, "POST", "/api/mail/iscrivi", { email: "bea@example.com" });
   const link = linkIn(inviate[0].corpo.html, "/api/mail/conferma");
+  // aprire il link (lo fanno da soli anche i filtri della posta aziendale) mostra solo il pulsante: non conferma
   const r = await chiedi(env, "GET", link.pathname + link.search, undefined, null);
   assert.equal(r.status, 200);
   assert.match(r.headers.get("Content-Type"), /text\/html/);
+  const pagina = await r.text();
+  assert.match(pagina, new RegExp('<form method="post" action="' + (link.pathname + link.search).replace(/[?]/g, "\\?") + '">'));
+  assert.equal(riga(env, "bea@example.com").stato, "attesa");
+  // con «no-referrer» il browser manderebbe il modulo con Origin «null» e il Worker lo rifiuterebbe
+  assert.equal(r.headers.get("Referrer-Policy"), "same-origin");
+  // il pulsante conferma
+  assert.equal((await chiedi(env, "POST", link.pathname + link.search, "")).status, 200);
   assert.equal(riga(env, "bea@example.com").stato, "attivo");
   assert.equal((await chiedi(env, "POST", "/api/mail/iscrivi", { email: "bea@example.com" })).status, 200);
   assert.equal(inviate.length, 1);
   // un codice sbagliato non conferma niente
-  assert.equal((await chiedi(env, "GET", "/api/mail/conferma?t=sbagliato", undefined, null)).status, 404);
+  assert.equal((await chiedi(env, "POST", "/api/mail/conferma?t=sbagliato", "")).status, 404);
 });
 
 test("la domenica alle 9 parte una mail sola, solo a chi ha confermato, con le storie della settimana", async () => {
@@ -93,7 +101,7 @@ test("la domenica alle 9 parte una mail sola, solo a chi ha confermato, con le s
   const env = nuovoEnv();
   for (const e of ["cara@example.com", "dino@example.com"]) await chiedi(env, "POST", "/api/mail/iscrivi", { email: e });
   const link = linkIn(inviate[0].corpo.html, "/api/mail/conferma");
-  await chiedi(env, "GET", link.pathname + link.search, undefined, null);
+  await chiedi(env, "POST", link.pathname + link.search, "");
   // la storia del 16 è la più letta della settimana: viene prima
   env.DB.sqlite.prepare("INSERT INTO letture (giorno, storia, n) VALUES ('2026-12-17', '2026-12-16-it-manovra', 40), ('2026-12-18', '2026-12-18-ue-bilancio', 5)").run();
   inviate = [];
@@ -122,14 +130,16 @@ test("ci si disiscrive con un clic, anche dal pulsante del programma di posta", 
   for (const e of ["elia@example.com", "fede@example.com"]) {
     await chiedi(env, "POST", "/api/mail/iscrivi", { email: e });
     const l = linkIn(inviate.at(-1).corpo.html, "/api/mail/conferma");
-    await chiedi(env, "GET", l.pathname + l.search, undefined, null);
+    await chiedi(env, "POST", l.pathname + l.search, "");
   }
   inviate = [];
   await domenica(env);
   const [a, b] = inviate[0].corpo;
-  // il link nella mail
+  // il link nella mail: aprirlo mostra il pulsante e non cancella niente; il pulsante cancella
   const la = linkIn(a.html, "/api/mail/via");
   assert.equal((await chiedi(env, "GET", la.pathname + la.search, undefined, null)).status, 200);
+  assert.ok(riga(env, "elia@example.com"));
+  assert.equal((await chiedi(env, "POST", la.pathname + la.search, "")).status, 200);
   assert.equal(riga(env, "elia@example.com"), undefined);
   // il pulsante «Annulla iscrizione» di Gmail: una POST da fuori, senza Origin di GERICO
   const lb = new URL(b.headers["List-Unsubscribe"].slice(1, -1));

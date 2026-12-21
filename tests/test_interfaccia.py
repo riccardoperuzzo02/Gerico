@@ -343,3 +343,25 @@ def test_nel_menu_il_tuo_account_e_la_prima_voce(browser, base, entrato):
     primo = pg.evaluate("() => { const x = [...document.querySelectorAll('#menu .menu-in > *')].find(e => e.offsetParent !== null && !e.matches('.grab, .menu-head')); return x && x.className; }")
     ctx.close()
     assert "conto-menu" in (primo or ""), primo
+
+
+def test_account_nel_menu_corto_con_gestisci(browser, base):
+    # da dentro: in vista il nome, «Entra su un altro dispositivo» ed «Esci»; le altre voci sotto «Gestisci l'account»
+    ctx = browser.new_context(viewport={"width": 1280, "height": 800})
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+    pg.add_init_script("localStorage.setItem('gerico.conto', JSON.stringify({nome: 'Riccardo'}))")
+    pg.route("**/api/io*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps({"attivo": True, "utente": {"nome": "Riccardo", "prefs": {}}})))
+    pg.route("**/api/visita", lambda r: r.fulfill(status=204))
+    pg.goto(base + "/glossario.html")
+    pg.wait_for_function("() => window.G && document.readyState === 'complete'", timeout=5000)
+    pg.locator(".menu-btn:visible").first.click()
+    box = pg.locator("#menu .conto-menu")
+    visibili = lambda: [t.strip() for t in box.locator(".menu-links > button:visible, .menu-links > a:visible").all_inner_texts()]
+    assert visibili() == ["Entra su un altro dispositivo", "Esci", "Gestisci l'account"], visibili()
+    g = box.get_by_role("button", name="Gestisci l'account")
+    assert g.get_attribute("aria-expanded") == "false"
+    g.click()
+    assert g.get_attribute("aria-expanded") == "true"
+    assert "Cancella l'account" in visibili() and "I tuoi dati" in visibili()
+    ctx.close()

@@ -3758,3 +3758,10 @@ a.segui-s, .s-temi a.segui-s {
 .segui-s:focus-visible { outline: 2px solid var(--navy, #0F225E); outline-offset: 2px; }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .s-temi a.segui-s, html:not([data-theme="light"]) a.segui-s { background: #C9D6F2; color: #0A1428; } }
 html[data-theme="dark"] .s-temi a.segui-s, html[data-theme="dark"] a.segui-s { background: #C9D6F2; color: #0A1428; }
+
+/* menu, il tuo account da dentro: «Gestisci l'account» apre le voci che servono di rado (21 dicembre) */
+.menu-links a[hidden] { display: none; }
+.conto-gestisci::after { transform: rotate(0deg); }
+.conto-gestisci[aria-expanded="true"]::after { transform: rotate(90deg); }
+@media (prefers-reduced-motion: no-preference) { .conto-gestisci::after { transition: transform 0.2s ease; } }
+.conto-menu + .cerca-menu { margin-top: 18px; }

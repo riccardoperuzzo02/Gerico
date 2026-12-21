@@ -841,12 +841,27 @@ async function mailIscrivi(c) {
 }
 async function mailConferma_(c) {
   const t = c.url.searchParams.get("t") || "";
+  // aprire il link mostra il pulsante; conferma solo il pulsante (POST): i filtri della posta aprono i link da soli
+  if (c.request.method === "GET") {
+    const c_ = TOKEN_MAIL.test(t) ? await c.db.prepare("SELECT stato FROM mail WHERE token = ?1").bind(t).first() : null;
+    if (!c_) return paginaMail("Link non valido", "Questo link non vale più: forse è scaduto. Puoi iscriverti di nuovo dalla prima pagina di GERICO.", 404);
+    if (c_.stato === "attivo") return paginaMail("Iscrizione già confermata", "Ricevi già le storie più lette della settimana, ogni domenica mattina.");
+    return paginaMail("Conferma l'iscrizione", "Un tocco e ogni domenica mattina ricevi le storie più lette della settimana. In ogni mail c'è il link per smettere.", 200,
+      { url: `/api/mail/conferma?t=${t}`, etichetta: "Conferma l'iscrizione" });
+  }
   const r = TOKEN_MAIL.test(t) ? await c.db.prepare("UPDATE mail SET stato = 'attivo', confermata = ?2 WHERE token = ?1 RETURNING email").bind(t, c.ora).first() : null;
   if (!r) return paginaMail("Link non valido", "Questo link non vale più: forse è scaduto. Puoi iscriverti di nuovo dalla prima pagina di GERICO.", 404);
   return paginaMail("Iscrizione confermata", "Da domenica prossima ricevi le storie più lette della settimana. In ogni mail c'è il link per smettere.");
 }
 async function mailVia(c) {
   const t = c.url.searchParams.get("t") || "";
+  // il link nella mail mostra il pulsante; cancella il pulsante, o il «Annulla iscrizione» del programma di posta (POST)
+  if (c.request.method === "GET") {
+    const c_ = TOKEN_MAIL.test(t) ? await c.db.prepare("SELECT 1 AS x FROM mail WHERE token = ?1").bind(t).first() : null;
+    if (!c_) return paginaMail("Non sei iscritto", "Questo indirizzo non riceve la mail della domenica. Se cambi idea, ti puoi iscrivere dalla prima pagina.");
+    return paginaMail("Smettere di ricevere la mail?", "Con un tocco togliamo il tuo indirizzo e non ti scriviamo più.", 200,
+      { url: `/api/mail/via?t=${t}`, etichetta: "Non voglio più la mail" });
+  }
   if (TOKEN_MAIL.test(t)) await c.db.prepare("DELETE FROM mail WHERE token = ?1").bind(t).run();
   return paginaMail("Non ricevi più la mail", "Abbiamo tolto il tuo indirizzo: non ti scriveremo più. Se cambi idea, ti puoi iscrivere di nuovo dalla prima pagina.");
 }
@@ -895,6 +910,7 @@ const ROTTE = {
   "POST /api/segnala": segnala,
   "POST /api/mail/iscrivi": mailIscrivi,
   "GET /api/mail/conferma": mailConferma_,
+  "POST /api/mail/conferma": mailConferma_,
   "GET /api/mail/via": mailVia,
   "POST /api/mail/via": mailVia,
   "POST /api/admin/segnalazione": adminSegnalazione,

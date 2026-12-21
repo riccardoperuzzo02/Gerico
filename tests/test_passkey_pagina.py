@@ -101,6 +101,8 @@ def test_una_passkey_in_piu_dal_menu(browser, base):
     ctx, pg = pagina(browser, base, dentro=True)
     pg.goto(base + "/index.html")
     apri_menu(pg)
+    # dal 21 dicembre le voci che servono di rado stanno sotto «Gestisci l'account»
+    pg.get_by_role("button", name="Gestisci l'account").click()
     pg.get_by_role("button", name="Aggiungi una passkey").click()
     expect(pg.locator(".toast, #toast, [role=status]").filter(has_text="passkey")).to_be_visible()
     assert any(v == "passkey/verifica" for v, _ in pg.chiamate)
@@ -111,6 +113,7 @@ def test_il_menu_non_porta_piu_l_account_altrove(browser, base):
     ctx, pg = pagina(browser, base, dentro=True)
     pg.goto(base + "/index.html")
     apri_menu(pg)
+    pg.get_by_role("button", name="Gestisci l'account").click()
     expect(pg.get_by_role("button", name="Aggiungi una passkey")).to_be_visible()
     expect(pg.get_by_role("button", name=re.compile("Porta l'account"))).to_have_count(0)
     ctx.close()

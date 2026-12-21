@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-21-de-afd-eichwede-gruppo-senza-afd",
+  "title": "Germania: la Spd propone un gruppo sul divieto dell'AfD senza il partito",
+  "figure": {"value": "2", "label": "le strade in discussione: gruppo Bund-Länder e organismo di esperti"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.38},
+  "rank": 402,
+  "prev": "2026-12-20-de-afd-divieto-ozdemir-klussendorf",
+  "summary": "Sonja Eichwede, vicecapogruppo Spd, vuole unire le due ipotesi in campo. L'AfD non farebbe parte dell'organismo.",
+  "article": "Sonja Eichwede, vicecapogruppo della Spd al Bundestag, ha proposto un compromesso nel dibattito sul divieto dell'AfD, il partito di estrema destra: un gruppo di lavoro tra governo federale e Länder che valuti un procedimento, di cui l'AfD non debba far parte. Lo scrivono diverse testate tedesche. Il suo piano unisce le due strade in discussione, con questa limitazione.\n\nUna strada è il gruppo misto tra Bund e Länder voluto dal Bundesrat, la camera dei Länder, che ha votato a favore nei giorni scorsi. L'altra è un organismo di esperti sui partiti fedeli alla Costituzione, proposto dal ministro dell'Interno, Alexander Dobrindt, che si era detto contrario al gruppo misto.\n\nUn divieto di partito può essere deciso solo dalla Corte costituzionale federale, su richiesta del governo, del Bundestag o del Bundesrat. Il Bundesrat ha dato il via al gruppo di lavoro, ma senza il governo federale l'organismo avrebbe un peso limitato.\n\nNon è stata annunciata una data per la prima riunione né una risposta di Dobrindt alla proposta.",
+  "facts": [
+    {"text": "Eichwede propone un gruppo di lavoro Bund-Länder a cui l'AfD non partecipi.", "who": ["Sonja Eichwede, vicecapogruppo Spd"]},
+    {"text": "Il Bundesrat ha votato a favore di un gruppo di lavoro sul divieto.", "who": ["Bundesrat"]},
+    {"text": "Dobrindt era contrario a un organismo misto e aveva proposto un gremio di esperti.", "who": ["Alexander Dobrindt, ministro dell'Interno"]},
+    {"text": "Solo la Corte costituzionale federale può decidere il divieto di un partito.", "who": ["Legge fondamentale tedesca"]}
+  ],
+  "view": "Si può dire con certezza che la proposta esiste e che il governo federale e i Länder non hanno ancora un accordo. Non si sa se Dobrindt la accetterà né come sarebbe composto il gruppo.\n\nIl compromesso sposta la discussione sulla procedura: chi partecipa e chi decide. Da guardare: la risposta del ministro dell'Interno e la prima riunione del gruppo.",
+  "open": [
+    "Dobrindt accetterà il gruppo senza l'AfD?",
+    "Quando si riunirà il gruppo di lavoro?",
+    "Chi comporrà l'organismo?"
+  ],
+  "sources": [
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-spd-fraktionsvize-legt-neuen-vorschlag-vor-a-d17cf047-d4cf-4c73-b291-309604deaa02", "angle": "Eichwede propone di unire le due strade con una limitazione.", "at": "2026-12-21T06:43:00+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-bundesrat-spd-alexander-dobrindt", "angle": "L'AfD non deve far parte del gruppo di lavoro.", "at": "2026-12-21T01:00:17+00:00"}
+  ],
+  "firstSeen": "2026-12-21T09:50:05+01:00",
+  "updated": "2026-12-21T09:50:05+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-21T09:50:05+01:00", "text": "Prima notizia: la Spd propone un gruppo Bund-Länder sul divieto dell'AfD senza il partito."}
+  ],
+  "tags": ["Germania", "Partiti", "Giustizia"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

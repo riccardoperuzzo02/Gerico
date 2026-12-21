@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-21-us-senato-fine-sessione-ndaa-fisa",
+  "title": "Stati Uniti: il Senato chiude la sessione, salta la legge annuale sulla difesa",
+  "figure": {"value": "56-42", "label": "il voto del Senato sulla legge sulla difesa, sotto i 60 necessari"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.89, "lon": -77.01},
+  "rank": 105,
+  "summary": "Nella notte il Senato ha prorogato fino a giugno 2027 la sorveglianza sugli stranieri e confermato oltre cento nomine di Trump. Il bilancio della difesa non passa per la prima volta in più di sessant'anni.",
+  "article": "Il Senato americano ha chiuso nella notte tra sabato e domenica il suo lavoro dell'anno senza approvare la legge annuale sulla difesa, la National Defense Authorization Act. I senatori hanno votato 56 a 42 per avviarne l'esame, ma ne servivano 60 per superare l'ostruzionismo. Non succedeva da oltre sessant'anni.\n\nI Democratici hanno bloccato il testo sul linguaggio che limitava i fondi per le operazioni offensive nella guerra con l'Iran. Il senatore repubblicano John Kennedy ha detto che il presidente Donald Trump «non gradiva il linguaggio voluto dai Democratici». Il senatore indipendente Bernie Sanders ha criticato un testo di circa 3.000 pagine che, ha detto, aumenta la spesa militare del 30 per cento.\n\nNella stessa sessione il Senato ha approvato per 73 voti a 25 il rinnovo della sezione 702 della legge sulla sorveglianza (Fisa), che permette al governo di raccogliere senza mandato le comunicazioni di stranieri all'estero. La proroga arriva solo al 17 giugno 2027, molto meno dei tre anni chiesti all'inizio. Ha confermato anche un pacchetto di oltre cento nomine di Trump nel governo e nei tribunali, prima che i Repubblicani perdano la maggioranza a gennaio.\n\nIl Senato ha inoltre approvato le modifiche della Camera alla riforma dello sport universitario e a un pacchetto sanitario, che ora vanno a Trump. Tre leggi che frenano l'export di chip avanzati verso la Cina e altri paesi sono passate e tornano alla Camera, che si riunisce lunedì per l'ultima seduta del 119° Congresso.",
+  "facts": [
+    {"text": "Il Senato ha votato 56 a 42 sulla legge sulla difesa, sotto i 60 voti necessari.", "who": ["Senato degli Stati Uniti"]},
+    {"text": "La sezione 702 della legge Fisa è stata rinnovata per 73 voti a 25 fino al 17 giugno 2027.", "who": ["Senato degli Stati Uniti"]},
+    {"text": "Confermate oltre cento nomine dell'esecutivo di Trump prima della fine della maggioranza repubblicana.", "who": ["Senato degli Stati Uniti"]},
+    {"text": "La riforma dello sport universitario e un pacchetto sanitario vanno alla firma del presidente.", "who": ["Senato degli Stati Uniti"]},
+    {"text": "La Camera si riunisce lunedì per l'ultima seduta del Congresso uscente.", "who": ["Congresso degli Stati Uniti"]}
+  ],
+  "view": "Si può dire con certezza che la legge sulla difesa non è passata e che lo scontro riguarda i limiti ai fondi per la guerra con l'Iran. Non è chiaro se il testo sarà riscritto dal nuovo Congresso né con quale contenuto.\n\nLa legge è stata approvata ogni anno da più di sessant'anni, e il blocco mostra quanto la guerra pesi sul rapporto tra i due partiti. Da guardare: la seduta della Camera di lunedì e le prime mosse del Congresso con maggioranza democratica a gennaio.",
+  "open": [
+    "Il nuovo Congresso ripresenterà la legge sulla difesa a gennaio?",
+    "Trump firmerà la riforma dello sport universitario e il pacchetto sanitario?",
+    "La Camera approverà le leggi sull'export di chip nell'ultima seduta?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/senate-fisa-ndaa-iran-war/", "angle": "Voti su Fisa e legge sulla difesa, nomine, leggi passate e seduta della Camera.", "at": "2026-12-21T00:21:43+00:00"},
+    {"name": "CNBC", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html", "angle": "Il voto 56-42 e la soglia di 60 voti per superare l'ostruzionismo.", "at": "2026-12-20T20:07:09+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html", "angle": "Lo stop alla legge da 1.150 miliardi di dollari dopo oltre sei decenni di voti bipartisan.", "at": "2026-12-20T16:23:07+00:00"}
+  ],
+  "firstSeen": "2026-12-21T09:49:09+01:00",
+  "updated": "2026-12-21T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-21T09:49:09+01:00", "text": "Prima notizia: il Senato chiude la sessione, passa Fisa fino a giugno 2027, salta la legge sulla difesa."}
+  ],
+  "tags": ["Stati Uniti", "Congresso", "Difesa"],
+  "themes": [],
+  "places": ["US", "IR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-21-fr-attentato-sventato-nihilismo-violento",
+  "title": "Francia: due giovani incriminati per un attentato contro politici e media",
+  "figure": {"value": "17 e 18", "label": "gli anni dei due giovani incriminati"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.86, "lon": 2.35},
+  "rank": 304,
+  "summary": "Tra i bersagli ci sarebbe la sede di La France insoumise. Gli indagati, di 17 e 18 anni, negano e sono in carcere.",
+  "article": "La procura nazionale antiterrorismo (Pnat) ha comunicato domenica 20 dicembre che due giovani di 17 e 18 anni sono stati incriminati e messi in custodia cautelare per associazione di malfattori terroristica. Secondo la procura, avrebbero elaborato insieme un progetto di azione violenta. I due negano i fatti, secondo una fonte giudiziaria.\n\nIl ministro dell'Interno, Laurent Nuñez, ha detto che gli obiettivi erano media e personalità politiche di vari schieramenti, tra cui La France insoumise (Lfi), il partito della sinistra radicale. Ha descritto i due come giovani radicalizzati online, vicini al «nichilismo violento», con riferimenti che mescolano estrema destra, nazismo e Stato islamico. Secondo una fonte vicina al fascicolo, la sede di Lfi era tra i bersagli.\n\nL'inchiesta preliminare è stata aperta il 10 settembre, e i due sono stati fermati il 18 novembre, secondo una fonte giudiziaria. Un servizio di intelligence straniero avrebbe segnalato un francese che cercava aiuto, con uno pseudonimo, per fabbricare un detonatore. Secondo indiscrezioni di stampa non confermate dalla procura, nelle perquisizioni sarebbero stati trovati una stampante 3D e della ricina.\n\nManuel Bompard, dirigente di Lfi, ha detto di essere sorpreso che il partito non sia stato avvisato prima. Nuñez ha risposto che non si possono avvisare tutte le persone interessate e che la protezione è già a un livello molto alto. L'istruttoria dovrà chiarire il piano e i bersagli effettivi.",
+  "facts": [
+    {"text": "Due giovani di 17 e 18 anni sono incriminati per associazione di malfattori terroristica e in custodia cautelare.", "who": ["Procura nazionale antiterrorismo"]},
+    {"text": "I bersagli erano media e politici di vari schieramenti, tra cui La France insoumise.", "who": ["Laurent Nuñez, ministro dell'Interno"]},
+    {"text": "L'inchiesta è stata aperta il 10 settembre e i fermi risalgono al 18 novembre.", "who": ["Fonte giudiziaria"]},
+    {"text": "I due indagati negano i fatti.", "who": ["Fonte giudiziaria"]},
+    {"text": "Lfi dice di non essere stata avvisata del rischio.", "who": ["Manuel Bompard, Lfi"]}
+  ],
+  "view": "Si può dire con certezza che due giovani sono incriminati e in carcere e che il ministro dell'Interno parla di un piano contro politici e media. Restano da chiarire gli obiettivi precisi, le armi e il grado di preparazione, che dipendono dall'istruttoria; chi è indagato non è colpevole fino a una sentenza definitiva.\n\nIl caso riporta in primo piano la radicalizzazione online di giovanissimi senza un'organizzazione alle spalle. Da guardare: gli sviluppi dell'istruttoria e la richiesta di Lfi di essere informata sulle minacce.",
+  "open": [
+    "Quali erano gli obiettivi precisi del piano?",
+    "Che cosa è stato trovato nelle perquisizioni?",
+    "Perché Lfi non è stata avvisata prima?"
+  ],
+  "sources": [
+    {"name": "France 24", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias", "angle": "Le dichiarazioni di Nuñez e della Pnat e la reazione di Lfi.", "at": "2026-12-20T13:27:12+00:00"},
+    {"name": "franceinfo", "kind": "stampa", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html", "angle": "Date dell'inchiesta, dei fermi e profilo degli indagati.", "at": "2026-12-20T16:36:16+00:00"}
+  ],
+  "firstSeen": "2026-12-21T09:49:09+01:00",
+  "updated": "2026-12-21T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-21T09:49:09+01:00", "text": "Prima notizia: due giovani incriminati per un progetto di attentato contro politici e media."}
+  ],
+  "tags": ["Francia", "Terrorismo", "Giustizia"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

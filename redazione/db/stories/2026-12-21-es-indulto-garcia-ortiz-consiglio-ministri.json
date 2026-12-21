@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-21-es-indulto-garcia-ortiz-consiglio-ministri",
+  "title": "Spagna: il governo uscente indulta l'ex procuratore generale García Ortiz",
+  "figure": {"value": "1 mese", "label": "l'interdizione che resta a García Ortiz con l'indulto"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "rank": 504,
+  "summary": "Il Pp parla di decisione «vergognosa» e accusa il governo di non averla comunicata. Manos Limpias ricorre e dice che il nuovo esecutivo potrebbe annullarla.",
+  "article": "Il governo spagnolo uscente di Pedro Sánchez approva oggi, nell'ultimo Consiglio dei ministri dell'anno, l'indulto per Álvaro García Ortiz, l'ex procuratore generale dello Stato. La proposta, inclusa nell'ordine del giorno, riduce a un mese la pena di interdizione che gli resta da scontare.\n\nÈ la prima volta che un governo uscente perdona un condannato che ha ricoperto un'alta carica dello Stato, scrivono i commentatori. L'indulto arriva a pochi giorni dall'insediamento delle Cortes, il parlamento, previsto per mercoledì 23 dicembre, e dal passaggio di poteri al Partito popolare (Pp) di Alberto Núñez Feijóo.\n\nIl Pp ha definito la decisione «vergognosa». Una dirigente del partito, Carmen Fúnez, ha detto che chi indulta dovrà «assumere le conseguenze». Una nota dei popolari dice che «la condiscendenza di Sánchez con il reato è malata». Il Pp e Vox hanno inoltre contestato al governo di non aver comunicato la decisione e hanno definito insufficiente la documentazione ricevuta per il passaggio di poteri; Vox l'ha chiamata «una presa in giro». Il governo risponde di aver consegnato «esattamente» i documenti richiesti e che l'informazione richiesta «è di dominio pubblico».\n\nL'avvocato dell'associazione Manos Limpias ha detto che il suo ricorso permetterebbe al governo di Feijóo di accettare l'annullamento dell'indulto, ma la decisione spetterebbe al Tribunale supremo.",
+  "facts": [
+    {"text": "L'indulto riduce a un mese l'interdizione che resta da scontare a García Ortiz.", "who": ["Consiglio dei ministri, ordine del giorno"]},
+    {"text": "Il Consiglio dei ministri di oggi è l'ultimo dell'anno per il governo uscente.", "who": ["Governo spagnolo"]},
+    {"text": "Il Pp definisce l'indulto «vergognoso» e dice che chi lo concede dovrà assumerne le conseguenze.", "who": ["Partito popolare", "Carmen Fúnez, Pp"]},
+    {"text": "Pp e Vox contestano la documentazione del passaggio di poteri; il governo dice di aver dato quanto richiesto.", "who": ["Partito popolare", "Vox", "Governo spagnolo"]},
+    {"text": "Manos Limpias sostiene che il nuovo governo potrebbe accettare l'annullamento, ma deciderebbe il Supremo.", "who": ["Avvocato di Manos Limpias"]}
+  ],
+  "view": "Si può dire con certezza che l'indulto è all'ordine del giorno del Consiglio dei ministri e che il Pp lo contesta. Non è chiaro se un governo successivo possa revocarlo e quali effetti pratici abbia una pena ridotta a un mese.\n\nLo scontro si somma al passaggio di poteri, già teso, tra governo uscente e nuova maggioranza. Da guardare: la costituzione delle Cortes di mercoledì e le mosse legali di Manos Limpias davanti al Supremo.",
+  "open": [
+    "Il Consiglio dei ministri approverà il testo senza modifiche?",
+    "Il Tribunale supremo accoglierà il ricorso di Manos Limpias?",
+    "Il governo di Feijóo chiederà di annullare l'indulto?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/gobierno-indultara-ex-fiscal-general-alvaro-garcia-ortiz-consejo-ministros-este-lunes_7075943_0.html", "angle": "La proposta all'ordine del giorno e la pena ridotta a un mese.", "at": "2026-12-20T20:57:36+00:00"},
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html", "angle": "L'ultimo Consiglio dei ministri dell'anno e la reazione del Pp.", "at": "2026-12-20T21:05:47+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/21/6b27d386e4d4d8a7188b4570.html", "angle": "Prima volta di un indulto a un condannato ex alta carica dello Stato.", "at": "2026-12-21T00:07:32+00:00"}
+  ],
+  "firstSeen": "2026-12-21T09:49:09+01:00",
+  "updated": "2026-12-21T09:49:09+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-21T09:49:09+01:00", "text": "Prima notizia: il governo uscente indulta García Ortiz, il Pp protesta."}
+  ],
+  "tags": ["Spagna", "Giustizia", "Governo"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

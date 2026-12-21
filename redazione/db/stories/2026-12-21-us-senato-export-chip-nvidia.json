@@ -1,0 +1,38 @@
+{
+ "title": "Il Senato Usa approva tre leggi per frenare l'export di chip",
+ "section": "tecnologia",
+ "rank": 4,
+ "status": "live",
+ "summary": "Nella notte tra sabato e domenica il Senato americano ha approvato senza obiezioni tre leggi che rafforzano i controlli sull'export di chip. Il voto alla Camera è atteso lunedì, con esito incerto.",
+ "article": "Il Senato degli Stati Uniti ha approvato domenica 20 dicembre, in una seduta notturna e senza obiezioni, tre leggi per rafforzare i controlli sull'esportazione di chip avanzati per l'intelligenza artificiale. Il testo passa alla Camera, che dovrebbe votare lunedì una legislazione simile, con esito incerto.\n\nIl pacchetto arriva dopo uno scandalo che coinvolge Nvidia. Il presidente dell'azienda, Jensen Huang, è stato ascoltato in più audizioni al Congresso questo mese e ha ammesso una relazione sentimentale con Alice Huang, ex dirigente di Megaspeed, società che ha comprato miliardi di dollari di chip avanzati di Nvidia e su cui pesa il sospetto di legami con l'intelligence cinese. Il segretario al Commercio, Howard Lutnick, è stato interrogato dai senatori e ha respinto la responsabilità del flusso di chip all'estero, indicando altre agenzie federali.\n\nLe tre leggi sono il Chip Security Act, promosso dal repubblicano Tom Cotton, che chiede la verifica della posizione dei chip esportati e la segnalazione dei sospetti di dirottamento; l'AI Overwatch Act, che dà al Congresso più controllo sulle decisioni del dipartimento del Commercio; il Match Act, che chiede ai governi alleati di allinearsi alle restrizioni americane, in particolare per le vendite alla Cina. La senatrice democratica Elizabeth Warren l'ha definito «un passo avanti fondamentale», e il repubblicano Pete Ricketts ha chiesto alla Camera di approvarlo in fretta. Il leader democratico Chuck Schumer ha detto che la legge riguarda in particolare Nvidia.\n\nIl presidente Donald Trump ha difeso Nvidia e Huang. L'Unione europea e i Paesi Bassi si oppongono al Match Act: il premier olandese, Rob Jetten, voleva chiedere a Trump di non sostenerlo prima del vertice del G20 a Miami, e l'olandese Asml ne sarebbe colpita in modo significativo. Il governo cinese non ha commentato nelle fonti consultate, e si teme una nuova tensione commerciale.\n\nIl Congresso deve sospendere i lavori per Natale in settimana. Se la Camera non approva i testi entro la pausa, il Senato dovrà ricominciare a gennaio, quando entreranno in carica i nuovi eletti dopo le elezioni di novembre.",
+ "facts": [
+  {"text": "Il Senato ha approvato senza obiezioni tre leggi sull'export di chip, in una seduta notturna.", "who": ["Senato degli Stati Uniti"]},
+  {"text": "La Camera dovrebbe votare lunedì una legislazione simile, con esito incerto.", "who": ["Camera dei rappresentanti"]},
+  {"text": "Il Match Act è contestato da Unione europea e Paesi Bassi, e Asml sarebbe colpita.", "who": ["Governo dei Paesi Bassi", "Unione europea"]},
+  {"text": "Trump ha difeso Nvidia e Huang, che ha ammesso una relazione con una ex dirigente di Megaspeed.", "who": ["Donald Trump", "Jensen Huang"]},
+  {"text": "Se la Camera non vota prima di Natale, il Senato dovrà ricominciare a gennaio.", "who": ["Congresso degli Stati Uniti"]}
+ ],
+ "view": "Con certezza si può dire che il Senato ha approvato i tre testi con ampio consenso di entrambi i partiti. Restano aperti il voto della Camera, la posizione della Casa Bianca e la forma finale delle norme.\n\nPer l'industria dei chip il Match Act è il punto più sensibile, perché tocca anche le imprese europee. Nei prossimi giorni vanno guardati il voto della Camera, le mosse di Trump e le reazioni di Pechino e dell'Unione europea.",
+ "open": [
+  "La Camera approverà i testi prima della pausa di Natale?",
+  "Trump firmerà o porrà il veto alle leggi?",
+  "Come risponderanno Cina, Unione europea e Nvidia?"
+ ],
+ "sources": [
+  {"name": "Euronews", "kind": "emittente", "country": "Francia", "area": "Europa", "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal", "angle": "Le tre leggi, l'opposizione europea e olandese e il ruolo di Trump.", "date": "2026-12-20"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal", "angle": "Il voto senza obiezioni, le parole di Warren, Schumer e Ricketts e le audizioni di Huang e Lutnick.", "date": "2026-12-21"}
+ ],
+ "firstSeen": "2026-12-21T07:23:00+01:00",
+ "updated": "2026-12-21T07:23:00+01:00",
+ "change": "",
+ "tags": ["Nvidia", "Stati Uniti", "Cina", "Chip"],
+ "themes": ["borse-ia"],
+ "places": ["US", "CN", "NL"],
+ "city": {"name": "Washington", "lat": 38.90, "lon": -77.04},
+ "figure": {"value": "3", "label": "le leggi sull'export di chip approvate dal Senato"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-21T07:23:00+01:00", "text": "Prima notizia: il Senato Usa approva tre leggi sull'export di chip dopo lo scandalo Nvidia."}
+ ]
+}

@@ -1,6 +1,13 @@
 {
- "date": "2026-12-20",
- "asOf": "2026-12-20T07:26:00+01:00",
- "items": [],
- "sources": []
+ "date": "2026-12-21",
+ "asOf": "2026-12-21T07:27:00+01:00",
+ "items": [
+  {"time": "02:00", "country": "Cina", "currency": "CNY", "event": "Loan prime rate a un anno", "expected": "3,00%", "previous": "3,00%", "actual": "", "impact": "basso"},
+  {"time": "02:00", "country": "Cina", "currency": "CNY", "event": "Loan prime rate a cinque anni", "expected": "3,50%", "previous": "3,50%", "actual": "", "impact": "basso"},
+  {"time": "12:00", "country": "Germania", "currency": "EUR", "event": "Rapporto mensile della Bundesbank", "expected": "", "previous": "", "actual": "", "impact": "basso"},
+  {"time": "16:00", "country": "Area euro", "currency": "EUR", "event": "Fiducia dei consumatori", "expected": "-17", "previous": "-17", "actual": "", "impact": "basso"}
+ ],
+ "sources": [
+  {"name": "Forex Factory, calendario della settimana", "url": "https://www.forexfactory.com/calendar"}
+ ]
 }

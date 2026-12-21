@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: vendite al dettaglio del Regno Unito e del Canada non trovate nelle fonti raggiunte dalle ricerche. Agenda ferma a 14 voci."
   },
   "lastPublish": {
-    "at": "2026-12-20T13:21:32+01:00",
-    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (250 parole); titoli.py: nessun titolo nel database; cancellate 3 storie archiviate da più di 7 giorni; controlla: 7 cose da sistemare."
+    "at": "2026-12-21T07:30:40+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 14 brevi copiate; riepilogo.py: riepilogo copiato (246 parole); titoli.py: nessun titolo nel database; cancellate 12 storie archiviate da più di 7 giorni; controlla: 2 cose da sistemare."
   },
-  "lastRun": "2026-12-20T13:21:30+01:00",
+  "lastRun": "2026-12-21T07:28:04+01:00",
   "marketsRun": {
     "at": "2026-12-18T18:46:44+01:00",
     "esito": "Aggiornati Ftse Mib (+1,08%, 49.773), Dax (+1,1%), Cac 40 (circa +1%), Ftse 100 (+0,8%), Aex (+1,3%), spread Btp-Bund (100), Btp 10 anni (4,18%) e gas TTF (70,3), chiusura del 18 dicembre da ANSA. Smi, Bund, euro/dollaro e Brent non trovati; agenda: Michigan 56,4."
@@ -30,7 +30,9 @@
     "Axios",
     "Money.it",
     "TrendForce",
-    "La Nación (Ap)"
+    "La Nación (Ap)",
+    "EasyBourse",
+    "Forbes Italia"
   ],
   "paesiRun": {
     "at": "2026-12-20T09:53:00+01:00",
@@ -38,12 +40,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 8,
-    "at": "2026-12-20T13:21:30+01:00",
-    "factsChecked": 3,
+    "articlesRead": 34,
+    "at": "2026-12-21T07:28:04+01:00",
+    "factsChecked": 8,
     "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 1,
+    "storiesArchived": 9,
+    "storiesNew": 8,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -51,5 +53,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 34
+  "storiesLive": 33
 }

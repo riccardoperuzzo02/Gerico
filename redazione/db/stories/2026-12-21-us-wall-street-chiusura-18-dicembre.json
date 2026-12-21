@@ -1,0 +1,38 @@
+{
+ "title": "Wall Street chiude in rialzo, il Nasdaq sale dell'1,9%",
+ "section": "mercati",
+ "rank": 6,
+ "status": "live",
+ "summary": "Venerdì 18 dicembre i tre indici di New York hanno chiuso in rialzo, con il Nasdaq a 24.888 punti. Lunedì mattina la Borsa di Tokyo ha aperto a +1,08%.",
+ "article": "Wall Street ha chiuso in rialzo venerdì 18 dicembre: il Nasdaq Composite ha guadagnato l'1,9%, a 24.888,18 punti, lo S&P 500 l'1,5%, a 7.301,33, e il Dow Jones l'1,2%, a 49.574,63. Il Russell 2000, l'indice delle piccole imprese, è salito dello 0,7%, a 2.687,17.\n\nIl rialzo ha toccato tutti gli undici settori principali dello S&P 500, con i beni di consumo discrezionali in testa. Tra i titoli tecnologici hanno guidato Microsoft e Apple. Fa eccezione il comparto dei semiconduttori: Micron ha perso il 6,2%, dopo aver avvertito che i controlli americani sull'export, la domanda più debole in Cina e le regole più severe sui data center potrebbero pesare sui ricavi di alcuni suoi chip di memoria, pur con conti migliori delle attese. Nike è scesa con forza dopo i risultati del secondo trimestre sotto le attese e un forte calo delle vendite in Cina.\n\nI rendimenti dei Treasury sono rimasti abbastanza stabili e il Brent è salito di poco, mentre anche le Borse europee e asiatiche hanno guadagnato. A Milano il Ftse Mib ha chiuso a +1,08% a 49.773 punti.\n\nLunedì mattina la Borsa di Tokyo ha aperto in rialzo dell'1,08%, con il Nikkei a 61.136,86 punti, seguendo il rialzo di Wall Street e il ritorno degli acquisti sui titoli dell'intelligenza artificiale e dei chip. Lo yen è stabile sul dollaro, a 161,70, dopo l'ultimo rialzo dei tassi della Banca del Giappone.",
+ "facts": [
+  {"text": "Il Nasdaq Composite ha chiuso a 24.888,18 punti, in rialzo dell'1,9%.", "who": ["Borsa di New York"]},
+  {"text": "S&P 500 a 7.301,33 (+1,5%) e Dow Jones a 49.574,63 (+1,2%).", "who": ["Borsa di New York"]},
+  {"text": "Micron ha perso il 6,2% dopo l'avvertimento sui controlli all'export.", "who": ["Micron Technology"]},
+  {"text": "Il Nikkei ha aperto lunedì a +1,08%, a 61.136,86 punti.", "who": ["Borsa di Tokyo"]},
+  {"text": "Il Ftse Mib ha chiuso venerdì a +1,08%, a 49.773 punti.", "who": ["Borsa di Milano"]}
+ ],
+ "view": "Con certezza si può dire che le Borse hanno chiuso la settimana in rialzo e che Tokyo ha aperto nella stessa direzione. Resta aperto cosa abbia mosso gli acquisti, perché le fonti non indicano un solo motivo.\n\nIl calo di Micron mostra che i controlli sull'export di chip pesano su una parte del settore. Nei prossimi giorni vanno guardati il voto della Camera Usa sulle nuove norme e i dati americani del 23 dicembre.",
+ "open": [
+  "Il rialzo di venerdì continuerà con le chiusure europee di lunedì?",
+  "Quanto peseranno i nuovi controlli sull'export di chip sui conti delle aziende del settore?"
+ ],
+ "sources": [
+  {"name": "La Nación (Ap)", "kind": "quotidiano", "country": "Argentina", "area": "Stati Uniti", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/", "angle": "Le chiusure dei quattro indici di New York venerdì 18 dicembre.", "date": "2026-12-18"},
+  {"name": "EasyBourse", "kind": "sito finanziario", "country": "Francia", "area": "Europa", "url": "https://www.easybourse.com/marches/point-tendance/68771/wall-street-termine-en-hausse-pour-troisieme-seance-consecutive.html", "angle": "Settori, Micron e Nike: i motivi dei movimenti di venerdì.", "date": "2026-12-18"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_13313b5c-3060-413d-968f-b3fcaffa6da2.html", "angle": "L'apertura di Tokyo di lunedì, il Nikkei e lo yen.", "at": "2026-12-21T01:23:00+01:00"}
+ ],
+ "firstSeen": "2026-12-21T07:23:00+01:00",
+ "updated": "2026-12-21T07:23:00+01:00",
+ "change": "",
+ "tags": ["Wall Street", "Nasdaq", "Borse", "Chip"],
+ "themes": ["borse-ia"],
+ "places": ["US", "JP"],
+ "city": {"name": "New York", "lat": 40.71, "lon": -74.01},
+ "figure": {"value": "+1,9%", "label": "il Nasdaq venerdì 18 dicembre"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-21T07:23:00+01:00", "text": "Prima notizia: Wall Street chiude in rialzo venerdì, Tokyo apre a +1,08%."}
+ ]
+}

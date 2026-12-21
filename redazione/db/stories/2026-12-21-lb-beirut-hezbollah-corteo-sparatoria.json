@@ -1,0 +1,41 @@
+{
+ "title": "Beirut: corteo di Hezbollah contro il governo, sparatoria con morti",
+ "section": "mondo",
+ "rank": 3,
+ "status": "live",
+ "summary": "Domenica decine di migliaia di sostenitori di Hezbollah hanno manifestato a Beirut contro il piano di disarmo. Dopo il corteo una sparatoria ha causato almeno un morto, due secondo altre fonti.",
+ "article": "Domenica 20 dicembre decine di migliaia di sostenitori di Hezbollah hanno riempito il centro di Beirut contro le decisioni del governo che vietano le attività militari del movimento. Dopo il corteo, mentre la folla si disperdeva, un uomo ha sparato vicino a manifestanti che passavano in un quartiere a maggioranza sunnita.\n\nIl bilancio non è univoco. Il ministero della Salute libanese parla di un morto e di alcuni feriti, un'altra ricostruzione di due morti, un uomo e una donna morta in seguito, e cinque feriti gravi. Un'altra ancora di un morto e 23 feriti. L'esercito dice di aver arrestato il tiratore, di cui non è stata resa nota l'identità, e le fonti non spiegano cosa abbia innescato gli spari. Il premier Nawaf Salam ha ordinato un'indagine giudiziaria rapida e, secondo il suo ufficio, ha promesso «la pena più dura» per i responsabili.\n\nSul numero dei partecipanti le stime divergono: una fonte della sicurezza parla di circa 200.000 persone, altre di circa 150.000, mentre un'altra ricostruzione indica più di 75.000 senza dire da dove venga il dato. La protesta, la più grande da quando il movimento ha cominciato a mobilitarsi, è arrivata dopo tre settimane di blocchi quasi quotidiani. Molti manifestanti sono arrivati in autobus dal sud e dall'est del paese.\n\nIl segretario generale di Hezbollah, Naim Qassem, ha detto che le proteste continueranno e che «non ci sono limiti né tetto» all'azione, pur restando pacifiche. Ha accusato il governo di agire sotto la pressione di Stati Uniti e Arabia Saudita e ha chiesto l'espulsione dell'ambasciatore americano, Michel Issa. Il presidente Joseph Aoun risponde di non aver mai agito su indicazione di potenze straniere; Salam dice di non cercare lo scontro, di voler dialogare e di non voler tornare indietro, e ha proposto un referendum nazionale sulle decisioni. Il presidente del parlamento, Nabih Berri, e il suo movimento Amal non hanno chiamato i propri sostenitori a partecipare.\n\nLe proteste sono cominciate il 1° dicembre, quando il governo ha deferito alla corte penale speciale il caso di mezza tonnellata di esplosivi sequestrata a miliziani del movimento, che dice di averla destinata alla lotta contro Israele. A marzo l'esecutivo aveva vietato le attività militari e di sicurezza di Hezbollah, impegnandosi a disarmarlo. Più di 150 tra militari e agenti sono rimasti feriti nei disordini delle settimane scorse, e l'International Crisis Group avverte del rischio di una divisione dell'esercito su basi settarie.",
+ "facts": [
+  {"text": "Una sparatoria dopo il corteo ha causato almeno un morto, e altre fonti parlano di due.", "who": ["Ministero della Salute libanese"]},
+  {"text": "L'esercito ha arrestato il tiratore e Salam ha ordinato un'indagine giudiziaria rapida.", "who": ["Esercito libanese", "Nawaf Salam"]},
+  {"text": "Qassem dice che le proteste continueranno e chiede l'espulsione dell'ambasciatore americano.", "who": ["Naim Qassem"]},
+  {"text": "Salam ha proposto un referendum nazionale sulle decisioni contro Hezbollah.", "who": ["Nawaf Salam"]},
+  {"text": "Una fonte della sicurezza stima circa 200.000 partecipanti, altre circa 150.000.", "who": ["Fonti della sicurezza libanese"]}
+ ],
+ "view": "Con certezza si può dire che la manifestazione è stata la più grande finora e che dopo gli spari c'è almeno un morto. Restano aperti il bilancio preciso, il numero dei partecipanti e chi sia il tiratore.\n\nIl confronto riguarda il disarmo di Hezbollah e il rischio, che alcune analisi segnalano, di tensioni tra comunità. Nei prossimi giorni vanno guardati l'esito dell'indagine, la posizione di Berri e la risposta del governo alla proposta di referendum.",
+ "open": [
+  "Chi è il tiratore e cosa ha innescato gli spari?",
+  "Quante persone sono morte e quante ferite dopo il corteo?",
+  "Il movimento Amal di Berri si unirà alle proteste?",
+  "Il governo organizzerà il referendum proposto da Salam?"
+ ],
+ "sources": [
+  {"name": "Euronews", "kind": "emittente", "country": "Francia", "area": "Europa", "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans", "angle": "I due morti, le stime di 150.000-200.000 partecipanti e le richieste di Hezbollah.", "date": "2026-12-20"},
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/20/hezbollah-stages-largest-anti-government-rally-yet-in-beirut", "angle": "Il morto secondo il ministero della Salute, l'arresto del tiratore, la proposta di referendum di Salam.", "at": "2026-12-20T21:10:00+01:00"},
+  {"name": "Il Post", "kind": "quotidiano online", "country": "Italia", "area": "Italia", "url": "https://www.ilpost.it/2026/12/20/hezbollah-manifestazione-beirut/", "angle": "Il contesto delle tre settimane di proteste e i 13 miliziani deferiti alla giustizia.", "date": "2026-12-20"},
+  {"name": "Al Jazeera", "kind": "emittente", "country": "Qatar", "area": "Medio Oriente", "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions", "angle": "Un bilancio diverso: una persona uccisa e 23 ferite.", "date": "2026-12-21"}
+ ],
+ "firstSeen": "2026-12-21T07:23:00+01:00",
+ "updated": "2026-12-21T07:23:00+01:00",
+ "change": "",
+ "tags": ["Libano", "Hezbollah", "Medio Oriente"],
+ "themes": [],
+ "places": ["LB", "US", "SA"],
+ "city": {"name": "Beirut", "lat": 33.89, "lon": 35.50},
+ "photo": {"wiki": "en", "title": "Grand Serail"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-21T07:23:00+01:00", "text": "Prima notizia: grande corteo di Hezbollah a Beirut, sparatoria con morti."}
+ ]
+}

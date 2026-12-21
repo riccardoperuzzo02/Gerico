@@ -1,0 +1,36 @@
+{
+ "title": "Gaza: raid e colpi di artiglieria israeliani fanno almeno otto morti",
+ "section": "mondo",
+ "rank": 21,
+ "status": "live",
+ "summary": "Secondo la difesa civile di Gaza, lunedì almeno otto persone sono morte nei raid israeliani, tra cui tre in un ex centro dell'Unrwa. L'esercito israeliano dice di esaminare la segnalazione.",
+ "article": "Lunedì 21 dicembre almeno otto persone sono state uccise a Gaza in raid e colpi di artiglieria attribuiti a Israele, secondo il portavoce della difesa civile, Mahmoud Bassal. Le squadre hanno recuperato otto corpi e soccorso più di 20 feriti a Gaza City e nel campo profughi di Nuseirat, nel centro della Striscia.\n\nTre dei morti, un uomo, una donna e un bambino, sono stati trovati nel quartiere di Tuffah, a Gaza City, in un centro di distribuzione dell'Unrwa, l'agenzia dell'Onu per i rifugiati palestinesi, che ospitava sfollati. Secondo la difesa civile l'edificio è stato colpito dall'artiglieria israeliana. L'Unrwa dice che, in base a informazioni preliminari, due proiettili hanno colpito la struttura, che non era operativa e senza personale dell'agenzia. L'Unrwa non segnala vittime tra i suoi dipendenti.\n\nL'esercito israeliano dice di esaminare la segnalazione sul centro dell'Onu. In un raid aereo separato a Gaza City sono morti altri tre uomini: secondo l'esercito l'obiettivo era un militante.\n\nDal 10 dicembre, quando Gadi Eisenkot ha sostituito Benjamin Netanyahu come primo ministro, a Gaza sono stati uccisi più di 40 palestinesi, tra cui almeno sei bambini e tre donne, secondo i dati delle autorità di Gaza. L'esercito israeliano sostiene che i bersagli erano militanti e ha indicato almeno 20 morti come uomini di Hamas. Quelle identità non sono state verificate, e Hamas non comunica i propri caduti.\n\nEisenkot ha detto che rispetterà gli impegni del predecessore sul piano in venti punti proposto dal presidente americano Donald Trump, che prevede il ritiro israeliano dalla Striscia in cambio della consegna delle armi da parte di Hamas. Eisenkot ha parlato per telefono con il presidente egiziano Abdel Fattah al-Sisi e incontrerà Trump in Florida.",
+ "facts": [
+  {"text": "Almeno otto persone sono morte lunedì nei raid israeliani a Gaza City e Nuseirat, con più di 20 feriti.", "who": ["Mahmoud Bassal, difesa civile di Gaza"]},
+  {"text": "Tre persone sono morte in un centro di distribuzione dell'Unrwa a Tuffah, colpito da due proiettili.", "who": ["Difesa civile di Gaza", "Unrwa"]},
+  {"text": "L'esercito israeliano dice di esaminare la segnalazione e sostiene che un raid separato mirava a un militante.", "who": ["Esercito israeliano"]},
+  {"text": "Dal 10 dicembre a Gaza sono stati uccisi più di 40 palestinesi.", "who": ["Autorità di Gaza"]}
+ ],
+ "view": "Si può dire con certezza che a Gaza ci sono state vittime lunedì. Restano aperti il bilancio definitivo e la dinamica dei colpi al centro dell'Unrwa, su cui l'esercito non ha ancora risposto.\n\nLa vicenda va letta insieme all'attuazione del piano di Trump e all'incontro previsto tra Eisenkot e Trump: vanno guardati l'esito della verifica israeliana e il numero dei morti dei prossimi giorni.",
+ "open": [
+  "Qual è l'esito della verifica dell'esercito sul centro dell'Unrwa?",
+  "Chi erano i tre uomini uccisi nel raid aereo a Gaza City?",
+  "Cosa uscirà dall'incontro tra Eisenkot e Trump?"
+ ],
+ "sources": [
+  {"name": "Reuters", "kind": "agenzia", "country": "Regno Unito", "area": "Europa", "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/21/israeli-shells-hit-un-warehouse-in-gaza-killing-three-gaza-civil-defence-says", "angle": "Il centro dell'Unrwa a Tuffah, la risposta di Israele e il bilancio dal 10 dicembre.", "at": "2026-12-21T12:50:00+01:00"},
+  {"name": "ANSA", "kind": "agenzia", "country": "Italia", "area": "Italia", "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/autorita-gaza-salito-a-8-il-bilancio-di-morti-in-raid-israeliani-di-oggi_b72caa2d-1693-4e92-afc3-707a00aebdee.html", "angle": "Il bilancio di otto morti e i luoghi colpiti, dalle parole del portavoce della difesa civile.", "at": "2026-12-21T12:08:00+01:00"}
+ ],
+ "firstSeen": "2026-12-21T13:22:00+01:00",
+ "updated": "2026-12-21T13:22:00+01:00",
+ "change": "",
+ "tags": ["Gaza", "Israele", "Medio Oriente"],
+ "themes": [],
+ "places": ["PS", "IL"],
+ "city": {"name": "Gaza", "lat": 31.5, "lon": 34.47},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-21T13:22:00+01:00", "text": "Prima notizia: almeno otto morti nei raid israeliani a Gaza."}
+ ]
+}

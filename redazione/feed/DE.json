@@ -1,10 +1,31 @@
 {
  "code": "DE",
- "asOf": "2026-12-21T07:17:39+00:00",
+ "asOf": "2026-12-21T09:17:38+00:00",
  "items": [
   {
    "source": "Die Zeit",
-   "title": "Nachfolge des UN-Generalsekretärs: UN erwägt kommissarische Besetzung für Generalsekretärsamt",
+   "title": "Ukrainekarte aktuell: Ukraine drängt russische Angreifer in Kostjantyniwka zurück",
+   "desc": "Im umkämpften Kostjantyniwka sind ukrainische Truppen präsenter als bislang angenommen. Nordöstlich von Lyman wollen ukrainische Soldaten offenbar einen Fluss überqueren.",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell",
+   "at": "2026-12-21T08:28:08+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Katherina Reiche: Madame Brechstange – wie die Wirtschaftsministerin mit ihrem Politikstil immer wieder scheitert – Kommentar",
+   "desc": "Katherina Reiche wollte die Energiewende völlig neu ordnen und der Marktwirtschaft Geltung verschaffen. In diesem Jahr zeigte die Wirtschaftsministerin, wie man es nicht macht.",
+   "url": "https://www.spiegel.de/politik/deutschland/katherina-reiche-madame-brechstange-wie-die-wirtschaftsministerin-mit-ihrem-politikstil-immer-wieder-scheitert-kommentar-a-ce1bc01a-bca4-4706-a8ac-7ec550cf296c",
+   "at": "2026-12-21T08:22:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Umgang mit der AfD: Boris Rhein unterstützt Richtergremium für AfD-Verbotsprüfung",
+   "desc": "Der hessische Ministerpräsident lehnt die geplante Bund-Länder-Arbeitsgruppe zur AfD ab. Für Alexander Dobrindts Vorschlag eines Gremiums aus Richtern ist er offen.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-boris-rhein-alexander-dobrindt-cdu-csu-gxe",
+   "at": "2026-12-21T07:57:49+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Nachfolge des UN-Generalsekretärs: UN erwägen kommissarische Besetzung für Generalsekretärsamt",
    "desc": "Bei der Suche nach einem neuen UN-Generalsekretär strebt der UN‑Sicherheitsrat eine zweimonatige Übergangslösung an. Erstmals könnte dabei eine Frau das Amt besetzen.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/un-generalsekretaer-nachfolge-antonio-guterres-catherine-pollard-gxe",
    "at": "2026-12-21T07:09:27+00:00"
@@ -20,7 +41,7 @@
    "source": "Tagesschau",
    "title": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
    "desc": "Mahdi ben Nacer wurde 2023 in einer Geflüchtetenunterkunft erschossen. Hatte der Schütze ein rassistisches Motiv? Nein, urteilte das Landgericht - und verurteilte ihn wegen Totschlags. Jetzt wird der Prozess neu aufgerollt. Von Max Bauer.",
-   "url": "https://www.tagesschau.de/inland/getoeteter-tunesier-schwarzwald-prozess-100.html",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
    "at": "2026-12-21T06:26:13+00:00"
   },
   {
@@ -116,10 +137,10 @@
   },
   {
    "source": "Die Zeit",
-   "title": "AfD-Verbot: Dann lasst sie doch Opfer sein",
-   "desc": "Ausgerechnet diejenigen, die die AfD lieber inhaltlich stellen wollen, argumentieren inhaltsleer gegen ein Verbot: Man dürfe die AfD nicht zum Märtyrer machen. Falsch.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/alternative-fuer-deutschland-verbot-argumente-inhalte",
-   "at": "2026-12-20T17:01:41+00:00"
+   "title": "Alternative für Deutschland: So änderte die AfD die Regeln für Beamte in Sachsen-Anhalt",
+   "desc": "Beamte müssen sich aktiv zum Grundgesetz bekennen – oder doch nicht? Was die Landesregierung in Magdeburg von neuen Beamten erwartet – und was Verfassungstreue bedeutet.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/alternative-fuer-deutschland-verfassungstreue-beamte-faq",
+   "at": "2026-12-20T17:02:15+00:00"
   },
   {
    "source": "Die Zeit",
@@ -136,25 +157,11 @@
    "at": "2026-12-20T16:25:00+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Proteste in Israel: Israels Straßen brennen wieder",
-   "desc": "Rechter Protest und rassistische Ausschreitungen: In Tel Aviv tobt der Kampf um ein Symbol. Auch Regierungsmitglieder werden bedroht. Wird die Gewalt weiter eskalieren?",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-rassismus-rechtsextremismus-gewalt-opposition",
-   "at": "2026-12-20T16:20:52+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Die Linke: Seda Başay-Yıldız über ihre Chancen bei der Bundespräsidentinnen-Wahl",
    "desc": "Seda Başay-Yıldız war Anwältin der NSU-Opfer, aber auch von IS-Anhängerinnen. Die Linke hat sie als Bundespräsidentin nominiert. Hier spricht sie über ihre Chancen gegen Ilse Aigner – und ihr Verhältnis zur AfD.",
    "url": "https://www.spiegel.de/politik/deutschland/die-linke-seda-basay-yildiz-ueber-ihre-chancen-bei-der-bundespraesidentinnen-wahl-a-0488a841-b6bb-4190-97d1-77785bf558e1",
    "at": "2026-12-20T16:19:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Mecklenburg-Vorpommern: Auszeichnung rechtsextremen Lokalpolitikers löst Streit in Anklam aus",
-   "desc": "Anklam hat einen rechtsextremen Politiker mit einem Demokratie-Orden ausgezeichnet. Bürgermeister Galander sprach von einer Schande für die Stadt.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/ehrennadel-michael-andrejewski-rechtsextremismus-die-heimat-anklam-gxe",
-   "at": "2026-12-20T16:01:51+00:00"
   },
   {
    "source": "Tagesschau",
@@ -183,13 +190,6 @@
    "desc": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
    "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
    "at": "2026-12-20T09:57:16+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Andy Burnham und das House of Lords: Andy der Große? Noch nicht, aber immerhin traut er sich was",
-   "desc": "Der britische Premierminister Burnham will das House of Lords abschaffen. Dafür verdient er Respekt. Das ist die Lage am Sonntag.",
-   "url": "https://www.spiegel.de/politik/deutschland/andy-burnham-und-das-house-of-lords-andy-der-grosse-noch-nicht-aber-immerhin-traut-er-sich-was-a-812fda5c-5a7a-4024-a603-6ef49b6dd544",
-   "at": "2026-12-20T08:08:00+00:00"
   }
  ]
 }

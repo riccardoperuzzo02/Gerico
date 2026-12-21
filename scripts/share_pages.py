@@ -36,6 +36,7 @@ import sys
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
+from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from traduci import impronta  # noqa: E402  la stessa impronta delle traduzioni (G.hash nel sito)
@@ -527,6 +528,12 @@ def temi_pagine(indice):
     return {k: (n, sorted(l, key=lambda x: x.get("d") or "", reverse=True)) for k, (n, l) in out.items()}
 
 
+def segui(valore, nome):
+    """«Segui» sulle pagine senza script: porta alla prima pagina, che segue il tema e propone l'account (una volta sola).
+    Un tema caldo si segue con il suo id, un tema delle storie con il suo nome, come nella prima pagina"""
+    return f'<a class="segui-s" href="/?segui={quote(valore, safe="")}">Segui «{E(nome)}»</a>'
+
+
 def temi_storia(s, temi):
     """sotto una storia: i link alle pagine dei suoi temi"""
     voci = []
@@ -535,8 +542,10 @@ def temi_storia(s, temi):
             voci.append((k, temi[k][0]))
     if not voci:
         return ""
+    k, n = voci[0]
+    caldo = k in [t for t in (s.get("themes") or []) if isinstance(t, str)]
     return ('<nav class="s-temi" aria-label="Temi della storia"><span>Tutte le storie su</span>' +
-            "".join(f'<a href="/tema/{E(k)}">{E(n)}</a>' for k, n in voci[:6]) + "</nav>")
+            "".join(f'<a href="/tema/{E(k)}">{E(n)}</a>' for k, n in voci[:6]) + segui(k if caldo else n, n) + "</nav>")
 
 
 def aggiorna_archivio(site, buone, themes):
@@ -588,6 +597,7 @@ def pagine_archivio(site, base, v, indice):
     con la data della storia più recente che contiene: [(indirizzo, data)]"""
     storie = indice.get("storie") or []
     temi = temi_pagine(indice)
+    caldi = set(indice.get("temi") or {})
     mesi = {}
     for x in storie:
         g = giorno_di(x.get("d"))
@@ -612,7 +622,8 @@ def pagine_archivio(site, base, v, indice):
         # chi cerca un tema scrive «… ultime notizie»: in testa l'ultima storia con la data, poi le altre
         prima, n, agg = lista[0], len(lista), ultima(lista)
         g = giorno_di(agg)
-        corpo = (f'<section class="tema-ultima" aria-label="L\'ultima storia"><p class="tema-agg">Aggiornato '
+        corpo = (f'<p class="tema-segui">{segui(k if k in caldi else nome, nome)}</p>' +
+                 f'<section class="tema-ultima" aria-label="L\'ultima storia"><p class="tema-agg">Aggiornato '
                  f'<time datetime="{E(agg)}">{E(giorno_lungo(g) if g else agg)}</time></p><ul class="arch-l">{riga_lista(prima)}</ul></section>' +
                  (f'<h2 class="blk-h">Le storie prima</h2><ul class="arch-l">' + "".join(riga_lista(x) for x in lista[1:]) + "</ul>" if n > 1 else ""))
         desc = short(f"Le ultime notizie su {nome}: {prima['t']}. " + (f"{n} storie di GERICO, dalla più recente." if n > 1 else ""), 160)
@@ -708,6 +719,14 @@ def aggiorna_vecchia(t, x, temi, base):
     m = re.search(r'<meta name="description" content="([^"]*)">', t)
     if m and len(html.unescape(m.group(1))) > DESC_MAX:
         t = t.replace(m.group(0), f'<meta name="description" content="{E(short(html.unescape(m.group(1)), DESC_MAX))}">', 1)
+    # «Segui» sotto i temi della storia, che le pagine di prima non avevano
+    nav = re.search(r'(<nav class="s-temi"[^>]*>.*?)</nav>', t, re.S)
+    if nav and x and 'class="segui-s"' not in nav.group(1):
+        primo = re.search(r'<a href="/tema/([a-z0-9-]+)">', nav.group(1))
+        if primo and primo.group(1) in (temi or {}):
+            k = primo.group(1)
+            nome = temi[k][0]
+            t = t.replace(nav.group(0), nav.group(1) + segui(k if k in (x.get("th") or []) else nome, nome) + "</nav>", 1)
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
     if not (m and x and '"BreadcrumbList"' not in m.group(1)):
         return t

@@ -334,3 +334,24 @@ def test_archivio_mostra_i_temi_principali_e_gli_altri_con_un_tocco(sito):
     assert in_vista.count('href="/tema/') == 20
     n_altri = altri.count('href="/tema/')
     assert n_altri > 0 and f"Tutti i temi ({20 + n_altri})" in altri
+
+
+def test_storie_e_temi_hanno_segui_che_porta_alla_prima_pagina(sito):
+    # chi arriva da Google atterra su una pagina senza script: «Segui» porta alla prima pagina con il tema già seguito,
+    # e lì (una volta sola) la proposta di creare l'account. Un tema caldo si segue con il suo id, un tema delle storie
+    # con il suo nome, come fa la prima pagina
+    share_pages.main(str(sito))
+    storia_ = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+    assert '<a class="segui-s" href="/?segui=ucraina">Segui «Ucraina»</a>' in storia_
+    tema = leggi(sito / "tema" / "ucraina.html")
+    assert '<a class="segui-s" href="/?segui=ucraina">Segui «Ucraina»</a>' in tema
+
+
+def test_le_pagine_vecchie_delle_storie_ricevono_segui():
+    vecchia = ('<html><head><script type="application/ld+json">{"@context":"https://schema.org","@graph":[]}</script></head><body>'
+               '<nav class="s-temi" aria-label="Temi della storia"><span>Tutte le storie su</span><a href="/tema/iran">Iran</a></nav></body></html>')
+    x = {"id": "2026-11-02-iran-x", "t": "Una storia", "th": [], "tags": ["Iran"], "d": "2026-11-02T07:00:00+01:00"}
+    nuova = share_pages.aggiorna_vecchia(vecchia, x, {"iran": ("Iran", [x])}, BASE)
+    assert '<a class="segui-s" href="/?segui=Iran">Segui «Iran»</a></nav>' in nuova
+    # una seconda volta non ne aggiunge un altro
+    assert share_pages.aggiorna_vecchia(nuova, x, {"iran": ("Iran", [x])}, BASE).count('class="segui-s"') == 1

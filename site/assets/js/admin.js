@@ -313,7 +313,8 @@ G.page("admin", async function (P) {
       '<p class="ad-nota">' + L("Dal ", "From ") + esc(giornoTxt(s.dal, true)) + L(" al ", " to ") + esc(giornoTxt(s.al, true)) + L(", contro i sette giorni prima", ", against the seven days before") + "</p>" +
       '<div class="ad-tiles">' +
       tessera(L("Visite", "Visits"), n(s.visite), variaz(s.visite, s.visitePrima) + L(" (prima ", " (before ") + n(s.visitePrima) + ")") +
-      tessera(L("Persone diverse", "Different people"), n(s.unici), variaz(s.unici, s.uniciPrima) + L(" (prima ", " (before ") + n(s.uniciPrima) + ")") + "</div>" +
+      tessera(L("Persone diverse", "Different people"), n(s.unici), variaz(s.unici, s.uniciPrima) + L(" (prima ", " (before ") + n(s.uniciPrima) + ")") +
+      (s.iscritti != null ? tessera(L("Iscrizioni nuove", "New sign-ups"), n(s.iscritti), variaz(s.iscritti, s.iscrittiPrima) + L(" (prima ", " (before ") + n(s.iscrittiPrima) + ")") : "") + "</div>" +
       (gruppiOra.length || gruppiPrima.length ? '<ul class="ad-sett">' + gruppiOra.concat(gruppiPrima.filter((x) => !gruppiOra.some((y) => y.k === x.k)).map((x) => ({ k: x.k, n: 0 })))
         .map((x) => "<li><b>" + esc(x.k) + "</b> " + n(x.n) + ' <span class="ad-nota">' + variaz(x.n, primaDi(x.k)) + "</span></li>").join("") + "</ul>" : "") +
       (s.storie.length ? '<h3 class="ad-h3">' + L("Le più lette", "Most read") + '</h3><ol class="ad-sett">' + s.storie.map((x) => '<li><a href="/s/' + esc(x.k) + '">' + esc(titoli[x.k] || x.k) + "</a> " + n(x.n) + "</li>").join("") + "</ol>" : "") +

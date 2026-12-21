@@ -2978,7 +2978,7 @@
       }
       let entrato_ = false;
       const f = foglio(proposta ? L("Un account GERICO, se vuoi", "A GERICO account, if you like") : L("Crea il tuo account", "Create your account"),
-        '<p class="conto-p">' + L("Con l'account i temi che segui, il tuo paese e i tuoi interessi valgono su ogni dispositivo. Per leggere non serve.", "With an account, the topics you follow, your country and your interests work on every device. You don't need one to read.") + "</p>" +
+        '<p class="conto-p">' + L("Con l'account i temi che segui, il tuo paese e i tuoi interessi valgono su ogni dispositivo. Niente password: entri con l'impronta o il volto. Per leggere non serve.", "With an account, the topics you follow, your country and your interests work on every device. No password: you sign in with your fingerprint or face. You don't need one to read.") + "</p>" +
         '<form class="conto-form" novalidate>' +
         '<label class="conto-campo"><span>' + L("Il nome da mostrare", "Display name") + '</span><input name="nome" required maxlength="40" autocomplete="nickname" autocapitalize="words" spellcheck="false"></label>' +
         '<label class="conto-campo"><span>' + L("Email", "Email") + " <small>" + L("(facoltativa)", "(optional)") + '</small></span><input name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" spellcheck="false"></label>' +
@@ -3230,6 +3230,22 @@
         apri("proposta");
       }, 2200));
     };
+    // ?segui= nell'indirizzo: «Segui» sulle pagine delle storie e dei temi, che non hanno script. Si segue il tema e, una
+    // volta sola come sempre, arriva la proposta dell'account. L'indirizzo torna pulito
+    try {
+      const u = new URL(location.href), v = (u.searchParams.get("segui") || "").trim();
+      if (u.searchParams.has("segui")) {
+        u.searchParams.delete("segui");
+        history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+        const via = () => {
+          if (!v || v.length > 60 || G.current !== "home") return;
+          if (G.follows().some((x) => x.toLowerCase() === v.toLowerCase())) G.toast(L("Segui già «", "Already following “") + G.tn(v) + L("»", "”"));
+          else G.toggleFollow(v);
+          if (G.CONTI) proponi();
+        };
+        if (G.afterIntro) G.afterIntro(via); else window.addEventListener("load", via, { once: true });
+      }
+    } catch (e) { /* niente */ }
     // chi comincia a seguire un tema dalla prima pagina: la proposta arriva poco dopo, una volta sola
     document.addEventListener("gerico:follows", (e) => {
       const d = (e && e.detail) || {};

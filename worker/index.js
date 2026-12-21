@@ -691,7 +691,9 @@ async function adminDati(c) {
     q("SELECT (SELECT COALESCE(SUM(n), 0) FROM visite WHERE giorno >= ?1 AND giorno < ?2) AS v, (SELECT COALESCE(SUM(n), 0) FROM visite WHERE giorno >= ?3 AND giorno < ?1) AS vp, " +
       "(SELECT COALESCE(SUM(unici), 0) FROM giorni WHERE giorno >= ?1 AND giorno < ?2) AS u, (SELECT COALESCE(SUM(unici), 0) FROM giorni WHERE giorno >= ?3 AND giorno < ?1) AS up", s7, oggi, s14),
     q("SELECT fonte AS k, SUM(CASE WHEN giorno >= ?1 THEN n ELSE 0 END) AS ora, SUM(CASE WHEN giorno < ?1 THEN n ELSE 0 END) AS prima FROM provenienze WHERE giorno >= ?3 AND giorno < ?2 GROUP BY fonte ORDER BY ora DESC, prima DESC LIMIT 40", s7, oggi, s14),
-    q("SELECT storia AS k, SUM(n) AS n FROM letture WHERE giorno >= ?1 AND giorno < ?2 GROUP BY storia ORDER BY n DESC LIMIT 5", s7, oggi)
+    q("SELECT storia AS k, SUM(n) AS n FROM letture WHERE giorno >= ?1 AND giorno < ?2 GROUP BY storia ORDER BY n DESC LIMIT 5", s7, oggi),
+    // le iscrizioni degli ultimi 16 giorni: il giorno di Roma di ognuna si calcola qui sotto
+    q("SELECT creato FROM utenti WHERE creato > ?1", c.ora - 16 * 864e5)
   ]);
   const righe = (i) => r[i].results || [];
   const iscrittiGiorno = {};
@@ -712,10 +714,12 @@ async function adminDati(c) {
     const contato = g >= dalV;
     serie.push({ giorno: g, iscritti: iscrittiGiorno[g] || 0, visite: contato ? visite[g] || 0 : null, unici: c.env.STATS_SALT && contato ? unici[g] || 0 : null });
   }
-  const sett = righe(r.length - 3)[0] || {};
+  const nuovi = righe(r.length - 1).map((x) => giornoRoma(x.creato));
+  const sett = righe(r.length - 4)[0] || {};
   const settimana = {
     dal: s7, al: spostaGiorno(oggi, -1), visite: sett.v || 0, visitePrima: sett.vp || 0, unici: sett.u || 0, uniciPrima: sett.up || 0,
-    fonti: righe(r.length - 2), storie: righe(r.length - 1),
+    fonti: righe(r.length - 3), storie: righe(r.length - 2),
+    iscritti: nuovi.filter((g) => g >= s7 && g < oggi).length, iscrittiPrima: nuovi.filter((g) => g >= s14 && g < s7).length,
     // dal 18 dicembre 2026 si contano anche le pagine statiche: un confronto a cavallo di quel giorno sale per il conteggio
     conteggioNuovo: s14 < "2026-12-18" && oggi > "2026-12-18", parziale: !!visiteDal && visiteDal > s14
   };

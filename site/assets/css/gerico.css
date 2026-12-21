@@ -3745,3 +3745,16 @@ html.nuova[data-theme="dark"] .mail-dom, html.nuova[data-theme="dark"] .mail-dom
 .arch-altri[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
 @media (prefers-reduced-motion: no-preference) { .arch-altri > summary::after { transition: transform 0.2s ease; } }
 @media (hover: hover) { .arch-altri > summary:hover { border-color: var(--ink); } }
+
+/* «Segui» sulle pagine delle storie e dei temi (senza script): porta alla prima pagina con il tema seguito (21 dicembre) */
+a.segui-s, .s-temi a.segui-s {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border-radius: 6px;
+  border: 0; background: var(--navy, #0F225E); color: #FFFFFF; font-size: 0.875rem; font-weight: 700; text-decoration: none;
+}
+.segui-s::before { content: "+"; font-size: 1.125rem; line-height: 1; font-weight: 700; }
+.s-temi .segui-s { margin-left: auto; }
+.tema-segui { margin: 16px 0 24px; }
+@media (hover: hover) { .s-temi a.segui-s:hover, a.segui-s:hover { background: var(--accent-2, #0A1846); color: #FFFFFF; } }
+.segui-s:focus-visible { outline: 2px solid var(--navy, #0F225E); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .s-temi a.segui-s, html:not([data-theme="light"]) a.segui-s { background: #C9D6F2; color: #0A1428; } }
+html[data-theme="dark"] .s-temi a.segui-s, html[data-theme="dark"] a.segui-s { background: #C9D6F2; color: #0A1428; }

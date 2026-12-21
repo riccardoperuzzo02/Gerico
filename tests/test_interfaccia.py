@@ -295,3 +295,31 @@ def test_mail_della_domenica_email_sbagliata(browser, base):
     box.locator("button[type=submit]").click()
     expect(box.locator("[role=status]")).to_contain_text("email")
     pg.close()
+
+
+def _segui(browser, base, prop=None):
+    pg = browser.new_page(viewport={"width": 390, "height": 800})
+    pg.route("**/api/io*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps({"attivo": True, "utente": None})))
+    pg.route("**/api/visita", lambda r: r.fulfill(status=204))
+    if prop:
+        pg.add_init_script("localStorage.setItem('gerico.proposta', JSON.stringify(%s))" % json.dumps(prop))
+    pg.goto(base + "/index.html?segui=Iran")
+    pg.wait_for_function("document.readyState === 'complete' && !/intro/.test(document.documentElement.className)")
+    return pg
+
+
+def test_segui_da_una_pagina_statica_segue_il_tema_e_propone_l_account(browser, base):
+    pg = _segui(browser, base)
+    pg.wait_for_function("JSON.parse(localStorage.getItem('gerico.follows') || '[]').includes('Iran')")
+    assert "segui=" not in pg.url
+    expect(pg.locator("dialog[open]")).to_contain_text("Un account GERICO", timeout=8000)
+    expect(pg.locator("dialog[open]")).to_contain_text("password")
+    pg.close()
+
+
+def test_segui_non_ripropone_l_account_a_chi_ha_detto_non_ora(browser, base):
+    pg = _segui(browser, base, prop={"ultima": 1, "no": 1})
+    pg.wait_for_function("JSON.parse(localStorage.getItem('gerico.follows') || '[]').includes('Iran')")
+    pg.wait_for_timeout(3500)
+    assert pg.locator("dialog[open]").count() == 0
+    pg.close()

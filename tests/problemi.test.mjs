@@ -83,3 +83,12 @@ test("il gestionale confronta gli ultimi sette giorni con i sette prima", async 
   assert.deepEqual(s.fonti.map((x) => ({ ...x })), [{ k: "google", ora: 9, prima: 3 }, { k: "chatgpt", ora: 2, prima: 0 }]);
   assert.deepEqual(s.storie.map((x) => ({ ...x })), [{ k: "a-storia", n: 7 }, { k: "b-storia", n: 2 }]);
 });
+
+test("La settimana conta anche le iscrizioni nuove, contro i sette giorni prima", async () => {
+  const admin = await amministratore();
+  const db = env.DB.sqlite, ora = Date.now();
+  const u = db.prepare("INSERT INTO utenti (id, nome, creato, ultimo) VALUES (?, 'Lettore', ?, ?)");
+  u.run("n1", ora - 2 * 864e5, ora); u.run("n2", ora - 3 * 864e5, ora); u.run("n3", ora - 10 * 864e5, ora); u.run("n4", ora - 30 * 864e5, ora);
+  const s = (await chiama("GET", "admin/dati", undefined, admin)).d.settimana;
+  assert.deepEqual([s.iscritti, s.iscrittiPrima], [2, 1]);
+});

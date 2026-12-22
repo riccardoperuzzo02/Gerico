@@ -1,7 +1,28 @@
 {
  "code": "US",
- "asOf": "2026-12-22T05:17:41+00:00",
+ "asOf": "2026-12-22T07:17:45+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+   "desc": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
+   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+   "at": "2026-12-22T06:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "desc": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "at": "2026-12-22T05:53:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+   "desc": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "at": "2026-12-22T05:42:29+00:00"
+  },
   {
    "source": "New York Times",
    "title": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
@@ -15,13 +36,6 @@
    "desc": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director says that, as far as is known, it has the oldest provenance in the state.",
    "url": "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/",
    "at": "2026-12-22T04:18:24+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
-   "desc": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-   "at": "2026-12-22T04:08:48+00:00"
   },
   {
    "source": "CNBC",
@@ -94,13 +108,6 @@
    "at": "2026-12-22T01:18:42+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "desc": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "at": "2026-12-22T01:14:14+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Thieves stole homeless kids' bags of toys, but not the spirit that fills them",
    "desc": "Thieves smashed a window and stole dozens of bags of toys and bicycles for kids in Atlanta's homeless shelters. Word about the \"gang of Grinches\" spread, and the group received more donated toys than it had before.",
@@ -119,7 +126,7 @@
    "title": "Frankie Valli, Four Seasons frontman, dies at 92",
    "desc": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
    "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
-   "at": "2026-12-22T00:48:31+00:00"
+   "at": "2026-12-22T00:48:00+00:00"
   },
   {
    "source": "CBS News",
@@ -340,6 +347,13 @@
   },
   {
    "source": "CNBC",
+   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "desc": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "at": "2026-12-21T20:09:14+00:00"
+  },
+  {
+   "source": "CNBC",
    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
    "desc": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
    "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
@@ -500,13 +514,6 @@
    "at": "2026-12-21T15:51:55+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Former L.A. Mayor Karen Bass Joins High-Powered Political Firm",
-   "desc": "Days after leaving office, Ms. Bass joined the consulting firm Actum and plans to work in California and Washington, D.C.",
-   "url": "https://www.nytimes.com/2026/12/21/us/karen-bass-mayor-consultant.html",
-   "at": "2026-12-21T15:31:42+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
    "desc": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
@@ -533,13 +540,6 @@
    "desc": "Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past.",
    "url": "https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html",
    "at": "2026-12-21T14:22:26+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
-   "desc": "We asked job seekers of the internet about the worst advice they're hearing to get hired. The responses poured in.",
-   "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
-   "at": "2026-12-21T14:15:01+00:00"
   },
   {
    "source": "NPR",

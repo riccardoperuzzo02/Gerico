@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-22T07:26:24+01:00",
- "label": "Chiusure di ieri",
- "summary": "Wall Street ha chiuso lunedì in rialzo: Dow Jones +0,45%, S&P 500 +0,66%, Nasdaq +0,52%, con i titoli legati all'intelligenza artificiale. Le Borse europee hanno chiuso in rialzo, con Piazza Affari a +1,13% sopra i 50.000 punti; lo spread Btp-Bund è a 101 punti.",
+ "asOf": "2026-12-22T18:46:44+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Le Borse europee hanno chiuso in rialzo, nonostante il calo di Wall Street sui titoli tecnologici: Piazza Affari +0,59% a 50.635 punti, Francoforte +0,59%, Parigi +0,55%, Londra +0,45%. Lo spread Btp-Bund chiude a 105 punti.",
  "classes": [
   {
    "key": "indici",
@@ -33,33 +33,33 @@
     },
     {
      "name": "Ftse Mib",
-     "chg": 1.13,
-     "value": "50.336",
-     "note": "Milano, chiusura di lunedì 21 dicembre",
-     "why": "Torna sopra quota 50.000, con Stellantis e i titoli della difesa.",
-     "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
+     "chg": 0.59,
+     "value": "50.635",
+     "note": "Milano, chiusura di martedì 22 dicembre",
+     "why": "Salgono Banco Bpm, Azimut e Nexi; male i titoli tecnologici.",
+     "story": ""
     },
     {
      "name": "Dax",
-     "chg": 1.26,
+     "chg": 0.59,
      "value": "n.d.",
-     "note": "Francoforte, chiusura di lunedì 21 dicembre",
+     "note": "Francoforte, chiusura di martedì 22 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Cac 40",
-     "chg": 0.82,
+     "chg": 0.55,
      "value": "n.d.",
-     "note": "Parigi, chiusura di lunedì 21 dicembre",
+     "note": "Parigi, chiusura di martedì 22 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Ftse 100",
-     "chg": 0.64,
+     "chg": 0.45,
      "value": "n.d.",
-     "note": "Londra, chiusura di lunedì 21 dicembre",
+     "note": "Londra, chiusura di martedì 22 dicembre",
      "why": "",
      "story": ""
     }
@@ -111,8 +111,8 @@
    "items": [
     {
      "name": "Spread Btp-Bund",
-     "value": "101 punti",
-     "note": "Chiusura di lunedì 21 dicembre, in aumento",
+     "value": "105 punti",
+     "note": "Chiusura di martedì 22 dicembre, in rialzo",
      "why": "",
      "story": ""
     }
@@ -148,6 +148,18 @@
   }
  ],
  "sources": [
+  {
+   "name": "ANSA, Borsa: Milano chiude in rialzo (+0,59%) (22 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-chiude-in-rialzo-059_224e08ff-08b3-4e85-9959-567606a774ef.html"
+  },
+  {
+   "name": "ANSA, Borsa: l'Europa chiude in rialzo, Francoforte +0,59% (22 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-chiude-in-rialzo-francoforte-059_8987a979-9eb7-4839-bf8a-3426b8ef0628.html"
+  },
+  {
+   "name": "ANSA, Lo spread Btp-Bund chiude in rialzo a 105 punti base (22 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/lo-spread-btp-bund-chiude-in-rialzo-a-105-punti-base_8f505b0c-fb13-4d04-a4ec-983432320475.html"
+  },
   {
    "name": "La Nación (Ap), How major US stock indexes fared Monday (21 dicembre)",
    "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12212026-nid21122026/"

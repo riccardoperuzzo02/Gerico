@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-22T07:26:24+01:00",
- "label": "Chiusure di ieri",
+ "asOf": "2026-12-22T18:46:44+01:00",
+ "label": "Chiusura delle Borse europee",
  "indices": [
   {
    "code": "USA",
@@ -13,44 +13,44 @@
   {
    "code": "ITA",
    "index": "FTSE MIB",
-   "chg": 1.13,
-   "time": "17:41",
+   "chg": 0.59,
+   "time": "17:35",
    "note": "Chiusura",
-   "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
+   "story": ""
   },
   {
    "code": "DEU",
    "index": "DAX",
-   "chg": 1.26,
-   "time": "17:48",
+   "chg": 0.59,
+   "time": "17:35",
    "note": "Chiusura",
    "story": ""
   },
   {
    "code": "FRA",
    "index": "CAC 40",
-   "chg": 0.82,
-   "time": "17:48",
+   "chg": 0.55,
+   "time": "17:35",
    "note": "Chiusura",
    "story": ""
   },
   {
    "code": "GBR",
    "index": "FTSE 100",
-   "chg": 0.64,
-   "time": "17:48",
+   "chg": 0.45,
+   "time": "17:35",
    "note": "Chiusura",
    "story": ""
   }
  ],
  "sources": [
   {
-   "name": "ANSA, Borsa: Milano chiude positiva (+1,13%) (21 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-chiude-positiva-113_ee30b3c3-75c0-4a34-a075-2c6c16b36412.html"
+   "name": "ANSA, Borsa: Milano chiude in rialzo (+0,59%) (22 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-chiude-in-rialzo-059_224e08ff-08b3-4e85-9959-567606a774ef.html"
   },
   {
-   "name": "ANSA, Borsa: l'Europa termina in rialzo, Francoforte +1,26% (21 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-leuropa-termina-in-rialzo-francoforte-126_d2004982-6a5d-4ab3-906d-463726e2ac65.html"
+   "name": "ANSA, Borsa: l'Europa chiude in rialzo, Francoforte +0,59% (22 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-chiude-in-rialzo-francoforte-059_8987a979-9eb7-4839-bf8a-3426b8ef0628.html"
   },
   {
    "name": "La Nación (Ap), How major US stock indexes fared Monday (21 dicembre)",

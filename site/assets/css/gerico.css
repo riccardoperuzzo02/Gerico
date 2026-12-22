@@ -2545,7 +2545,7 @@ html.nuova .opt-l, html.nuova .pc-g, html.nuova .pc-voce-k, html.nuova .conto-ca
 html.nuova .conto-campo > span small { letter-spacing: 0; text-transform: none; }
 /* titoli */
 html.nuova .menu-t, html.nuova .pc-t, html.nuova body.term .t-panel h2, html.nuova .ad-h, html.nuova #ad h1, html.nuova #ad h2 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.012em; }
-html.nuova .menu-t { font-size: 1.625rem; }
+html.nuova .menu-t { font-size: 1.625rem; line-height: 1.2; }
 html.nuova .pc-t { font-weight: 600; font-size: clamp(2rem, 8vw, 2.875rem); line-height: 1.05; }
 html.nuova body.term .t-panel h2 { font-size: 1.375rem; }
 /* pulsanti e campi: lo stesso angolo */

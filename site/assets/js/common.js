@@ -1811,6 +1811,7 @@
     box.innerHTML = '<p class="fonti-t wrap">' + G.L("Le testate citate in questi giorni", "Outlets cited in recent days") + '</p><div class="fonti-v"' + (G.reduced() ? ' tabindex="0" role="group" aria-label="' + nome + '"' : "") + ' style="--n:' + nomi.length + '"><ul class="fonti-l">' + riga +
       '</ul><ul class="fonti-l" aria-hidden="true">' + riga + "</ul></div>";
     foot.prepend(box);
+    if (G.reduced()) G.bordi(box.querySelector(".fonti-v"));
   };
 
   G.initPrefs = () => {

@@ -633,3 +633,29 @@ def test_nella_storia_freccia_fondi_e_righe_al_loro_posto(browser, base, schema)
     assert m["titolo"] <= m["freccia"], m
     assert m["pagina"] not in (m["condividi"], m["fonti"]), m
     assert m["righe"] < 1, m
+
+
+def test_le_testate_in_fondo_hanno_il_bordo_sfumato_anche_da_ferme(browser, base):
+    # con le animazioni tolte la fila si scorre a mano: il bordo dice che continua, invece di tagliare un nome
+    ctx = browser.new_context(viewport={"width": 390, "height": 800}, is_mobile=True, has_touch=True, reduced_motion="reduce", service_workers="block")
+    pg = ctx.new_page()
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.goto(base + "/glossario.html")
+    pg.wait_for_selector(".fonti-v", state="attached", timeout=8000)
+    pg.wait_for_timeout(200)
+    fermo = pg.evaluate("() => { const e = document.querySelector('.fonti-v'), c = getComputedStyle(e); return [e.scrollWidth > e.clientWidth, (c.maskImage || c.webkitMaskImage) !== 'none']; }")
+    ctx.close()
+    assert fermo == [True, True]
+
+
+def test_il_titolo_di_un_foglio_su_due_righe_sta_insieme(browser, base):
+    # «A GERICO account, if you like», o il nome lungo di una società: le due righe erano lontane come in un elenco
+    ctx = browser.new_context(viewport={"width": 390, "height": 800}, is_mobile=True, has_touch=True, service_workers="block")
+    pg = ctx.new_page()
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.goto(base + "/glossario.html")
+    pg.wait_for_function("() => window.G && G.conto && G.conto.foglio", timeout=8000)
+    righe = pg.evaluate("""() => { G.conto.foglio('Canadian Imperial Bank of Commerce', '<p>x</p>'); const h = document.getElementById('conto-t'), r = document.createRange(); r.selectNodeContents(h);
+      return [[...r.getClientRects()].length, parseFloat(getComputedStyle(h).lineHeight) / parseFloat(getComputedStyle(h).fontSize)]; }""")
+    ctx.close()
+    assert righe[0] == 2 and righe[1] <= 1.3, righe

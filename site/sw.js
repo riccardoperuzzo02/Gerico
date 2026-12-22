@@ -4,7 +4,7 @@
 //  - dati (/data): prima la rete, poi la copia
 //  - file del sito con la versione (?v=) e caratteri: la copia, che non cambia mai (una versione nuova ha un indirizzo nuovo)
 //  - immagini: la copia se c'è, altrimenti la rete (e se ne tiene un numero limitato)
-const V = "20261222-16";
+const V = "20261222-17";
 const STATICI = "gerico-statici-" + V, CARATTERI = "gerico-caratteri", PAGINE = "gerico-pagine", DATI = "gerico-dati", IMMAGINI = "gerico-immagini";
 const TENUTE = [STATICI, CARATTERI, PAGINE, DATI, IMMAGINI];
 // senza .html: Cloudflare rimanda /offline.html a /offline, e il browser non mostra una copia passata da un rinvio

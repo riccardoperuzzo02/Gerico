@@ -585,3 +585,51 @@ def test_un_titolo_lungo_si_legge_intero(browser, base):
     nella_storia = pg.inner_text("#st-title").replace("\xa0", " ").strip()
     ctx.close()
     assert (in_prima, nella_storia) == (lungo, lungo)
+
+
+def test_sotto_il_sommario_lo_stesso_spazio_con_una_foto_o_con_un_numero(browser, base):
+    # il riquadro con il numero in grande toccava l'ultima riga del sommario, nella pagina interattiva
+    ed = json.load(open(SITO / "data/edition.json", encoding="utf-8"))
+    vive = [s for s in ed["stories"] if s.get("status") != "archived"]
+    vive[0].pop("photo", None)
+    vive[0].update(section="economia", figure={"value": "216", "label": "i sì alla fiducia"})
+    ctx = browser.new_context(viewport={"width": 390, "height": 800}, locale="it-IT", service_workers="block")
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.route("**/data/edition.json*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(ed)))
+    spazi = {}
+    for s in vive[:4]:
+        pg.goto(base + "/storia.html?id=" + s["id"])
+        pg.wait_for_selector("#story .st-media", timeout=8000)
+        spazi[pg.get_attribute("#story .st-media", "class")] = pg.evaluate(
+            "() => Math.round(document.querySelector('.st-media').getBoundingClientRect().top - document.querySelector('#story .sum').getBoundingClientRect().bottom)")
+    ctx.close()
+    assert any("cifra" in k for k in spazi) and len(set(spazi.values())) == 1, spazi
+
+
+@pytest.mark.parametrize("schema", ["light", "dark"])
+def test_nella_storia_freccia_fondi_e_righe_al_loro_posto(browser, base, schema):
+    # sul telefono la freccia di «Prossima notizia» copriva la fine del titolo; in chiaro «Condividi» e «Le fonti» avevano il
+    # margine di un riquadro ma il fondo bianco sul bianco, quindi sembravano rientrati; e in alto le due scritte non erano in riga
+    ed = json.load(open(SITO / "data/edition.json", encoding="utf-8"))
+    vive = [s for s in ed["stories"] if s.get("status") != "archived"]
+    for s in vive:
+        s["title"] = "Italian Sea Group: l'offerta di Sanlorenzo riapre la vendita a Sri Global"
+    ctx = browser.new_context(viewport={"width": 390, "height": 800}, is_mobile=True, has_touch=True, locale="it-IT", color_scheme=schema, service_workers="block")
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.route("**/data/edition.json*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(ed)))
+    pg.goto(base + "/storia.html?id=" + vive[0]["id"])
+    pg.wait_for_selector("#story .next a", state="attached", timeout=8000)
+    m = pg.evaluate("""() => {
+      const testo = (e) => { const r = document.createRange(); r.selectNodeContents(e); return [...r.getClientRects()]; };
+      const a = document.querySelector('#story .next a'), f = getComputedStyle(a, '::after'), fondo = (s) => getComputedStyle(document.querySelector(s)).backgroundColor;
+      const centro = (s) => { const r = testo(document.querySelector(s)).pop(); return (r.top + r.bottom) / 2; };
+      return { titolo: Math.max(...testo(a.querySelector('.next-t')).map((r) => r.right)), freccia: a.getBoundingClientRect().right - parseFloat(f.right) - parseFloat(f.width),
+        pagina: fondo('body'), condividi: fondo('#story .share'), fonti: fondo('#story .disc-block'), righe: Math.abs(centro('#story .back') - centro('#story .share')) }; }""")
+    ctx.close()
+    assert m["titolo"] <= m["freccia"], m
+    assert m["pagina"] not in (m["condividi"], m["fonti"]), m
+    assert m["righe"] < 1, m

@@ -283,7 +283,7 @@ html body a.skip:hover { color: var(--ground); }
 }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
 .back {
-  display: inline-flex; align-items: center; gap: 7px; min-height: 44px; margin: 2px 0 0 -2px;
+  display: inline-flex; align-items: center; gap: 7px; min-height: 44px; margin: 0 0 0 -2px;
   font-size: 1.0625rem; font-weight: 700; color: var(--link); text-decoration: none;
 }
 .story-main .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; min-height: 1.4em; margin-top: 4px; line-height: 1.4; color: var(--muted); }
@@ -2139,7 +2139,7 @@ body.term .t-detail, body.term .t-vals button { background: var(--t-panel); }
 }
 .conto-campo textarea:focus-visible { outline: 2px solid var(--accent, var(--palm)); outline-offset: 1px; }
 .segnala { margin: 26px 0 0; }
-.segnala .btn-text { min-height: 44px; font-size: 0.9375rem; }
+.segnala .btn-text { min-height: 44px; padding: 0; font-size: 0.9375rem; }
 .arch-vec .sum { margin: 10px 0 14px; font-size: 1.0625rem; line-height: 1.5; }
 .conto-nota { margin: 0 4px; font-size: 0.8125rem; line-height: 1.45; color: var(--muted); }
 /* il codice per entrare su un altro dispositivo: grande, con le cifre tutte larghe uguali, da leggere e ricopiare */
@@ -2559,8 +2559,10 @@ html.nuova body:not(.term) .tags:not(.int-tags) .tag[aria-pressed="true"] { back
 html.nuova .story-side > section:first-child, html.nuova .linked, html.nuova .div-item {
   padding: 16px 0 6px; background: none; border-top: 2px solid var(--ink); box-shadow: none;
 }
-html.nuova .next a { padding-left: 0; padding-right: 0; background: none; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
+html.nuova .next a { padding-left: 0; padding-right: 32px; background: none; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); }
 html.nuova .next a:hover, html.nuova .next a:active { transform: none; box-shadow: none; }
+/* il fondo di questi due era bianco: sulla pagina bianca non si vedeva, e il testo sembrava rientrato */
+html.nuova .share, html.nuova .disc-block { background: var(--panel); }
 html.nuova .story-main .media, html.nuova .story .media { border-radius: var(--r-img); }
 /* il Terminal: stessi titoli, stessi fili, stessi angoli (i colori restano i suoi) */
 html.nuova body.term .t-panel { background: none; box-shadow: none; border-top: 2px solid var(--t-ink, var(--ink)); padding-left: 0; padding-right: 0; }
@@ -2706,7 +2708,7 @@ html.nuova .fonti-t, .fonti-t { margin-bottom: 16px; font-size: 0.8125rem; lette
 html.nuova .fonti { border-radius: 0 !important; }
 
 /* ---------- il numero della notizia al posto della mappa (economia, mercati, tecnologia) ---------- */
-.media.cifra { display: grid; place-items: center; aspect-ratio: 16 / 9; margin: 0; background: var(--accent, #0F225E); color: var(--on-accent, #FFFFFF); container-type: size; overflow: hidden; }
+.media.cifra { display: grid; place-items: center; aspect-ratio: 16 / 9; background: var(--accent, #0F225E); color: var(--on-accent, #FFFFFF); container-type: size; overflow: hidden; }
 .cf-in { display: grid; gap: 3cqh; justify-items: center; padding: 6cqh 6cqw; text-align: center; }
 .cf-v { font-family: var(--serif, inherit); font-size: 34cqh; font-weight: 600; line-height: 0.95; letter-spacing: -0.03em; white-space: nowrap; font-variant-numeric: lining-nums; }
 .cf-v.lungo { font-size: 26cqh; }
@@ -3033,7 +3035,7 @@ html[data-theme="dark"] .gl-nota, body.term .gl-nota { background: #E9EEF7; colo
 html.nuova .menu-links a::after, html.nuova .menu-links button::after, html.nuova .more::after, html.nuova .next a::after { border-radius: 0 !important; }
 .menu-links button::after { margin-left: auto; }
 .more::after { background: currentColor; }
-.next a::after { position: absolute; right: 20px; top: 50%; margin: -7px 0 0; }
+.next a::after { position: absolute; right: 4px; top: 50%; margin: -7px 0 0; }
 .menu-links a[aria-current="page"]::after { background: currentColor; }
 
 /* ---------- la barra delle sezioni in prima pagina ----------

@@ -971,7 +971,7 @@ TESTI = {
            "altre": "Le altre notizie di oggi", "vicine": "Leggi anche", "condividi": "Condividi", "mail_t": "La mail della domenica", "mail_e": "La tua email", "mail_b": "Iscriviti",
            "mail_s": "Ogni domenica mattina le storie più lette della settimana. Niente pubblicità, ti cancelli con un clic.",
            "seguito": "La vicenda è andata avanti:", "foto": "Foto", "commons": "da Wikimedia Commons",
-           "apri": "Apri la storia in GERICO", "apri_s": "con la mappa, i temi da seguire e gli aggiornamenti", "apri_q": "",
+           "apri": "Apri la storia in GERICO", "apri_s": "con i temi da seguire e gli aggiornamenti", "apri_q": "",
            "piede": '<a href="/">Prima pagina</a><a href="/archivio">Archivio</a><a href="/glossario">Glossario</a><a href="/come-funziona">Come funziona</a>'
                     '<a href="/privacy">Privacy</a><span>Nessun consiglio di investimento</span>' + PIEDE},
     "en": {"dir": "/en/s/", "locale": "en_GB", "home": "/?lang=en", "brand": "GERICO, front page", "sezioni": SEZIONI_EN, "notizie": "News",
@@ -979,14 +979,15 @@ TESTI = {
            "altre": "Other news today", "vicine": "Related stories", "condividi": "Share", "mail_t": "The Sunday email", "mail_e": "Your email", "mail_b": "Subscribe",
            "mail_s": "Every Sunday morning, the most read stories of the week. No ads, unsubscribe in one click.",
            "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
-           "apri": "Read it in GERICO", "apri_s": "with the map, the topics to follow and the updates", "apri_q": "&amp;lang=en",
+           "apri": "Read it in GERICO", "apri_s": "with the topics to follow and the updates", "apri_q": "&amp;lang=en",
            "piede": '<a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a><a href="/glossario?lang=en">Glossary</a><a href="/come-funziona?lang=en">How it works</a>'
                     '<a href="/privacy?lang=en">Privacy</a><span>Not investment advice</span><span>Articles written with artificial intelligence, synthetic voice</span>'},
 }
 # nelle pagine scritte prima del 9 dicembre: i link che passano da un rimando di Cloudflare (/privacy.html → /privacy) e il
 # nome GERICO che il traduttore del browser cambiava in «Jericho»
 LINK_VECCHI = (('href="/come-funziona.html"', 'href="/come-funziona"'), ('href="/privacy.html"', 'href="/privacy"'), ('href="/storia.html?id=', 'href="/storia?id='),
-               ('<a class="brand" href=', '<a class="brand" translate="no" href='))
+               ('<a class="brand" href=', '<a class="brand" translate="no" href='),
+               ("<span>con la mappa, i temi", "<span>con i temi"), ("<span>with the map, the topics", "<span>with the topics"))
 
 
 def con_menu(t):

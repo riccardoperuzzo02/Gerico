@@ -241,6 +241,19 @@ def test_llms_txt(sito):
     assert "Lo ha detto il portavoce lunedì 7 dicembre." in full and PARERE_A in full
 
 
+def test_la_pagina_statica_non_promette_una_mappa(sito):
+    # metà delle storie ha una foto o un numero in grande: nella pagina interattiva la mappa non c'è
+    (sito / "en" / "s").mkdir(parents=True)
+    vecchie = {sito / "s" / "2026-11-01-vecchia.html": ("it", "con la mappa, i temi da seguire e gli aggiornamenti"),
+               sito / "en" / "s" / "2026-11-01-vecchia.html": ("en", "with the map, the topics to follow and the updates")}
+    for f, (lingua, frase) in vecchie.items():
+        f.write_text(f'<html lang="{lingua}"><head></head><body><p class="s-apri"><a href="/storia?id=2026-11-01-vecchia">Apri</a><span>{frase}</span></p></body></html>', encoding="utf-8")
+    share_pages.main(str(sito))
+    for f in [*vecchie, sito / "s" / "2026-12-07-ua-cremlino.html", sito / "en" / "s" / "2026-12-07-ua-cremlino.html"]:
+        frase = re.search(r'<p class="s-apri">.*?<span>(.*?)</span>', leggi(f), re.S).group(1)
+        assert frase in ("con i temi da seguire e gli aggiornamenti", "with the topics to follow and the updates"), f
+
+
 def test_pagine_vecchie_prendono_i_link_nuovi(sito):
     vecchia = sito / "s" / "2026-11-01-vecchia.html"
     vecchia.write_text('<html><head><link rel="stylesheet" href="/assets/css/gerico.css?v=1"></head><body>'

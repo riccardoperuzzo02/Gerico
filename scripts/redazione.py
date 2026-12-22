@@ -26,6 +26,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from brevi import front_page  # noqa: E402  stessa regola delle brevi e del sito
+from share_pages import TEMI_UGUALI  # noqa: E402  i nomi doppi dei temi, uniti nelle pagine dei temi
 
 ROME = ZoneInfo("Europe/Rome")
 try:
@@ -460,6 +461,9 @@ def cmd_controlla(db=DB, quiet=False):
             if altri:
                 problems.append(f"{where}: la foto «{ph['title']}» è già uscita {len(altri)} volte negli ultimi 7 giorni: scegli la cosa "
                                 "precisa di questa notizia (vedi `python3 scripts/redazione.py foto`), o togli photo e resta la mappa")
+        for tag in s.get("tags") or []:
+            if nuova and tag in TEMI_UGUALI:
+                problems.append(f"{where}: il tema «{tag}» si chiama «{TEMI_UGUALI[tag]}» (tags)")
         if not isinstance(s.get("themes"), list):
             problems.append(f"{where}: manca themes (gli id dei temi caldi, anche [])")
         # i paesi e il luogo della mappa sopra l'articolo

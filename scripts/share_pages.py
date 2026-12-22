@@ -17,7 +17,8 @@ Scrive anche:
 - l'archivio: site/archivio.html (i mesi e i temi) e site/archivio-<anno-mese>.html (le storie del mese, giorno per giorno;
   un file accanto e non una cartella archivio/, che con archivio.html renderebbe ambiguo l'indirizzo /archivio);
 - una pagina per tema, site/tema/<nome>.html, con tutte le storie del tema: i temi caldi della redazione e i temi delle
-  storie che ne hanno almeno tre;
+  storie che ne hanno almeno tre. Quelli che contano hanno un'introduzione (redazione/temi/<nome>.md); quelli con poche
+  storie o troppo larghi restano fuori da Google (noindex) e dalla sitemap;
 - site/sitemap.xml, con tutte le storie, l'archivio, i temi e i campi di Google News per le storie delle ultime 48 ore;
 - site/feed.xml, il feed RSS delle ultime storie;
 - in index.html, tra i segni <!--storie--> e <!--/storie-->, l'elenco dei titoli di oggi per chi non esegue lo script;
@@ -58,6 +59,19 @@ DESC_MAX = 155
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,60}$")
 MIN_TEMA = 3  # una pagina per un tema delle storie solo da tre storie in su
 TEMI_IN_VISTA = 20  # nell'archivio i temi con più storie; gli altri sotto «Tutti i temi»
+# due nomi per lo stesso tema: le storie stanno insieme sotto il secondo, e il primo indirizzo porta lì. Il controllo della
+# redazione (scripts/redazione.py) chiede di usare solo il secondo
+TEMI_UGUALI = {"Sicurezza informatica": "Cybersicurezza", "Migranti": "Immigrazione", "Nasdaq": "Wall Street", "Borsa": "Borse", "Dazi Usa": "Dazi",
+               "Presidenziali 2027": "Presidenziali", "Automotive": "Auto"}
+# temi con le stesse storie di un tema caldo: l'etichetta va bene, la pagina è una sola
+PAGINE_UNITE = {"Iran": "Iran-Usa"}
+# su Google vanno solo i temi con abbastanza storie e che parlano di una cosa sola. Questi raccolgono storie di paesi e vicende
+# diverse: servono a chi segue un tema o naviga l'archivio, non a chi cerca una notizia
+INDICE_TEMA = 5
+TEMI_LARGHI = {"giustizia", "governo", "partiti", "parlamento", "cronaca", "politica", "sicurezza", "elezioni", "economia", "europa", "asia", "incidenti", "coalizione",
+               "media", "proteste", "welfare", "lavoro", "trasporti", "commercio", "scuola", "pensioni", "sanita", "difesa", "ambiente", "inchieste", "terrorismo"}
+# le introduzioni dei temi, un file per tema (redazione/temi/<nome>.md): a che punto è la vicenda, con i link alle storie
+INTRODUZIONI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "redazione", "temi")
 SOGLIA_VICINE = 5  # quanto devono avere in comune due storie per stare sotto «Leggi anche»: un'etichetta larga non basta
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$")
 E = html.escape
@@ -131,7 +145,7 @@ LISTA = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title} · GERICO</title>
 <meta name="description" content="{desc}">
-<meta name="robots" content="max-image-preview:large">
+<meta name="robots" content="{robots}">
 <link rel="canonical" href="{base}{path}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GERICO">
@@ -154,7 +168,7 @@ LISTA = """<!doctype html>
 <div class="lista-in">
 <nav class="briciole" aria-label="Dove sei">{briciole}</nav>
 <h1>{h1}</h1>
-<p class="sum">{intro}</p>
+{intro}
 <form class="arch-cerca" role="search" action="/" method="get"><label class="sr-only" for="arch-q">Cerca nell'archivio</label><input id="arch-q" name="cerca" type="search" maxlength="100" enterkeyhint="search" autocomplete="off" placeholder="Cerca tra tutte le storie…"><button type="submit">Cerca</button></form>
 {corpo}
 </div>
@@ -163,6 +177,21 @@ LISTA = """<!doctype html>
 <p class="foot-line">{piede}</p>
 </div></footer>
 </body>
+</html>
+"""
+
+
+# un indirizzo che non si usa più e porta a un altro
+RIMANDO = """<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>{nome} · GERICO</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="{base}{dove}">
+<meta http-equiv="refresh" content="0; url={dove}">
+</head>
+<body><p><a href="{dove}">{nome}</a></p></body>
 </html>
 """
 
@@ -350,7 +379,7 @@ def vicine(storie):
     per_id = {x["id"]: x for x in storie}
     segni, giorno, dove = {}, {}, {}
     for sid, x in per_id.items():
-        segni[sid] = ({("tema", slug(k)) for k in (x.get("tags") or []) + (x.get("th") or [])} |
+        segni[sid] = ({("tema", slug(nome_tema(k))) for k in (x.get("tags") or []) + (x.get("th") or [])} |
                       {("nome", k.lower()) for k in re.findall(r"\b[A-ZÀ-Ý][\wÀ-ÿ]{2,}", str(x.get("t") or ""))})
         try:
             giorno[sid] = datetime.strptime(giorno_di(x.get("d")), "%Y-%m-%d").toordinal()
@@ -424,7 +453,7 @@ def nome_mese(m):
 def briciola(s, temi, base):
     """il passaggio tra la prima pagina e la storia, nel percorso che Google mostra sopra il risultato («GERICO › Ucraina»):
     la pagina del primo tema della storia, altrimenti l'archivio del suo mese"""
-    for k in [t for t in (s.get("themes") or []) if isinstance(t, str)] + [slug(t) for t in (s.get("tags") or []) if isinstance(t, str)]:
+    for k in [t for t in (s.get("themes") or []) if isinstance(t, str)] + [slug(nome_tema(t)) for t in (s.get("tags") or []) if isinstance(t, str)]:
         if k in temi:
             return temi[k][0], f"{base}/tema/{k}"
     pub = s.get("firstSeen") if ISO.match(str(s.get("firstSeen") or "")) else ""
@@ -555,6 +584,11 @@ def slug(testo):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:60]
 
 
+def nome_tema(t):
+    """il tema a cui va un'etichetta: «Migranti» → «Immigrazione»"""
+    return (TEMI_UGUALI | PAGINE_UNITE).get(t, t)
+
+
 def giorno_di(iso):
     """la data (a Roma, com'è scritta nella storia) di un'ora ISO: «2026-11-17»"""
     return str(iso or "")[:10] if re.match(r"^\d{4}-\d{2}-\d{2}", str(iso or "")) else ""
@@ -602,7 +636,7 @@ def temi_pagine(indice):
     per_nome = {slug(n): k for k, (n, _l) in out.items()}
     conta = {}
     for x in storie:
-        for t in x.get("tags") or []:
+        for t in map(nome_tema, x.get("tags") or []):
             k = per_nome.get(slug(t), slug(t))
             if x not in conta.setdefault(k, (t, []))[1]:
                 conta[k][1].append(x)
@@ -626,7 +660,7 @@ def segui(valore, nome):
 def temi_storia(s, temi):
     """sotto una storia: i link alle pagine dei suoi temi"""
     voci = []
-    for k in [t for t in (s.get("themes") or []) if isinstance(t, str)] + [slug(t) for t in (s.get("tags") or []) if isinstance(t, str)]:
+    for k in [t for t in (s.get("themes") or []) if isinstance(t, str)] + [slug(nome_tema(t)) for t in (s.get("tags") or []) if isinstance(t, str)]:
         if k in temi and k not in [x[0] for x in voci]:
             voci.append((k, temi[k][0]))
     if not voci:
@@ -680,14 +714,38 @@ def riga_lista(x, con_giorno=True):
             (f'<span class="arch-s">{E(x["s"])}</span>' if x.get("s") else "") + "</a></li>")
 
 
-def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco, ld_in_piu=None):
+def introduzione(k, ids, temi):
+    """l'introduzione di un tema, in HTML: i paragrafi del suo file con i link alle storie, [testo](id), e agli altri temi,
+    [testo](tema:nome). Un link a una pagina che non c'è diventa testo. "" se il tema non ha un file"""
+    try:
+        testa, _, testo = open(os.path.join(INTRODUZIONI, k + ".md"), encoding="utf-8").read().partition("\n\n")
+    except OSError:
+        return ""
+    m = re.match(r"aggiornato:\s*(\d{4}-\d{2}-\d{2})\s*$", testa.strip())
+    paragrafi = [" ".join(p.split()) for p in testo.split("\n\n") if p.strip()]
+    if not m or not paragrafi:
+        return ""
+
+    def link(x):
+        dove, scritta = html.unescape(x.group(2)), x.group(1)
+        if dove.startswith("tema:") and dove[5:] in temi:
+            return f'<a href="/tema/{dove[5:]}">{scritta}</a>'
+        return f'<a href="/s/{dove}">{scritta}</a>' if dove in ids else scritta
+    corpo = "".join("<p>" + re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", link, E(p, quote=False)) + "</p>" for p in paragrafi)
+    g = m.group(1)
+    return (f'<div class="tema-intro">{corpo}<p class="tema-agg">A che punto siamo al <time datetime="{g}">{int(g[8:])} {MESI[int(g[5:7]) - 1]} {g[:4]}</time></p></div>')
+
+
+def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco, ld_in_piu=None, indice=True):
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": base + path, "inLanguage": "it",
           **(ld_in_piu or {}),
           "isPartOf": {"@type": "WebSite", "name": "GERICO", "url": base + "/"},
           "mainEntity": {"@type": "ItemList", "numberOfItems": len(elenco),
                          "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{base}/s/{x['id']}"} for i, x in enumerate(elenco[:100])]}}
     bric = "".join(f'<a href="{E(u)}">{E(n)}</a>' if u else f'<span aria-current="page">{E(n)}</span>' for n, u in briciole)
-    return LISTA.format(menu=menu_statico("it"), title=E(title), desc=E(desc), base=base, path=path, v=v, h1=E(h1), intro=E(intro), corpo=corpo, briciole=bric,
+    # l'introduzione è già HTML; la frase delle altre pagine no
+    return LISTA.format(menu=menu_statico("it"), title=E(title), desc=E(desc), base=base, path=path, v=v, h1=E(h1), corpo=corpo, briciole=bric,
+                        intro=intro if intro.startswith("<div") else f'<p class="sum">{E(intro)}</p>', robots="max-image-preview:large" if indice else "noindex, follow",
                         piede=TESTI["it"]["piede"], jsonld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"))
 
 
@@ -696,7 +754,7 @@ def pagine_archivio(site, base, v, indice):
     con la data della storia più recente che contiene: [(indirizzo, data)]"""
     storie = indice.get("storie") or []
     temi = temi_pagine(indice)
-    caldi = set(indice.get("temi") or {})
+    caldi, ids = set(indice.get("temi") or {}), {x["id"] for x in storie}
     mesi = {}
     for x in storie:
         g = giorno_di(x.get("d"))
@@ -720,20 +778,28 @@ def pagine_archivio(site, base, v, indice):
     for k, (nome, lista) in temi.items():
         # chi cerca un tema scrive «… ultime notizie»: in testa l'ultima storia con la data, poi le altre
         prima, n, agg = lista[0], len(lista), ultima(lista)
-        g = giorno_di(agg)
+        g, ora = giorno_di(agg), agg[11:16].lstrip("0") if re.match(r"\d{2}:\d{2}", agg[11:16]) else ""
         corpo = (f'<p class="tema-segui">{segui(k if k in caldi else nome, nome)}</p>' +
-                 f'<section class="tema-ultima" aria-label="L\'ultima storia"><p class="tema-agg">Aggiornato '
-                 f'<time datetime="{E(agg)}">{E(giorno_lungo(g) if g else agg)}</time></p><ul class="arch-l">{riga_lista(prima)}</ul></section>' +
+                 f'<section class="tema-ultima" aria-label="L\'ultima storia"><p class="tema-agg">L\'ultima storia, aggiornata '
+                 f'<time datetime="{E(agg)}">{E(giorno_lungo(g) + (" alle " + ora if ora else "") if g else agg)}</time></p><ul class="arch-l">{riga_lista(prima, False)}</ul></section>' +
                  # la mail della domenica dopo le prime storie: in fondo a una lista di cento non la vedrebbe nessuno
                  (f'<h2 class="blk-h">Le storie prima</h2><ul class="arch-l">' + "".join(riga_lista(x) for x in lista[1:7]) + "</ul>" if n > 1 else "") + modulo_mail("it", "tema") +
                  (f'<ul class="arch-l">' + "".join(riga_lista(x) for x in lista[7:]) + "</ul>" if n > 7 else ""))
         desc = short(f"Le ultime notizie su {nome}: {prima['t']}. " + (f"{n} storie di GERICO, dalla più recente." if n > 1 else ""), 160)
+        intro = introduzione(k, ids, temi)
+        indice_si = bool(intro) or (k in caldi and n >= MIN_TEMA) or (n >= INDICE_TEMA and k not in TEMI_LARGHI)
         testo = pagina_lista(base, v, f"/tema/{k}", f"{nome}: ultime notizie", desc,
-                             nome, (f"Le {n} storie" if n > 1 else "La storia") + " di GERICO su questo tema, dalla più recente. Ognuna è scritta confrontando quello che dicono le testate.",
+                             nome, intro or (f"Le {n} storie" if n > 1 else "La storia") + " di GERICO su questo tema, dalla più recente. Ognuna è scritta confrontando quello che dicono le testate.",
                              corpo, [("Prima pagina", "/"), ("Archivio", "/archivio"), (nome, "")], lista,
-                             {"dateModified": agg, "about": {"@type": "Thing", "name": nome}})
+                             {"dateModified": agg, "about": {"@type": "Thing", "name": nome}}, indice_si)
         scrivi_se_cambia(os.path.join(site, "tema", k + ".html"), testo)
-        indirizzi.append((f"/tema/{k}", ultima(lista)))
+        if indice_si:
+            indirizzi.append((f"/tema/{k}", ultima(lista)))
+    # l'indirizzo di un nome doppio porta alla pagina giusta, anche senza script; per Google vale come un trasloco
+    for vecchio, nuovo in (TEMI_UGUALI | PAGINE_UNITE).items():
+        a, b = slug(vecchio), slug(nuovo)
+        if b in temi and a not in temi:
+            scrivi_se_cambia(os.path.join(site, "tema", a + ".html"), RIMANDO.format(base=base, dove=f"/tema/{b}", nome=E(temi[b][0])))
     # l'archivio: i mesi, i temi e gli ultimi sette giorni
     ultimi = {}
     for x in storie:

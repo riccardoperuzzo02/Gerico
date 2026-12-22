@@ -1,0 +1,5 @@
+aggiornato: 2026-12-22
+
+Chiara Poggi fu uccisa a Garlasco, in provincia di Pavia, il 13 agosto 2007. Per l'omicidio è stato condannato in via definitiva, nel 2015, il fidanzato di allora, Alberto Stasi: 16 anni. Il 30 novembre 2026 la procura generale di Milano ha chiesto [la revisione del processo](2026-11-30-it-garlasco-revisione-stasi), perché ci sono elementi nuovi che, se confermati, potrebbero portare all'assoluzione. Decide la Corte d'appello di Brescia, che non ha ancora fissato l'udienza.
+
+La procura di Pavia accusa dell'omicidio Andrea Sempio e ne ha chiesto il rinvio a giudizio: non c'è nessuna sentenza a suo carico. A dicembre si è saputo che sono indagati anche [un ufficiale e un ex comandante](2026-12-06-it-garlasco-garofano-indagato) del Ris di Parma, per false dichiarazioni ai pubblici ministeri, e [il perito](2026-12-16-it-garlasco-perito-de-stefano-indagato) che nel 2014 analizzò il Dna, per falsa perizia. Chi è indagato non è colpevole finché non c'è una sentenza definitiva.

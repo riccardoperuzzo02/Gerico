@@ -138,6 +138,11 @@ def test_poche_storie_o_una_sezione_vuota_si_segnalano(tmp_path, monkeypatch):
     assert any("sezione tecnologia: nessuna storia live" in x for x in p) and any("sezione economia o mercati: nessuna storia live" in x for x in p)
 
 
+def test_i_temi_hanno_un_nome_solo(tmp_path, monkeypatch):
+    p = _edizione(tmp_path / "a", monkeypatch, [("mondo", 0, {"firstSeen": "2027-01-10T08:00:00+01:00", "tags": ["Italia", "Migranti"]})])
+    assert any("«Migranti»" in x and "«Immigrazione»" in x for x in p)
+
+
 def test_una_storia_nuova_ha_abbastanza_fonti(tmp_path, monkeypatch):
     def fonti(*tipi):
         return [{"name": f"Fonte {i}", "kind": k, "url": f"https://www.esempio.it/{i}/articolo-1.html"} for i, k in enumerate(tipi)]

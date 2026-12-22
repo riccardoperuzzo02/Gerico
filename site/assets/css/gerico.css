@@ -3705,6 +3705,12 @@ html.nuova[data-theme="dark"] .arch-cerca input { border-color: rgb(255 255 255 
 .tema-ultima { margin-block: 4px 32px; }
 .tema-agg { margin: 0 0 2px; font-size: 0.8125rem; color: var(--muted); }
 .tema-ultima .arch-t { font-size: clamp(1.4rem, 1.2rem + 0.9vw, 1.75rem); }
+/* l'introduzione di un tema: a che punto è la vicenda, con i link alle storie (22 dicembre) */
+html.nuova .tema-intro { max-width: 42rem; margin: 14px 0 26px; font-family: var(--serif, inherit); font-size: 1.125rem; line-height: 1.6; color: var(--ink-2); }
+html.nuova .tema-intro p + p { margin-top: 0.9em; }
+html.nuova .tema-intro a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; text-decoration-color: color-mix(in oklch, currentColor 35%, transparent); }
+html.nuova .tema-intro a:hover { text-decoration-color: currentColor; }
+html.nuova .tema-intro .tema-agg { font-family: var(--sans, inherit); }
 
 /* la mail della domenica: un riquadro in fondo alla prima pagina, con il modulo come quello della ricerca (15 dicembre) */
 html.nuova .mail-dom { margin-top: 48px; padding-block: 32px; border-top: 1px solid rgb(0 0 0 / 0.12); }

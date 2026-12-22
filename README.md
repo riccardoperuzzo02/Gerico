@@ -155,7 +155,12 @@ non li mostra tra i risultati (`X-Robots-Tag: noindex` in `_headers`). robots.tx
 assistenti.
 
 Le storie restano anche quando escono dall'edizione: `share_pages.py` tiene l'indice `data/archivio.json` (le storie con una
-pagina in `/s/`, i temi) e ne fa l'archivio statico, un mese per pagina e una pagina per ogni tema con almeno tre storie, tutti
-nella sitemap. Lo stesso indice serve alla ricerca del menu, che si fa tutta nel browser. Il glossario sta in
+pagina in `/s/`, i temi) e ne fa l'archivio statico, un mese per pagina e una pagina per ogni tema con almeno tre storie. Lo stesso indice serve alla ricerca del menu, che si fa tutta nel browser. Il glossario sta in
 `data/glossario.json`: `share_pages.py` ne scrive la pagina (`glossario.html`, tra i segni `<!--glossario-->`) e collega la prima
 volta di ogni parola negli articoli di `/s/`; nell'app lo fa `G.glossario` in `common.js`.
+
+Le pagine di tema hanno un'introduzione quando c'è il file `redazione/temi/<tema>.md`: la prima riga è `aggiornato: AAAA-MM-GG`, poi
+due o tre paragrafi scritti solo con i fatti delle storie di GERICO, con i rimandi `[testo](id-della-storia)` e `[testo](tema:nome)`.
+Le controlla `tests/test_temi.py` e le tiene aggiornate l'analisi della settimana (il mercoledì sera). I nomi doppi di uno stesso
+tema si uniscono in `TEMI_UGUALI` di `share_pages.py`. Un tema con meno di cinque storie, o troppo generico, resta leggibile ma sta
+fuori dalla sitemap e da Google.

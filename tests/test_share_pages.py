@@ -190,7 +190,7 @@ def test_sitemap_con_inglese_e_date(sito):
     sm = leggi(sito / "sitemap.xml")
     assert f"<loc>{BASE}/en/s/2026-12-07-ua-cremlino</loc>" in sm
     assert "2026-12-07-it-senza-traduzione" not in sm.split("/en/s/", 1)[-1].split("</loc>")[0]
-    for p in ("/archivio", "/archivio-2026-12", "/tema/ucraina"):
+    for p in ("/archivio", "/archivio-2026-12"):
         assert re.search(rf"<loc>{re.escape(BASE + p)}</loc><lastmod>2026-12-07T13:21:16\+01:00</lastmod>", sm), p
 
 
@@ -313,7 +313,9 @@ def test_pagina_del_tema_dice_le_ultime_notizie(sito):
     assert "<title>Ucraina: ultime notizie · GERICO</title>" in html
     desc = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
     assert desc.startswith("Le ultime notizie su Ucraina") and TITOLO_LUNGO[:40] in desc and len(desc) <= 160
-    assert 'class="tema-ultima"' in html and '<time datetime="2026-12-07T13:21:16+01:00">' in html
+    ultima = html.split('class="tema-ultima"')[1].split("</section>")[0]
+    assert "L'ultima storia, aggiornata " in ultima and '<time datetime="2026-12-07T13:21:16+01:00">lunedì 7 dicembre 2026 alle 13:21</time>' in ultima
+    assert ultima.count("dicembre 2026") == 1, "la data si legge una volta sola"
     ld = jsonld(html, "CollectionPage")
     assert ld["dateModified"] == "2026-12-07T13:21:16+01:00" and ld["about"]["name"] == "Ucraina"
 
@@ -542,4 +544,52 @@ def test_le_storie_della_settimana_per_la_mail(sito):
     (sito / "s" / "2026-10-01-vecchia.html").write_text(leggi(sito / "s" / "2026-12-07-ua-cremlino.html"), encoding="utf-8")
     share_pages.main(str(sito))
     assert "2026-10-01-vecchia" not in {s["id"] for s in json.loads(leggi(sito / "data" / "settimana.json"))["storie"]}
+
+
+# ---------- i temi: doppioni uniti, pagine povere fuori da Google, introduzioni ----------
+def _temi(sito, storie):
+    """mette nell'edizione storie con le etichette date: [(id, [etichette])]"""
+    f = sito / "data" / "edition.json"
+    ed = json.loads(f.read_text(encoding="utf-8"))
+    for i, (sid, tags) in enumerate(storie):
+        g = f"2026-12-{i % 20 + 1:02d}T08:00:00+01:00"
+        ed["stories"].append(storia(sid, f"Titolo di {sid}", "Un sommario.", "Un articolo.", tags=tags, section="mondo", rank=20 + i, firstSeen=g, updated=g))
+    f.write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
+
+
+def test_due_nomi_dello_stesso_tema_sono_una_pagina_sola(sito):
+    _temi(sito, [(f"2026-12-01-a{i}", ["Migranti"]) for i in range(3)] + [(f"2026-12-02-b{i}", ["Immigrazione"]) for i in range(3)])
+    share_pages.main(str(sito))
+    una = leggi(sito / "tema" / "immigrazione.html")
+    assert all(f"2026-12-01-a{i}" in una and f"2026-12-02-b{i}" in una for i in range(3))
+    # il vecchio indirizzo porta alla pagina giusta, anche senza script
+    vecchia = leggi(sito / "tema" / "migranti.html")
+    assert '<meta http-equiv="refresh" content="0; url=/tema/immigrazione">' in vecchia and 'rel="canonical" href="' + BASE + '/tema/immigrazione"' in vecchia
+    assert 'href="/tema/immigrazione"' in leggi(sito / "s" / "2026-12-01-a0.html")
+    sm = leggi(sito / "sitemap.xml")
+    assert "/tema/immigrazione<" in sm and "/tema/migranti<" not in sm
+
+
+def test_i_temi_con_poche_storie_o_troppo_larghi_non_vanno_su_google(sito):
+    _temi(sito, [(f"2026-12-01-a{i}", ["Giustizia", "Colombia"] if i < 4 else ["Giustizia", "Nvidia"]) for i in range(10)])
+    share_pages.main(str(sito))
+    sm = leggi(sito / "sitemap.xml")
+    for k, indicizzata in (("colombia", False), ("giustizia", False), ("nvidia", True)):
+        pag = leggi(sito / "tema" / f"{k}.html")
+        assert ('<meta name="robots" content="noindex, follow">' in pag) != indicizzata, k
+        assert bool(re.search(rf"/tema/{k}</loc><lastmod>2026-12-", sm)) == indicizzata, k
+
+
+def test_un_tema_con_l_introduzione_dice_a_che_punto_e_la_vicenda(sito, tmp_path, monkeypatch):
+    cartella = tmp_path / "temi"
+    cartella.mkdir()
+    (cartella / "ucraina.md").write_text("aggiornato: 2026-12-20\n\nIl primo paragrafo, con [una storia](2026-12-07-ua-cremlino) e [una che non c'è](2026-01-01-niente).\n\nIl secondo & ultimo.\n", encoding="utf-8")
+    monkeypatch.setattr(share_pages, "INTRODUZIONI", str(cartella))
+    share_pages.main(str(sito))
+    pag = leggi(sito / "tema" / "ucraina.html")
+    intro = pag.split('<div class="tema-intro">')[1].split("</div>")[0]
+    assert '<a href="/s/2026-12-07-ua-cremlino">una storia</a>' in intro and "una che non c'è" in unescape(intro) and "2026-01-01-niente" not in intro
+    assert intro.count("<p>") == 2 and "Il secondo &amp; ultimo." in intro
+    assert '<time datetime="2026-12-20">20 dicembre 2026</time>' in intro
+    assert "su questo tema, dalla più recente. Ognuna è scritta" not in pag
 

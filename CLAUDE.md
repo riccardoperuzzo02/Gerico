@@ -9,7 +9,8 @@ Il README spiega tutto il resto: leggilo solo per la parte che ti serve.
 - `site/` pagine, `site/assets/{css,js}`, `site/data/` dati generati dalla pipeline (non si modificano a mano)
 - `worker/index.js` API e gestionale, `worker/orari.js` gli orari che avviano i workflow, `worker/schema.sql` il D1
 - `scripts/` la pipeline in Python (`export.py`, `share_pages.py`, `audio.py`, `traduci.py`, `check_site.py`...)
-- `redazione/*.md` i testi dei giri di Claude Code, `redazione/db/` il database della redazione (JSON)
+- `redazione/*.md` i testi dei giri di Claude Code, `redazione/temi/` le introduzioni delle pagine di tema,
+  `redazione/db/` il database della redazione (JSON)
 - `.github/workflows/` i job; li avvia `worker/orari.js` con `workflow_dispatch`
 
 ## Regole fisse

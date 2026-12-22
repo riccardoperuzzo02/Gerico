@@ -3,6 +3,7 @@ indirizzo, il conteggio della visita. Le API sono finte (page.route).
 
     python3 -m pytest -q tests/test_passkey_pagina.py -p no:cacheprovider
 """
+import io
 import json
 import re
 import socket
@@ -12,6 +13,7 @@ import time
 from pathlib import Path
 
 import pytest
+from PIL import Image
 from playwright.sync_api import expect, sync_playwright
 
 SITO = Path(__file__).resolve().parent.parent / "site"
@@ -212,4 +214,85 @@ def test_chi_crea_l_account_puo_chiedere_anche_la_mail_della_domenica(browser, b
         pg.wait_for_timeout(400)
         inviate = [c for v, c in pg.chiamate if v == "mail/iscrivi"]
         assert inviate == ([{"email": email, "l": "it", "da": "account"}] if spunta else []), (mail, spunta)
+        ctx.close()
+
+
+def _crea_l_account(pg, email):
+    """dal menu, con la casella della mail della domenica spuntata"""
+    pg.wait_for_function("() => sessionStorage.getItem('gerico.mail') === '1'", timeout=8000)
+    apri_menu(pg)
+    pg.get_by_role("button", name="Crea l'account").first.click()
+    foglio = pg.locator("#conto-d")
+    foglio.locator("input[name=nome]").fill("Gaia")
+    foglio.locator("input[name=email]").fill(email)
+    foglio.get_by_label(re.compile("mail della domenica")).check()
+    foglio.get_by_role("button", name="Crea l'account con una passkey").click()
+    expect(pg.locator("#percorso")).to_be_visible()
+
+
+def test_chi_crea_l_account_sa_che_deve_confermare_la_mail(browser, base):
+    """il messaggio «Controlla la posta» usciva dietro alle prime domande, a tutto schermo: non lo vedeva nessuno, e senza
+    conferma l'iscrizione non vale"""
+    ctx, pg = pagina(browser, base, mail=True)
+    pg.goto(base + "/index.html")
+    _crea_l_account(pg, "gaia@example.com")
+    avviso = pg.locator(".toast.on")
+    expect(avviso).to_contain_text("Controlla la posta")
+    pg.wait_for_timeout(400)  # la comparsa è finita
+    # si vede davvero: nel punto dell'avviso c'è il suo fondo, non quello delle domande
+    r = avviso.bounding_box()
+    fondo = pg.evaluate("() => getComputedStyle(document.querySelector('.toast')).backgroundColor.match(/[\\d.]+/g).slice(0, 3).map(Number)")
+    im = Image.open(io.BytesIO(pg.screenshot(clip={"x": r["x"] + r["width"] / 2, "y": r["y"] + 4, "width": 2, "height": 2}))).convert("RGB")
+    assert all(abs(a - b) < 12 for a, b in zip(im.getpixel((0, 0)), fondo)), (im.getpixel((0, 0)), fondo)
+    # e resta scritto alla fine delle domande, con l'indirizzo
+    for _ in range(5):
+        pg.locator("#percorso [data-pc=avanti]").click()
+    expect(pg.locator("#percorso")).to_contain_text("Tutto pronto")
+    expect(pg.locator("#percorso")).to_contain_text("Ti abbiamo scritto a gaia@example.com")
+    ctx.close()
+
+
+def test_finite_le_prime_domande_c_e_la_prima_pagina_non_il_menu(browser, base):
+    ctx, pg = pagina(browser, base, mail=True)
+    pg.goto(base + "/index.html")
+    _crea_l_account(pg, "gaia@example.com")
+    for _ in range(5):
+        pg.locator("#percorso [data-pc=avanti]").click()
+    pg.get_by_role("button", name="Inizia a leggere").click()
+    expect(pg.locator("dialog[open]")).to_have_count(0)
+    assert not pg.evaluate("() => document.documentElement.classList.contains('menu-open')")
+    ctx.close()
+
+
+def test_scegliere_un_tema_nelle_domande_non_mette_un_avviso_sopra_i_pulsanti(browser, base):
+    ctx, pg = pagina(browser, base, mail=True)
+    pg.goto(base + "/index.html")
+    _crea_l_account(pg, "gaia@example.com")
+    for _ in range(2):
+        pg.locator("#percorso [data-pc=avanti]").click()
+    pg.locator("#percorso [data-tema]").first.click()
+    assert pg.locator("#percorso [data-tema]").first.get_attribute("aria-pressed") == "true"
+    assert "Ora segui" not in pg.locator(".toast").inner_text()
+    ctx.close()
+
+
+def test_chi_si_iscrive_alla_mail_rilegge_l_indirizzo_che_ha_scritto(browser, base):
+    ctx, pg = pagina(browser, base, mail=True)
+    pg.goto(base + "/index.html")
+    box = pg.locator("#feed .mail-s")
+    box.locator("input[type=email]").fill("gaia@example.com")
+    box.get_by_role("button", name="Iscriviti").click()
+    expect(box.locator("[role=status]")).to_contain_text("Ti abbiamo scritto a gaia@example.com")
+    ctx.close()
+
+
+def test_chi_arriva_dalla_mail_della_domenica_si_conta_come_tale(browser, base):
+    for via, fonte in (("/index.html?da=m", "domenica"), ("/index.html?da=c", "condiviso"), ("/index.html?da=altro", "")):
+        ctx, pg = pagina(browser, base)
+        pg.goto(base + via)
+        for _ in range(60):
+            if any(v == "visita" for v, _c in pg.chiamate):
+                break
+            pg.wait_for_timeout(100)
+        assert [c.get("r") for v, c in pg.chiamate if v == "visita"] == [fonte], via
         ctx.close()

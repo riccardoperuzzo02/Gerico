@@ -276,7 +276,8 @@ html body a.skip:hover { color: var(--ground); }
 .next-t { display: block; text-wrap: balance; }
 .next-m { font-size: 0.875rem; color: var(--muted); }
 .toast {
-  position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); z-index: 60;
+  position: fixed; inset: auto auto calc(24px + env(safe-area-inset-bottom)) 50%; z-index: 60;
+  width: max-content; max-width: calc(100vw - 32px); margin: 0; border: 0; overflow: visible; /* è un popover: via lo stile del browser */
   padding: 10px 18px; border-radius: 999px; background: var(--ink); color: var(--ground);
   font-size: 0.9375rem; font-weight: 600; opacity: 0; transform: translate(-50%, 12px); pointer-events: none;
 }
@@ -2349,6 +2350,9 @@ html[data-theme="dark"] .admin { --ad-bar: #A9BDEB; }
 /* solo le scelte scorrono: titolo e pulsanti restano fermi */
 .pc-scelte { flex: 1; min-height: 0; margin: 26px -24px 0; padding: 2px 24px 18px; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
 .pc-scelte .int-tags { display: grid; gap: 10px; margin: 0; }
+.pc-posta { max-width: 34em; margin: 0; padding: 16px 18px; border-radius: 12px; background: var(--palm-weak); line-height: 1.5; overflow-wrap: anywhere; }
+.pc-posta b { display: block; margin-bottom: 2px; font-size: 1.0625rem; }
+html.nuova:has(.percorso[open]) .toast { bottom: calc(92px + env(safe-area-inset-bottom)); } /* sopra «Avanti», non davanti */
 .pc-scelte .int-tags .tag, .pc-opz {
   display: flex; align-items: center; justify-content: flex-start; gap: 12px; width: 100%; min-height: 58px; padding: 10px 18px;
   border: 0; background: var(--group); color: var(--ink); font: inherit; font-size: 1.0625rem; font-weight: 700; text-align: left; cursor: pointer;
@@ -2925,7 +2929,7 @@ html.nuova .fol-nuovo { border-radius: 50% !important; }
 .fol-q:focus-visible { outline: 2px solid var(--accent, var(--palm)); outline-offset: 1px; }
 .tag.fol-altri { background: none; box-shadow: none; color: var(--accent, var(--palm)); text-decoration: underline; text-underline-offset: 3px; }
 /* l'avviso con «Annulla» */
-.toast.az { display: flex; align-items: center; gap: 4px; width: max-content; max-width: calc(100vw - 32px); padding-right: 6px; }
+.toast.az { display: flex; align-items: center; gap: 4px; padding-right: 6px; }
 .toast.az.on { pointer-events: auto; }
 .toast-b { min-height: 32px; margin: -4px 0; padding: 0 12px; border: 0; background: none; color: inherit; font: inherit; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 /* accanto a «Seguiti»: quante storie nuove */

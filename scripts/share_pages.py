@@ -817,7 +817,7 @@ def scrivi_settimana(site, storie, in_en):
     quelle della mail della domenica, senza leggere tutto l'archivio, che cresce"""
     giorni = [g for g in (giorno_di(x.get("d")) for x in storie) if g]
     dal = (datetime.strptime(max(giorni), "%Y-%m-%d") - timedelta(days=8)).strftime("%Y-%m-%d") if giorni else ""
-    lista = [{k: x[k] for k in ("id", "t", "s", "sec", "d") if k in x} | ({"en": in_en[x["id"]]} if x["id"] in in_en else {})
+    lista = [{k: x[k] for k in ("id", "t", "s", "sec", "d", "p") if k in x} | ({"en": in_en[x["id"]]} if x["id"] in in_en else {})
              for x in sorted(storie, key=lambda x: (x.get("d") or "", x["id"]), reverse=True) if giorno_di(x.get("d")) >= dal]
     scrivi_se_cambia(os.path.join(site, "data", "settimana.json"), json.dumps({"storie": lista}, ensure_ascii=False, separators=(",", ":")) + "\n")
 

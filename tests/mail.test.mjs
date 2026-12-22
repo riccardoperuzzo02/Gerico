@@ -121,7 +121,8 @@ test("la domenica alle 9 parte una mail sola, solo a chi ha confermato, con le s
   const m = lotto[0];
   assert.ok(m.html.indexOf("/s/2026-12-16-it-manovra") < m.html.indexOf("/s/2026-12-18-ue-bilancio"));
   assert.ok(!m.html.includes("tre settimane fa"));
-  assert.ok(m.html.includes('href="https://gericonews.com/s/2026-12-16-it-manovra"'));
+  // ?da=m: chi arriva dalla mail si conta come tale, anche da Gmail nel browser
+  for (const x of [m.html, m.text]) assert.ok(x.includes("https://gericonews.com/s/2026-12-16-it-manovra?da=m"), x.slice(0, 900));
   assert.match(m.headers["List-Unsubscribe"], /^<https:\/\/gericonews\.com\/api\/mail\/via\?t=[\w-]+>$/);
   assert.equal(m.headers["List-Unsubscribe-Post"], "List-Unsubscribe=One-Click");
   assert.ok(m.text.includes("Manovra: il voto in Senato"));
@@ -174,6 +175,9 @@ test("il modulo sotto un articolo iscrive senza script e risponde con una pagina
   assert.match(r.headers.get("Content-Type"), /text\/html/);
   const t = await r.text();
   assert.ok(t.includes("Controlla la posta") && t.includes('href="/s/2026-12-18-ue-bilancio"'));
+  // l'indirizzo scritto si rilegge: un errore di battitura si vede subito, invece di aspettare una mail che non arriva
+  assert.ok(t.includes("Ti abbiamo scritto a <strong translate=\"no\">Gaia@example.com</strong>"), t.slice(-700));
+  assert.ok(!(await (await modulo(env, { email: "x@example.com<script>", l: "it", sito: "robot" })).text()).includes("<script"));
   assert.equal(inviate.length, 1);
   assert.equal(riga(env, "gaia@example.com").da, "storia");
   // una provenienza inventata non si salva
@@ -275,7 +279,7 @@ test("chi si è iscritto in inglese riceve la mail in inglese, con le storie tra
   await domenica(env);
   const [k, l] = inviate[0].corpo;
   assert.equal(k.to[0], "kate@example.com");
-  assert.ok(k.html.includes("EU: deal on the budget") && k.html.includes('href="https://gericonews.com/en/s/2026-12-18-ue-bilancio"'));
+  assert.ok(k.html.includes("EU: deal on the budget") && k.html.includes('href="https://gericonews.com/en/s/2026-12-18-ue-bilancio?da=m"') && k.html.includes('href="https://gericonews.com/?lang=en&amp;da=m"'));
   assert.ok(!k.html.includes("Manovra") && k.html.includes("20 December 2026") && k.html.includes("The week in 1 story"));
   assert.ok(l.html.includes("Ue: accordo sul bilancio") && l.html.includes("La settimana in 2 storie"));
 });
@@ -287,12 +291,19 @@ test("l'oggetto comincia dalla notizia, l'anteprima dice le altre e chi riceve l
   assert.equal(sei.subject, "Stati Uniti: i sussidi e altre 5 storie");
   // le prime parole della mail sono quelle che il telefono mostra accanto all'oggetto, prima di aprirla
   assert.match(sei.html.slice(sei.html.indexOf("<body")), /^<body[^>]*><div style="display:none[^"]*">Milano sale · La fiducia · Quattro/);
-  for (const x of [sei.html, sei.text]) assert.ok(x.includes("https://gericonews.com/archivio#mail-h"), x.slice(-300));
+  for (const x of [sei.html, sei.text]) assert.ok(x.includes("https://gericonews.com/archivio?da=m#mail-h"), x.slice(-300));
   assert.equal(mailDomenica([s("Uno"), s("Due")], "2026-12-20", via).subject, "Uno e un'altra storia");
   assert.equal(mailDomenica([s("Uno")], "2026-12-20", via).subject, "Uno");
   const en = mailDomenica([s("One"), s("Two"), s("Three")], "2026-12-20", via, "en");
   assert.equal(en.subject, "One, and 2 more stories");
-  assert.ok(en.html.includes("https://gericonews.com/en/archivio#mail-h"));
+  assert.ok(en.html.includes("https://gericonews.com/en/archivio?da=m#mail-h"));
+});
+
+test("a parità di letture la mail sceglie le notizie principali prima di quelle di un paese solo", async () => {
+  const { scegliStorie } = await import("../worker/mail.js");
+  const s = (id, d, p) => ({ id, t: id, s: "", sec: "mondo", d, ...(p ? { p } : {}) });
+  const archivio = { storie: [s("locale-nuova", "2026-12-19T09:50:00+01:00", "GB"), s("locale-letta", "2026-12-18T09:50:00+01:00", "US"), s("principale", "2026-12-16T07:20:00+01:00"), s("principale-dopo", "2026-12-17T07:20:00+01:00")] };
+  assert.deepEqual(scegliStorie(archivio, { "locale-letta": 3 }, "2026-12-20").map((x) => x.id), ["locale-letta", "principale-dopo", "principale", "locale-nuova"]);
 });
 
 test("dopo la conferma la pagina dice come non perdere la mail nello spam", async () => {

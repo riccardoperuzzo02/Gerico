@@ -71,6 +71,19 @@ test("chi apre un link girato da un lettore si conta come link condiviso", async
   assert.deepEqual(righe("SELECT storia, n FROM letture"), [{ storia: "2026-12-17-bce-tassi", n: 3 }]);
 });
 
+test("chi arriva dalla mail della domenica o dalla posta non si conta come ricerca di Google", async () => {
+  const env = nuovoEnv();
+  // Gmail nel browser dice mail.google.com: finiva tra le visite da Google
+  await apri(env, "/s/2026-12-17-bce-tassi?da=m", { ref: "https://mail.google.com/" });
+  await apri(env, "/s/2026-12-17-bce-tassi?da=m");
+  for (const ref of ["https://mail.google.com/", "android-app://com.google.android.gm/", "https://outlook.live.com/"]) await apri(env, "/s/2026-12-17-bce-tassi", { ref });
+  // le app su Android dicono il loro nome, non quello del sito
+  await apri(env, "/s/2026-12-17-bce-tassi", { ref: "android-app://org.telegram.messenger/" });
+  await apri(env, "/s/2026-12-17-bce-tassi", { ref: "android-app://com.google.android.apps.magazines/" });
+  await apri(env, "/s/2026-12-17-bce-tassi", { ref: "android-app://com.google.android.googlequicksearchbox/" });
+  assert.deepEqual(righe("SELECT fonte, n FROM provenienze ORDER BY fonte"), [{ fonte: "domenica", n: 2 }, { fonte: "google", n: 1 }, { fonte: "google-news", n: 1 }, { fonte: "posta", n: 3 }, { fonte: "telegram", n: 1 }]);
+});
+
 test("passando da una pagina di GERICO all'altra non si conta una provenienza nuova", async () => {
   const env = nuovoEnv();
   await apri(env, "/s/2026-12-17-bce-tassi", { ref: SITO + "/archivio" });
@@ -125,4 +138,16 @@ test("chi torna si conta: la pagina la chiede il service worker, che manda Sec-F
   const env = nuovoEnv();
   await apri(env, "/s/2026-12-17-bce-tassi", { altro: { "Sec-Fetch-Dest": "empty", "Sec-Fetch-Mode": "navigate" } });
   assert.deepEqual(righe("SELECT n FROM visite"), [{ n: 1 }]);
+});
+
+test("ogni provenienza che il Worker riconosce ha un nome e un gruppo nel gestionale", async () => {
+  const w = readFileSync(new URL("../worker/index.js", import.meta.url), "utf8"), a = readFileSync(new URL("../site/assets/js/admin.js", import.meta.url), "utf8");
+  const fonti = w.slice(w.indexOf("const FONTI = ["), w.indexOf("const NOSTRI"));
+  const chiavi = new Set([...fonti.matchAll(/, "([a-z-]+)"\]/g)].map((m) => m[1]).concat([...w.match(/const DA = \{([^}]+)\}/)[1].matchAll(/"([a-z]+)"/g)].map((m) => m[1]), "diretto"));
+  assert.ok(chiavi.size > 20 && chiavi.has("posta") && chiavi.has("domenica"));
+  const nomi = a.slice(a.indexOf("const FONTE = {"), a.indexOf("const GRUPPI = [")), gruppi = a.slice(a.indexOf("const GRUPPI = ["), a.indexOf("const perGruppo"));
+  for (const k of chiavi) {
+    assert.match(nomi, new RegExp(`(^|[\\s{,"])${k}"?: `), k + " senza nome");
+    assert.ok(gruppi.includes(`"${k}"`), k + " senza gruppo");
+  }
 });

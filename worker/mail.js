@@ -13,9 +13,9 @@ const MESI = {
 // i testi, tutti qui: le mail, le pagine che rispondono ai clic e il modulo
 const TESTI = {
   it: {
-    sezioni: { italia: "Italia", mondo: "Mondo", economia: "Economia", mercati: "Mercati", tecnologia: "Tecnologia" }, notizie: "Notizie", prima: "/", domenica: "Domenica",
+    sezioni: { italia: "Italia", mondo: "Mondo", economia: "Economia", mercati: "Mercati", tecnologia: "Tecnologia" }, notizie: "Notizie", prima: "/", primaMail: "/?da=m", domenica: "Domenica",
     settimana: (n) => `La settimana in ${n} ${n === 1 ? "storia" : "storie"}`, oggetto: (x, n) => x + (n > 2 ? ` e altre ${n - 1} storie` : n === 2 ? " e un'altra storia" : ""), nome: "La settimana di GERICO", tutte: "Tutte le notizie di oggi su GERICO",
-    girata: "Te l'ha girata qualcuno?", girataLink: "Iscriviti alla mail della domenica", iscriviti: "/archivio#mail-h",
+    girata: "Te l'ha girata qualcuno?", girataLink: "Iscriviti alla mail della domenica", iscriviti: "/archivio?da=m#mail-h",
     piede: "Le storie più lette della settimana su GERICO. Articoli scritti con l'intelligenza artificiale a partire dalle fonti citate.", via: "Non voglio più ricevere questa mail",
     piedeTesto: "Articoli scritti con l'intelligenza artificiale a partire dalle fonti citate.\nPer non ricevere più questa mail:",
     conferma: {
@@ -25,7 +25,7 @@ const TESTI = {
       piede: "GERICO, notizie scritte confrontando le testate. Questa mail è partita perché il tuo indirizzo è stato scritto su gericonews.com."
     },
     pagine: {
-      posta: ["Controlla la posta", "Ti abbiamo scritto per confermare l'indirizzo: apri la mail e tocca «Conferma l'iscrizione». Se non la trovi, guarda nello spam."],
+      posta: ["Controlla la posta", "Ti abbiamo scritto a {email}: apri la mail e tocca «Conferma l'iscrizione». Se non la trovi, guarda nello spam."],
       sbagliata: ["Controlla l'indirizzo", "L'email non sembra giusta: correggila qui sotto."],
       tentativi: ["Troppi tentativi", "Aspetta un minuto e riprova."],
       domani: ["Riprova domani", "Oggi le iscrizioni sono più di quelle che riusciamo a confermare. Domani funziona di nuovo."],
@@ -42,9 +42,9 @@ const TESTI = {
     bConferma: "Conferma l'iscrizione", bVia: "Non voglio più la mail", bIscriviti: "Iscriviti", campo: "La tua email", torna: "Torna alla pagina di prima", casa: "Vai alla prima pagina"
   },
   en: {
-    sezioni: { italia: "Italy", mondo: "World", economia: "Economy", mercati: "Markets", tecnologia: "Technology" }, notizie: "News", prima: "/?lang=en", domenica: "Sunday",
+    sezioni: { italia: "Italy", mondo: "World", economia: "Economy", mercati: "Markets", tecnologia: "Technology" }, notizie: "News", prima: "/?lang=en", primaMail: "/?lang=en&da=m", domenica: "Sunday",
     settimana: (n) => `The week in ${n} ${n === 1 ? "story" : "stories"}`, oggetto: (x, n) => x + (n > 2 ? `, and ${n - 1} more stories` : n === 2 ? ", and one more story" : ""), nome: "The week on GERICO", tutte: "All of today's news on GERICO",
-    girata: "Did someone forward this to you?", girataLink: "Sign up for the Sunday email", iscriviti: "/en/archivio#mail-h",
+    girata: "Did someone forward this to you?", girataLink: "Sign up for the Sunday email", iscriviti: "/en/archivio?da=m#mail-h",
     piede: "The most read stories of the week on GERICO. Articles written with artificial intelligence from the sources cited.", via: "I don't want this email any more",
     piedeTesto: "Articles written with artificial intelligence from the sources cited.\nTo stop receiving this email:",
     conferma: {
@@ -54,7 +54,7 @@ const TESTI = {
       piede: "GERICO, news written by comparing news outlets. You got this email because your address was entered on gericonews.com."
     },
     pagine: {
-      posta: ["Check your inbox", "We've written to you to confirm the address: open the email and tap “Confirm your subscription”. If you can't find it, look in your spam folder."],
+      posta: ["Check your inbox", "We've written to {email}: open the email and tap “Confirm your subscription”. If you can't find it, look in your spam folder."],
       sbagliata: ["Check the address", "The email doesn't look right: correct it below."],
       tentativi: ["Too many attempts", "Wait a minute and try again."],
       domani: ["Try again tomorrow", "Today we have more sign-ups than we can confirm. Tomorrow it will work again."],
@@ -76,13 +76,13 @@ export const linguaDi = (l) => (l === "en" ? "en" : "it");
 const E = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const giornoLeggibile = (g, l) => { const [a, m, d] = g.split("-").map(Number); return `${d} ${MESI[l][m - 1]} ${a}`; };
 
-// le storie della settimana che finisce nel giorno «oggi» (AAAA-MM-GG): prima le più lette, poi le più recenti; al
-// massimo sei. letture: {id: n}. In inglese solo le storie tradotte (en: {t, s} in data/settimana.json)
+// le storie della settimana che finisce nel giorno «oggi» (AAAA-MM-GG): prima le più lette; a parità, le notizie principali
+// prima di quelle di un paese solo (p), poi le più recenti; al massimo sei. letture: {id: n}. In inglese solo le storie tradotte (en: {t, s} in data/settimana.json)
 export function scegliStorie(archivio, letture, oggi, lingua = "it", quante = 6) {
   const dal = new Date(Date.parse(oggi + "T12:00:00Z") - 7 * 864e5).toISOString().slice(0, 10);
   const lista = ((archivio && archivio.storie) || []).filter((x) => x && /^[a-z0-9][a-z0-9-]{0,150}$/.test(String(x.id || "")) && String(x.d || "").slice(0, 10) >= dal && String(x.d || "").slice(0, 10) <= oggi);
   return lista.filter((x) => lingua === "it" || (x.en && x.en.t))
-    .sort((a, b) => (letture[b.id] || 0) - (letture[a.id] || 0) || String(b.d).localeCompare(String(a.d))).slice(0, quante)
+    .sort((a, b) => (letture[b.id] || 0) - (letture[a.id] || 0) || !!a.p - !!b.p || String(b.d).localeCompare(String(a.d))).slice(0, quante)
     .map((x) => (lingua === "it" ? x : { ...x, t: x.en.t, s: x.en.s || "" }));
 }
 
@@ -109,7 +109,8 @@ export function mailConferma(link, lingua = "it") {
 
 export function mailDomenica(storie, oggi, via, lingua = "it") {
   const L = TESTI[lingua], data = `${L.domenica} ${giornoLeggibile(oggi, lingua)}`, titolo = L.settimana(storie.length);
-  const url = (x) => `${SITO}/${lingua === "en" ? "en/" : ""}s/${x.id}`;
+  // ?da=m: il Worker conta chi arriva dalla mail (contaStatica). Gmail nel browser dice «google.com», gli altri niente
+  const url = (x) => `${SITO}/${lingua === "en" ? "en/" : ""}s/${x.id}?da=m`;
   const righe = storie.map((x, i) => `<tr><td style="padding:${i ? "20px" : "4px"} 0 20px;${i < storie.length - 1 ? "border-bottom:1px solid rgba(15,34,94,0.10);" : ""}">` +
       `<p style="margin:0 0 4px;font-size:12px;letter-spacing:0.04em;color:#5E6472;">${E(L.sezioni[x.sec] || L.notizie)}</p>` +
       `<p style="margin:0 0 6px;font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.3;font-weight:700;"><a href="${E(url(x))}" style="color:${NAVY};text-decoration:none;">${E(x.t)}</a></p>` +
@@ -117,7 +118,7 @@ export function mailDomenica(storie, oggi, via, lingua = "it") {
   const corpo = `<p style="margin:0 0 4px;font-size:13px;color:#5E6472;">${E(data)}</p>` +
     `<p style="margin:0 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:1.25;font-weight:700;color:#1F2430;">${E(titolo)}</p>` +
     `<table role="presentation" width="100%" cellpadding="0" cellspacing="0">${righe}</table>` +
-    `<p style="margin:20px 0 0;"><a href="${SITO}${L.prima}" style="color:${NAVY};font-weight:600;">${E(L.tutte)}</a></p>` +
+    `<p style="margin:20px 0 0;"><a href="${E(SITO + L.primaMail)}" style="color:${NAVY};font-weight:600;">${E(L.tutte)}</a></p>` +
     `<p style="margin:12px 0 0;font-size:14px;color:#5E6472;">${E(L.girata)} <a href="${SITO}${L.iscriviti}" style="color:${NAVY};font-weight:600;">${E(L.girataLink)}</a></p>`;
   return {
     subject: storie.length ? L.oggetto(storie[0].t, storie.length) : L.nome,
@@ -128,17 +129,18 @@ export function mailDomenica(storie, oggi, via, lingua = "it") {
 
 // la pagina che si apre dopo un clic in una mail o dopo il modulo senza script. quale: una voce di TESTI.pagine. Con `url`
 // c'è un pulsante: l'azione la fa lui, non l'apertura del link, perché i filtri della posta aziendale aprono da soli i link
-// delle mail. Con `modulo` ({email, da}) c'è di nuovo il campo, per correggere. torna: l'indirizzo della pagina di prima
-export function pagina(quale, lingua = "it", { stato = 200, url = "", etichetta = "", modulo = null, torna = "" } = {}) {
+// delle mail. Con `modulo` ({email, da}) c'è di nuovo il campo, per correggere. torna: l'indirizzo della pagina di prima. email: quella
+// appena scritta, da rileggere
+export function pagina(quale, lingua = "it", { stato = 200, url = "", etichetta = "", modulo = null, torna = "", email = "" } = {}) {
   const L = TESTI[lingua], [titolo, testo] = L.pagine[quale];
   const html = `<!doctype html><html lang="${lingua}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">` +
     `<title>${E(titolo)} · GERICO</title><style>*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#F3F5F9;color:#1F2430;font:17px/1.5 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}` +
     `main{width:calc(100% - 32px);max-width:30rem;margin:24px 0;padding:28px;background:#FFF;border:1px solid rgb(15 34 94 / 0.12);border-radius:10px}b{display:block;font:700 26px Georgia,serif;color:${NAVY};letter-spacing:-.018em;margin-bottom:16px}` +
-    `h1{font:700 22px/1.3 Georgia,serif;margin:0 0 8px}p{margin:0 0 16px}p:last-child{margin:0}a{color:${NAVY};font-weight:600}label{display:block;margin:0 0 6px;font-weight:600}` +
+    `h1{font:700 22px/1.3 Georgia,serif;margin:0 0 8px}p{margin:0 0 16px;overflow-wrap:anywhere}p:last-child{margin:0}a{color:${NAVY};font-weight:600}label{display:block;margin:0 0 6px;font-weight:600}` +
     `input[type=email]{width:100%;height:48px;margin:0 0 12px;padding:0 14px;border:1px solid rgb(15 34 94 / 0.3);border-radius:8px;background:#FFF;color:inherit;font:inherit}` +
     `button{min-height:48px;padding:0 20px;border:0;border-radius:8px;background:${NAVY};color:#FFF;font:700 16px/1 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;cursor:pointer}form{margin:0 0 20px}:focus-visible{outline:2px solid ${NAVY};outline-offset:2px}` +
     `@media (prefers-color-scheme:dark){body{background:#0A1428;color:#E6E9F0}main{background:#14203A;border-color:rgb(255 255 255 / 0.12)}b,a{color:#C9D6F2}input[type=email]{background:#0A1428;border-color:rgb(255 255 255 / 0.3)}button{background:#C9D6F2;color:#0A1428}:focus-visible{outline-color:#C9D6F2}}</style></head>` +
-    `<body><main><b translate="no">Gerico.</b><h1>${E(titolo)}</h1><p>${E(testo)}</p>` +
+    `<body><main><b translate="no">Gerico.</b><h1>${E(titolo)}</h1><p>${E(testo).replace("{email}", () => `<strong translate="no">${E(email)}</strong>`)}</p>` +
     (url ? `<form method="post" action="${E(url)}"><button type="submit">${E(L[etichetta])}</button></form>` : "") +
     (modulo ? `<form method="post" action="/api/mail/iscrivi"><input type="hidden" name="l" value="${lingua}"><input type="hidden" name="da" value="${E(modulo.da)}">` +
       `<label for="e">${E(L.campo)}</label><input id="e" name="email" type="email" required maxlength="160" autocomplete="email" value="${E(modulo.email)}"><button type="submit">${E(L.bIscriviti)}</button></form>` : "") +

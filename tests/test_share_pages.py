@@ -605,6 +605,13 @@ def test_le_storie_della_settimana_per_la_mail(sito):
     assert x["2026-12-07-ua-cremlino"]["en"]["t"] == EN[TITOLO_CORTO] or x["2026-12-07-ua-cremlino"]["en"]["t"]
     assert x["2026-12-07-ua-cremlino"]["s"] and x["2026-12-07-ua-cremlino"]["en"]["s"]
     assert "en" not in x["2026-12-07-it-senza-traduzione"]
+    # le storie di un paese solo si riconoscono: a parità di letture nella mail vengono dopo le principali
+    ed = json.loads(leggi(sito / "data" / "edition.json"))
+    [s for s in ed["stories"] if s["id"] == "2026-12-07-ua-cremlino"][0].update(scope="paese", country="GB")
+    (sito / "data" / "edition.json").write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
+    share_pages.main(str(sito))
+    y = {s["id"]: s for s in json.loads(leggi(sito / "data" / "settimana.json"))["storie"]}
+    assert y["2026-12-07-ua-cremlino"]["p"] == "GB" and "p" not in y["2026-12-07-it-senza-traduzione"]
     # solo gli ultimi giorni: il file resta piccolo anche quando l'archivio cresce
     arch = json.loads(leggi(sito / "data" / "archivio.json"))
     arch["storie"].append({"id": "2026-10-01-vecchia", "t": "Una storia di ottobre", "s": "Vecchia.", "sec": "mondo", "d": "2026-10-01T08:00:00+02:00", "u": "2026-10-01T08:00:00+02:00"})

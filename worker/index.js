@@ -464,6 +464,9 @@ const STORIA = /^[a-z0-9][a-z0-9-]{0,150}$/;
 // da dove arriva una visita: il nome del sito di provenienza (solo quello, mai l'indirizzo intero), raggruppato. «diretto»:
 // senza provenienza (indirizzo scritto, preferiti, app che non la dicono, come WhatsApp)
 const FONTI = [
+  // la posta letta nel browser o nell'app di Gmail, prima di Google; e le app che su Android dicono il loro nome
+  [/(^|\.)(mail\.google\.com|mail\.yahoo\.com|outlook\.(live|office|office365)\.com)$|^com\.google\.android\.gm$/, "posta"],
+  [/^com\.google\.android\.apps\.magazines$/, "google-news"], [/^org\.telegram\./, "telegram"], [/^com\.linkedin\.android$/, "linkedin"],
   // gli assistenti prima dei motori dello stesso gruppo: gemini.google.com non è la ricerca di Google
   [/(^|\.)gemini\.google\.com$/, "gemini"], [/(^|\.)copilot\.microsoft\.com$/, "copilot"], [/(^|\.)search\.brave\.com$/, "brave"],
   [/(^|\.)news\.google\./, "google-news"], [/(^|\.)google\./, "google"], [/(^|\.)bing\.com$/, "bing"], [/(^|\.)duckduckgo\.com$/, "duckduckgo"],
@@ -474,9 +477,13 @@ const FONTI = [
 ];
 // i due indirizzi di GERICO sono lo stesso sito: chi passa dall'uno all'altro non arriva da nessuna parte
 const NOSTRI = /^(gericonews\.com|gerico\.financialnews\.workers\.dev)$/;
+// ?da= nei link che escono da GERICO: i pulsanti «Condividi» (WhatsApp e Telegram non dicono da dove si arriva) e la mail
+// della domenica (Gmail nel browser sembra Google)
+const DA = { c: "condiviso", m: "domenica" };
 const fonteDi = (r) => {
   const h = String(r || "").toLowerCase().replace(/^www\./, "");
   if (!h) return "diretto";
+  if (h === DA.m || h === DA.c) return h; // le pagine con lo script leggono ?da= da sole
   if (NOSTRI.test(h)) return "";
   if (!/^[a-z0-9.-]{1,80}$/.test(h) || !h.includes(".")) return "";
   for (const [re, k] of FONTI) if (re.test(h)) return k;
@@ -582,10 +589,9 @@ async function contaStatica(request, env, ctx, pagina, m) {
   if ((dest !== "document" && dest !== "empty") || h.get("Sec-Fetch-Mode") !== "navigate" || !h.get("Accept-Language")) return;
   const c = contesto(request, env, ctx);
   await prepara(c.db);
-  // ?da=c è nei link dei pulsanti «Condividi»: WhatsApp e Telegram non dicono da dove si arriva
-  let fonte = new URL(request.url).searchParams.get("da") === "c" ? "condiviso" : "diretto";
+  let fonte = DA[new URL(request.url).searchParams.get("da")] || "diretto";
   const ref = request.headers.get("Referer");
-  if (ref) { try { fonte = fonteDi(new URL(ref).hostname); } catch (e) { fonte = ""; } }
+  if (ref && fonte !== DA.m) { try { fonte = fonteDi(new URL(ref).hostname); } catch (e) { fonte = ""; } }
   // il paese no: la privacy promette quello scelto nel sito, non quello della connessione, e qui non c'è una scelta
   await conta(c, {
     p: pagina, paese: "XX", lingua: m[1] ? "en" : "it",
@@ -853,7 +859,7 @@ async function mailIscrivi(c) {
   try { const u = new URL(c.request.headers.get("Referer") || ""); if (u.origin === c.origine && /^\/[a-z0-9]/i.test(u.pathname) && !/^\/(api|admin)/.test(u.pathname)) torna = u.pathname; } catch (e) { /* niente */ }
   try {
     if (!b.sito) await chiediMail(c, b); // il campo nascosto lo riempiono solo i robot: stessa risposta, nessuna mail
-    return paginaMail("posta", lingua, { torna });
+    return paginaMail("posta", lingua, { torna, email: pulisci(b.email || "").slice(0, 160) });
   } catch (e) {
     if (!(e instanceof Fallito)) throw e;
     if (e.codice === "email") return paginaMail("sbagliata", lingua, { stato: 400, torna, modulo: { email: pulisci(b.email || "").slice(0, 160), da: MAIL_DA.has(b.da) ? b.da : "" } });

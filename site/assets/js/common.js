@@ -612,16 +612,19 @@
       b.addEventListener("click", () => { clearTimeout(t._h); t.classList.remove("on"); azione.fn(); });
       t.appendChild(b);
     }
+    // un foglio aperto (menu, account, prime domande) copre tutto il resto della pagina, qualunque sia lo z-index: l'avviso va
+    // nello stesso livello, per ultimo
+    if (t.showPopover) { t.popover = "manual"; if (t.matches(":popover-open")) t.hidePopover(); t.showPopover(); }
     requestAnimationFrame(() => t.classList.add("on"));
     clearTimeout(t._h);
-    t._h = setTimeout(() => t.classList.remove("on"), azione && azione.fn ? 6000 : 2200);
+    t._h = setTimeout(() => t.classList.remove("on"), azione && azione.fn ? 6000 : Math.max(2200, msg.length * 60));
   };
 
   // ---------- temi seguiti ----------
   // restano nel browser (gerico.follows); ogni cambio lo sanno la pagina e il menu (evento gerico:follows)
   G.follows = () => { const f = G.ls.get("gerico.follows", []); return Array.isArray(f) ? f.filter((x, i) => typeof x === "string" && x && f.indexOf(x) === i) : []; };
   // `nome`, se c'è, è come il tema si chiama sulla pagina (un tema caldo nel sito in inglese)
-  G.toggleFollow = (t, nome) => {
+  G.toggleFollow = (t, nome, zitto) => {
     const f = G.follows(), k = String(t).toLowerCase();
     // «iran» e «Iran» sono lo stesso tema
     const i = f.findIndex((x) => x.toLowerCase() === k), on = i < 0;
@@ -636,7 +639,7 @@
       G.toast(G.L("Segui di nuovo «", "Following “") + (nome || G.tn(f[i])) + G.L("»", "” again"));
       document.dispatchEvent(new CustomEvent("gerico:follows", { detail: { tag: f[i], on: true, annullato: true } }));
     } };
-    G.toast(on ? G.L("Ora segui «", "Now following “") + (nome || G.tn(t)) + (location.hash === "#seguiti" ? G.L("»", "”") : G.L("»: lo trovi nei Seguiti", "”: find it in Following")) : G.L("Non segui più «", "No longer following “") + (nome || G.tn(f[i])) + G.L("»", "”"), annulla);
+    if (!zitto) G.toast(on ? G.L("Ora segui «", "Now following “") + (nome || G.tn(t)) + (location.hash === "#seguiti" ? G.L("»", "”") : G.L("»: lo trovi nei Seguiti", "”: find it in Following")) : G.L("Non segui più «", "No longer following “") + (nome || G.tn(f[i])) + G.L("»", "”"), annulla);
     document.dispatchEvent(new CustomEvent("gerico:follows", { detail: { tag: t, on } }));
     return n;
   };
@@ -1882,7 +1885,7 @@
       const close = () => {
         if (!menu.open || menu.classList.contains("closing")) return;
         btn.setAttribute("aria-expanded", "false");
-        const done = () => { menu.classList.remove("closing"); menu.close(); document.documentElement.classList.remove("menu-open"); btn.focus({ preventScroll: true }); };
+        const done = () => { menu.classList.remove("closing"); menu.close(); if (!document.querySelector("dialog[open]")) document.documentElement.classList.remove("menu-open"); btn.focus({ preventScroll: true }); };
         menu.classList.add("closing");
         const anims = G.reduced() || !menu.getAnimations ? [] : menu.getAnimations();
         if (!anims.length) return done();
@@ -2652,7 +2655,7 @@
     // un tocco su una risposta: subito nel browser (e nell'account), con l'effetto sulla pagina
     const tocca = (b) => {
       if (b.dataset.tema) {
-        G.toggleFollow(b.dataset.tema, b.dataset.nome);
+        G.toggleFollow(b.dataset.tema, b.dataset.nome, true); // la scelta si vede già sul pulsante
         b.setAttribute("aria-pressed", String(G.follows().includes(b.dataset.tema)));
         return;
       }
@@ -2838,6 +2841,9 @@
     };
 
     // ---------- passkey ----------
+    // senza la conferma l'iscrizione alla mail non vale: l'indirizzo si rilegge, così un errore di battitura si vede subito
+    const scritto = (a) => L("Ti abbiamo scritto a ", "We've written to ") + a + L(": apri la mail e tocca «Conferma l'iscrizione». Se non la trovi, guarda nello spam.", ": open the email and tap “Confirm your subscription”. If you can't find it, look in your spam folder.");
+    let chiesta = "";
     // mail: chi crea l'account ha spuntato anche la mail della domenica (arriva comunque la richiesta di conferma)
     const iscriviti = async (nome, email, mail) => {
       const o = await api("registra/opzioni", { nome, email });
@@ -2850,10 +2856,11 @@
       });
       entrato(d.utente);
       if (mail && email) {
+        chiesta = email;
         api("mail/iscrivi", { email, l: G.en ? "en" : "it", da: "account" }).then(() => {
           G.ls.set("gerico.mailFatta", true);
           G.toast(L("Controlla la posta: ti abbiamo scritto per confermare la mail della domenica.", "Check your inbox: we've sent you a link to confirm the Sunday email."));
-        }, () => { /* l'account c'è comunque: la mail si può chiedere da ogni storia */ });
+        }, () => { chiesta = ""; /* l'account c'è comunque: la mail si può chiedere da ogni storia */ });
       }
       return d.utente;
     };
@@ -3033,6 +3040,8 @@
       const fatto = (u) => {
         entrato_ = true;
         if (opt && opt.poi) opt.poi(u);
+        const menuAperto = document.querySelector("#menu[open] [data-close]");
+        if (menuAperto) menuAperto.click(); // «Inizia a leggere» porta alle notizie, non di nuovo al menu
         // chi non ha ancora risposto alle domande le trova adesso, a tutto schermo
         if (!(opt && opt.senzaDomande) && !G.interessi.pulito(G.interessi.leggi()).fatto) { f.chiudi("ok"); G.interessi.dopoIscrizione(u); return; }
         d.querySelector(".conto-in").innerHTML = '<p class="conto-ok">' + L("Fatto, ", "Done, ") + G.esc(u.nome) + L(": sei dentro.", ": you're in.") + "</p>" +
@@ -3230,6 +3239,8 @@
           sessionStorage.setItem("gerico.arrivo", "1");
           let r = "";
           try { const u = new URL(document.referrer); r = u.origin === location.origin ? null : u.hostname; } catch (e) { r = ""; }
+          const da = new URLSearchParams(location.search).get("da"); // nei link che escono da GERICO (worker/index.js, DA)
+          if (r !== null && da === "m") r = "domenica"; else if (r === "" && da === "c") r = "condiviso";
           if (r !== null) dati.r = r;
         }
       } catch (e) { /* niente */ }
@@ -3325,7 +3336,7 @@
         btn.disabled = true;
         try {
           await api("mail/iscrivi", { email, l: G.en ? "en" : "it", da: storia ? "storia" : "prima" });
-          nota.textContent = L("Controlla la posta: ti abbiamo scritto per confermare. Se non trovi la mail, guarda nello spam.", "Check your inbox: we've sent you a confirmation link. If you can't find it, look in your spam folder.");
+          nota.textContent = L("Controlla la posta. ", "Check your inbox. ") + scritto(email);
           G.ls.set("gerico.mailFatta", true);
           form.reset();
         } catch (e) {
@@ -3350,7 +3361,7 @@
     };
 
     return {
-      api, spiega, accedi, iscriviti, campi, spuntaMail, esci, cancella, apri, menu, pagina, mail, foglio, passkeyOk,
+      api, spiega, accedi, iscriviti, campi, spuntaMail, daConfermare: () => chiesta && scritto(chiesta), esci, cancella, apri, menu, pagina, mail, foglio, passkeyOk,
       entrato: () => !!G.ls.get(K, null),
       rimandata: () => { const p = G.ls.get(PROP, {}) || {}; G.ls.set(PROP, { ultima: Date.now(), no: (p.no || 0) + 1 }); },
       io: chiedi,
@@ -3719,7 +3730,8 @@
       benvenuto: { t: () => L("Benvenuto su GERICO", "Welcome to GERICO"), s: () => L("Le notizie del giorno, scritte su tutte le fonti. Poche domande per mettere prima quello che ti interessa: tocca le risposte, o salta.", "The day's news, written from all the sources. A few questions to put what interests you first: tap the answers, or skip."), marchio: true },
       paese: { t: () => L("Da dove leggi?", "Where do you read from?"), s: () => L("In prima pagina trovi la scheda del tuo paese, con le sue notizie. La lingua segue il paese: italiano per l'Italia, inglese per gli altri.", "The front page has a tab for your country, with its news. The language follows the country: Italian for Italy, English for the others."), c: paesi },
       account: { t: () => L("Un account, se vuoi", "An account, if you like"), s: () => L("Le tue scelte valgono su ogni dispositivo. Per leggere non serve.", "Your choices work on every device. You don't need one to read."), c: account },
-      fine: { t: () => L("Tutto pronto", "All set"), s: () => L("GERICO adesso mette prima quello che ti interessa. Lo cambi quando vuoi dal menu, in «I tuoi interessi».", "GERICO now puts what interests you first. Change it whenever you like from the menu, under “Your interests”.") }
+      fine: { t: () => L("Tutto pronto", "All set"), s: () => L("GERICO adesso mette prima quello che ti interessa. Lo cambi quando vuoi dal menu, in «I tuoi interessi».", "GERICO now puts what interests you first. Change it whenever you like from the menu, under “Your interests”."),
+        c: () => { const m = C.daConfermare(); return m ? '<p class="pc-posta"><b>' + L("Controlla la posta", "Check your inbox") + "</b>" + G.esc(m) + "</p>" : ""; } }
     };
     I.domande.forEach((q) => { PASSI[q.k] = { t: q.t, s: q.s, q }; });
     const ordine = (modo) => {

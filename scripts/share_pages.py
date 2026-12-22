@@ -520,6 +520,13 @@ def nome_mese(m):
     return f"{MESI[int(m[5:7]) - 1].capitalize()} {m[:4]}"
 
 
+def titolo_intero(t):
+    """il titolo in HTML, come G.hl in common.js: le parole corte con il trattino («Mar-a-Lago», «F-16») e il giorno con il suo
+    mese («19 marzo») non si spezzano a fine riga"""
+    t = re.sub(r"[A-Za-zÀ-ÿ0-9]+(?:-[A-Za-zÀ-ÿ0-9]+)+", lambda m: f'<span class="nb">{m.group(0)}</span>' if len(m.group(0)) <= 10 else m.group(0), E(t))
+    return re.sub(r"(\d{1,2}) (?=(?:" + "|".join(MESI + MONTHS) + r")\b)", r"\1&nbsp;", t)
+
+
 def briciola(s, temi, base):
     """il passaggio tra la prima pagina e la storia, nel percorso che Google mostra sopra il risultato («GERICO › Ucraina»):
     la pagina del primo tema della storia, altrimenti l'archivio del suo mese"""
@@ -616,7 +623,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
     passi = [("GERICO", base + "/")] + ([passo] if passo else []) + [(titolo, url)]
     bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(passi)]}
     jsonld = {"@context": "https://schema.org", "@graph": [ld, bc]}
-    return PAGINA.format(lang=lingua, locale=L["locale"], title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), title_full=re.sub(r"[A-Za-zÀ-ÿ0-9]+(?:-[A-Za-zÀ-ÿ0-9]+)+", lambda m: f'<span class="nb">{m.group(0)}</span>' if len(m.group(0)) <= 10 else m.group(0), E(titolo)),
+    return PAGINA.format(lang=lingua, locale=L["locale"], title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), title_full=titolo_intero(titolo),
                          desc=E(descrizione(s.get("summary"))), og_desc=E(short(s.get("summary"))), summary=E(" ".join(str(s.get("summary") or "").split())),
                          url=url, alternative=alternative(base, sid) if traduzione else "", id=sid, image=E(immagine),
                          image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',

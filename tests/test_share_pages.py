@@ -648,6 +648,12 @@ def test_le_storie_uscite_dall_edizione_si_correggono_dal_file_delle_correzioni(
         assert voce["t"] == "Trump firma i fondi" and voce["s"] == "Il governatore Bianchi approva."
 
 
+def test_il_titolo_non_si_spezza_dentro_le_parole_e_le_date():
+    f = share_pages.titolo_intero
+    assert f("Trump a Mar-a-Lago il 19 marzo") == 'Trump a <span class="nb">Mar-a-Lago</span> il 19&nbsp;marzo'
+    assert f("Sassonia-Anhalt, l'F-16 & 3 morti") == 'Sassonia-Anhalt, l&#x27;<span class="nb">F-16</span> &amp; 3 morti'
+
+
 def test_una_grafia_sola_per_nome_senza_toccare_indirizzi_e_testate():
     g = share_pages.grafie
     assert g('<p>Droni su Kyiv, dicono gli houthi a Hodeidah.</p>') == '<p>Droni su Kiev, dicono gli Houthi a Hodeida.</p>'

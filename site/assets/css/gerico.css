@@ -2564,13 +2564,11 @@ html.nuova .menu { border-radius: 16px 16px 0 0; }
 @media (min-width: 760px) { html.nuova .menu { border-radius: 12px; } }
 
 /* ---------- numeri d'ordine (11 novembre): 01, 02, 03 dove c'è una sequenza, lo stesso segno in tutto il sito ---------- */
-html.nuova .altre-n, html.nuova .pc-n, html.nuova .prose h2::before {
+html.nuova .altre-n, html.nuova .pc-n {
   font-family: var(--sans); font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; font-variant-numeric: tabular-nums; color: var(--muted);
 }
 html.nuova .pc-n { margin: 0 0 14px; }
-html.nuova .prose { counter-reset: capitolo; }
-html.nuova .prose h2 { counter-increment: capitolo; margin-top: 40px; padding-top: 16px; border-top: 2px solid var(--ink); }
-html.nuova .prose h2::before { content: counter(capitolo, decimal-leading-zero); display: block; margin-bottom: 6px; }
+html.nuova .prose h2 { margin-top: 40px; padding-top: 16px; border-top: 2px solid var(--ink); }
 /* in fondo alla storia: altre notizie, numerate */
 html.nuova .altre { margin-top: 34px; }
 .altre-l { margin: 6px 0 0; padding: 0; list-style: none; }
@@ -3397,7 +3395,7 @@ body.term .art-fonti-l { color: var(--t-ink); }
   transition: background-color var(--t-2, 160ms) var(--ease, ease), transform var(--t-2, 160ms) var(--ease, ease);
 }
 .pz-k { font-family: var(--sans); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent, #0F225E); }
-.pz-t { font-family: var(--serif, Georgia, serif); font-size: 1.375rem; font-weight: 600; line-height: 1.22; letter-spacing: -0.005em; }
+.pz-t { font-family: var(--serif, Georgia, serif); font-size: 1.375rem; font-weight: 600; line-height: 1.22; letter-spacing: -0.005em; text-wrap: balance; }
 .pz-s { font-family: var(--serif, Georgia, serif); font-size: 1rem; line-height: 1.45; color: var(--muted); }
 .pz-m { margin-top: 2px; font-family: var(--sans); font-size: 0.75rem; color: var(--muted); }
 @media (hover: hover) { .pz-card:hover { background: var(--fill); } .pz-card:hover .pz-t { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 4px; } }

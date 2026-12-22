@@ -2,6 +2,9 @@
 G.page("info", async function () {
   "use strict";
   G.initPrefs();
+  // i titoli da seguire si spiegano solo quando la sezione c'è
+  const tit = document.querySelectorAll("[data-titoli]");
+  if (tit.length) G.load("titoli").then((d) => { if (G.titoliFresh(d)) tit.forEach((el) => { el.hidden = false; }); }).catch(() => { /* niente */ });
   const out = document.querySelectorAll("[data-outlets]"), qual = document.querySelectorAll("[data-quality]");
   if (!out.length && !qual.length) return;
   const ed = await G.load("edition");

@@ -369,13 +369,13 @@
       .formatToParts(new Date()).forEach((x) => { p[x.type] = x.value; });
     return { wd: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday), min: (Number(p.hour) % 24) * 60 + Number(p.minute), hm: (p.hour % 24).toString().padStart(2, "0") + ":" + p.minute };
   };
-  // il sito si aggiorna verso le 7:30 e le 13:30 (notizie e mercati) e verso le 18:20 nei giorni feriali (solo i mercati):
+  // il sito si aggiorna verso le 7:30 e le 13:30 (notizie e mercati) e verso le 19 nei giorni feriali (solo le chiusure delle Borse):
   // ogni giro pubblica da solo appena ha finito.
   // newsOnly: il prossimo aggiornamento delle notizie
   G.nextUpdate = (newsOnly) => {
     const now = G.romeNow();
     const names = G.en ? ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] : ["domenica", "lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato"];
-    const slots = (d) => (newsOnly || d === 0 || d === 6 ? [450, 810] : [450, 810, 1100]);
+    const slots = (d) => (newsOnly || d === 0 || d === 6 ? [450, 810] : [450, 810, 1140]);
     for (let k = 0; k < 8; k++) {
       const d = (now.wd + k) % 7;
       for (const m of slots(d)) {
@@ -530,8 +530,10 @@
     const cut = t.lastIndexOf(" ", 78);
     return t.slice(0, cut > 40 ? cut : 78).replace(/[,:]$/, "") + "…";
   };
-  // il titolo in HTML: le parole corte con il trattino non si spezzano a fine riga («Mar-» e a capo «a-Lago», «F-» e «16»)
-  G.hl = (s) => G.esc(G.headline(s)).replace(/[A-Za-zÀ-ÿ0-9]+(?:-[A-Za-zÀ-ÿ0-9]+)+/g, (x) => (x.length <= 10 ? '<span class="nb">' + x + "</span>" : x));
+  // il titolo in HTML: le parole corte con il trattino («Mar-a-Lago», «F-16») e il giorno con il suo mese («19 marzo») non si
+  // spezzano a fine riga
+  const MESE = /(\d{1,2}) (?=(?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|January|February|March|April|May|June|July|August|September|October|November|December)\b)/g;
+  G.hl = (s) => G.esc(G.headline(s)).replace(/[A-Za-zÀ-ÿ0-9]+(?:-[A-Za-zÀ-ÿ0-9]+)+/g, (x) => (x.length <= 10 ? '<span class="nb">' + x + "</span>" : x)).replace(MESE, "$1&nbsp;");
   // una novità vera: c'è un testo di novità che non è la prima notizia e la storia ha almeno due passaggi
   G.realChange = (s) => !!s.change && !/^prima notizia/i.test(s.change.trim()) && (s.history || []).length >= 2;
   // «Aggiornata alle 13:10» solo se la storia è cambiata dopo il primo giro del giorno

@@ -22,7 +22,7 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="assets/fonts/atkinson-next-zero-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/gerico.css?v=20261222-3">
+<link rel="stylesheet" href="assets/css/gerico.css?v=20261222-4">
 <script>try{var l=/[?&]lang=(en|it)\b/.exec(location.search);l=l?l[1]:JSON.parse(localStorage.getItem("gerico.lang"));if(l==="en")document.documentElement.lang="en"}catch(e){}try{var t=JSON.parse(localStorage.getItem("gerico.theme"));if(t)document.documentElement.setAttribute("data-theme",t);var s=JSON.parse(localStorage.getItem("gerico.size"));if(s)document.documentElement.classList.add("size-"+s);if(!sessionStorage.getItem("gerico.intro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("intro-run")}catch(e){}</script>
 </head>
 <body>
@@ -56,13 +56,14 @@
 
 <h2>Le regole</h2>
 <ul>
-<li>Ogni numero, dato o dichiarazione ha la sua fonte nel testo: il governo, l'agenzia, l'istituto o la testata che lo riporta.</li>
+<li>Ogni numero, dato o dichiarazione ha nel testo chi lo dice: il governo, l'istituto, l'azienda, la persona. La testata da cui l'abbiamo letto sta in fondo all'articolo, tra le fonti.</li>
+<li>Una notizia diventa un articolo quando ci sono abbastanza fonti: di norma tre testate indipendenti, o due e la fonte ufficiale. Le altre stanno nelle brevi.</li>
 <li>I fatti in apertura sono confermati da almeno due fonti indipendenti. Due giornali che riprendono la stessa agenzia contano come una fonte sola.</li>
 <li>Un fatto con una sola fonte si scrive come tale («secondo...»), mai come certo.</li>
 <li>Quando le parti danno versioni o numeri diversi, l'articolo li riporta tutti, ciascuno con chi lo dà.</li>
 <li>Le fonti vengono da aree diverse: per una notizia dal Medio Oriente anche testate israeliane e arabe, per l'Ucraina anche quelle ucraine.</li>
 <li>Nell'articolo non ci sono opinioni. Quello che ancora non si sa sta a parte, in «Cosa non si sa ancora».</li>
-<li>Un errore si corregge nell'articolo, e la correzione resta scritta tra gli aggiornamenti della notizia.</li>
+<li>Un errore si corregge nell'articolo, e la correzione resta scritta sotto il testo, con la data.</li>
 </ul>
 
 <h2>Il parere di GERICO</h2>
@@ -77,8 +78,11 @@
 <ul>
 <li>Ogni mattina verso le 7:30: notizie, brevi, mercati e agenda del giorno.</li>
 <li>Ogni giorno verso le 13:30: le novità della mattina, le brevi nuove e i dati di metà giornata.</li>
-<li>Nei giorni feriali verso le 18:20: le chiusure delle Borse europee.</li>
-<li>Nei giorni feriali quattro volte, il sabato una: prezzi e grafici, serie economiche, tono delle notizie, calendario di Forex Factory, trimestrali e cedole nel Terminal.</li>
+<li>Ogni mattina verso le 10: gli articoli dai paesi, per chi ha scelto Stati Uniti, Regno Unito, Francia, Germania o Spagna.</li>
+<li>Nei giorni feriali verso le 19: le chiusure delle Borse europee.</li>
+<li>Nei giorni feriali ogni mezz'ora, dalle 7 alle 23: i prezzi.</li>
+<li>Nei giorni feriali quattro volte, il sabato una: serie economiche, tono delle notizie, calendario di Forex Factory, trimestrali e cedole nel Terminal.</li>
+<li>La domenica mattina, per chi si iscrive: una mail con le storie più lette della settimana.</li>
 <li>Una volta al mese: i pesi della mappa del Terminal.</li>
 </ul>
 <p>Le brevi sono notizie da una sola fonte, con il link all'articolo: servono a sapere cos'altro è successo. GERICO non le ha ancora verificate su altre fonti.</p>
@@ -91,8 +95,8 @@
 <p>GERICO si può installare come un'app: sul telefono dal menu, con «Installa GERICO», o su iPhone dalla condivisione con «Aggiungi alla schermata Home». Le pagine e le storie già aperte si rileggono anche senza connessione.</p>
 
 <h2>Il Terminal</h2>
-<p>La mappa del Terminal mostra le principali Borse del mondo. L'area di ogni quadrato è il peso del Paese nell'indice mondiale MSCI ACWI (nella vista Europa, nell'indice MSCI Europe); il colore è la variazione dell'ultima seduta dell'indice principale di quel Paese. Le variazioni arrivano dagli stessi articoli datati usati per i mercati: quando un dato non è verificato, il quadrato resta grigio.</p>
-<p>Toccando di nuovo una Borsa, o il tasto sotto la mappa, si entra nel suo indice: un quadrato per ogni titolo, grande quanto pesa e colorato come va nella seduta; sotto, quanti titoli salgono e quanti scendono, quali hanno spinto o frenato di più l'indice e l'elenco completo. L'elenco dei titoli arriva da Wikipedia e si aggiorna ogni quattro settimane; prezzi e flottante (le azioni che si scambiano davvero) da Yahoo Finance, quattro volte al giorno. Il peso è una stima di GERICO: il valore in Borsa del flottante di ogni titolo sul totale, con il tetto per titolo dove l'indice ne ha uno (AEX, CAC 40, FTSE MIB, SMI). Gli indici ufficiali contano il flottante a modo loro, quindi i pesi veri possono essere un po' diversi. Il Nikkei 225 pesa i titoli in base al prezzo, con dei fattori di correzione che qui non ci sono: lì la grandezza dei quadrati è il valore in Borsa, e la pagina lo dice. Per Corea del Sud, Taiwan e Brasile ci sono una trentina dei titoli più grandi, non tutti. La Cina non c'è: per le azioni cinesi il flottante dei dati gratuiti comprende le quote dello Stato, e banche e petrolio risulterebbero molto più pesanti che nell'indice vero.</p>
+<p>La mappa del Terminal mostra le principali Borse del mondo. L'area di ogni quadrato è il peso del Paese nell'indice mondiale MSCI ACWI (nella vista Europa, nell'indice MSCI Europe); il colore è la variazione dell'ultima seduta dell'indice principale di quel Paese. Le variazioni arrivano da Yahoo Finance: quando un dato manca, il quadrato resta grigio.</p>
+<p>Toccando di nuovo una Borsa, o il tasto sotto la mappa, si entra nel suo indice: un quadrato per ogni titolo, grande quanto pesa e colorato come va nella seduta; sotto, quanti titoli salgono e quanti scendono, quali hanno spinto o frenato di più l'indice e l'elenco completo. L'elenco dei titoli arriva da Wikipedia e si aggiorna ogni quattro settimane; prezzi e flottante (le azioni che si scambiano davvero) da Yahoo Finance, più volte al giorno. Il peso è una stima di GERICO: il valore in Borsa del flottante di ogni titolo sul totale, con il tetto per titolo dove l'indice ne ha uno (AEX, CAC 40, FTSE MIB, SMI). Gli indici ufficiali contano il flottante a modo loro, quindi i pesi veri possono essere un po' diversi. Il Nikkei 225 pesa i titoli in base al prezzo, con dei fattori di correzione che qui non ci sono: lì la grandezza dei quadrati è il valore in Borsa, e la pagina lo dice. Per Corea del Sud, Taiwan e Brasile ci sono una trentina dei titoli più grandi, non tutti. La Cina non c'è: per le azioni cinesi il flottante dei dati gratuiti comprende le quote dello Stato, e banche e petrolio risulterebbero molto più pesanti che nell'indice vero.</p>
 <p>I prezzi in diretta, nel nastro in cima al Terminal, arrivano dal widget gratuito di TradingView e hanno un ritardo diverso per ogni mercato.</p>
 <p>Gli altri pannelli del Terminal li prepara un programma che gira sui server di GitHub, non nel tuo browser: la pagina legge solo i file di GERICO.</p>
 <ul>
@@ -104,6 +108,7 @@
 <li><strong>Documenti SEC</strong>: le comunicazioni ufficiali (8-K, 10-Q, 10-K) di un gruppo di grandi società Usa, dalla banca dati EDGAR. Il pannello compare solo quando la SEC risponde ai server di GitHub.</li>
 </ul>
 
+<div data-titoli hidden>
 <h2 id="titoli">Titoli da seguire</h2>
 <p>Nei giorni feriali GERICO indica da zero a cinque titoli che hanno un motivo concreto per salire nelle sedute successive. La sezione compare in prima pagina e nel Terminal nei giorni in cui è stata preparata. Si fa in due passi.</p>
 <p>Il primo passo guarda i prezzi. Un programma scorre circa 190 titoli molto scambiati (Ftse Mib, Euro Stoxx 50 e i cento titoli principali di Wall Street) e cerca alcuni segnali di brevissimo periodo: la chiusura sopra il massimo delle venti sedute prima, con volumi alti; un salto in apertura che tiene nei giorni dopo; un andamento migliore del proprio indice nelle ultime venti sedute; un calo di pochi giorni dentro un trend al rialzo. Sono segnali noti e misurabili, non previsioni.</p>
@@ -111,6 +116,7 @@
 <p>Per ogni titolo pubblicato GERICO calcola il rendimento dopo 1, 3 e 5 sedute e lo confronta con quello del suo indice. Il conto degli ultimi venti titoli sta sotto la sezione, anche quando va male.</p>
 <p>I segnali di brevissimo periodo sbagliano spesso, e un titolo può scendere anche con una notizia buona. Questa sezione non è una consulenza personalizzata: non tiene conto della tua situazione, dei tuoi obiettivi e di quanto rischio puoi sopportare. Si può perdere denaro.</p>
 <p>Le analisi sono a cura di Riccardo Peruzzo, che cura GERICO e non ha posizioni sui titoli citati. Se questo cambiasse, sarà scritto qui e nella sezione.</p>
+</div>
 
 <h2 id="chi-pubblica">Chi pubblica GERICO</h2>
 <p>GERICO è un sito di informazione senza scopo di lucro, pubblicato da Riccardo Peruzzo, che ne cura il metodo e risponde delle rettifiche. Non ha pubblicità né ricavi e non chiede contributi pubblici per l'editoria: per un sito così la registrazione come testata giornalistica non è obbligatoria, e GERICO non è registrato. Contatti: <a href="mailto:redazione@gericonews.com">redazione@gericonews.com</a>.</p>
@@ -130,13 +136,14 @@
 
 <h2>The rules</h2>
 <ul>
-<li>Every number, figure or statement has its source in the text: the government, agency, institute or outlet that reports it.</li>
+<li>For every number, figure or statement the text says who gives it: the government, the institute, the company, the person. The outlet where we read it is at the end of the article, among the sources.</li>
+<li>A piece of news becomes an article when there are enough sources: as a rule three independent outlets, or two and the official source. The rest goes in the news in brief.</li>
 <li>The facts at the top are confirmed by at least two independent sources. Two newspapers running the same agency report count as one source.</li>
 <li>A fact with a single source is written as such («according to...»), never as certain.</li>
 <li>When the parties give different versions or numbers, the article reports all of them, each with who gives it.</li>
 <li>The sources come from different regions: for a story from the Middle East, Israeli and Arab outlets too; for Ukraine, Ukrainian ones too.</li>
 <li>There are no opinions in the article. What is not known yet is kept apart, under «What is not known yet».</li>
-<li>A mistake is corrected in the article, and the correction stays on record among the story's updates.</li>
+<li>A mistake is corrected in the article, and the correction stays below the text, with its date.</li>
 </ul>
 
 <h2>GERICO's view</h2>
@@ -151,8 +158,11 @@
 <ul>
 <li>Every morning around 7:30 (Italian time): news, news in brief, markets and the day's calendar.</li>
 <li>Every day around 13:30: what happened during the morning, new items in brief and midday market data.</li>
-<li>On weekdays around 18:20: the close of European stock markets.</li>
-<li>Four times on weekdays and once on Saturdays: prices and charts, economic series, news tone, the Forex Factory calendar, earnings and dividends in the Terminal.</li>
+<li>Every morning around 10:00: articles from the country you chose, for the United States, the United Kingdom, France, Germany and Spain.</li>
+<li>On weekdays around 19:00: the close of European stock markets.</li>
+<li>On weekdays every half hour, from 7:00 to 23:00: prices.</li>
+<li>Four times on weekdays and once on Saturdays: economic series, news tone, the Forex Factory calendar, earnings and dividends in the Terminal.</li>
+<li>On Sunday morning, for those who subscribe: an email with the most read stories of the week.</li>
 <li>Once a month: the weights of the Terminal map.</li>
 </ul>
 <p>News in brief comes from a single source, with a link to the article: it tells you what else happened. GERICO has not yet checked it against other sources.</p>
@@ -165,8 +175,8 @@
 <p>GERICO can be installed like an app: on a phone from the menu, with “Install GERICO”, or on iPhone from the share sheet with “Add to Home Screen”. Pages and stories you have already opened can be read again offline.</p>
 
 <h2>The Terminal</h2>
-<p>The Terminal map shows the world's main stock markets. The area of each square is the country's weight in the MSCI ACWI world index (in the Europe view, in the MSCI Europe index); the colour is the change in the last session of that country's main index. The changes come from the same dated articles used for the markets: when a figure is not verified, the square stays grey.</p>
-<p>Tapping a market again, or the button under the map, opens its index: one square per stock, sized by its weight and coloured by how it is doing in the session; below, how many stocks are up and down, which ones pushed the index up or held it back the most, and the full list. The list of stocks comes from Wikipedia and is refreshed every four weeks; prices and free float (the shares that actually trade) come from Yahoo Finance, four times a day. The weight is GERICO's estimate: each stock's free-float market value over the total, with a cap per stock where the index has one (AEX, CAC 40, FTSE MIB, SMI). Official indices count the free float their own way, so the real weights can be slightly different. The Nikkei 225 weights stocks by price, with correction factors that are not available here: there the size of the squares is market value, and the page says so. For South Korea, Taiwan and Brazil there are about thirty of the largest stocks, not all of them. China is not included: for Chinese shares the free float in free data includes state holdings, and banks and oil companies would weigh far more than in the real index.</p>
+<p>The Terminal map shows the world's main stock markets. The area of each square is the country's weight in the MSCI ACWI world index (in the Europe view, in the MSCI Europe index); the colour is the change in the last session of that country's main index. The changes come from Yahoo Finance: when a figure is missing, the square stays grey.</p>
+<p>Tapping a market again, or the button under the map, opens its index: one square per stock, sized by its weight and coloured by how it is doing in the session; below, how many stocks are up and down, which ones pushed the index up or held it back the most, and the full list. The list of stocks comes from Wikipedia and is refreshed every four weeks; prices and free float (the shares that actually trade) come from Yahoo Finance, several times a day. The weight is GERICO's estimate: each stock's free-float market value over the total, with a cap per stock where the index has one (AEX, CAC 40, FTSE MIB, SMI). Official indices count the free float their own way, so the real weights can be slightly different. The Nikkei 225 weights stocks by price, with correction factors that are not available here: there the size of the squares is market value, and the page says so. For South Korea, Taiwan and Brazil there are about thirty of the largest stocks, not all of them. China is not included: for Chinese shares the free float in free data includes state holdings, and banks and oil companies would weigh far more than in the real index.</p>
 <p>Live prices, in the tape at the top of the Terminal, come from TradingView's free widget and have a different delay for each market.</p>
 <p>The other Terminal panels are prepared by a program that runs on GitHub's servers, not in your browser: the page only reads GERICO's files.</p>
 <ul>
@@ -178,6 +188,7 @@
 <li><strong>SEC filings</strong>: the official filings (8-K, 10-Q, 10-K) of a group of large US companies, from the EDGAR database. The panel appears only when the SEC responds to GitHub's servers.</li>
 </ul>
 
+<div data-titoli hidden>
 <h2 id="stocks">Stocks to watch</h2>
 <p>On weekdays GERICO points to between zero and five stocks with a concrete reason to rise in the following sessions. The section appears on the front page and in the Terminal on the days it has been prepared. It is done in two steps.</p>
 <p>The first step looks at prices. A program scans about 190 heavily traded stocks (FTSE MIB, Euro Stoxx 50 and the hundred main Wall Street stocks) and looks for a few very short-term signals: a close above the high of the previous twenty sessions, with high volume; an opening gap that holds in the following days; a better performance than its own index over the last twenty sessions; a dip of a few days within an uptrend. They are known, measurable signals, not forecasts.</p>
@@ -185,6 +196,7 @@
 <p>For each stock published GERICO calculates the return after 1, 3 and 5 sessions and compares it with its index. The record of the last twenty stocks is shown below the section, even when it is bad.</p>
 <p>Very short-term signals are often wrong, and a stock can fall even on good news. This section is not personalised advice: it does not take into account your situation, your goals or how much risk you can bear. You can lose money.</p>
 <p>The analyses are edited by Riccardo Peruzzo, who runs GERICO and holds no positions in the stocks mentioned. If this changes, it will be stated here and in the section.</p>
+</div>
 
 <h2 id="publisher">Who publishes GERICO</h2>
 <p>GERICO is a non-profit news site published by Riccardo Peruzzo, who runs its method and is responsible for corrections. It has no advertising or revenue and asks for no public funding for publishing: for a site like this, registration as a news publication (testata giornalistica) is not required under Italian law, and GERICO is not registered. Contact: <a href="mailto:redazione@gericonews.com">redazione@gericonews.com</a>.</p>
@@ -203,7 +215,7 @@
 </div>
 </footer>
 
-<script src="assets/js/common.js?v=20261222-3"></script>
-<script src="assets/js/info.js?v=20261222-3"></script>
+<script src="assets/js/common.js?v=20261222-4"></script>
+<script src="assets/js/info.js?v=20261222-4"></script>
 </body>
 </html>

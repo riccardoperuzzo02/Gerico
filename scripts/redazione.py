@@ -5,6 +5,7 @@ Uso:
     python3 scripts/redazione.py giro             quale giro fare adesso (notizie, paesi, chiusure, agenda, titoli, prova):
                                                   righe giro=, variante=, modello=, turni=
     python3 scripts/redazione.py live             le storie live del database: rank, id, ultimo aggiornamento, titolo
+    python3 scripts/redazione.py cariche          le cariche con più di un nome nelle storie degli ultimi 30 giorni
     python3 scripts/redazione.py controlla        controlla il database con le regole del punto 8 del giro delle notizie
     python3 scripts/redazione.py pubblica <giro>  copia il database sul sito, scrive lastPublish o publishError, commit e push
     python3 scripts/redazione.py pubblica prova   come sopra su una copia: non cambia niente e non fa commit
@@ -13,6 +14,7 @@ Uso:
 Il database è la cartella redazione/db, con lo stesso formato del dump di prima: un file JSON per documento
 (stories/<id>.json, markets/snapshot.json, agenda/today.json, meta/status.json, terminal/..., brevi/today.json,
 riepilogo/today.json, titoli/today.json). Claude Code lo legge e lo scrive; gli script di sempre lo copiano in site/data."""
+import html
 import json
 import os
 import re
@@ -26,7 +28,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from brevi import front_page  # noqa: E402  stessa regola delle brevi e del sito
-from share_pages import TEMI_UGUALI  # noqa: E402  i nomi doppi dei temi, uniti nelle pagine dei temi
+from share_pages import GRAFIE, TEMI_UGUALI  # noqa: E402  una grafia sola per nome; i nomi doppi dei temi, uniti nelle loro pagine
 
 ROME = ZoneInfo("Europe/Rome")
 try:
@@ -381,6 +383,57 @@ def titolo_gia_usato(sid, titolo, altri):
     return next((i for i, x in altri.items() if i != sid and t and norma(x) == t), None)
 
 
+# parole che in italiano si ripetono apposta, e nomi doppi
+RIPETUTE_BUONE = {"via", "piano", "pian", "passo", "quasi", "così", "boutros", "sirhan", "duran", "bora", "gallo"}
+
+
+def parole_ripetute(testo):
+    """le parole scritte due volte di fila («Trump Trump»), una volta ciascuna"""
+    return list(dict.fromkeys(m.group(0) for m in re.finditer(r"\b([A-Za-zÀ-ÿ']{2,})\s+\1\b", str(testo or ""), re.I) if m.group(1).lower() not in RIPETUTE_BUONE))
+
+
+def grafie_sbagliate(testo):
+    return [f"«{a}» si scrive «{b}»" for a, b in GRAFIE.items() if re.search(rf"\b{a}\b", str(testo or ""))]
+
+
+NOME = r"((?:[A-ZÀ-ÝŠČŽĆ][\w'’-]+)(?:\s+(?:de|di|del|della|van|von|der|al|el|bin|ben|la|le|da|dos|du))?(?:\s+[A-ZÀ-ÝŠČŽĆ][\w'’-]+){1,2})"
+CARICA = re.compile(r"\b(primo ministro|prima ministra|premier|presidente|cancelliere|governator[ei]|governatrice|sindac[oa]|segretari[oa] (?:di Stato|al Tesoro|alla Difesa|generale)|"
+                    r"ministr[oa] (?:della |dell'|degli |dei |del |delle |di )[A-ZÀ-Ý]?[a-zà-ÿ]+|portavoce del Cremlino|re|procuratore capo)"
+                    r"((?:\s(?!dell)[a-zà-ÿ]{5,})?(?:\s(?:della regione di|del|della|dell'|di|degli)\s?[A-ZÀ-Ý][\w'’-]+|\sdella regione)?),?\s+" + NOME)
+
+
+def cariche(testi):
+    """chi ricopre ogni carica secondo le storie: {carica: {nome: [giorno, id]}}. Due nomi per la stessa carica possono essere
+    un cambio vero o un nome scritto a memoria. testi: {id: (giorno, testo)}"""
+    out = {}
+    for sid, (giorno, testo) in sorted(testi.items(), key=lambda kv: kv[1][0]):
+        for m in CARICA.finditer(str(testo or "")):
+            dove = " ".join(m.group(2).replace(" regionale", "").replace(" della regione di ", " di ").split())
+            dove = [dove] if re.search(r" [A-ZÀ-Ý]|(?:ese|ano|ana|eno|ino|ina|ico|ica|ita|olo|ense|asco|sco|sca|tico|tica)$", " " + dove) else []
+            if not dove and re.match(r"governat|sindac", m.group(1)):  # «A Zaporizhzhia [...] il governatore della regione, X»
+                prima = testo[testo.rfind("\n", 0, m.start()) + 1:m.start()]
+                dove = list(dict.fromkeys("di " + x for x in re.findall(r"\b[Aa]d? ([A-ZÀ-Ý][\w'’-]{4,})", prima)))[-1:]
+            for luogo in dove:  # senza il paese o il luogo non si sa di quale carica si parla
+                out.setdefault(m.group(1).replace("premier", "primo ministro") + " " + luogo, {})[m.group(3)] = [giorno, sid]
+    return out
+
+
+def cmd_cariche(giorni=30):
+    """le cariche con più di un nome nelle storie pubblicate negli ultimi giorni, dalle pagine del sito"""
+    dal = (now_rome() - timedelta(days=giorni)).date().isoformat()
+    testi = {}
+    for f in sorted(os.listdir(os.path.join(SITE, "s"))):
+        if f.endswith(".html") and f[:10] >= dal:
+            m = re.search(r'<div class="s-testo">(.*?)</div>', open(os.path.join(SITE, "s", f), encoding="utf-8").read(), re.S)
+            testi[f[:-5]] = (f[:10], html.unescape(re.sub(r"<[^>]+>", "", m.group(1).replace("</p>", "\n"))) if m else "")
+    n = 0
+    for carica, nomi in sorted(cariche(testi).items()):
+        if len({x.split()[-1] for x in nomi}) > 1:
+            n += 1
+            print(f"{carica}: " + "; ".join(f"{nome} (fino al {g[8:]}/{g[5:7]}, {sid})" for nome, (g, sid) in sorted(nomi.items(), key=lambda kv: kv[1][0])))
+    print(f"{len(testi)} storie lette, {n} cariche con più di un nome: controlla nelle fonti quale è giusto, o se la persona è cambiata")
+
+
 def cmd_controlla(db=DB, quiet=False):
     problems = []
     today = now_rome().date().isoformat()
@@ -411,6 +464,14 @@ def cmd_controlla(db=DB, quiet=False):
             problems.append(f"{where}.view: {', '.join(formule_parere(s.get('view')))}: il parere non segue uno schema (IL PARERE in STILE DI GERICO)")
         if ";" in title:
             problems.append(f"{where}: titolo con il punto e virgola")
+        giorno = re.search(r"\b(oggi|ieri|domani|stamattina|stasera|stanotte)\b", title, re.I)
+        if giorno:
+            problems.append(f"{where}: «{giorno.group(1).lower()}» nel titolo: la pagina si legge anche fra mesi, scrivi il giorno («il 22 dicembre») o toglilo")
+        for k in ("title", "summary", "article", "view"):
+            for r in parole_ripetute(s.get(k)):
+                problems.append(f"{where}.{k}: parola ripetuta «{r}»")
+            for g in grafie_sbagliate(s.get(k)):
+                problems.append(f"{where}.{k}: {g} (NOMI E GRAFIE in STILE DI GERICO)")
         if len(s.get("summary") or "") > 300:
             problems.append(f"{where}: sintesi oltre 300 caratteri")
         # formato del 9 novembre: ogni storia è un articolo di GERICO scritto su tutte le fonti
@@ -851,6 +912,8 @@ def main(argv):
         return cmd_live()
     if cmd == "foto":
         return cmd_foto()
+    if cmd == "cariche":
+        return cmd_cariche()
     if cmd == "controlla":
         return 1 if cmd_controlla() else 0
     if cmd == "pubblica" and len(argv) == 3:

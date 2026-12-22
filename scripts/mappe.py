@@ -23,6 +23,7 @@ import sys
 
 QUI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "mappe")
 W, H = 640, 360
+MINI = 130  # il lato del quadrato che le miniature mostrano di una mappa del mondo
 R_KM = 6371.0
 UE = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT",
       "NL", "PL", "PT", "RO", "SE", "SI", "SK"]
@@ -598,9 +599,12 @@ def disegna(sigle, city=None):
                     ys.append(y)
         if xs:
             fuoco = ((min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2)
+    mini = None
     if fuoco:
+        if mondo:  # sulla mappa del mondo, in una miniatura il luogo non si vede: la miniatura ne mostra solo i dintorni
+            mini = [round(min(max(fuoco[0] - MINI / 2, 0), W - MINI)), round(min(max(fuoco[1] - MINI / 2, 0), H - MINI)), MINI]
         fuoco = (round(100 * min(max(fuoco[0] / W, 0), 1)), round(100 * min(max(fuoco[1] / H, 0), 1)))
-    return "".join(out), punto, fuoco
+    return "".join(out), punto, fuoco, mini
 
 
 # ---------- dalla storia ----------
@@ -651,10 +655,11 @@ def didascalia(sigle, punto, city):
 
 def immagine(s, cartella, rel):
     """Scrive la mappa della storia in <cartella>/<id>.svg (solo se è cambiata) e dà il campo img per il sito:
-    {"src": "<rel>/<id>.svg?v=<impronta>", "label": didascalia, "kind": "map", "fx", "fy": il fuoco in percentuale}."""
+    {"src": "<rel>/<id>.svg?v=<impronta>", "label": didascalia, "kind": "map", "fx", "fy": il fuoco in percentuale, "mini": [x, y,
+    lato] del quadrato da mostrare nelle miniature, solo per le mappe del mondo}."""
     sigle = sigle_storia(s)
     city = s.get("city") if isinstance(s.get("city"), dict) else None
-    svg, punto, fuoco = disegna(sigle, city)
+    svg, punto, fuoco, mini = disegna(sigle, city)
     os.makedirs(cartella, exist_ok=True)
     path = os.path.join(cartella, s["id"] + ".svg")
     data = svg.encode("utf-8")
@@ -670,6 +675,8 @@ def immagine(s, cartella, rel):
     img = {"src": rel + "/" + s["id"] + ".svg?v=" + v, "label": lab, "kind": "map"}
     if fuoco:
         img.update(fx=fuoco[0], fy=fuoco[1])
+    if mini:
+        img["mini"] = mini
     return img
 
 
@@ -685,7 +692,7 @@ def main(argv):
             continue
         sigle.append(argv[i].upper())
         i += 1
-    svg, punto, fuoco = disegna(sigle, city)
+    svg, punto, fuoco, _mini = disegna(sigle, city)
     with open(out, "w", encoding="utf-8") as f:
         f.write(svg)
     print(out, len(svg), "byte", "punto:", punto, "fuoco:", fuoco, "didascalia:", didascalia(sigle, punto, city))

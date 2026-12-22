@@ -397,7 +397,8 @@
   };
 
   // ---------- numeri ----------
-  const nf2 = new Intl.NumberFormat(LOC, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  // useGrouping: in italiano il browser non mette il punto ai numeri di quattro cifre («7349,16»), i giornali sì
+  const nf2 = new Intl.NumberFormat(LOC, { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: "always" });
   const sign = (v) => (v > 0 ? "+" : v < 0 ? "−" : "");
   G.pct = (v) => sign(v) + nf2.format(Math.abs(v)) + "%";
   G.pctBare = (v) => sign(v) + nf2.format(Math.abs(v));
@@ -416,7 +417,7 @@
   G.shortName = (n) => String(n || "").replace(/\s*\([^)]*\)/g, "").trim();
   // numeri con un numero fisso di decimali; i prezzi dei cambi con 4 (lo yen con 2), i numeri grandi in forma corta senza decimali
   const nfd = {};
-  G.num = (v, d) => (nfd[d] || (nfd[d] = new Intl.NumberFormat(LOC, { minimumFractionDigits: d, maximumFractionDigits: d }))).format(v);
+  G.num = (v, d) => (nfd[d] || (nfd[d] = new Intl.NumberFormat(LOC, { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: "always" }))).format(v);
   G.price = (sym, v, compact) => G.num(v, /=X$/.test(sym) && !/JPY/.test(sym) ? 4 : compact && Math.abs(v) >= 1000 ? 0 : 2);
   G.signed = (v, d) => sign(v) + G.num(Math.abs(v), d);
   // grafico a linea in SVG, senza librerie: area leggera sotto la linea solo se richiesta
@@ -481,7 +482,7 @@
     // economia, mercati e tecnologia: se la redazione ha scritto il numero della notizia, l'immagine è quel numero
     const f = s && s.figure;
     if (f && typeof f.value === "string" && typeof f.label === "string" && ["economia", "mercati", "tecnologia"].includes(s.section)) {
-      return '<figure class="media cifra' + (o && o.cls ? " " + o.cls : "") + '"><div class="cf-in"><b class="cf-v' + (f.value.length > 8 ? " lungo" : "") + '">' + G.esc(f.value) + '</b><span class="cf-l">' + G.esc(G.tn ? G.tn(f.label) : f.label) + "</span></div></figure>";
+      return '<figure class="media cifra' + (o && o.cls ? " " + o.cls : "") + '"><div class="cf-in"><b class="cf-v' + (f.value.length > 8 ? " lungo" : "") + '" style="--c:' + f.value.length + '">' + G.esc(f.value) + '</b><span class="cf-l">' + G.esc(G.tn ? G.tn(f.label) : f.label) + "</span></div></figure>";
     }
     // la foto del luogo della notizia, da Wikimedia Commons, tenuta sul sito; sotto, autore e licenza
     const ph = s && s.photo;
@@ -501,17 +502,20 @@
     if (!im || typeof im.src !== "string" || !/^img\/storie\/[\w.-]+\.svg(\?v=\w+)?$/.test(im.src)) return "";
     o = o || {};
     // un'immagine già arrivata in questa visita c'è subito, senza dissolvenza: tornando a una pagina la si ritrova com'era
-    const seen = imgSeen.has(im.src);
+    const seen = imgSeen.has(im.src) || imgSeen.has(im.src + "#mini");
     // la mappa si ritaglia (quadrata nelle miniature, larga e bassa in apertura) tenendo in vista il luogo della notizia
-    const fuoco = Number.isFinite(im.fx) && Number.isFinite(im.fy) ? ' style="object-position:' + Math.round(im.fx) + "% " + Math.round(im.fy) + '%"' : "";
-    return '<figure class="media' + (o.cls ? " " + o.cls : "") + '"><img' + (seen ? ' class="in"' : "") + ' src="' + G.esc(im.src) + '" alt="" width="640" height="360"' + fuoco + ' decoding="' + (seen ? "sync" : "async") + '"' +
+    // una mappa del mondo, in una miniatura, si vede da vicino: solo i dintorni del luogo (mini: x, y, lato)
+    const m = !o.eager && Array.isArray(im.mini) && im.mini.length === 3 && im.mini.every(Number.isFinite) ? im.mini : null;
+    const src = im.src + (m ? "#svgView(viewBox(" + [m[0], m[1], m[2], m[2]].join(",") + "))" : "");
+    const fuoco = !m && Number.isFinite(im.fx) && Number.isFinite(im.fy) ? ' style="object-position:' + Math.round(im.fx) + "% " + Math.round(im.fy) + '%"' : "";
+    return '<figure class="media' + (o.cls ? " " + o.cls : "") + '"><img' + (seen ? ' class="in"' : "") + ' src="' + G.esc(src) + '" alt="" width="640" height="360"' + fuoco + ' decoding="' + (seen ? "sync" : "async") + '"' +
       (o.eager ? ' fetchpriority="high"' : seen ? "" : ' loading="lazy"') + ">" +
       (o.cap !== false && im.label ? '<figcaption class="m-cap">' + PIN + "<span>" + G.esc(im.label) + "</span></figcaption>" : "") + "</figure>";
   };
   // le immagini compaiono con una dissolvenza quando sono arrivate (quelle già pronte subito)
   G.showImgs = (root) => {
     (root || document).querySelectorAll(".media img:not(.in)").forEach((img) => {
-      const ok = () => { img.classList.add("in"); imgSeen.add(img.getAttribute("src")); };
+      const ok = () => { img.classList.add("in"); imgSeen.add(img.getAttribute("src").replace(/#svgView.*/, "#mini")); };
       if (img.complete && img.naturalWidth) ok();
       else img.addEventListener("load", ok, { once: true });
     });
@@ -526,6 +530,8 @@
     const cut = t.lastIndexOf(" ", 78);
     return t.slice(0, cut > 40 ? cut : 78).replace(/[,:]$/, "") + "…";
   };
+  // il titolo in HTML: le parole corte con il trattino non si spezzano a fine riga («Mar-» e a capo «a-Lago», «F-» e «16»)
+  G.hl = (s) => G.esc(G.headline(s)).replace(/[A-Za-zÀ-ÿ0-9]+(?:-[A-Za-zÀ-ÿ0-9]+)+/g, (x) => (x.length <= 10 ? '<span class="nb">' + x + "</span>" : x));
   // una novità vera: c'è un testo di novità che non è la prima notizia e la storia ha almeno due passaggi
   G.realChange = (s) => !!s.change && !/^prima notizia/i.test(s.change.trim()) && (s.history || []).length >= 2;
   // «Aggiornata alle 13:10» solo se la storia è cambiata dopo il primo giro del giorno
@@ -1786,8 +1792,9 @@
     const riga = nomi.map((x) => "<li>" + G.esc(x) + "</li>").join("");
     const box = document.createElement("section");
     box.className = "fonti";
-    box.setAttribute("aria-label", G.L("Le testate citate negli articoli di questi giorni", "The outlets cited in recent articles"));
-    box.innerHTML = '<p class="fonti-t wrap">' + G.L("Le testate citate in questi giorni", "Outlets cited in recent days") + '</p><div class="fonti-v" style="--n:' + nomi.length + '"><ul class="fonti-l">' + riga +
+    const nome = G.L("Le testate citate negli articoli di questi giorni", "The outlets cited in recent articles");
+    box.setAttribute("aria-label", nome);
+    box.innerHTML = '<p class="fonti-t wrap">' + G.L("Le testate citate in questi giorni", "Outlets cited in recent days") + '</p><div class="fonti-v"' + (G.reduced() ? ' tabindex="0" role="group" aria-label="' + nome + '"' : "") + ' style="--n:' + nomi.length + '"><ul class="fonti-l">' + riga +
       '</ul><ul class="fonti-l" aria-hidden="true">' + riga + "</ul></div>";
     foot.prepend(box);
   };

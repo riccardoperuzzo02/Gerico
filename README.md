@@ -164,3 +164,10 @@ due o tre paragrafi scritti solo con i fatti delle storie di GERICO, con i riman
 Le controlla `tests/test_temi.py` e le tiene aggiornate l'analisi della settimana (il mercoledì sera). I nomi doppi di uno stesso
 tema si uniscono in `TEMI_UGUALI` di `share_pages.py`. Un tema con meno di cinque storie, o troppo generico, resta leggibile ma sta
 fuori dalla sitemap e da Google.
+
+Un errore si corregge così. Se la storia è ancora in `redazione/db/stories`, si corregge lì e si aggiunge in cima alla sua `history`
+una voce che comincia con «Correzione:»: la nota compare sotto l'articolo, con la data, in italiano e in inglese. Se la storia non è
+più nel database, si scrive in `redazione/correzioni.json` (testo vecchio, testo nuovo, nota): `share_pages.py` la applica alla
+pagina, all'archivio e agli elenchi dove compare il titolo. Un errore di battitura si corregge senza nota. Le grafie dei nomi
+(Kiev, Houthi...) stanno in `GRAFIE` di `share_pages.py`. `python3 scripts/redazione.py cariche` elenca le cariche con più di un
+nome nelle storie degli ultimi 30 giorni: serve a trovare i nomi scritti a memoria.

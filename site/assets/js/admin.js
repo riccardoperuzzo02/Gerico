@@ -9,7 +9,7 @@ G.page("admin", async function (P) {
   const box = $("ad"), sub = $("ad-sub");
   if (!box) return;
   const LOC = G.en ? "en-GB" : "it-IT";
-  const nf = new Intl.NumberFormat(LOC);
+  const nf = new Intl.NumberFormat(LOC, { useGrouping: "always" });
   const fGiorno = new Intl.DateTimeFormat(LOC, { day: "numeric", month: "short", timeZone: "UTC" });
   const fGiornoL = new Intl.DateTimeFormat(LOC, { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
   const fQuando = new Intl.DateTimeFormat(LOC, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" });

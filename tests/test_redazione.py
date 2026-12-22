@@ -156,3 +156,40 @@ def test_una_storia_nuova_ha_abbastanza_fonti(tmp_path, monkeypatch):
     p = _edizione(tmp_path / "a", monkeypatch, [(sez, 0, extra) for sez, extra, _x in casi])
     for i, (_sez, _extra, segnalata) in enumerate(casi):
         assert any(x.startswith(f"stories/s{i}: ") and "fonti indipendenti" in x for x in p) == segnalata, i
+
+
+def test_parole_ripetute():
+    f = redazione.parole_ripetute
+    # il titolo «Stati Uniti: Trump Trump firma i fondi» è rimasto online nove giorni
+    assert f("Stati Uniti: Trump Trump firma i fondi") == ["Trump Trump"]
+    assert f("Il ministro ha detto che che il voto è rinviato.") == ["che che"]
+    for frase in ("I prezzi salgono via via.", "Piano piano la folla è uscita.", "Boutros Boutros-Ghali guidava l'Onu.", "Ha risposto «no, no».",
+                  "La legge passa. Passa anche l'emendamento."):
+        assert f(frase) == [], frase
+
+
+def test_grafie():
+    f = redazione.grafie_sbagliate
+    assert f("Tre droni su Kyiv, dice Zelenskyy.") == ["«Kyiv» si scrive «Kiev»", "«Zelenskyy» si scrive «Zelensky»"]
+    assert f("Gli houthi hanno colpito una nave.") == ["«houthi» si scrive «Houthi»"]
+    assert f("A Kiev Zelensky ha incontrato i ministri; gli Houthi non commentano.") == []
+
+
+def test_titolo_senza_oggi_e_parole_ripetute_segnalate(tmp_path, monkeypatch):
+    p = _edizione(tmp_path / "a", monkeypatch, [("italia", 0, {"title": "Manovra: la Camera vota la fiducia, voto finale oggi"}),
+                                                ("mondo", 0, {"title": "Il Senato vota il bilancio", "article": "Il voto è stato è stato rinviato. Il il governo."}),
+                                                ("mondo", 0, {"title": "Kiev: il voto è domenica", "article": "Oggi si vota."})])
+    assert any(x.startswith("stories/s0") and "«oggi»" in x for x in p)
+    assert any(x.startswith("stories/s1") and "Il il" in x for x in p)
+    assert not any(x.startswith("stories/s2") and ("«oggi»" in x or "ripetut" in x) for x in p)
+
+
+def test_due_nomi_per_la_stessa_carica():
+    testi = {"2026-12-09-a": ("2026-12-09", "Secondo il governatore regionale di Zaporizhzhia, Mykhailo Semikin, sette persone sono ferite."),
+             "2026-12-12-b": ("2026-12-12", "Il governatore di Zaporizhzhia Ivan Fedorov parla di 27 morti. Il premier britannico Andy Burnham è a Kiev."),
+             "2026-12-13-d": ("2026-12-13", "Il voto è a Roma.\nA Zaporizhzhia due attacchi hanno colpito un autobus. Il governatore della regione, Oleh Rossi, conferma."),
+             "2026-12-20-c": ("2026-12-20", "Il primo ministro britannico, Andy Burnham, ha risposto. Il sindaco di Kiev Vitali Klitschko conferma.")}
+    c = redazione.cariche(testi)
+    assert set(c["governatore di Zaporizhzhia"]) == {"Mykhailo Semikin", "Ivan Fedorov", "Oleh Rossi"}
+    assert set(c["primo ministro britannico"]) == {"Andy Burnham"}
+    assert set(c["sindaco di Kiev"]) == {"Vitali Klitschko"}

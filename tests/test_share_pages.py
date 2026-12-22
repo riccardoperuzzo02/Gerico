@@ -593,3 +593,76 @@ def test_un_tema_con_l_introduzione_dice_a_che_punto_e_la_vicenda(sito, tmp_path
     assert '<time datetime="2026-12-20">20 dicembre 2026</time>' in intro
     assert "su questo tema, dalla più recente. Ognuna è scritta" not in pag
 
+
+
+# ---------- le correzioni ----------
+
+def test_una_correzione_si_legge_nella_pagina_della_storia(sito):
+    """il sito promette che una correzione resta scritta: deve vedersi anche nella pagina che si apre da Google"""
+    ed = json.loads((sito / "data" / "edition.json").read_text(encoding="utf-8"))
+    ed["stories"][0]["history"] = [{"at": "2026-12-08T11:30:00+01:00", "text": "Correzione: il portavoce si chiama Dmitrij Peskov."},
+                                   {"at": "2026-12-07T13:21:16+01:00", "text": "Prima notizia."}]
+    (sito / "data" / "edition.json").write_text(json.dumps(ed), encoding="utf-8")
+    tr = json.loads((sito / "data" / "tr" / "en.json").read_text(encoding="utf-8"))
+    dove = tr["testi"] if "testi" in tr else tr
+    dove[impronta("Correzione: il portavoce si chiama Dmitrij Peskov.")] = "Correction: the spokesman is Dmitrij Peskov."
+    (sito / "data" / "tr" / "en.json").write_text(json.dumps(tr), encoding="utf-8")
+    share_pages.main(str(sito))
+    t = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+    nota = re.search(r'<p class="s-corr">(.*?)</p>', t, re.S).group(1)
+    assert "Correzione dell'8 dicembre 2026." in unescape(re.sub(r"<[^>]+>", "", nota))
+    assert "Il portavoce si chiama Dmitrij Peskov." in nota
+    assert "Prima notizia" not in t
+    assert t.index('class="s-corr"') > t.index('class="s-testo"')
+    en = leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html")
+    nota = unescape(re.sub(r"<[^>]+>", "", re.search(r'<p class="s-corr">(.*?)</p>', en, re.S).group(1)))
+    assert nota == "Correction, 8 December 2026. The spokesman is Dmitrij Peskov."
+    assert 's-corr' not in leggi(sito / "s" / "2026-12-07-borse-inflazione.html")
+
+
+def test_le_storie_uscite_dall_edizione_si_correggono_dal_file_delle_correzioni(sito, tmp_path, monkeypatch):
+    quando = {"firstSeen": "2026-10-01T10:00:00+02:00", "updated": "2026-10-01T10:00:00+02:00"}
+    vecchia = storia("2026-10-01-us-trump-fondi", "Trump Trump firma i fondi", "Il governatore Rossi approva.", "Il governatore Rossi approva i fondi.", **quando)
+    altra = storia("2026-10-02-us-senato", "Il Senato discute dei fondi", "Il voto è giovedì.", "Il Senato discute.", prev="2026-10-01-us-trump-fondi", **quando)
+    f = sito / "data" / "edition.json"
+    ed = json.loads(f.read_text(encoding="utf-8"))
+    f.write_text(json.dumps(dict(ed, stories=ed["stories"] + [vecchia, altra])), encoding="utf-8")
+    share_pages.main(str(sito))
+    f.write_text(json.dumps(ed), encoding="utf-8")  # le due storie escono dall'edizione: restano le pagine e l'indice
+    assert "Trump Trump firma" in leggi(sito / "s" / "2026-10-02-us-senato.html")
+    f = tmp_path / "correzioni.json"
+    f.write_text(json.dumps([
+        {"id": "2026-10-01-us-trump-fondi", "giorno": "2026-12-22", "titolo": ["Trump Trump firma i fondi", "Trump firma i fondi"],
+         "testo": [["Il governatore Rossi", "Il governatore Bianchi"]], "nota": "Il governatore è Bianchi. Prima l'articolo indicava un altro nome."},
+        {"id": "2026-10-09-non-c-e", "giorno": "2026-12-22", "titolo": ["Una storia che non c'è più", "Una storia"]}]), encoding="utf-8")
+    monkeypatch.setattr(share_pages, "CORREZIONI", str(f))
+    for _giro in range(2):  # due giri: la seconda volta non cambia più niente
+        share_pages.main(str(sito))
+        t = leggi(sito / "s" / "2026-10-01-us-trump-fondi.html")
+        assert "Trump Trump" not in t and "<h1>Trump firma i fondi</h1>" in re.sub(r"<h1[^>]*>", "<h1>", t)
+        assert "Rossi" not in t and "Il governatore Bianchi approva i fondi." in t
+        assert t.count('class="s-corr"') == 1 and "Correzione del 22 dicembre 2026." in unescape(re.sub(r"<[^>]+>", "", t))
+        assert "Trump Trump" not in leggi(sito / "s" / "2026-10-02-us-senato.html")
+        assert "Trump Trump" not in leggi(sito / "archivio-2026-10.html")
+        voce = [x for x in json.loads((sito / "data" / "archivio.json").read_text(encoding="utf-8"))["storie"] if x["id"] == "2026-10-01-us-trump-fondi"][0]
+        assert voce["t"] == "Trump firma i fondi" and voce["s"] == "Il governatore Bianchi approva."
+
+
+def test_una_grafia_sola_per_nome_senza_toccare_indirizzi_e_testate():
+    g = share_pages.grafie
+    assert g('<p>Droni su Kyiv, dicono gli houthi a Hodeidah.</p>') == '<p>Droni su Kiev, dicono gli Houthi a Hodeida.</p>'
+    for resta in ('<a href="https://x.it/news/Kyiv-attack">Kyiv Independent</a>', 'https://x.it/houthi/2026', '"/s/2026-12-20-ye-houthi-ras-isa"', "Tehran Times", "gli Houthi"):
+        assert g(resta) == resta
+
+
+def test_il_file_delle_correzioni_del_sito_e_in_ordine():
+    """ogni correzione riguarda una storia che c'è, ha un giorno e dice cosa cambia; dopo la pubblicazione il testo vecchio non c'è più"""
+    radice = Path(QUI).parent
+    for c in json.loads((radice / "redazione" / "correzioni.json").read_text(encoding="utf-8")):
+        assert (radice / "site" / "s" / (c["id"] + ".html")).exists(), c["id"]
+        assert re.match(r"^\d{4}-\d{2}-\d{2}$", c["giorno"])
+        coppie = c.get("testo", []) + c.get("testo_en", []) + [c[k] for k in ("titolo", "titolo_en") if k in c]
+        assert coppie and all(len(p) == 2 and p[0] and p[0] != p[1] and p[0] not in p[1] for p in coppie), c["id"]
+        assert all(len(c[k][0]) > 25 for k in ("titolo", "titolo_en") if k in c), "un titolo si cambia in tutte le pagine: intero"
+        assert set(c) <= {"id", "giorno", "titolo", "titolo_en", "testo", "testo_en", "nota", "nota_en"}
+        assert bool(c.get("nota")) == bool(c.get("nota_en")) or not (radice / "site" / "en" / "s" / (c["id"] + ".html")).exists()

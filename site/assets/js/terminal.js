@@ -101,7 +101,7 @@ G.page("terminal", async function (P) {
     // un'ora senza giorno vale solo per oggi: per un dato dei giorni prima si scrive anche il giorno
     else if (it.time) html += "<p>" + (it.day && !G.isToday(it.day) ? G.L("Dato del ", "Data of ") + esc(G.day(it.day)) + G.L(" alle ", " at ") : G.L("Dato delle ", "Data at ")) + esc(it.time) + ".</p>";
     const s = linkedStory(it.code);
-    if (s) html += "<p>" + G.L("Storia collegata: ", "Related story: ") + '<a href="' + G.storyUrl(s) + '">' + esc(G.headline(s)) + "</a></p>";
+    if (s) html += "<p>" + G.L("Storia collegata: ", "Related story: ") + '<a href="' + G.storyUrl(s) + '">' + G.hl(s) + "</a></p>";
     const ix = ixInfo(it.code);
     if (ix) {
       html += '<p class="t-inopen"><button type="button" class="t-btn t-inbtn" data-inside="' + it.code + '">' + G.L("Dentro ", "Inside ") + esc(theIx(ix.index)) +
@@ -1071,7 +1071,7 @@ G.page("terminal", async function (P) {
       return;
     }
     $("nw").innerHTML = '<ul class="t-news">' + st.map((s) =>
-      '<li><a href="' + G.storyUrl(s) + '">' + esc(G.headline(s)) + '</a><span class="ag">' + esc([G.secLabel(s.section), G.srcCount(s.sources)].filter(Boolean).join(" · ")) + "</span></li>").join("") + "</ul>";
+      '<li><a href="' + G.storyUrl(s) + '">' + G.hl(s) + '</a><span class="ag">' + esc([G.secLabel(s.section), G.srcCount(s.sources)].filter(Boolean).join(" · ")) + "</span></li>").join("") + "</ul>";
   }
 
   function renderStatus() {

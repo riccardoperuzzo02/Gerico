@@ -12,7 +12,7 @@ import json
 import os
 import re
 import sys
-from datetime import datetime
+from datetime import date, datetime
 from urllib.parse import urlparse
 
 from testo import senza_lineette
@@ -58,6 +58,16 @@ def when(v):
         return None
 
 
+def giorno_url(url, oggi):
+    """il giorno scritto nell'indirizzo dell'articolo («/2026/12/21/»), se è degli ultimi quattro giorni; "" se non c'è"""
+    m = re.search(r"/(20\d\d)[/-](\d\d)[/-](\d\d)(?!\d)", url)
+    try:
+        g, o = date(*map(int, m.groups())), date.fromisoformat(str(oggi)[:10])
+    except (AttributeError, ValueError):
+        return ""
+    return g.isoformat() if 0 <= (o - g).days <= 4 else ""
+
+
 def main(dump, out):
     doc = load(os.path.join(dump, "brevi", "today.json"))
     if not isinstance(doc, dict) or not isinstance(doc.get("items"), list):
@@ -86,7 +96,12 @@ def main(dump, out):
         section = it.get("section") if it.get("section") in SECTIONS else "mondo"
         items.append({"title": title[:140], "section": section, "source": str(it.get("source") or "").strip()[:60],
                       "url": url, "at": at})
-    items.sort(key=lambda x: when(x["at"]).timestamp() if x["at"] else 0, reverse=True)
+        # senza l'ora, almeno il giorno: a sinistra della notizia resterebbe un vuoto
+        giorno = "" if at else giorno_url(url, doc.get("date") or doc.get("asOf"))
+        if giorno:
+            items[-1]["giorno"] = giorno
+    # le brevi senza ora vengono dopo quelle del loro giorno
+    items.sort(key=lambda x: when(x["at"] or x["giorno"] + "T00:00:00+01:00").timestamp() if x["at"] or x.get("giorno") else 0, reverse=True)
     data = {"asOf": doc.get("asOf") or "", "date": doc.get("date") or "", "items": items[:20]}
     path = os.path.join(out, "brevi.json")
     with open(path + ".tmp", "w", encoding="utf-8") as f:

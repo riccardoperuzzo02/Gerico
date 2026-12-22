@@ -68,10 +68,20 @@ PAGINE_UNITE = {"Iran": "Iran-Usa"}
 # su Google vanno solo i temi con abbastanza storie e che parlano di una cosa sola. Questi raccolgono storie di paesi e vicende
 # diverse: servono a chi segue un tema o naviga l'archivio, non a chi cerca una notizia
 INDICE_TEMA = 5
+# una grafia sola per nome (NOMI E GRAFIE in redazione/stile.md): le storie nuove le controlla redazione.py, le pagine già
+# uscite le prendono qui, a ogni pubblicazione
+GRAFIE = {"Kyiv": "Kiev", "houthi": "Houthi", "Hodeidah": "Hodeida", "Hudaydah": "Hodeida", "Zelenskyy": "Zelensky", "Zelenskyj": "Zelensky", "Zelenskiy": "Zelensky",
+          "Semykin": "Semikin", "Semykine": "Semikin", "Araqchi": "Araghchi", "Vitalij Klitschko": "Vitali Klitschko", "Vitaliy Klitschko": "Vitali Klitschko",
+          "Dmitry Peskov": "Dmitrij Peskov", "Dmitri Peskov": "Dmitrij Peskov", "Sergei Lavrov": "Sergej Lavrov", "Sergey Lavrov": "Sergej Lavrov", "Tehran": "Teheran",
+          "Lee Jae Myung": "Lee Jae-myung"}
 TEMI_LARGHI = {"giustizia", "governo", "partiti", "parlamento", "cronaca", "politica", "sicurezza", "elezioni", "economia", "europa", "asia", "incidenti", "coalizione",
                "media", "proteste", "welfare", "lavoro", "trasporti", "commercio", "scuola", "pensioni", "sanita", "difesa", "ambiente", "inchieste", "terrorismo"}
 # le introduzioni dei temi, un file per tema (redazione/temi/<nome>.md): a che punto è la vicenda, con i link alle storie
 INTRODUZIONI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "redazione", "temi")
+# le correzioni alle storie che non sono più nel database della redazione (nelle altre si corregge la storia, con una voce
+# «Correzione:» nella sua history): [{id, giorno, titolo: [vecchio, nuovo], testo: [[vecchio, nuovo]], nota}] e, per la
+# pagina inglese, titolo_en, testo_en e nota_en. Senza nota è un errore di battitura
+CORREZIONI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "redazione", "correzioni.json")
 SOGLIA_VICINE = 5  # quanto devono avere in comune due storie per stare sotto «Leggi anche»: un'etichetta larga non basta
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$")
 E = html.escape
@@ -119,7 +129,7 @@ PAGINA = """<!doctype html>
 <div class="s-testo">
 {article}
 </div>
-{fonti}
+{correzioni}{fonti}
 {puntate}
 {open}
 {parere}
@@ -418,14 +428,74 @@ def con_vicine(t, righe, lingua):
     elif altre:
         g = max(re.findall(r'/s/(\d{4}-\d{2}-\d{2})', altre.group(0)), default="")
         if g:
-            n, m = int(g[8:]), int(g[5:7]) - 1
-            nome = f"Other news from {n} {MONTHS[m]}" if lingua == "en" else f"Le altre notizie {'dell' + chr(39) if n in (8, 11) else 'del '}{n} {MESI[m]}"
+            nome = ("Other news from " if lingua == "en" else "Le altre notizie ") + del_giorno(int(g[8:]), int(g[5:7]), lingua)
             t = t.replace(altre.group(0), altre.group(0).replace(f'<h2 class="blk-h">{altre.group(1)}</h2>', f'<h2 class="blk-h">{nome}</h2>', 1), 1)
     nuovo = elenco_datato(TESTI[lingua]["vicine"], righe, lingua, " vicine")
     if nuovo:
         punto = '<section class="blk altre">' if '<section class="blk altre">' in t else "</main>"
         t = t.replace(punto, nuovo + "\n" + punto, 1)
     return t
+
+
+def del_giorno(n, m, lingua="it"):
+    """«del 22 dicembre», «dell'8 dicembre», «22 December»: n è il giorno, m il mese (da 1)"""
+    return f"{n} {MONTHS[m - 1]}" if lingua == "en" else f"{'dell' + chr(39) if n in (8, 11) else 'del '}{n} {MESI[m - 1]}"
+
+
+def nota_correzione(giorno, testo, lingua):
+    """la correzione, sotto il testo dell'articolo: il giorno e cosa è cambiato"""
+    testo = re.sub(r"^\s*(correzione|correction)\s*:\s*", "", str(testo or ""), flags=re.I).strip()
+    if not testo or not giorno_di(giorno):
+        return ""
+    quando_ = f"{del_giorno(int(giorno[8:10]), int(giorno[5:7]), lingua)} {giorno[:4]}"
+    inizio = f"Correction, {quando_}." if lingua == "en" else f"Correzione {quando_}."
+    return f'<p class="s-corr"><b>{E(inizio)}</b> {E(testo[0].upper() + testo[1:])}</p>'
+
+
+def correzioni():
+    """il file delle correzioni; un file che non c'è o che non si legge non ferma la pubblicazione"""
+    try:
+        return [c for c in json.load(open(CORREZIONI, encoding="utf-8")) if isinstance(c, dict) and SAFE_ID.match(str(c.get("id") or ""))]
+    except (OSError, ValueError):
+        return []
+
+
+def correggi(t, sid, lingua, elenco):
+    """una pagina già scritta, con le correzioni della sua storia. I titoli si correggono anche dove un'altra pagina li cita"""
+    k = "_en" if lingua == "en" else ""
+    for c in elenco:
+        coppie = ([c["titolo" + k]] if c.get("titolo" + k) else []) + (list(c.get("testo" + k) or []) if c["id"] == sid else [])
+        for vecchio, nuovo in coppie:
+            # nel testo, negli attributi (con le virgolette protette) e nei dati per i motori di ricerca
+            for forma in (lambda x: E(x), lambda x: E(x, quote=False), lambda x: json.dumps(x, ensure_ascii=False)[1:-1].replace("</", "<\\/")):
+                t = t.replace(forma(vecchio), forma(nuovo))
+        nota = nota_correzione(str(c.get("giorno") or ""), c.get("nota" + k), lingua) if c["id"] == sid else ""
+        if nota and nota not in t:
+            t = re.sub(r'(<div class="s-testo">.*?</div>\n?)', lambda m: m.group(1) + nota + "\n", t, count=1, flags=re.S)
+    return t
+
+
+def grafie(t):
+    """un testo o una pagina in italiano con una grafia sola per nome. Gli indirizzi e i nomi delle testate (Kyiv Independent,
+    Tehran Times) restano com'erano"""
+    return re.sub(r"(?<![\w/%=.\-])(" + "|".join(sorted(GRAFIE, key=len, reverse=True)) + r")(?![\w/%=\-])(?! (?:Independent|Post|School|Times)\b)", lambda m: GRAFIE[m.group(1)], t)
+
+
+def leggi_indice(site, corretto=True):
+    """l'indice dell'archivio (data/archivio.json), con i titoli e i sommari corretti (corretto=False: com'è nel file)"""
+    try:
+        indice = json.load(open(os.path.join(site, "data", "archivio.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"temi": {}, "storie": []}
+    if corretto:
+        per_id = {c["id"]: c for c in correzioni()}
+        for x in [x for x in indice.get("storie") or [] if isinstance(x, dict)]:
+            c = per_id.get(x.get("id")) or {}
+            for k in ("t", "s"):
+                for vecchio, nuovo in ([c["titolo"]] if c.get("titolo") else []) + list(c.get("testo") or []):
+                    x[k] = str(x.get(k) or "").replace(vecchio, nuovo)
+                x[k] = grafie(str(x.get(k) or ""))
+    return indice
 
 
 def modulo_mail(lingua, da):
@@ -495,6 +565,9 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
     testo = str(s.get("article") or "").strip() or str(s.get("summary") or "")
     paragrafi = [" ".join(p.split()) for p in re.split(r"\n\s*\n", testo) if p.strip()]
     articolo = "\n".join(f"<p>{p}</p>" for p in (collega_glossario(paragrafi, gloss) if gloss and lingua == "it" and s.get("article") else [E(p) for p in paragrafi]))
+    # le correzioni si leggono sotto il testo: il resto della cronologia sta nella pagina dentro GERICO
+    corr = "".join(nota_correzione(str(h.get("at") or ""), h.get("text"), lingua) + "\n" for h in (s.get("history") or [])
+                   if isinstance(h, dict) and re.match(r"\s*corre(zione|ction)\s*:", str(h.get("text") or ""), re.I))
     aperte = [x for x in (s.get("open") or []) if isinstance(x, str) and x.strip()]
     open_html = (f'<section class="blk"><h2 class="blk-h">{L["aperte"]}</h2><ul class="s-lista">' + "".join(f"<li>{E(x)}</li>" for x in aperte) + "</ul></section>") if aperte else ""
     # il parere di GERICO, dichiarato come tale: quello che è certo e quello che le fonti non dicono (come nell'app)
@@ -543,12 +616,12 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
     passi = [("GERICO", base + "/")] + ([passo] if passo else []) + [(titolo, url)]
     bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(passi)]}
     jsonld = {"@context": "https://schema.org", "@graph": [ld, bc]}
-    return PAGINA.format(lang=lingua, locale=L["locale"], title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), title_full=E(titolo),
+    return PAGINA.format(lang=lingua, locale=L["locale"], title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), title_full=re.sub(r"[A-Za-zÀ-ÿ0-9]+(?:-[A-Za-zÀ-ÿ0-9]+)+", lambda m: f'<span class="nb">{m.group(0)}</span>' if len(m.group(0)) <= 10 else m.group(0), E(titolo)),
                          desc=E(descrizione(s.get("summary"))), og_desc=E(short(s.get("summary"))), summary=E(" ".join(str(s.get("summary") or "").split())),
                          url=url, alternative=alternative(base, sid) if traduzione else "", id=sid, image=E(immagine),
                          image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',
                          published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"], menu=menu_statico(lingua),
-                         quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
+                         quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, correzioni=corr, open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
                          vicine=elenco_datato(L["vicine"], leggi_anche, lingua, " vicine"), mail=modulo_mail(lingua, "storia"),
                          temi=temi_storia(s, temi or {}) if lingua == "it" else "", byline=L["byline"], seguito=seguito_html, puntate=puntate_html,
                          apri=L["apri"], apri_s=L["apri_s"], apri_q=L["apri_q"], piede=L["piede"],
@@ -570,6 +643,7 @@ def in_inglese(s, tr):
     aperte = [t(x) for x in (s.get("open") or []) if isinstance(x, str) and x.strip()]
     en["open"] = aperte if all(aperte) else []
     en["sources"] = [dict(x, angle=t(x.get("angle")) or "") for x in (s.get("sources") or []) if isinstance(x, dict)]
+    en["history"] = [dict(h, text=t(h.get("text"))) for h in (s.get("history") or []) if isinstance(h, dict) and t(h.get("text"))]
     if isinstance(s.get("figure"), dict):
         lab = t(s["figure"].get("label"))
         en["figure"] = dict(s["figure"], label=lab) if lab else None
@@ -674,10 +748,7 @@ def temi_storia(s, temi):
 def aggiorna_archivio(site, buone, themes):
     """l'indice di tutte le storie: quelle dell'edizione si aggiornano, quelle uscite restano come erano"""
     path = os.path.join(site, "data", "archivio.json")
-    try:
-        prima = json.load(open(path, encoding="utf-8"))
-    except (OSError, ValueError):
-        prima = {}
+    prima, nel_file = leggi_indice(site), leggi_indice(site, corretto=False)
     per_id = {x["id"]: x for x in (prima.get("storie") or []) if isinstance(x, dict) and SAFE_ID.match(str(x.get("id") or ""))}
     for s in buone:
         per_id[s["id"]] = voce(s)
@@ -690,7 +761,7 @@ def aggiorna_archivio(site, buone, themes):
                     key=lambda x: (x.get("d") or "", x["id"]), reverse=True)
     indice = {"temi": dict(sorted(temi.items())), "storie": storie}
     corpo = json.dumps(indice, ensure_ascii=False, separators=(",", ":"))
-    if json.dumps({"temi": prima.get("temi") or {}, "storie": prima.get("storie") or []}, ensure_ascii=False, separators=(",", ":")) != corpo:
+    if json.dumps({"temi": nel_file.get("temi") or {}, "storie": nel_file.get("storie") or []}, ensure_ascii=False, separators=(",", ":")) != corpo:
         with open(path, "w", encoding="utf-8") as f:
             f.write(json.dumps(dict(indice, aggiornato=datetime.now(timezone.utc).isoformat(timespec="seconds")), ensure_ascii=False, separators=(",", ":")) + "\n")
     return indice
@@ -974,6 +1045,7 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
     Prendono anche la versione del foglio di stile di adesso e il manifest del sito installabile"""
     base = site_base(site)
     n = 0
+    da_correggere = correzioni()
     pagine = [os.path.join(site, "s", f) for f in os.listdir(os.path.join(site, "s"))]
     if os.path.isdir(os.path.join(site, "en", "s")):
         pagine += [os.path.join(site, "en", "s", f) for f in os.listdir(os.path.join(site, "en", "s"))]
@@ -1008,6 +1080,9 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
             if not re.search(r'<p class="foot-line">.*?href="/en/archivio"', t2, re.S):
                 t2 = t2.replace('<p class="foot-line"><a href="/?lang=en">Front page</a>', '<p class="foot-line"><a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a>', 1)
         lingua = "it" if fatte is in_edizione else "en"
+        t2 = correggi(t2, f[:-5], lingua, da_correggere)
+        if lingua == "it":
+            t2 = grafie(t2)
         t2 = con_mail(t2, lingua)
         if leggi_anche:
             t2 = con_vicine(t2, leggi_anche(f[:-5], lingua), lingua)
@@ -1104,11 +1179,7 @@ def main(site):
     skipped = [str(s.get("id") or "(senza id)") for s in stories if s not in buone]
     prime = sorted([s for s in live if s in buone and s.get("scope") != "paese"], key=lambda s: s.get("rank") or 99)
     # i temi con una pagina, dall'indice con le storie di adesso: le pagine delle storie hanno i link ai loro temi
-    indice = {"temi": {}, "storie": []}
-    try:
-        indice = json.load(open(os.path.join(site, "data", "archivio.json"), encoding="utf-8"))
-    except (OSError, ValueError):
-        pass
+    indice = leggi_indice(site)
     per_id = {x["id"]: x for x in (indice.get("storie") or []) if isinstance(x, dict) and x.get("id")}
     per_id.update({s["id"]: voce(s) for s in buone})
     temi_ora = dict(indice.get("temi") or {})

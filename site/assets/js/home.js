@@ -295,7 +295,7 @@ G.page("home", async function (P) {
     }
     return parts.length ? '<p class="kick">' + parts.join("") + "</p>" : "";
   }
-  const link = (s) => '<a href="' + G.storyUrl(s) + '" data-id="' + esc(s.id) + '" data-sec="' + esc(G.secLabel(s.section)) + '">' + esc(G.headline(s)) + "</a>";
+  const link = (s) => '<a href="' + G.storyUrl(s) + '" data-id="' + esc(s.id) + '" data-sec="' + esc(G.secLabel(s.section)) + '">' + G.hl(s) + "</a>";
   // al primo caricamento le notizie entrano una dopo l'altra (le prime 8); cambiando sezione solo una dissolvenza
   // arrivando da un'altra pagina del sito c'è già la transizione: niente entrata a cascata
   let first = !G.soft;
@@ -321,7 +321,10 @@ G.page("home", async function (P) {
       '<p class="blk-sub">' + esc(sub) + '</p><ul class="brevi">' +
       items.map((b) => {
         const meta = [showSection ? G.secLabel(b.section) : "", b.source].filter(Boolean).map(esc).join(" · ");
-        return '<li><span class="b-time' + (G.isToday(b.at) ? "" : " old") + '">' + esc(b.at ? ago(b.at) : "") + '</span><div class="b-body">' +
+        // quando la testata non dà l'ora c'è solo il giorno
+        const g = b.giorno ? b.giorno + "T12:00:00+01:00" : "", eta = G.dayAge(g);
+        const quando = b.at ? ago(b.at) : eta === 0 ? G.L("oggi", "today") : eta === 1 ? G.L("ieri", "yesterday") : g ? G.dayOnly(b.giorno) : "";
+        return '<li><span class="b-time' + (G.isToday(b.at) ? "" : " old") + '">' + esc(quando) + '</span><div class="b-body">' +
           '<a href="' + esc(G.safeUrl(b.url)) + '" target="_blank" rel="noopener">' + esc(b.title) + '<span class="sr-only"> ' + G.L("(si apre il sito della testata)", "(opens the outlet's site)") + "</span></a>" +
           (meta ? '<p class="b-m">' + meta + "</p>" : "") + "</div></li>";
       }).join("") + "</ul></section>";
@@ -332,7 +335,7 @@ G.page("home", async function (P) {
     return '<section class="blk" aria-labelledby="past-h"><h2 class="blk-h" id="past-h">' + G.L("Nei giorni scorsi", "In recent days") + '</h2><ul class="brevi past">' +
       items.map((s) => {
         const meta = [showSection ? G.secLabel(s.section) : "", s.updated ? G.cap(G.weekday(s.updated)) + " " + G.day(s.updated) : ""].filter(Boolean).map(esc).join(" · ");
-        return '<li><a href="' + G.storyUrl(s) + '">' + esc(G.headline(s)) + "</a>" + (meta ? '<p class="b-m">' + meta + "</p>" : "") + "</li>";
+        return '<li><a href="' + G.storyUrl(s) + '">' + G.hl(s) + "</a>" + (meta ? '<p class="b-m">' + meta + "</p>" : "") + "</li>";
       }).join("") + "</ul></section>";
   }
   // titoli da seguire: un segnale sui prezzi e una notizia; in Tutte, Economia e Mercati

@@ -2672,7 +2672,7 @@ html.nuova body:not(.term) .listen, html.nuova body:not(.term) .ticker, html.nuo
 html.nuova body:not(.term) .blk, html.nuova body:not(.term) .mk-box, html.nuova body.term .t-panel, html.nuova .story-side > section:first-child,
 html.nuova .linked, html.nuova .div-item, html.nuova .next a, html.nuova .prose h2, html.nuova .sec-nav .seg, html.nuova .altre-l li, html.nuova .ls-bar, html.nuova .ls-bar i { border-radius: 0 !important; }
 html.nuova :is(.brevi, .srcs, .s-fonti, .s-lista, .s-puntate, .arch-l, .q-list, .t-news, .s-list, .s-news) > li, html.nuova .t-agenda > li:not(.next),
-html.nuova :is(.foot, .end, .art-fonti, .gl-v, .t-ff-week, .t-status, .pz-nota), html.nuova .mail-dom:not(.mail-s), html.nuova .mk-box > .more, html.nuova table tr { border-radius: 0 !important; }
+html.nuova :is(.foot, .end, .art-fonti, .gl-v, .t-ff-week, .t-status, .pz-nota), html.nuova .mk-box > .more, html.nuova table tr { border-radius: 0 !important; }
 /* il riepilogo da ascoltare: il tasto ha il suo spazio e non viene tagliato quando si ingrandisce */
 html.nuova body:not(.term) .listen { overflow: visible; padding: 14px 2px 16px 4px; }
 
@@ -3725,10 +3725,9 @@ html.nuova .tema-intro a { color: var(--link); text-decoration: underline; text-
 html.nuova .tema-intro a:hover { text-decoration-color: currentColor; }
 html.nuova .tema-intro .tema-agg { font-family: var(--sans, inherit); }
 
-/* la mail della domenica: un riquadro in fondo alla prima pagina, con il modulo come quello della ricerca (15 dicembre) */
-html.nuova .mail-dom { margin-top: 48px; padding-block: 32px; border-top: 1px solid rgb(0 0 0 / 0.12); }
-html.nuova .mail-dom-in { display: grid; gap: 14px 32px; align-items: center; }
-@media (min-width: 900px) { html.nuova .mail-dom-in { grid-template-columns: minmax(0, 1fr) minmax(0, 460px); } }
+/* la mail della domenica: lo stesso riquadro sotto gli articoli, nelle liste e in prima pagina tra le notizie e le brevi, con il
+   modulo come quello della ricerca (15 dicembre). Un fondo leggero, così si distingue dalle storie sopra e sotto */
+html.nuova .mail-dom-in { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 html.nuova .mail-dom h2 { margin: 0 0 4px; font-family: var(--serif, inherit); font-size: 1.375rem; line-height: 1.25; }
 html.nuova .mail-dom p { margin: 0; color: var(--muted); }
 html.nuova .mail-dom form { display: flex; gap: 8px; }
@@ -3744,17 +3743,15 @@ html.nuova .mail-dom button {
 html.nuova .mail-dom button:disabled { opacity: 0.6; cursor: default; }
 html.nuova .mail-dom input::placeholder, html.nuova .arch-cerca input::placeholder { color: var(--muted); opacity: 1; }
 html.nuova .mail-dom-nota:empty { display: none; }
-@media (min-width: 900px) { html.nuova .mail-dom-nota { grid-column: 2; } }
-@media (prefers-color-scheme: dark) { html.nuova:not([data-theme="light"]) .mail-dom { border-color: rgb(255 255 255 / 0.14); } html.nuova:not([data-theme="light"]) .mail-dom input { border-color: rgb(255 255 255 / 0.14); } }
-html.nuova[data-theme="dark"] .mail-dom, html.nuova[data-theme="dark"] .mail-dom input { border-color: rgb(255 255 255 / 0.14); }
-/* lo stesso riquadro sulle pagine senza script (storie, temi, archivio), subito dopo l'articolo: un fondo leggero al
-   posto della linea, così si distingue dalle storie sopra e sotto. .mail-s-no è il campo che riempiono solo i robot */
-html.nuova .mail-s { max-width: 45rem; margin: 40px auto 0; padding: 20px; border: 0; border-radius: 16px; background: var(--palm-weak); }
-html.nuova .mail-s .mail-dom-in { grid-template-columns: minmax(0, 1fr); }
+@media (prefers-color-scheme: dark) { html.nuova:not([data-theme="light"]) .mail-dom input { border-color: rgb(255 255 255 / 0.14); } }
+html.nuova[data-theme="dark"] .mail-dom input { border-color: rgb(255 255 255 / 0.14); }
+/* .mail-s-no è il campo che riempiono solo i robot */
+html.nuova .mail-s { max-width: 45rem; margin: 40px auto 0; padding: 20px; border-radius: 16px; background: var(--palm-weak); }
 html.nuova .mail-s input[type="email"] { border-radius: 8px; }
 html.nuova .mail-s button { border-radius: 8px; }
 html.nuova .mail-s-no { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 html.nuova .pagina-lista .mail-s { max-width: none; margin-block: 32px; }
+html.nuova #feed .mail-s { margin-bottom: 40px; }
 
 /* gestionale: la settimana a confronto (18 dicembre) */
 .ad-h3 { margin: 20px 0 6px; font-size: 1rem; }

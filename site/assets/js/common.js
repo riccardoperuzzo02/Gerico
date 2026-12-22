@@ -3291,22 +3291,27 @@
       const d = (e && e.detail) || {};
       if (d.on && !d.sync && !d.annullato && G.CONTI && !G.percorso.primaVolta()) proponi();
     });
-    // la mail della domenica: un riquadro sotto ogni storia (il posto lo lascia story.js) e in fondo alla prima pagina, solo se
-    // il Worker la manda davvero e finché non ci si iscrive da qui
+    // la mail della domenica: un riquadro sotto ogni storia e, in prima pagina, tra le notizie e le brevi (il posto lo lasciano
+    // story.js e home.js), solo se il Worker la manda davvero e finché non ci si iscrive da qui
+    let riquadro = null;
     const mail = () => {
       let attiva = false;
       try { attiva = sessionStorage.getItem("gerico.mail") === "1"; } catch (e) { /* niente */ }
-      const storia = document.getElementById("st-mail"), foot = G.current === "home" ? document.querySelector("footer.foot") : null;
-      if (!attiva || !(storia || foot) || document.querySelector(".mail-dom") || G.ls.get("gerico.mailFatta", false)) return;
+      const storia = document.getElementById("st-mail"), posto = storia || document.querySelector("#feed .hm-mail");
+      if (!posto) return;
+      // cambiando sezione l'elenco si ridisegna: il riquadro torna al suo posto, con quello che c'era scritto
+      if (riquadro && !storia) { posto.replaceWith(riquadro); return; }
+      if (!attiva || document.querySelector(".mail-dom") || G.ls.get("gerico.mailFatta", false)) return;
       const box = document.createElement("section");
-      box.className = "mail-dom" + (storia ? " mail-s" : "");
+      box.className = "mail-dom mail-s";
       box.setAttribute("aria-labelledby", "mail-dom-h");
-      box.innerHTML = '<div class="' + (storia ? "" : "wrap ") + 'mail-dom-in"><div><h2 id="mail-dom-h">' + L("La mail della domenica", "The Sunday email") + "</h2>" +
+      box.innerHTML = '<div class="mail-dom-in"><div><h2 id="mail-dom-h">' + L("La mail della domenica", "The Sunday email") + "</h2>" +
         "<p>" + L("Ogni domenica mattina le storie più lette della settimana. Niente pubblicità, ti cancelli con un clic.", "Every Sunday morning, the most read stories of the week. No ads, unsubscribe in one click.") + "</p></div>" +
         '<form novalidate><label class="sr-only" for="mail-dom-e">Email</label><input id="mail-dom-e" name="email" type="email" required maxlength="160" autocomplete="email" inputmode="email" spellcheck="false" placeholder="' +
         L("La tua email", "Your email") + '"><button type="submit">' + L("Iscriviti", "Subscribe") + "</button></form>" +
         '<p class="mail-dom-nota" role="status"></p></div>';
-      if (storia) storia.replaceWith(box); else foot.before(box);
+      posto.replaceWith(box);
+      if (!storia) riquadro = box;
       const form = box.querySelector("form"), nota = box.querySelector("[role=status]"), btn = form.querySelector("button");
       form.addEventListener("submit", async (ev) => {
         ev.preventDefault();

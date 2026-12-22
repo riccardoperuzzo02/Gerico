@@ -307,12 +307,57 @@ def test_mail_della_domenica_ci_si_iscrive(browser, base):
     pg.close()
 
 
+def test_mail_della_domenica_tra_le_notizie_e_le_brevi(browser, base):
+    pg = _prima_pagina_con_mail(browser, base, True)
+    box = pg.locator("#feed .mail-dom")
+    expect(box).to_have_count(1)
+    # dopo l'elenco delle notizie e prima di «In breve», non in fondo a tutta la pagina
+    ordine = pg.evaluate("""() => { const b = document.querySelector('#feed .mail-dom'), dopo = (x, y) => !!(x.compareDocumentPosition(y) & 4);
+      return [dopo(document.querySelector('#feed .list'), b), dopo(b, document.querySelector('#brevi-h'))]; }""")
+    assert ordine == [True, True]
+    # sul telefono più stretto il pulsante resta dentro il riquadro
+    pg.set_viewport_size({"width": 320, "height": 700})
+    pg.wait_for_timeout(300)
+    fuori = pg.evaluate("""() => { const b = document.querySelector('#feed .mail-dom').getBoundingClientRect();
+      return [...document.querySelectorAll('#feed .mail-dom *')].filter(e => e.getBoundingClientRect().right > b.right + 0.5).map(e => e.tagName); }""")
+    assert fuori == []
+    # cambiando sezione l'elenco si ridisegna: il riquadro resta uno, con quello che c'era scritto
+    box.locator("input[type=email]").fill("anna@exam")
+    for sezione in ("#mondo", "#"):
+        pg.evaluate(f"location.hash = '{sezione}'")
+        pg.wait_for_timeout(900)
+        expect(pg.locator("#feed .mail-dom")).to_have_count(1)
+        expect(pg.locator("#feed .mail-dom input[type=email]")).to_have_value("anna@exam")
+    pg.close()
+
+
 def test_mail_della_domenica_email_sbagliata(browser, base):
     pg = _prima_pagina_con_mail(browser, base, True, (400, {"errore": "email"}))
     box = pg.locator(".mail-dom")
     box.locator("input[type=email]").fill("anna@example.com")
     box.locator("button[type=submit]").click()
     expect(box.locator("[role=status]")).to_contain_text("email")
+    pg.close()
+
+
+@pytest.mark.parametrize("lingua", ["it", "en"])
+def test_l_ora_delle_brevi_sta_su_una_riga(browser, base, lingua):
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    ieri = datetime.now(ZoneInfo("Europe/Rome")).replace(hour=12, minute=0) - timedelta(days=1)
+    dati = json.loads((SITO / "data" / "brevi.json").read_text(encoding="utf-8"))
+    lista = next(v for v in dati.values() if isinstance(v, list) and v)
+    for i, b in enumerate(lista):  # metà con l'ora di ieri, metà solo con il giorno
+        b.pop("at", None)
+        b.pop("giorno", None)
+        b.update({"at": ieri.isoformat()} if i % 2 else {"giorno": ieri.strftime("%Y-%m-%d")})
+    pg = browser.new_page(viewport={"width": 390, "height": 800})
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.route("**/data/brevi.json*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(dati)))
+    pg.goto(base + "/index.html?lang=" + lingua)
+    expect(pg.locator(".b-time").first).to_be_visible()
+    righe = pg.evaluate("""() => [...document.querySelectorAll('.b-time')].map(e => { const r = document.createRange(); r.selectNodeContents(e); return [e.textContent, r.getClientRects().length]; })""")
+    assert righe and all(n == 1 for _t, n in righe), righe[:3]
     pg.close()
 
 

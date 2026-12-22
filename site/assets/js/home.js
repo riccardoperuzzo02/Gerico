@@ -321,9 +321,9 @@ G.page("home", async function (P) {
       '<p class="blk-sub">' + esc(sub) + '</p><ul class="brevi">' +
       items.map((b) => {
         const meta = [showSection ? G.secLabel(b.section) : "", b.source].filter(Boolean).map(esc).join(" · ");
-        // quando la testata non dà l'ora c'è solo il giorno
-        const g = b.giorno ? b.giorno + "T12:00:00+01:00" : "", eta = G.dayAge(g);
-        const quando = b.at ? ago(b.at) : eta === 0 ? G.L("oggi", "today") : eta === 1 ? G.L("ieri", "yesterday") : g ? G.dayOnly(b.giorno) : "";
+        // quando la testata non dà l'ora c'è solo il giorno. In inglese il giorno di ieri è «Mon»: «yesterday» non sta nella colonna
+        const g = b.at || (b.giorno ? b.giorno + "T12:00:00+01:00" : ""), eta = G.dayAge(g);
+        const quando = !g ? "" : eta === 1 ? G.L("ieri", G.weekday(g).slice(0, 3)) : b.at ? ago(b.at) : eta === 0 ? G.L("oggi", "today") : G.dayOnly(b.giorno);
         return '<li><span class="b-time' + (G.isToday(b.at) ? "" : " old") + '">' + esc(quando) + '</span><div class="b-body">' +
           '<a href="' + esc(G.safeUrl(b.url)) + '" target="_blank" rel="noopener">' + esc(b.title) + '<span class="sr-only"> ' + G.L("(si apre il sito della testata)", "(opens the outlet's site)") + "</span></a>" +
           (meta ? '<p class="b-m">' + meta + "</p>" : "") + "</div></li>";
@@ -461,6 +461,7 @@ G.page("home", async function (P) {
     feed.classList.remove("swap");
     if (!first && !viaTransition) { void feed.offsetWidth; feed.classList.add("swap"); }
     feed.innerHTML = feedMarkup();
+    if (G.CONTI) G.conto.mail(); // il riquadro della mail della domenica, nel posto che gli lascia l'elenco (.hm-mail)
     G.showImgs(feed);
     first = false;
     if (state.section === "seguiti" && !seenMarked) { seenMarked = true; G.ls.set("gerico.seguitiVisto", new Date().toISOString()); toglieNuove(); }
@@ -621,7 +622,7 @@ G.page("home", async function (P) {
         : G.L("GERICO scrive un articolo quando nel paese succede un fatto di rilievo.", "GERICO writes an article when something major happens in the country."))) + "</p>"
       : '<p class="none">' + (bl.some((b) => b && G.isToday(b.at)) ? G.L("Oggi in questa sezione ci sono solo brevi.", "Today this section has only news in brief.")
         : G.L("Oggi in questa sezione non ci sono ancora notizie. Le ultime brevi, qui sotto, sono ", "No news in this section yet today. The latest news in brief, below, are ") + (lastDay(bl.map((b) => b.at)) || G.L("dei giorni scorsi", "from recent days")) + ".") + "</p>");
-    return top + (brInSide() || (breviPrima && list.length) ? "" : breviHTML(bl, all)) + titoliHTML() + (brInSide() ? "" : pastHTML(past, all)) + end;
+    return top + '<div class="hm-mail"></div>' + (brInSide() || (breviPrima && list.length) ? "" : breviHTML(bl, all)) + titoliHTML() + (brInSide() ? "" : pastHTML(past, all)) + end;
   }
 
   // ---------- il pensiero del giorno: il commento di GERICO, sotto l'apertura (scripts/pensiero.py) ----------

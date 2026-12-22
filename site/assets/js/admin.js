@@ -288,7 +288,7 @@ G.page("admin", async function (P) {
   // la settimana: gli ultimi sette giorni pieni contro i sette prima, e cosa guardare. Le osservazioni sono regole
   // semplici sui numeri, non opinioni: servono a capire dove mettere le mani
   const variaz = (ora, prima) => !prima ? (ora ? L("nuovo", "new") : "=") : (ora >= prima ? "+" : "−") + Math.round(Math.abs(ora - prima) / prima * 100) + "%";
-  const settimana = (s) => {
+  const settimana = (s, m) => {
     if (!s) return "";
     const gruppiOra = perGruppo(s.fonti.map((x) => ({ k: x.k, n: x.ora }))), gruppiPrima = perGruppo(s.fonti.map((x) => ({ k: x.k, n: x.prima })));
     const primaDi = (k) => (gruppiPrima.find((x) => x.k === k) || { n: 0 }).n;
@@ -314,7 +314,8 @@ G.page("admin", async function (P) {
       '<div class="ad-tiles">' +
       tessera(L("Visite", "Visits"), n(s.visite), variaz(s.visite, s.visitePrima) + L(" (prima ", " (before ") + n(s.visitePrima) + ")") +
       tessera(L("Persone diverse", "Different people"), n(s.unici), variaz(s.unici, s.uniciPrima) + L(" (prima ", " (before ") + n(s.uniciPrima) + ")") +
-      (s.iscritti != null ? tessera(L("Iscrizioni nuove", "New sign-ups"), n(s.iscritti), variaz(s.iscritti, s.iscrittiPrima) + L(" (prima ", " (before ") + n(s.iscrittiPrima) + ")") : "") + "</div>" +
+      (m ? tessera(L("Iscritti nuovi alla mail", "New email subscribers"), n(m.nuovi), variaz(m.nuovi, m.nuoviPrima) + L(" (prima ", " (before ") + n(m.nuoviPrima) + ")") : "") +
+      (s.iscritti != null ? tessera(L("Account nuovi", "New accounts"), n(s.iscritti), variaz(s.iscritti, s.iscrittiPrima) + L(" (prima ", " (before ") + n(s.iscrittiPrima) + ")") : "") + "</div>" +
       (gruppiOra.length || gruppiPrima.length ? '<ul class="ad-sett">' + gruppiOra.concat(gruppiPrima.filter((x) => !gruppiOra.some((y) => y.k === x.k)).map((x) => ({ k: x.k, n: 0 })))
         .map((x) => "<li><b>" + esc(x.k) + "</b> " + n(x.n) + ' <span class="ad-nota">' + variaz(x.n, primaDi(x.k)) + "</span></li>").join("") + "</ul>" : "") +
       (s.storie.length ? '<h3 class="ad-h3">' + L("Le più lette", "Most read") + '</h3><ol class="ad-sett">' + s.storie.map((x) => '<li><a href="/s/' + esc(x.k) + '">' + esc(titoli[x.k] || x.k) + "</a> " + n(x.n) + "</li>").join("") + "</ol>" : "") +
@@ -418,13 +419,14 @@ G.page("admin", async function (P) {
     const pubbl = stato && Array.isArray(stato.problemi) ? stato.problemi.slice().reverse() : [];
     let h = avvisi.map((a) => '<p class="ad-avviso">' + esc(a) + "</p>").join("");
     h += '<div class="ad-tiles">' +
-      tessera(L("Iscritti", "Members"), n(d.iscritti.totale), nuovi ? "+" + n(nuovi) + L(" negli ultimi ", " in the last ") + d.giorni + L(" giorni", " days") : L("nessuno nuovo nel periodo", "none new in the period")) +
+      (d.mail ? tessera(L("Iscritti alla mail", "Email subscribers"), n(d.mail.attivi), d.mail.nuovi ? "+" + n(d.mail.nuovi) + L(" negli ultimi 7 giorni", " in the last 7 days") : L("nessuno nuovo negli ultimi 7 giorni", "none new in the last 7 days")) : "") +
+      tessera(L("Account", "Accounts"), n(d.iscritti.totale), nuovi ? "+" + n(nuovi) + L(" negli ultimi ", " in the last ") + d.giorni + L(" giorni", " days") : L("nessuno nuovo nel periodo", "none new in the period")) +
       tessera(L("Visitatori unici oggi", "Unique visitors today"), oggi.unici === null || oggi.unici === undefined ? "—" : n(oggi.unici),
         !d.segreti.statsSalt ? L("serve STATS_SALT", "needs STATS_SALT") : oggi.unici === null ? L("contati dal ", "counted from ") + giornoTxt(d.visiteDal, true) : L("persone diverse, più o meno, senza di te", "different people, roughly, without you")) +
       tessera(L("Visite oggi", "Visits today"), oggi.visite === null || oggi.visite === undefined ? "—" : n(oggi.visite), n(periodo) + L(" nel periodo", " in the period")) +
       tessera(L("Problemi nelle ultime 24 ore", "Problems in the last 24 hours"), n(recenti), recenti ? L("errori diversi", "distinct errors") : L("nessun errore", "no errors")) +
       tessera(L("Segnalazioni da leggere", "Reports to read"), n(daLeggere), segn.length ? n(segn.length) + L(" in tutto", " in total") : L("nessuna", "none")) + "</div>";
-    h += settimana(d.settimana);
+    h += settimana(d.settimana, d.mail);
     h += '<section class="ad-sec" aria-labelledby="ad-h-aff"><h2 id="ad-h-aff">' + L("Affluenza", "Traffic") + "</h2>" +
       (d.visiteDal ? '<p class="ad-nota">' + L("Visite contate dal ", "Visits counted from ") + esc(giornoTxt(d.visiteDal, true)) + L(" (si cambia in «Le tue visite»).", " (change it in «Your visits»).") + "</p>" : "") +
       (serieV.length ? (d.segreti.statsSalt ? colonne(serieV, "unici", L("Visitatori unici al giorno", "Unique visitors per day"), L("visitatori", "visitors")) : "") +
@@ -442,11 +444,11 @@ G.page("admin", async function (P) {
     h += sezMie(d);
     h += '<section class="ad-sec" aria-labelledby="ad-h-seg"><h2 id="ad-h-seg">' + L("Segnalazioni di errori", "Error reports") + "</h2>" + segnalazioni(segn) + "</section>";
     h += '<section class="ad-sec" aria-labelledby="ad-h-soc"><h2 id="ad-h-soc">' + L("Per Instagram", "For Instagram") + "</h2>" + kitSocial(social) + "</section>";
-    h += '<section class="ad-sec" aria-labelledby="ad-h-isc"><h2 id="ad-h-isc">' + L("Iscritti", "Members") + "</h2>" +
-      colonne(d.serie, "iscritti", L("Nuovi iscritti al giorno", "New members per day"), L("iscritti", "members")) +
+    h += '<section class="ad-sec" aria-labelledby="ad-h-isc"><h2 id="ad-h-isc">' + L("Account", "Accounts") + "</h2>" +
+      colonne(d.serie, "iscritti", L("Account nuovi al giorno", "New accounts per day"), L("account", "accounts")) +
       (d.iscritti.elenco.length > 8 ? '<input class="paesi-q ad-cerca" id="ad-cerca" type="search" autocomplete="off" spellcheck="false" placeholder="' + L("Cerca per nome o email", "Search by name or email") + '" aria-label="' + L("Cerca per nome o email", "Search by name or email") + '">' : "") +
-      (d.iscritti.elenco.length ? '<ul class="ad-users">' + d.iscritti.elenco.map(iscritto).join("") + '</ul><p class="ad-nota" id="ad-nessuno" hidden>' + L("Nessun iscritto con questo nome.", "No member with this name.") + "</p>"
-        : '<p class="ad-nota">' + L("Ancora nessun iscritto.", "No members yet.") + "</p>") + "</section>";
+      (d.iscritti.elenco.length ? '<ul class="ad-users">' + d.iscritti.elenco.map(iscritto).join("") + '</ul><p class="ad-nota" id="ad-nessuno" hidden>' + L("Nessun account con questo nome.", "No account with this name.") + "</p>"
+        : '<p class="ad-nota">' + L("Ancora nessun account.", "No accounts yet.") + "</p>") + "</section>";
     h += mailDom(d.mail);
     h += '<section class="ad-sec" aria-labelledby="ad-h-pro"><h2 id="ad-h-pro">' + L("Problemi", "Problems") + "</h2>" +
       "<h3>" + L("Errori nelle pagine", "Errors in the pages") + "</h3>" + errori(js, L("Nessun errore di JavaScript negli ultimi 30 giorni.", "No JavaScript errors in the last 30 days.")) +

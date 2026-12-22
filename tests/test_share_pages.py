@@ -672,3 +672,15 @@ def test_il_file_delle_correzioni_del_sito_e_in_ordine():
         assert all(len(c[k][0]) > 25 for k in ("titolo", "titolo_en") if k in c), "un titolo si cambia in tutte le pagine: intero"
         assert set(c) <= {"id", "giorno", "titolo", "titolo_en", "testo", "testo_en", "nota", "nota_en"}
         assert bool(c.get("nota")) == bool(c.get("nota_en")) or not (radice / "site" / "en" / "s" / (c["id"] + ".html")).exists()
+
+
+def test_le_pagine_inglesi_usano_le_virgolette_inglesi(sito):
+    tr = json.loads((sito / "data" / "tr" / "en.json").read_text(encoding="utf-8"))
+    tr[impronta(ARTICOLO_A)] = "The spokesman said: «No talks»."
+    (sito / "data" / "tr" / "en.json").write_text(json.dumps(tr), encoding="utf-8")
+    vecchia = sito / "en" / "s" / "2026-10-01-vecchia.html"
+    vecchia.parent.mkdir(parents=True, exist_ok=True)
+    vecchia.write_text('<!doctype html><html lang="en"><head><title>T</title></head><body><main>\n<h1>He called it «a lie»</h1>\n</main></body></html>', encoding="utf-8")
+    share_pages.main(str(sito))
+    assert "“No talks”" in leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html")
+    assert "“a lie”" in leggi(vecchia) and "«" not in leggi(vecchia)

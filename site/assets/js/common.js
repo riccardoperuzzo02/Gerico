@@ -195,7 +195,8 @@
   };
   const translate = (data, map, keys) => {
     const want = new Set(keys);
-    const tr = (s) => { const k = typeof s === "string" && s ? map[G.hash(s)] : null; return typeof k === "string" ? k : s; };
+    // in inglese le citazioni hanno le virgolette inglesi
+    const tr = (s) => { const k = typeof s === "string" && s ? map[G.hash(s)] : null; return typeof k !== "string" ? s : G.en ? k.replace(/«/g, "“").replace(/»/g, "”") : k; };
     const walk = (o, key) => {
       if (Array.isArray(o)) return o.map((x) => (typeof x === "string" ? (want.has(key) ? tr(x) : x) : walk(x, key)));
       if (!o || typeof o !== "object") return o;

@@ -21,6 +21,14 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   paesi 21. A ogni giro confronta con quel periodo la quota di storie viste su Google nei primi 3 giorni (solo giorni con
   dati completi) e i clic per storia. Se dopo tre settimane la quota non è salita, il numero di storie non era il problema:
   scrivilo a Riccardo.
+- **Introduzioni dei temi, dal 22 dicembre.** Ventidue pagine di tema si aprono con due o tre paragrafi (`redazione/temi/`).
+  Ogni settimana si aggiornano quelle la cui vicenda è andata avanti, solo con fatti che stanno nelle storie di GERICO.
+  Da misurare: fino al 21 dicembre le pagine dei temi non portavano nessun clic da Google. Se dopo sei settimane non si vedono
+  ancora, le introduzioni non bastano: scrivilo a Riccardo.
+- **Nomi scritti a memoria.** Il 12 e il 20 dicembre due storie avevano un governatore sbagliato, che le fonti non nominavano.
+  `python3 scripts/redazione.py cariche` elenca le cariche con due nomi: controlla quelle nuove nelle fonti.
+- **Iscritti alla mail.** Dal 22 dicembre il riquadro è sotto ogni storia, nei temi e nell'archivio, in due lingue. I numeri li
+  vede solo Riccardo nel gestionale. Oltre circa 560 iscritti il piano gratuito di Resend non basta più.
 - **Testate dei paesi che si aprono.** Fino al 22 dicembre Regno Unito, Germania e Spagna erano scritte quasi sempre dai
   titoli dei feed, perché le loro testate non si aprivano. Ora la redazione parte da ITV News, LBC, ZDFheute, taz, t-online,
   elDiario.es e Infobae España. Leggi `paesiRun.esito` in `redazione/db/meta/status.json`: se una non si apre per tre giorni

@@ -729,9 +729,10 @@ async function adminDati(c) {
     // dal 18 dicembre 2026 si contano anche le pagine statiche: un confronto a cavallo di quel giorno sale per il conteggio
     conteggioNuovo: s14 < "2026-12-18" && oggi > "2026-12-18", parziale: !!visiteDal && visiteDal > s14
   };
-  // la mail della domenica: iscritti confermati, quanti negli ultimi sette giorni, da che pagina, e gli ultimi invii
+  // la mail della domenica: iscritti confermati, quanti negli ultimi sette giorni e nei sette prima, da che pagina, e gli ultimi invii
   const m = (await c.db.batch([
-    q("SELECT COUNT(*) AS attivi, COALESCE(SUM(confermata > ?1), 0) AS nuovi, COALESCE(SUM(lingua = 'en'), 0) AS inglese FROM mail WHERE stato = 'attivo'", c.ora - 7 * 864e5),
+    q("SELECT COUNT(*) AS attivi, COALESCE(SUM(confermata > ?1), 0) AS nuovi, COALESCE(SUM(confermata > ?2 AND confermata <= ?1), 0) AS nuoviPrima, " +
+      "COALESCE(SUM(lingua = 'en'), 0) AS inglese FROM mail WHERE stato = 'attivo'", c.ora - 7 * 864e5, c.ora - 14 * 864e5),
     q("SELECT COUNT(*) AS n FROM mail WHERE stato = 'attesa'"),
     q("SELECT COALESCE(da, '') AS k, COUNT(*) AS n FROM mail WHERE stato = 'attivo' GROUP BY k ORDER BY n DESC"),
     q("SELECT giorno, n FROM invii WHERE n > 0 ORDER BY giorno DESC LIMIT 8")

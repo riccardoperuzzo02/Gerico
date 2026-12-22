@@ -289,9 +289,9 @@ test("il gestionale dice quanti iscritti ha la mail, da che pagina arrivano e co
   const tok = "A".repeat(43), hash = createHash("sha256").update(tok).digest("hex");
   s.prepare("INSERT INTO utenti (id, nome, admin, creato, ultimo, prefs) VALUES ('u1', 'R', 1, 1, 1, '{}')").run();
   s.prepare("INSERT INTO sessioni (hash, utente, creata, scade) VALUES (?, 'u1', 1, ?)").run(hash, Date.now() + 864e5);
-  s.prepare("INSERT INTO mail (email, token, stato, lingua, creata, confermata, da) VALUES ('a@example.com', 'a', 'attivo', 'it', 1, ?, 'storia'), ('b@example.com', 'b', 'attivo', 'en', 1, 5, 'storia'), ('c@example.com', 'c', 'attesa', 'it', 1, NULL, 'tema')").run(Date.now() - 1000);
+  s.prepare("INSERT INTO mail (email, token, stato, lingua, creata, confermata, da) VALUES ('a@example.com', 'a', 'attivo', 'it', 1, ?, 'storia'), ('b@example.com', 'b', 'attivo', 'en', 1, ?, 'storia'), ('c@example.com', 'c', 'attesa', 'it', 1, NULL, 'tema')").run(Date.now() - 1000, Date.now() - 10 * 864e5);
   s.prepare("INSERT INTO invii (giorno, n, quando) VALUES ('2026-12-20', 2, 1)").run();
   const r = await worker.fetch(new Request(SITO + "/api/admin/dati", { headers: { Cookie: "__Host-gerico_s=" + tok, "CF-Connecting-IP": "10.7.0.1" } }), env, { waitUntil() {} });
   assert.equal(r.status, 200);
-  assert.deepEqual((await r.json()).mail, { accesa: true, attivi: 2, nuovi: 1, inglese: 1, attesa: 1, da: [{ k: "storia", n: 2 }], invii: [{ giorno: "2026-12-20", n: 2 }], alGiorno: 80 });
+  assert.deepEqual((await r.json()).mail, { accesa: true, attivi: 2, nuovi: 1, nuoviPrima: 1, inglese: 1, attesa: 1, da: [{ k: "storia", n: 2 }], invii: [{ giorno: "2026-12-20", n: 2 }], alGiorno: 80 });
 });

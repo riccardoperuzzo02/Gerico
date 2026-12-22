@@ -1088,8 +1088,7 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
                 t2 = t2.replace('<p class="foot-line"><a href="/?lang=en">Front page</a>', '<p class="foot-line"><a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a>', 1)
         lingua = "it" if fatte is in_edizione else "en"
         t2 = correggi(t2, f[:-5], lingua, da_correggere)
-        if lingua == "it":
-            t2 = grafie(t2)
+        t2 = grafie(t2) if lingua == "it" else virgolette_inglesi(t2)
         t2 = con_mail(t2, lingua)
         if leggi_anche:
             t2 = con_vicine(t2, leggi_anche(f[:-5], lingua), lingua)
@@ -1102,11 +1101,15 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
     return n
 
 
+def virgolette_inglesi(t):
+    return t.replace("«", "“").replace("»", "”")
+
+
 def traduzioni(site):
-    """le traduzioni inglesi dei testi della redazione: {impronta del testo italiano: testo inglese}"""
+    """le traduzioni inglesi dei testi della redazione: {impronta del testo italiano: testo inglese}, con le virgolette inglesi"""
     try:
         tr = json.load(open(os.path.join(site, "data", "tr", "en.json"), encoding="utf-8"))
-        return tr if isinstance(tr, dict) else {}
+        return {k: virgolette_inglesi(v) if isinstance(v, str) else v for k, v in tr.items()} if isinstance(tr, dict) else {}
     except (OSError, ValueError):
         return {}
 

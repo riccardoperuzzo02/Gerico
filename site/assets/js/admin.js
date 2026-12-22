@@ -386,6 +386,22 @@ G.page("admin", async function (P) {
         "Earlier visits stay saved, they're just hidden. Counts go by day, so to see only other people's visits pick the day after you turned off your devices.") + "</p></section>";
   };
 
+  // la mail della domenica: quanti la ricevono, da che pagina si iscrivono, cosa è partito
+  const DA_MAIL = { storia: L("Sotto una storia", "Below a story"), prima: L("Prima pagina", "Front page"), tema: L("Pagina di un tema", "Topic page"), archivio: L("Archivio", "Archive"), "": L("Prima del 22 dicembre", "Before 22 December") };
+  const mailDom = (m) => {
+    if (!m) return "";
+    const giorni = Math.ceil(m.attivi / m.alGiorno);
+    const nota = !m.accesa ? L("Manca il segreto RESEND_API_KEY: il modulo non compare e la mail non parte.", "The RESEND_API_KEY secret is missing: the form doesn't show and the email isn't sent.")
+      : giorni > 7 ? L("Con questi iscritti una settimana di invii non basta: il piano gratuito di Resend manda 100 mail al giorno. Serve un altro servizio.", "With this many subscribers a week of sending isn't enough: Resend's free plan sends 100 emails a day. Another service is needed.")
+      : giorni > 1 ? L("La mail parte in ", "The email goes out over ") + giorni + L(" giorni, ", " days, ") + m.alGiorno + L(" al giorno: il piano gratuito di Resend ne manda 100.", " a day: Resend's free plan sends 100.") : "";
+    return '<section class="ad-sec" aria-labelledby="ad-h-mail"><h2 id="ad-h-mail">' + L("La mail della domenica", "The Sunday email") + "</h2>" + (nota ? '<p class="ad-avviso">' + esc(nota) + "</p>" : "") +
+      '<div class="ad-tiles">' + tessera(L("La ricevono", "Receive it"), n(m.attivi), m.nuovi ? "+" + n(m.nuovi) + L(" negli ultimi 7 giorni", " in the last 7 days") : L("nessuno nuovo negli ultimi 7 giorni", "none new in the last 7 days")) +
+      tessera(L("Devono confermare", "Still to confirm"), n(m.attesa), L("dopo 7 giorni si cancellano", "deleted after 7 days")) +
+      tessera(L("In inglese", "In English"), n(m.inglese), "") + "</div>" +
+      (m.da.length ? '<div class="ad-ranks">' + classifica(L("Da dove si iscrivono", "Where they sign up"), m.da, (k) => esc(DA_MAIL[k] || k)) + "</div>" : "") +
+      "<h3>" + L("Ultimi invii", "Latest sends") + "</h3>" + (m.invii.length ? '<ul class="ad-users">' + m.invii.map((x) => '<li><p class="ad-u-n">' + esc(giornoTxt(x.giorno, true)) + '</p><p class="ad-u-m">' + n(x.n) + L(" mail", " emails") + "</p></li>").join("") + "</ul>"
+        : '<p class="ad-nota">' + L("Ancora nessun invio.", "Nothing sent yet.") + "</p>") + "</section>";
+  };
   const disegna = (d, stato, social) => {
     // le visite e i visitatori dal giorno scelto in «Le tue visite» (prima ci sono anche le tue)
     const serieV = d.visiteDal ? d.serie.filter((x) => x.giorno >= d.visiteDal) : d.serie;
@@ -431,6 +447,7 @@ G.page("admin", async function (P) {
       (d.iscritti.elenco.length > 8 ? '<input class="paesi-q ad-cerca" id="ad-cerca" type="search" autocomplete="off" spellcheck="false" placeholder="' + L("Cerca per nome o email", "Search by name or email") + '" aria-label="' + L("Cerca per nome o email", "Search by name or email") + '">' : "") +
       (d.iscritti.elenco.length ? '<ul class="ad-users">' + d.iscritti.elenco.map(iscritto).join("") + '</ul><p class="ad-nota" id="ad-nessuno" hidden>' + L("Nessun iscritto con questo nome.", "No member with this name.") + "</p>"
         : '<p class="ad-nota">' + L("Ancora nessun iscritto.", "No members yet.") + "</p>") + "</section>";
+    h += mailDom(d.mail);
     h += '<section class="ad-sec" aria-labelledby="ad-h-pro"><h2 id="ad-h-pro">' + L("Problemi", "Problems") + "</h2>" +
       "<h3>" + L("Errori nelle pagine", "Errors in the pages") + "</h3>" + errori(js, L("Nessun errore di JavaScript negli ultimi 30 giorni.", "No JavaScript errors in the last 30 days.")) +
       "<h3>" + L("Errori del Worker", "Worker errors") + "</h3>" + errori(wk, L("Nessun errore del Worker negli ultimi 30 giorni.", "No Worker errors in the last 30 days.")) +

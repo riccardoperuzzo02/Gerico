@@ -297,6 +297,30 @@ def test_mail_della_domenica_email_sbagliata(browser, base):
     pg.close()
 
 
+def test_mail_della_domenica_sotto_una_storia_aperta_in_gerico(browser, base):
+    ed = json.loads((Path(__file__).resolve().parent.parent / "site" / "data" / "edition.json").read_text(encoding="utf-8"))
+    pg = browser.new_page(viewport={"width": 390, "height": 800})
+    inviati = []
+    pg.route("**/api/io*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps({"attivo": True, "utente": None, "mail": True})))
+    pg.route("**/api/visita", lambda r: r.fulfill(status=204))
+    pg.route("**/api/mail/iscrivi", lambda r: (inviati.append(r.request.post_data_json), r.fulfill(status=200, content_type="application/json", body='{"ok": true}')))
+    pg.goto(base + "/storia.html?id=" + ed["stories"][0]["id"])
+    box = pg.locator("#story .mail-dom")
+    expect(box).to_have_count(1)
+    # dopo l'articolo, prima delle altre notizie
+    assert pg.evaluate("document.querySelector('#story .mail-dom').compareDocumentPosition(document.querySelector('#story .altre')) & 4")
+    box.locator("input[type=email]").fill("anna@example.com")
+    box.locator("button[type=submit]").click()
+    expect(box.locator("[role=status]")).to_contain_text("Controlla la posta")
+    assert inviati == [{"email": "anna@example.com", "l": "it", "da": "storia"}]
+    # chi si è iscritto da questo browser non ritrova il modulo a ogni pagina
+    pg.goto(base + "/index.html")
+    pg.wait_for_function("document.readyState === 'complete' && !/intro/.test(document.documentElement.className)")
+    pg.wait_for_timeout(600)
+    assert pg.locator(".mail-dom").count() == 0
+    pg.close()
+
+
 def _segui(browser, base, prop=None):
     pg = browser.new_page(viewport={"width": 390, "height": 800})
     pg.route("**/api/io*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps({"attivo": True, "utente": None})))

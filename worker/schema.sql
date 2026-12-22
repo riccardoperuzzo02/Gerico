@@ -122,3 +122,10 @@ CREATE TABLE IF NOT EXISTS invii (
   n INTEGER NOT NULL,
   quando INTEGER NOT NULL
 );
+
+-- migrazione 5: la mail della domenica con più iscritti di quante mail al giorno manda il servizio gratuito. ultima: la
+-- domenica dell'ultima mail ricevuta (AAAA-MM-GG), così l'invio continua nei giorni dopo e nessuno la riceve due volte.
+-- da: il tipo di pagina da cui è arrivata l'iscrizione (prima, storia, tema, archivio), per sapere quale riquadro serve.
+-- invii: una riga per ogni giorno di invio, con quante mail sono partite
+ALTER TABLE mail ADD COLUMN ultima TEXT;
+ALTER TABLE mail ADD COLUMN da TEXT;

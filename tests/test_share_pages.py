@@ -489,3 +489,57 @@ def test_le_storie_vicine_ci_sono_anche_in_inglese(sito):
     assert "Garlasco: prosecutors question the expert" in blocco and "garlasco-due" not in blocco
     # il menu delle pagine inglesi porta all'archivio in inglese
     assert '<a href="/en/archivio">Archive</a>' in html and "in Italian" not in html
+
+
+# ---------- la mail della domenica sulle pagine senza script ----------
+def _modulo(html_):
+    """il riquadro della mail, che c'è una volta sola"""
+    trovati = re.findall(r'<section class="mail-dom[^"]*".*?</section>', html_, re.S)
+    assert len(trovati) == 1, len(trovati)
+    return trovati[0]
+
+
+def test_sotto_ogni_storia_ci_si_iscrive_alla_mail_della_domenica(sito):
+    vecchia = sito / "s" / "2026-12-05-it-garlasco-uno.html"
+    _con_archivio(sito, vecchie=[vecchia.stem])
+    vecchia.write_text("<!doctype html><html><head><title>T</title></head><body><main>\n<article>Testo</article>\n</main></body></html>", encoding="utf-8")
+    share_pages.main(str(sito))
+    for path, lingua in ((sito / "s" / "2026-12-07-ua-cremlino.html", "it"), (vecchia, "it"),
+                         (sito / "en" / "s" / "2026-12-07-ua-cremlino.html", "en")):
+        pag = leggi(path)
+        m = _modulo(pag)
+        assert '<form method="post" action="/api/mail/iscrivi">' in m and 'name="email" type="email" required' in m
+        assert f'name="l" value="{lingua}"' in m and 'name="da" value="storia"' in m
+        assert re.search(r'<input[^>]*name="sito"[^>]*tabindex="-1"', m), "il campo per i robot"
+        assert re.search(r'<label[^>]*for="mail-e"', m)
+        assert ("La mail della domenica" if lingua == "it" else "The Sunday email") in m
+        # subito dopo l'articolo, prima delle altre storie
+        assert pag.index("</article>") < pag.index(m) < pag.index('<section class="blk altre">' if "blk altre" in pag else "</main>")
+    prima = leggi(vecchia)
+    share_pages.main(str(sito))
+    assert leggi(vecchia) == prima
+
+
+def test_anche_i_temi_e_l_archivio_hanno_il_modulo(sito):
+    share_pages.main(str(sito))
+    assert 'name="da" value="tema"' in _modulo(leggi(sito / "tema" / "ucraina.html"))
+    for f in ("archivio.html", "archivio-2026-12.html", "en/archivio.html"):
+        m = _modulo(leggi(sito / f))
+        assert 'name="da" value="archivio"' in m and f'name="l" value="{"en" if f.startswith("en") else "it"}"' in m
+
+
+def test_le_storie_della_settimana_per_la_mail(sito):
+    share_pages.main(str(sito))
+    d = json.loads(leggi(sito / "data" / "settimana.json"))["storie"]
+    x = {s["id"]: s for s in d}
+    assert x["2026-12-07-ua-cremlino"]["en"]["t"] == EN[TITOLO_CORTO] or x["2026-12-07-ua-cremlino"]["en"]["t"]
+    assert x["2026-12-07-ua-cremlino"]["s"] and x["2026-12-07-ua-cremlino"]["en"]["s"]
+    assert "en" not in x["2026-12-07-it-senza-traduzione"]
+    # solo gli ultimi giorni: il file resta piccolo anche quando l'archivio cresce
+    arch = json.loads(leggi(sito / "data" / "archivio.json"))
+    arch["storie"].append({"id": "2026-10-01-vecchia", "t": "Una storia di ottobre", "s": "Vecchia.", "sec": "mondo", "d": "2026-10-01T08:00:00+02:00", "u": "2026-10-01T08:00:00+02:00"})
+    (sito / "data" / "archivio.json").write_text(json.dumps(arch, ensure_ascii=False), encoding="utf-8")
+    (sito / "s" / "2026-10-01-vecchia.html").write_text(leggi(sito / "s" / "2026-12-07-ua-cremlino.html"), encoding="utf-8")
+    share_pages.main(str(sito))
+    assert "2026-10-01-vecchia" not in {s["id"] for s in json.loads(leggi(sito / "data" / "settimana.json"))["storie"]}
+

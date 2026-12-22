@@ -3261,21 +3261,22 @@
       const d = (e && e.detail) || {};
       if (d.on && !d.sync && !d.annullato && G.CONTI && !G.percorso.primaVolta()) proponi();
     });
-    // la mail della domenica: un riquadro in fondo alla prima pagina, solo se il Worker la manda davvero
+    // la mail della domenica: un riquadro sotto ogni storia (il posto lo lascia story.js) e in fondo alla prima pagina, solo se
+    // il Worker la manda davvero e finché non ci si iscrive da qui
     const mail = () => {
       let attiva = false;
       try { attiva = sessionStorage.getItem("gerico.mail") === "1"; } catch (e) { /* niente */ }
-      const foot = document.querySelector("footer.foot");
-      if (!attiva || G.current !== "home" || !foot || document.querySelector(".mail-dom")) return;
+      const storia = document.getElementById("st-mail"), foot = G.current === "home" ? document.querySelector("footer.foot") : null;
+      if (!attiva || !(storia || foot) || document.querySelector(".mail-dom") || G.ls.get("gerico.mailFatta", false)) return;
       const box = document.createElement("section");
-      box.className = "mail-dom";
+      box.className = "mail-dom" + (storia ? " mail-s" : "");
       box.setAttribute("aria-labelledby", "mail-dom-h");
-      box.innerHTML = '<div class="wrap mail-dom-in"><div><h2 id="mail-dom-h">' + L("La mail della domenica", "The Sunday email") + "</h2>" +
-        "<p>" + L("Ogni domenica mattina le storie più lette della settimana. Niente pubblicità, ti cancelli con un clic.", "Every Sunday morning, the week's most read stories (in Italian). No ads, unsubscribe in one click.") + "</p></div>" +
+      box.innerHTML = '<div class="' + (storia ? "" : "wrap ") + 'mail-dom-in"><div><h2 id="mail-dom-h">' + L("La mail della domenica", "The Sunday email") + "</h2>" +
+        "<p>" + L("Ogni domenica mattina le storie più lette della settimana. Niente pubblicità, ti cancelli con un clic.", "Every Sunday morning, the most read stories of the week. No ads, unsubscribe in one click.") + "</p></div>" +
         '<form novalidate><label class="sr-only" for="mail-dom-e">Email</label><input id="mail-dom-e" name="email" type="email" required maxlength="160" autocomplete="email" inputmode="email" spellcheck="false" placeholder="' +
-        L("La tua email", "Your email") + '"><button type="submit">' + L("Iscriviti", "Sign up") + "</button></form>" +
+        L("La tua email", "Your email") + '"><button type="submit">' + L("Iscriviti", "Subscribe") + "</button></form>" +
         '<p class="mail-dom-nota" role="status"></p></div>';
-      foot.before(box);
+      if (storia) storia.replaceWith(box); else foot.before(box);
       const form = box.querySelector("form"), nota = box.querySelector("[role=status]"), btn = form.querySelector("button");
       form.addEventListener("submit", async (ev) => {
         ev.preventDefault();
@@ -3283,12 +3284,14 @@
         if (!email || !form.email.checkValidity()) { nota.textContent = L("L'email non sembra giusta: controllala.", "The email doesn't look right: check it."); form.email.focus(); return; }
         btn.disabled = true;
         try {
-          await api("mail/iscrivi", { email, l: G.en ? "en" : "it" });
-          nota.textContent = L("Controlla la posta: ti abbiamo scritto per confermare.", "Check your inbox: we've sent you a confirmation link.");
+          await api("mail/iscrivi", { email, l: G.en ? "en" : "it", da: storia ? "storia" : "prima" });
+          nota.textContent = L("Controlla la posta: ti abbiamo scritto per confermare. Se non trovi la mail, guarda nello spam.", "Check your inbox: we've sent you a confirmation link. If you can't find it, look in your spam folder.");
+          G.ls.set("gerico.mailFatta", true);
           form.reset();
         } catch (e) {
           const c = (e && e.message) || "";
           nota.textContent = c === "email" ? L("L'email non sembra giusta: controllala.", "The email doesn't look right: check it.")
+            : c === "mail-domani" ? L("Oggi le iscrizioni sono più di quelle che riusciamo a confermare: riprova domani.", "Today we have more sign-ups than we can confirm: try again tomorrow.")
             : c === "troppi-tentativi" ? spiega(e) : L("Non è andata: riprova tra poco.", "That didn't work: try again shortly.");
         } finally { btn.disabled = false; }
       });
@@ -3307,7 +3310,7 @@
     };
 
     return {
-      api, spiega, accedi, iscriviti, esci, cancella, apri, menu, pagina, foglio, passkeyOk,
+      api, spiega, accedi, iscriviti, esci, cancella, apri, menu, pagina, mail, foglio, passkeyOk,
       entrato: () => !!G.ls.get(K, null),
       rimandata: () => { const p = G.ls.get(PROP, {}) || {}; G.ls.set(PROP, { ultima: Date.now(), no: (p.no || 0) + 1 }); },
       io: chiedi,

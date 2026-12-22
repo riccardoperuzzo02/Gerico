@@ -165,7 +165,7 @@ G.page("story", async function (P) {
       '</span><span class="altre-t">' + esc(G.headline(x)) + "</span></span></a></li>").join("") + "</ol></section>" : "";
   // un errore nella storia: chi legge lo dice in due righe, arriva nel gestionale
   const segnalaHTML = '<p class="segnala"><button type="button" class="btn-text" id="segnala">' + G.L("Hai trovato un errore? Segnalalo", "Spotted a mistake? Report it") + "</button></p>";
-  const rest = divBlock + open + viewBlock + narrow + hist + segnalaHTML + nextHTML + altreHTML;
+  const rest = divBlock + open + viewBlock + narrow + hist + segnalaHTML + '<div id="st-mail"></div>' + nextHTML + altreHTML;
 
   // se il titolo è già al suo posto (arrivo dalla prima pagina) resta lo stesso elemento
   const h1 = $("st-title");
@@ -186,6 +186,7 @@ G.page("story", async function (P) {
   // il resto della storia (sotto lo schermo) arriva a passaggio animato finito: mentre il titolo vola, la pagina non ha altro da fare
   const fill = () => {
     $("st-body").insertAdjacentHTML("beforeend", rest);
+    if (G.CONTI) G.conto.mail();
     $("side").innerHTML = (nSrc ? '<section aria-labelledby="sr-h"><h2 id="sr-h">' + srcTitle + "</h2>" + srcIntro + srcList + "</section>" : "") + linkedHTML + tagsHTML;
   };
   // quello che arriva a passaggio finito (computer: la colonna delle fonti, il resto sotto) compare con una dissolvenza

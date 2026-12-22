@@ -112,6 +112,7 @@ PAGINA = """<!doctype html>
 {temi}
 <p class="s-apri"><a class="conto-b primario" href="/storia?id={id}{apri_q}">{apri}</a><span>{apri_s}</span></p>
 </article>
+{mail}
 {vicine}
 {altre}
 </main>
@@ -398,6 +399,23 @@ def con_vicine(t, righe, lingua):
     return t
 
 
+def modulo_mail(lingua, da):
+    """la mail della domenica, con un modulo che funziona senza script: il Worker (mailIscrivi) risponde con una pagina.
+    da: il tipo di pagina, per sapere da dove arrivano gli iscritti. «sito» è il campo che riempiono solo i robot"""
+    L = TESTI[lingua]
+    return (f'<section class="mail-dom mail-s" aria-labelledby="mail-h"><div class="mail-dom-in"><div><h2 id="mail-h">{L["mail_t"]}</h2><p>{L["mail_s"]}</p></div>'
+            f'<form method="post" action="/api/mail/iscrivi"><input type="hidden" name="l" value="{lingua}"><input type="hidden" name="da" value="{da}">'
+            f'<label class="sr-only" for="mail-e">{L["mail_e"]}</label><input id="mail-e" name="email" type="email" required maxlength="160" autocomplete="email" '
+            f'inputmode="email" spellcheck="false" placeholder="{L["mail_e"]}"><input class="mail-s-no" name="sito" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">'
+            f'<button type="submit">{L["mail_b"]}</button></form></div></section>')
+
+
+def con_mail(t, lingua):
+    """il modulo in una pagina scritta in un giro passato, subito dopo l'articolo"""
+    t = re.sub(r'\n<section class="mail-dom.*?</section>', "", t, flags=re.S)
+    return t.replace("</article>\n", "</article>\n" + modulo_mail(lingua, "storia") + "\n", 1)
+
+
 def nome_mese(m):
     """«2026-12» → «Dicembre 2026»"""
     return f"{MESI[int(m[5:7]) - 1].capitalize()} {m[:4]}"
@@ -502,7 +520,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
                          image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',
                          published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"], menu=menu_statico(lingua),
                          quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
-                         vicine=elenco_datato(L["vicine"], leggi_anche, lingua, " vicine"),
+                         vicine=elenco_datato(L["vicine"], leggi_anche, lingua, " vicine"), mail=modulo_mail(lingua, "storia"),
                          temi=temi_storia(s, temi or {}) if lingua == "it" else "", byline=L["byline"], seguito=seguito_html, puntate=puntate_html,
                          apri=L["apri"], apri_s=L["apri_s"], apri_q=L["apri_q"], piede=L["piede"],
                          jsonld=json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/"))
@@ -644,6 +662,16 @@ def aggiorna_archivio(site, buone, themes):
     return indice
 
 
+def scrivi_settimana(site, storie, in_en):
+    """data/settimana.json: le storie degli ultimi giorni, con titolo e sommario anche in inglese. Da qui il Worker prende
+    quelle della mail della domenica, senza leggere tutto l'archivio, che cresce"""
+    giorni = [g for g in (giorno_di(x.get("d")) for x in storie) if g]
+    dal = (datetime.strptime(max(giorni), "%Y-%m-%d") - timedelta(days=8)).strftime("%Y-%m-%d") if giorni else ""
+    lista = [{k: x[k] for k in ("id", "t", "s", "sec", "d") if k in x} | ({"en": in_en[x["id"]]} if x["id"] in in_en else {})
+             for x in sorted(storie, key=lambda x: (x.get("d") or "", x["id"]), reverse=True) if giorno_di(x.get("d")) >= dal]
+    scrivi_se_cambia(os.path.join(site, "data", "settimana.json"), json.dumps({"storie": lista}, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
 def riga_lista(x, con_giorno=True):
     sez = SEZIONI.get(x.get("sec"), "Notizie")
     g = giorno_di(x.get("d"))
@@ -682,7 +710,7 @@ def pagine_archivio(site, base, v, indice):
         for x in lista:
             giorni.setdefault(giorno_di(x["d"]), []).append(x)
         corpo = "".join(f'<section class="arch-g"><h2 class="blk-h">{E(giorno_lungo(g).capitalize())}</h2><ul class="arch-l">' +
-                        "".join(riga_lista(x, False) for x in giorni[g]) + "</ul></section>" for g in sorted(giorni, reverse=True))
+                        "".join(riga_lista(x, False) for x in giorni[g]) + "</ul></section>" for g in sorted(giorni, reverse=True)) + modulo_mail("it", "archivio")
         n = len(lista)
         testo = pagina_lista(base, v, f"/archivio-{m}", f"Archivio di {nome_mese(m).lower()}", f"Le {n} storie di GERICO di {nome_mese(m).lower()}, giorno per giorno.",
                              nome_mese(m), f"Le {n} storie del mese, giorno per giorno, dalla più recente.", corpo,
@@ -696,7 +724,9 @@ def pagine_archivio(site, base, v, indice):
         corpo = (f'<p class="tema-segui">{segui(k if k in caldi else nome, nome)}</p>' +
                  f'<section class="tema-ultima" aria-label="L\'ultima storia"><p class="tema-agg">Aggiornato '
                  f'<time datetime="{E(agg)}">{E(giorno_lungo(g) if g else agg)}</time></p><ul class="arch-l">{riga_lista(prima)}</ul></section>' +
-                 (f'<h2 class="blk-h">Le storie prima</h2><ul class="arch-l">' + "".join(riga_lista(x) for x in lista[1:]) + "</ul>" if n > 1 else ""))
+                 # la mail della domenica dopo le prime storie: in fondo a una lista di cento non la vedrebbe nessuno
+                 (f'<h2 class="blk-h">Le storie prima</h2><ul class="arch-l">' + "".join(riga_lista(x) for x in lista[1:7]) + "</ul>" if n > 1 else "") + modulo_mail("it", "tema") +
+                 (f'<ul class="arch-l">' + "".join(riga_lista(x) for x in lista[7:]) + "</ul>" if n > 7 else ""))
         desc = short(f"Le ultime notizie su {nome}: {prima['t']}. " + (f"{n} storie di GERICO, dalla più recente." if n > 1 else ""), 160)
         testo = pagina_lista(base, v, f"/tema/{k}", f"{nome}: ultime notizie", desc,
                              nome, (f"Le {n} storie" if n > 1 else "La storia") + " di GERICO su questo tema, dalla più recente. Ognuna è scritta confrontando quello che dicono le testate.",
@@ -721,7 +751,7 @@ def pagine_archivio(site, base, v, indice):
                "".join(chip(k, n, l) for k, (n, l) in temi_ord[TEMI_IN_VISTA:]) + "</ul></details>" if len(temi_ord) > TEMI_IN_VISTA else "") +
               "</section>" if temi else "") +
              "".join(f'<section class="arch-g"><h2 class="blk-h">{E(giorno_lungo(g).capitalize())}</h2><ul class="arch-l">' +
-                     "".join(riga_lista(x, False) for x in ultimi[g]) + "</ul></section>" for g in sorted(ultimi, reverse=True)))
+                     "".join(riga_lista(x, False) for x in ultimi[g]) + "</ul></section>" for g in sorted(ultimi, reverse=True)) + modulo_mail("it", "archivio"))
     testo = pagina_lista(base, v, "/archivio", "Archivio", f"Tutte le {len(storie)} storie di GERICO, mese per mese e tema per tema.", "Archivio",
                          f"Tutte le {len(storie)} storie uscite su GERICO, anche quelle che non sono più in prima pagina: per mese, per tema e, qui sotto, gli ultimi giorni.",
                          corpo, [("Prima pagina", "/"), ("Archivio", "")], storie)
@@ -755,13 +785,17 @@ def menu_statico(lingua="it"):
 TESTI = {
     "it": {"dir": "/s/", "locale": "it_IT", "home": "/", "brand": "GERICO, prima pagina", "sezioni": SEZIONI, "notizie": "Notizie",
            "aperte": "Cosa non si sa ancora", "parere": "Il parere di GERICO", "fonti": "Fonti", "puntate": "Le puntate precedenti",
-           "altre": "Le altre notizie di oggi", "vicine": "Leggi anche", "seguito": "La vicenda è andata avanti:", "foto": "Foto", "commons": "da Wikimedia Commons",
+           "altre": "Le altre notizie di oggi", "vicine": "Leggi anche", "mail_t": "La mail della domenica", "mail_e": "La tua email", "mail_b": "Iscriviti",
+           "mail_s": "Ogni domenica mattina le storie più lette della settimana. Niente pubblicità, ti cancelli con un clic.",
+           "seguito": "La vicenda è andata avanti:", "foto": "Foto", "commons": "da Wikimedia Commons",
            "apri": "Apri la storia in GERICO", "apri_s": "con la mappa, i temi da seguire e gli aggiornamenti", "apri_q": "", "byline": BYLINE,
            "piede": '<a href="/">Prima pagina</a><a href="/archivio">Archivio</a><a href="/glossario">Glossario</a><a href="/come-funziona">Come funziona</a>'
                     '<a href="/privacy">Privacy</a><span>Nessun consiglio di investimento</span>' + PIEDE},
     "en": {"dir": "/en/s/", "locale": "en_GB", "home": "/?lang=en", "brand": "GERICO, front page", "sezioni": SEZIONI_EN, "notizie": "News",
            "aperte": "What is not known yet", "parere": "GERICO's view", "fonti": "Sources", "puntate": "Previous instalments",
-           "altre": "Other news today", "vicine": "Related stories", "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
+           "altre": "Other news today", "vicine": "Related stories", "mail_t": "The Sunday email", "mail_e": "Your email", "mail_b": "Subscribe",
+           "mail_s": "Every Sunday morning, the most read stories of the week. No ads, unsubscribe in one click.",
+           "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
            "apri": "Read it in GERICO", "apri_s": "with the map, the topics to follow and the updates", "apri_q": "&amp;lang=en",
            "byline": '<p class="byline">Edited by <span class="by">R.P.</span></p>',
            "piede": '<a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a><a href="/glossario?lang=en">Glossary</a><a href="/come-funziona?lang=en">How it works</a>'
@@ -808,7 +842,7 @@ def pagina_archivio_en(site, base, v):
                     for x in elenco)
     titolo, desc = "All GERICO stories in English", "Every GERICO story in English, newest first: Italian and international news, with the facts, each side's view and the sources."
     t = pagina_lista(base, v, "/en/archivio", titolo, desc, "Archive", f"{len(elenco)} stories in English, newest first.",
-                     f'<section class="arch-g"><ol class="arch-l">{righe}</ol></section>', [("GERICO", "/?lang=en"), ("Archive", None)], elenco)
+                     f'<section class="arch-g"><ol class="arch-l">{righe}</ol></section>' + modulo_mail("en", "archivio"), [("GERICO", "/?lang=en"), ("Archive", None)], elenco)
     # la pagina delle liste è in italiano: lingua, menu, ricerca (solo in italiano) e piede in inglese
     t = re.sub(r'<form class="arch-cerca".*?</form>\n', "", t, flags=re.S)
     t = t.replace('<html lang="it"', '<html lang="en"', 1).replace('content="it_IT"', 'content="en_GB"', 1).replace('"inLanguage": "it"', '"inLanguage": "en"', 1)
@@ -907,8 +941,9 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
             t2 = t2.replace('<a href="/archivio">Archive (in Italian)</a>', '<a href="/en/archivio">Archive</a>')
             if not re.search(r'<p class="foot-line">.*?href="/en/archivio"', t2, re.S):
                 t2 = t2.replace('<p class="foot-line"><a href="/?lang=en">Front page</a>', '<p class="foot-line"><a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a>', 1)
+        lingua = "it" if fatte is in_edizione else "en"
+        t2 = con_mail(t2, lingua)
         if leggi_anche:
-            lingua = "it" if fatte is in_edizione else "en"
             t2 = con_vicine(t2, leggi_anche(f[:-5], lingua), lingua)
         t2 = con_menu(t2)
         if 'rel="manifest"' not in t2 and "noindex" not in t2:
@@ -1032,8 +1067,10 @@ def main(site):
     inglesi = {s["id"]: en for s in buone for en in [in_inglese(s, tr)] if en}
     # una pagina inglese scritta prima resta, anche quando il testo nuovo della storia non è ancora tradotto: il suo titolo
     # si legge dalla pagina
-    titoli_en = {x["id"]: x["t"] for x in storie_inglesi(site)} | {sid: " ".join(en["title"].split()) for sid, en in inglesi.items()}
+    in_en = {x["id"]: {"t": x["t"], "s": x["s"]} for x in storie_inglesi(site)} | {sid: {"t": " ".join(en["title"].split()), "s": short(en["summary"], 220)} for sid, en in inglesi.items()}
+    titoli_en = {sid: x["t"] for sid, x in in_en.items()}
     con_en = set(titoli_en)
+    scrivi_settimana(site, list(per_id.values()), in_en)
 
     def puntata_en(x):
         return (f"/en/s/{x['id']}", titoli_en[x["id"]]) if x["id"] in con_en else None

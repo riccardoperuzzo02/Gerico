@@ -3723,10 +3723,19 @@ html.nuova .mail-dom button {
   color: var(--on-accent, #FFFFFF); background: var(--accent); cursor: pointer;
 }
 html.nuova .mail-dom button:disabled { opacity: 0.6; cursor: default; }
+html.nuova .mail-dom input::placeholder, html.nuova .arch-cerca input::placeholder { color: var(--muted); opacity: 1; }
 html.nuova .mail-dom-nota:empty { display: none; }
 @media (min-width: 900px) { html.nuova .mail-dom-nota { grid-column: 2; } }
 @media (prefers-color-scheme: dark) { html.nuova:not([data-theme="light"]) .mail-dom { border-color: rgb(255 255 255 / 0.14); } html.nuova:not([data-theme="light"]) .mail-dom input { border-color: rgb(255 255 255 / 0.14); } }
 html.nuova[data-theme="dark"] .mail-dom, html.nuova[data-theme="dark"] .mail-dom input { border-color: rgb(255 255 255 / 0.14); }
+/* lo stesso riquadro sulle pagine senza script (storie, temi, archivio), subito dopo l'articolo: un fondo leggero al
+   posto della linea, così si distingue dalle storie sopra e sotto. .mail-s-no è il campo che riempiono solo i robot */
+html.nuova .mail-s { max-width: 45rem; margin: 40px auto 0; padding: 20px; border: 0; border-radius: 16px; background: var(--palm-weak); }
+html.nuova .mail-s .mail-dom-in { grid-template-columns: minmax(0, 1fr); }
+html.nuova .mail-s input[type="email"] { border-radius: 8px; }
+html.nuova .mail-s button { border-radius: 8px; }
+html.nuova .mail-s-no { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+html.nuova .pagina-lista .mail-s { max-width: none; margin-block: 32px; }
 
 /* gestionale: la settimana a confronto (18 dicembre) */
 .ad-h3 { margin: 20px 0 6px; font-size: 1rem; }

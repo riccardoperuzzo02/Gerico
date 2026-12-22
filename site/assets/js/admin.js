@@ -24,7 +24,7 @@ G.page("admin", async function (P) {
   const PAGINA = { "prima-pagina": L("Prima pagina", "Front page"), storia: L("Storie", "Stories"), terminal: "Terminal", "come-funziona": L("Come funziona", "How it works"), privacy: "Privacy", glossario: L("Glossario", "Glossary"), collabora: L("Collabora", "Collaborate"), tema: L("Pagine dei temi", "Topic pages"), archivio: L("Archivio", "Archive"), pensiero: L("Pensieri del giorno", "Thoughts of the day") };
   // da dove arrivano le visite: i nomi dei siti raggruppati dal Worker; gli altri siti col loro nome
   const FONTE = {
-    diretto: L("Diretto o da un'app", "Direct or from an app"), google: "Google", "google-news": "Google News", bing: "Bing", duckduckgo: "DuckDuckGo", yahoo: "Yahoo",
+    diretto: L("Diretto o da un'app", "Direct or from an app"), condiviso: L("Link girato da un lettore", "Link shared by a reader"), google: "Google", "google-news": "Google News", bing: "Bing", duckduckgo: "DuckDuckGo", yahoo: "Yahoo",
     ecosia: "Ecosia", qwant: "Qwant", instagram: "Instagram", facebook: "Facebook", whatsapp: "WhatsApp", x: "X", linkedin: "LinkedIn", telegram: "Telegram",
     reddit: "Reddit", threads: "Threads", chatgpt: "ChatGPT", perplexity: "Perplexity", claude: "Claude",
     gemini: "Gemini", copilot: "Copilot", brave: "Brave"
@@ -33,7 +33,7 @@ G.page("admin", async function (P) {
   const GRUPPI = [
     [L("Motori di ricerca", "Search engines"), ["google", "google-news", "bing", "duckduckgo", "yahoo", "ecosia", "qwant", "brave"]],
     [L("Assistenti AI", "AI assistants"), ["chatgpt", "perplexity", "claude", "gemini", "copilot"]],
-    ["Social", ["instagram", "facebook", "whatsapp", "x", "linkedin", "telegram", "reddit", "threads"]],
+    [L("Social e link girati", "Social and shared links"), ["condiviso", "instagram", "facebook", "whatsapp", "x", "linkedin", "telegram", "reddit", "threads"]],
     [L("Diretto o da un'app", "Direct or from an app"), ["diretto"]]
   ];
   const perGruppo = (righe) => {

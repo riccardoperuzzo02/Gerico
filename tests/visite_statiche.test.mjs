@@ -60,6 +60,17 @@ test("le storie in inglese, i temi, l'archivio e i pensieri si contano come pagi
   assert.deepEqual(righe("SELECT fonte, n FROM provenienze"), [{ fonte: "diretto", n: 4 }]);
 });
 
+test("chi apre un link girato da un lettore si conta come link condiviso", async () => {
+  const env = nuovoEnv();
+  // WhatsApp e Telegram non dicono da dove si arriva
+  await apri(env, "/s/2026-12-17-bce-tassi?da=c");
+  await apri(env, "/s/2026-12-17-bce-tassi?da=altro");
+  // Facebook lo dice: resta Facebook
+  await apri(env, "/s/2026-12-17-bce-tassi?da=c", { ref: "https://l.facebook.com/" });
+  assert.deepEqual(righe("SELECT fonte, n FROM provenienze ORDER BY fonte"), [{ fonte: "condiviso", n: 1 }, { fonte: "diretto", n: 1 }, { fonte: "facebook", n: 1 }]);
+  assert.deepEqual(righe("SELECT storia, n FROM letture"), [{ storia: "2026-12-17-bce-tassi", n: 3 }]);
+});
+
 test("passando da una pagina di GERICO all'altra non si conta una provenienza nuova", async () => {
   const env = nuovoEnv();
   await apri(env, "/s/2026-12-17-bce-tassi", { ref: SITO + "/archivio" });

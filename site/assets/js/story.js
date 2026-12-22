@@ -224,9 +224,10 @@ G.page("story", async function (P) {
     if (!fromHome && G.entryBefore && /^\/(index(\.html)?)?$/.test(G.entryBefore().split("?")[0])) fromHome = true;
   } catch (err) { /* niente */ }
   // condividere: il foglio di condivisione del telefono, altrimenti il link copiato
-  // si condivide la pagina /s/<id>: ha titolo e sintesi nei meta, così l'anteprima su WhatsApp e simili è quella della storia
+  // si condivide la pagina /s/<id>: ha titolo e sintesi nei meta, così l'anteprima su WhatsApp e simili è quella della storia.
+  // ?da=c: chi la apre si conta come arrivato da un link girato (worker/index.js, contaStatica)
   async function share() {
-    const url = /^[a-z0-9][a-z0-9-]{0,150}$/.test(id) ? new URL("s/" + id, location.href).href : location.href;
+    const url = /^[a-z0-9][a-z0-9-]{0,150}$/.test(id) ? new URL("s/" + id + "?da=c", location.href).href : location.href;
     if (navigator.share) { try { await navigator.share({ title: title + " · GERICO", url }); } catch (err) { /* annullato */ } return; }
     try { await navigator.clipboard.writeText(url); G.toast(G.L("Link copiato", "Link copied")); } catch (err) { G.toast(G.L("Copia il link dalla barra degli indirizzi", "Copy the link from the address bar")); }
   }

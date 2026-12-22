@@ -134,7 +134,8 @@ L'indirizzo del sito è https://gericonews.com dal 9 dicembre 2026 (Cloudflare R
 ## Motori di ricerca
 
 Ogni storia ha una pagina scritta in HTML, `site/s/<id>.html`, con l'articolo intero e i dati strutturati di una notizia
-(NewsArticle): è il suo indirizzo canonico, quello della sitemap e del pulsante Condividi. `scripts/share_pages.py` le rifà a ogni
+(NewsArticle): è il suo indirizzo canonico, quello della sitemap e dei link «Condividi» (con `?da=c`: il Worker conta chi li
+apre come arrivato da un link girato, se l'app non dice da dove si arriva). `scripts/share_pages.py` le rifà a ogni
 pubblicazione insieme a `sitemap.xml` (con i campi di Google News per le storie delle ultime 48 ore), a `feed.xml` (RSS) e
 all'elenco dei titoli in `index.html` per chi non esegue lo script. `storia.html?id=` resta la storia dentro l'app e indica
 come canonica la pagina in `/s/`.

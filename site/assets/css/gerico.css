@@ -2808,6 +2808,8 @@ html.nuova .pagina-s .story-main ~ .blk, html.nuova .pagina-s .story-main ~ .mai
 .s-temi span { width: 100%; font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
 .s-temi a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid var(--rule); color: var(--ink); font-size: 0.875rem; font-weight: 700; text-decoration: none; }
 @media (hover: hover) { .s-temi a:hover { border-color: var(--ink); } }
+/* «Condividi»: tre voci su una riga anche sui telefoni più stretti */
+@media (max-width: 359px) { .s-cond a { padding: 0 8px; } }
 
 /* ---------- archivio e pagine dei temi (/archivio, /archivio/<mese>, /tema/<nome>) ---------- */
 .lista-in { max-width: 720px; margin: 0 auto; padding: 22px 0 10px; }

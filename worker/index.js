@@ -582,7 +582,8 @@ async function contaStatica(request, env, ctx, pagina, m) {
   if ((dest !== "document" && dest !== "empty") || h.get("Sec-Fetch-Mode") !== "navigate" || !h.get("Accept-Language")) return;
   const c = contesto(request, env, ctx);
   await prepara(c.db);
-  let fonte = "diretto";
+  // ?da=c è nei link dei pulsanti «Condividi»: WhatsApp e Telegram non dicono da dove si arriva
+  let fonte = new URL(request.url).searchParams.get("da") === "c" ? "condiviso" : "diretto";
   const ref = request.headers.get("Referer");
   if (ref) { try { fonte = fonteDi(new URL(ref).hostname); } catch (e) { fonte = ""; } }
   // il paese no: la privacy promette quello scelto nel sito, non quello della connessione, e qui non c'è una scelta

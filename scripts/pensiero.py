@@ -16,7 +16,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from share_pages import site_base, versione, short, giorno_lungo, scrivi_se_cambia, titolo_pagina, DESC_MAX, menu_statico, modulo_mail  # noqa: E402
+from share_pages import site_base, versione, short, giorno_lungo, scrivi_se_cambia, titolo_pagina, DESC_MAX, menu_statico, modulo_mail, condividi, titolo_intero  # noqa: E402
 
 E = html.escape
 DATA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -99,10 +99,11 @@ def pagina(p, base, v, storie, prima, dopo):
              (f'<p class="sum">{E(str(p.get("summary") or ""))}</p>' if p.get("summary") else ""),
              '<p class="byline">Di <span class="by">GERICO</span><span class="sep" aria-hidden="true">·</span><span>Opinione</span></p>',
              '<div class="s-testo">' + "\n".join(f"<p>{E(x)}</p>" for x in par) + "</div>",
+             condividi(titolo, url, "it"),
              '<p class="pz-nota">Il pensiero del giorno è il commento di GERICO: un\'opinione, distinta dagli articoli. I fatti vengono dalle notizie collegate qui sotto.</p>']
     if collegate:
         corpo.append('<section class="blk"><h2 class="blk-h">Le notizie da cui parte</h2><ol class="s-puntate">' + "".join(
-            f'<li><a href="/s/{E(s["id"])}"><time>{E((s.get("section") or "").capitalize())}</time><span>{E(" ".join(str(s["title"]).split()))}</span></a></li>' for s in collegate) + "</ol></section>")
+            f'<li><a href="/s/{E(s["id"])}"><time>{E((s.get("section") or "").capitalize())}</time><span>{titolo_intero(" ".join(str(s["title"]).split()))}</span></a></li>' for s in collegate) + "</ol></section>")
     if fonti:
         corpo.append('<section class="blk s-piede-fonti"><h2 class="blk-h">Fonti</h2><ul class="s-fonti">' + "".join(
             f'<li><b><a href="{E(senza_amp(x["url"]))}" rel="noopener">{E(x["name"])}</a></b></li>' for x in fonti) + "</ul></section>")
@@ -120,7 +121,7 @@ def pagina(p, base, v, storie, prima, dopo):
 
 def elenco(pensieri, base, v):
     righe = "".join(f'<li><a href="/pensiero/{E(p["date"])}"><time datetime="{E(p["date"])}">{E(giorno_lungo(p["date"]))}</time>'
-                    f'<span>{E(" ".join(str(p["title"]).split()))}</span></a></li>' for p in pensieri)
+                    f'<span>{titolo_intero(" ".join(str(p["title"]).split()))}</span></a></li>' for p in pensieri)
     return TESTA.format(menu=menu_statico("it"), title_tag="Il pensiero del giorno · GERICO", title="Il pensiero del giorno", desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
                         og_desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
                         url=f"{base}/pensiero", base=base, v=v, ogtype="website", jsonld="") + \

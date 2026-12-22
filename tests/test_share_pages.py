@@ -527,6 +527,28 @@ def test_sotto_ogni_storia_ci_si_iscrive_alla_mail_della_domenica(sito):
     assert leggi(vecchia) == prima
 
 
+def test_ogni_storia_si_gira_con_un_tocco(sito):
+    from urllib.parse import quote
+    vecchia = sito / "s" / "2026-12-05-it-garlasco-uno.html"
+    _con_archivio(sito, vecchie=[vecchia.stem])
+    vecchia.write_text(f'<!doctype html><html><head><title>T</title><link rel="canonical" href="{BASE}/s/{vecchia.stem}">'
+                       '<meta property="og:title" content="Garlasco: l&#x27;atto &amp; il resto"></head><body><main>\n<article><div class="s-testo">\n<p>Testo</p>\n</div>\n'
+                       '<section class="blk s-piede-fonti"></section></article>\n</main></body></html>', encoding="utf-8")
+    for _giro in range(2):  # al secondo giro la riga non si ripete
+        share_pages.main(str(sito))
+        for path, titolo, nome in ((sito / "s" / "2026-12-07-ua-cremlino.html", TITOLO_LUNGO, "Condividi"), (vecchia, "Garlasco: l'atto & il resto", "Condividi"),
+                                   (sito / "en" / "s" / "2026-12-07-ua-cremlino.html", EN[TITOLO_LUNGO], "Share")):
+            pag, url = leggi(path), BASE + ("/en" if nome == "Share" else "") + "/s/" + path.stem
+            righe = re.findall(r'<p class="s-temi s-cond">.*?</p>', pag, re.S)
+            assert len(righe) == 1 and f"<span>{nome}</span>" in righe[0]
+            link = [unescape(x) for x in re.findall(r'href="([^"]+)"', righe[0])]
+            # chi apre un link girato si conta: ?da=c
+            assert link == [f"https://wa.me/?text={quote(share_pages.grafie(titolo) if nome == 'Condividi' else titolo, safe='')}%20{quote(url + '?da=c', safe='')}",
+                            f"https://www.facebook.com/sharer/sharer.php?u={quote(url + '?da=c', safe='')}",
+                            f"https://t.me/share/url?url={quote(url + '?da=c', safe='')}&text={quote(share_pages.grafie(titolo) if nome == 'Condividi' else titolo, safe='')}"]
+            assert pag.index('<div class="s-testo">') < pag.index(righe[0]) < pag.index("s-piede-fonti")
+
+
 def test_anche_i_temi_e_l_archivio_hanno_il_modulo(sito):
     share_pages.main(str(sito))
     assert 'name="da" value="tema"' in _modulo(leggi(sito / "tema" / "ucraina.html"))

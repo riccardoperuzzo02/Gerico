@@ -129,7 +129,8 @@ PAGINA = """<!doctype html>
 <div class="s-testo">
 {article}
 </div>
-{correzioni}{fonti}
+{correzioni}{condividi}
+{fonti}
 {puntate}
 {open}
 {parere}
@@ -509,6 +510,26 @@ def modulo_mail(lingua, da):
             f'<button type="submit">{L["mail_b"]}</button></form></div></section>')
 
 
+def condividi(titolo, url, lingua):
+    """«Condividi», sotto il testo: link normali che aprono l'app o il sito scelto. Prima del tocco non si carica niente da fuori.
+    Con ?da=c il Worker sa che chi apre la pagina ha ricevuto il link da un lettore"""
+    t, u = quote(grafie(titolo) if lingua == "it" else titolo, safe=""), quote(url + "?da=c", safe="")
+    link = (("WhatsApp", f"https://wa.me/?text={t}%20{u}"), ("Facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}"),
+            ("Telegram", f"https://t.me/share/url?url={u}&text={t}"))
+    return (f'<p class="s-temi s-cond"><span>{TESTI[lingua]["condividi"]}</span>' +
+            "".join(f'<a href="{E(h)}" target="_blank" rel="noopener nofollow">{n}</a>' for n, h in link) + "</p>")
+
+
+def con_condividi(t, lingua):
+    """la riga «Condividi» in una pagina scritta in un giro passato, sotto il testo e le correzioni"""
+    t = re.sub(r'<p class="s-temi s-cond">.*?</p>\n?', "", t, flags=re.S)
+    url, titolo = re.search(r'<link rel="canonical" href="([^"]+)">', t), re.search(r'<meta property="og:title" content="([^"]*)">', t)
+    if not url or not titolo:
+        return t
+    riga = condividi(html.unescape(titolo.group(1)), html.unescape(url.group(1)), lingua)
+    return re.sub(r'<div class="s-testo">.*?</div>\n?(?:<p class="s-corr">.*?</p>\n?)*', lambda m: m.group(0) + riga + "\n", t, count=1, flags=re.S)
+
+
 def con_mail(t, lingua):
     """il modulo in una pagina scritta in un giro passato, subito dopo l'articolo"""
     t = re.sub(r'\n<section class="mail-dom.*?</section>', "", t, flags=re.S)
@@ -628,7 +649,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
                          url=url, alternative=alternative(base, sid) if traduzione else "", id=sid, image=E(immagine),
                          image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',
                          published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"], menu=menu_statico(lingua),
-                         quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, correzioni=corr, open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
+                         quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, correzioni=corr, condividi=condividi(titolo, url, lingua), open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
                          vicine=elenco_datato(L["vicine"], leggi_anche, lingua, " vicine"), mail=modulo_mail(lingua, "storia"),
                          temi=temi_storia(s, temi or {}) if lingua == "it" else "", byline=L["byline"], seguito=seguito_html, puntate=puntate_html,
                          apri=L["apri"], apri_s=L["apri_s"], apri_q=L["apri_q"], piede=L["piede"],
@@ -929,7 +950,7 @@ def menu_statico(lingua="it"):
 TESTI = {
     "it": {"dir": "/s/", "locale": "it_IT", "home": "/", "brand": "GERICO, prima pagina", "sezioni": SEZIONI, "notizie": "Notizie",
            "aperte": "Cosa non si sa ancora", "parere": "Il parere di GERICO", "fonti": "Fonti", "puntate": "Le puntate precedenti",
-           "altre": "Le altre notizie di oggi", "vicine": "Leggi anche", "mail_t": "La mail della domenica", "mail_e": "La tua email", "mail_b": "Iscriviti",
+           "altre": "Le altre notizie di oggi", "vicine": "Leggi anche", "condividi": "Condividi", "mail_t": "La mail della domenica", "mail_e": "La tua email", "mail_b": "Iscriviti",
            "mail_s": "Ogni domenica mattina le storie più lette della settimana. Niente pubblicità, ti cancelli con un clic.",
            "seguito": "La vicenda è andata avanti:", "foto": "Foto", "commons": "da Wikimedia Commons",
            "apri": "Apri la storia in GERICO", "apri_s": "con la mappa, i temi da seguire e gli aggiornamenti", "apri_q": "", "byline": BYLINE,
@@ -937,7 +958,7 @@ TESTI = {
                     '<a href="/privacy">Privacy</a><span>Nessun consiglio di investimento</span>' + PIEDE},
     "en": {"dir": "/en/s/", "locale": "en_GB", "home": "/?lang=en", "brand": "GERICO, front page", "sezioni": SEZIONI_EN, "notizie": "News",
            "aperte": "What is not known yet", "parere": "GERICO's view", "fonti": "Sources", "puntate": "Previous instalments",
-           "altre": "Other news today", "vicine": "Related stories", "mail_t": "The Sunday email", "mail_e": "Your email", "mail_b": "Subscribe",
+           "altre": "Other news today", "vicine": "Related stories", "condividi": "Share", "mail_t": "The Sunday email", "mail_e": "Your email", "mail_b": "Subscribe",
            "mail_s": "Every Sunday morning, the most read stories of the week. No ads, unsubscribe in one click.",
            "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
            "apri": "Read it in GERICO", "apri_s": "with the map, the topics to follow and the updates", "apri_q": "&amp;lang=en",
@@ -1089,6 +1110,7 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
         lingua = "it" if fatte is in_edizione else "en"
         t2 = correggi(t2, f[:-5], lingua, da_correggere)
         t2 = grafie(t2) if lingua == "it" else virgolette_inglesi(t2)
+        t2 = con_condividi(t2, lingua)
         t2 = con_mail(t2, lingua)
         if leggi_anche:
             t2 = con_vicine(t2, leggi_anche(f[:-5], lingua), lingua)

@@ -1327,7 +1327,9 @@ def main(site):
     scrivi_se_cambia(os.path.join(site, "feed.xml"), "\n".join(feed) + "\n")
 
     # ---------- per gli assistenti (ChatGPT, Perplexity, Claude): llms.txt e il testo intero delle storie di oggi ----------
-    llms_txt, llms_full = llms(site, base, ed, prime, inglesi, temi_ora, len(indice.get("storie") or []))
+    # agli assistenti gli stessi temi che stanno nella sitemap: non quelli generici o con poche storie
+    da_mostrare = {k: x for k, x in temi_ora.items() if f"/tema/{k}" in {p for p, _mod in extra}}
+    llms_txt, llms_full = llms(site, base, ed, prime, inglesi, da_mostrare, len(indice.get("storie") or []))
     scrivi_se_cambia(os.path.join(site, "llms.txt"), llms_txt)
     scrivi_se_cambia(os.path.join(site, "llms-full.txt"), llms_full)
 

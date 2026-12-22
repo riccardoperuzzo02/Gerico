@@ -583,6 +583,7 @@ def test_i_temi_con_poche_storie_o_troppo_larghi_non_vanno_su_google(sito):
         pag = leggi(sito / "tema" / f"{k}.html")
         assert ('<meta name="robots" content="noindex, follow">' in pag) != indicizzata, k
         assert bool(re.search(rf"/tema/{k}</loc><lastmod>2026-12-", sm)) == indicizzata, k
+        assert (f"/tema/{k})" in leggi(sito / "llms.txt")) == indicizzata, k
 
 
 def test_un_tema_con_l_introduzione_dice_a_che_punto_e_la_vicenda(sito, tmp_path, monkeypatch):

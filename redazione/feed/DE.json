@@ -1,20 +1,83 @@
 {
  "code": "DE",
- "asOf": "2026-12-22T09:17:41+00:00",
+ "asOf": "2026-12-22T11:17:41+00:00",
  "items": [
   {
    "source": "Tagesschau",
-   "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-   "desc": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
-   "at": "2026-12-22T09:14:24+00:00"
+   "title": "Aus für telefonische Krankschreibung - oder nicht?",
+   "desc": "Nach langer Debatte hatte sich Schwarz-Rot auf das Ende der Krankschreibung per Telefon geeinigt - eigentlich. Doch kurz vor dem Jahreswechsel ist unklar, ob sie zum 1. Januar wie geplant wegfällt. Kassenärzte kritisieren das.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/unklarheit-zum-ende-der-telefonischen-krankschreibung-100.html",
+   "at": "2026-12-22T11:14:52+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Explosion in serbischer Sprengstofffabrik: Inzwischen 20 Tote nach Explosion in Sprengstofffabrik in Serbien",
+   "desc": "Die Zahl der Toten nach der Explosion in der serbischen Sprengstofffabrik steigt auf 20. Russland weist die Vorwürfe, dafür verantwortlich zu sein, als haltlos zurück.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/explosion-serbien-sprengstofffabrik-baric-russland-gxe",
+   "at": "2026-12-22T11:10:26+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Waffen im Ukrainekrieg: Ukraine meldet erfolgreichen Kampfeinsatz eigener ballistischer Rakete",
+   "desc": "Zum ersten Mal setzt die Ukraine nach eigenen Angaben erfolgreich eine ballistische Rakete aus Eigenproduktion ein. Ziel war offenbar eine russische Kaserne in Cherson.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-fire-point-cherson-gxe",
+   "at": "2026-12-22T11:06:05+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "AfD-Verbotsverfahren: Banaszak kritisiert Merz, Richter lehnen Vorprüfung von AfD-Verbot ab",
+   "desc": "Der Grünenchef nennt Merz' Absage an eine Arbeitsgruppe zur AfD-Verbotsprüfung unverantwortlich. Mehrere ehemalige Verfassungsrichter sehen eine Vorprüfung kritisch.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbotsverfahren-felix-banaszak-friedrich-merz-cdu-alexander-dobrindt-gxe",
+   "at": "2026-12-22T10:50:40+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Krieg gegen die Ukraine: Ukraine meldet erfolgreichen Kampfeinsatz eigener ballistischer Rakete",
+   "desc": "Eine von der Ukraine entwickelte ballistische Rakete soll erstmals ein russisches Ziel getroffen haben. Russland attackiert erneut Brücken in Saporischschja. Das Liveblog",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "at": "2026-12-22T10:35:56+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Washington, D.C.: US-Hauptsitz des Roten Kreuzes soll offenbar an Trump-Stiftung gehen",
+   "desc": "Donald Trump will sich offenbar den historischen Hauptsitz des Roten Kreuzes für seine Präsidentenbibliothek sichern. Die Organisation wurde nicht offiziell informiert.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/red-cross-hauptsitz-washington-dc-gsa-donald-trump-praesidentenbibliothek-gxe",
+   "at": "2026-12-22T10:31:06+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Hongkong: Hongkonger Demokratieaktivist Jimmy Lai im Krankenhaus",
+   "desc": "Der inhaftierte Demokratieaktivist Jimmy Lai ist nach Medienberichten in eine Klinik gebracht worden. Der 79-Jährige war im Februar zu 20 Jahren Haft verurteilt worden.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/jimmy-lai-hongkong-demokratie-krankenhaus-gxe",
+   "at": "2026-12-22T10:05:43+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Baden-Würtemberg: Polizei nimmt Verdächtige wegen Anschlagsplänen auf Rüstungsfirma fest",
+   "desc": "Weil sie einen Brandanschlag in Südbaden vorbereitet haben sollen, befinden sich zwei Männer in Untersuchungshaft. Die Ermittler schließen russische Sabotage nicht aus.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
+   "at": "2026-12-22T10:04:11+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Baden-Württemberg: Männer sollen Brandanschlag auf Rüstungsfirma geplant haben – Festnahmen",
+   "desc": "In Baden-Württemberg sind zwei Männer festgenommen worden. Nach SPIEGEL-Informationen wird ihnen Agententätigkeit zu Sabotagezwecken vorgeworfen.",
+   "url": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce",
+   "at": "2026-12-22T09:50:00+00:00"
   },
   {
    "source": "Die Zeit",
    "title": "Verkehrswende: Deutsche Umwelthilfe fordert höhere Parkpreise in Innenstädten",
    "desc": "Umweltschützer haben die Preise fürs Parken in deutschen Innenstädten als zu niedrig kritisiert. Städte »verramschten« kostbaren öffentlichen Raum.",
    "url": "https://www.zeit.de/mobilitaet/2026-12/parkgebuehren-staedte-parken-kosten-deutsche-umwelthilfe-gxe",
-   "at": "2026-12-22T08:58:31+00:00"
+   "at": "2026-12-22T09:39:29+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+   "desc": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+   "at": "2026-12-22T09:14:24+00:00"
   },
   {
    "source": "Die Zeit",
@@ -73,60 +136,11 @@
    "at": "2026-12-22T07:40:11+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Drohnenangriff im Irak: Iran schwört nach mutmaßlichem US-Angriff im Irak »Rache«",
-   "desc": "Bei einem mutmaßlichen US-Angriff im Irak sind mehrere Iraner getötet worden. Der Iran droht seinen Feinden mit »schmerzhafter Rache«. Auch der Irak ist empört.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/drohnenangriff-irak-usa-ali-al-zaidi-kataib-hisbollah-dhi-qar-gxe",
-   "at": "2026-12-22T07:32:44+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Stromausfälle im Iran: Iran schließt wegen Energieknappheit erneut Behörden und Schulen",
-   "desc": "Wegen knapper Gasreserven ruft das iranische Regime seit Längerem zum Energiesparen auf. Zum dritten Mal innerhalb kurzer Zeit schließen deswegen Schulen und Behörden.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/stromausfaelle-iran-energiemangel-schulschliessungen-sanktionen-gxe",
-   "at": "2026-12-22T07:11:44+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Sachsen-Anhalt: AfD-Plan zur Inklusion müsste laut Experte vor das Verfassungsgericht",
-   "desc": "Die AfD will die Inklusion behinderter Kinder in Schulen abschaffen. Der Plan ist juristisch umstritten. Ein Jurist räumt einer möglichen Verfassungsklage Chancen ein.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/inklusion-schule-afd-sachsen-anhalt-behinderung-verfassung",
-   "at": "2026-12-22T05:50:57+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Thorsten Frei: Unionsfraktionschef bereut Zustimmung zu »Rente mit 63«",
    "desc": "Die abschlagsfreie Rente nach 45 Beitragsjahren ist bereits 2014 vom Bundestag verabschiedet worden. Zwölf Jahre später blickt Thorsten Frei mit Reue auf seine damalige Zustimmung – wegen der Lasten für jüngere Generationen.",
    "url": "https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63-a-00248018-1f79-404d-abda-81f095a28804",
    "at": "2026-12-22T05:47:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "»Trump-Konten«: Musk und SpaceX übertragen Millionen Kindern je zwei SpaceX-Aktien",
-   "desc": "Mehr als 70 Millionen »Trump-Konten« hat die US-Regierung für Kinder eingerichtet. Elon Musk selbst spendete dafür je eine SpaceX-Aktie, die andere kommt vom Konzern.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/trump-konten-usa-spacex-aktien-elon-musk-donald-trump-gxe",
-   "at": "2026-12-22T05:32:42+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Russische Benzinimporte: Verhindert ausgerechnet Europa eine Treibstoffkrise in Russland?",
-   "desc": "Weil die Ukraine Raffinerien in Russland zerstört, muss das Land jetzt Benzin importieren. Handelsdaten zeigen, dass dieses auch aus der EU kommen könnte.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/russland-benzin-importe-raffinerien-ukraine-eu",
-   "at": "2026-12-22T05:30:43+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Häusliche Gewalt: Häusliche Gewalt: Warum die Gefahr an Feiertagen steigt",
-   "desc": "Weihnachten steht bevor. Doch mit den Feiertagen nimmt auch familiäre Gewalt zu. Woran liegt das, und wie können sich Betroffene schützen? Und: Todesurteile im Iran",
-   "url": "https://www.zeit.de/politik/2026-12/haeusliche-gewalt-partnerschaft-weihnachten-nachrichtenpodcast",
-   "at": "2026-12-22T05:00:18+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Israels neuer Regierungschef: Gadi Eisenkot sieht Iran als Hauptthema bei US-Antrittsbesuch",
-   "desc": "Der neue israelische Ministerpräsident ist für ein Treffen mit US-Präsident Donald Trump in die USA geflogen. Israel hofft auf Unterstützung für eine neue Iran-Offensive.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/gadi-eisenkot-usa-besuch-reise-donald-trump-iran",
-   "at": "2026-12-22T04:56:12+00:00"
   },
   {
    "source": "Der Spiegel",

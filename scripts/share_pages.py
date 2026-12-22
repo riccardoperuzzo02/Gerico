@@ -743,7 +743,7 @@ def pagina_archivio_en(site, base, v):
                     for x in elenco)
     titolo, desc = "All GERICO stories in English", "Every GERICO story in English, newest first: Italian and international news, with the facts, each side's view and the sources."
     t = pagina_lista(base, v, "/en/archivio", titolo, desc, "Archive", f"{len(elenco)} stories in English, newest first.",
-                     f'<section class="arch-g"><ol class="arch-l">{righe}</ol></section>', [("GERICO", "/?lang=en"), ("Archive", None)], [])
+                     f'<section class="arch-g"><ol class="arch-l">{righe}</ol></section>', [("GERICO", "/?lang=en"), ("Archive", None)], elenco)
     # la pagina delle liste è in italiano: lingua, menu, ricerca (solo in italiano) e piede in inglese
     t = re.sub(r'<form class="arch-cerca".*?</form>\n', "", t, flags=re.S)
     t = t.replace('<html lang="it"', '<html lang="en"', 1).replace('content="it_IT"', 'content="en_GB"', 1).replace('"inLanguage": "it"', '"inLanguage": "en"', 1)

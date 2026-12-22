@@ -391,6 +391,8 @@ def test_c_e_un_archivio_in_inglese_e_le_storie_inglesi_lo_collegano(sito):
     assert 'href="/en/s/2026-12-07-ua-cremlino"' in a and 'href="/en/s/2026-12-07-borse-inflazione"' in a
     assert "Cerca" not in a and "Prima pagina" not in a
     assert jsonld(a, "CollectionPage")["inLanguage"] == "en"
+    lista = jsonld(a, "CollectionPage")["mainEntity"]
+    assert lista["numberOfItems"] >= 2 and all(x["url"].startswith(BASE + "/en/s/") for x in lista["itemListElement"])
     en = leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html")
     assert 'href="/en/archivio"' in en
     assert f"<loc>{BASE}/en/archivio</loc>" in leggi(sito / "sitemap.xml")

@@ -577,7 +577,9 @@ async function contaStatica(request, env, ctx, pagina, m) {
   // solo un browser vero che apre la pagina (Chrome, Firefox e Safari lo dicono così): i programmi che scaricano le
   // pagine, anche quando si presentano come Chrome, non mandano queste intestazioni
   const h = request.headers;
-  if (h.get("Sec-Fetch-Dest") !== "document" || h.get("Sec-Fetch-Mode") !== "navigate" || !h.get("Accept-Language")) return;
+  // chi è già stato sul sito passa dal service worker (sw.js), che chiede la pagina con Dest «empty» e Mode «navigate»
+  const dest = h.get("Sec-Fetch-Dest");
+  if ((dest !== "document" && dest !== "empty") || h.get("Sec-Fetch-Mode") !== "navigate" || !h.get("Accept-Language")) return;
   const c = contesto(request, env, ctx);
   await prepara(c.db);
   let fonte = "diretto";

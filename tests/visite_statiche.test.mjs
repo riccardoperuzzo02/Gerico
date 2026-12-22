@@ -90,7 +90,7 @@ test("chi scarica la pagina senza essere un browser non si conta, anche se si pr
   const env = nuovoEnv();
   const senza = { "Sec-Fetch-Dest": null, "Sec-Fetch-Mode": null, "Accept-Language": null };
   await apri(env, "/s/2026-12-17-bce-tassi", { ua: MAC, altro: senza });
-  await apri(env, "/s/2026-12-17-bce-tassi", { altro: { "Sec-Fetch-Dest": "empty" } });
+  await apri(env, "/s/2026-12-17-bce-tassi", { altro: { "Sec-Fetch-Dest": "empty", "Sec-Fetch-Mode": "cors" } });
   for (const ua of ["WhatsApp/2.24.25.78 A", "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)",
     "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Perplexity-User/1.0)", "Mozilla/5.0 (compatible; GoogleOther)",
     "meta-externalagent/1.1", "Mozilla/5.0 (compatible; Claude-User/1.0)", "Mastodon/4.3.1 (http.rb/5.2.0)"]) {
@@ -107,4 +107,11 @@ test("l'archivio in inglese si conta come archivio, in inglese, e passa dal Work
   await apri(env, "/en/archivio", { ref: "https://www.google.com/" });
   assert.deepEqual(righe("SELECT pagina, lingua FROM visite"), [{ pagina: "archivio", lingua: "en" }]);
   assert.match(readFileSync(new URL("../wrangler.toml", import.meta.url), "utf8"), /"\/en\/archivio"/);
+});
+
+test("chi torna si conta: la pagina la chiede il service worker, che manda Sec-Fetch-Dest vuoto", async () => {
+  // misurato in Chromium il 22 dicembre: fetch(e.request) in sw.js manda «empty» + «navigate»
+  const env = nuovoEnv();
+  await apri(env, "/s/2026-12-17-bce-tassi", { altro: { "Sec-Fetch-Dest": "empty", "Sec-Fetch-Mode": "navigate" } });
+  assert.deepEqual(righe("SELECT n FROM visite"), [{ n: 1 }]);
 });

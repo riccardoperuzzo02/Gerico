@@ -381,6 +381,24 @@ def test_la_descrizione_per_google_finisce_con_una_frase_intera():
     assert share_pages.descrizione("Breve e completa.") == "Breve e completa."
 
 
+def test_i_sommari_nelle_liste_e_nella_mail_finiscono_con_una_frase_intera(sito):
+    prima = "La Camera dei rappresentanti ha approvato con una larga maggioranza il pacchetto di leggi sull'export dei chip per l'intelligenza artificiale."
+    ed = json.loads(leggi(sito / "data" / "edition.json"))
+    ed["stories"][2]["summary"] = prima + " Le norme arrivano dopo mesi di discussione e dopo uno scandalo che ha coinvolto diverse aziende, e il testo passa ora al presidente."
+    (sito / "data" / "edition.json").write_text(json.dumps(ed), encoding="utf-8")
+    # due storie già in archivio, con il sommario tagliato a metà frase da un giro passato
+    corto = "Una frase sola, troppo lunga per starci tutta…"
+    vecchie = [{"id": "2026-12-05-uno", "t": "Uno", "s": prima + " Le norme arrivano dopo mesi di…", "sec": "mondo", "d": "2026-12-05T07:00:00+01:00"},
+               {"id": "2026-12-05-due", "t": "Due", "s": corto, "sec": "mondo", "d": "2026-12-05T07:00:00+01:00"}]
+    (sito / "data" / "archivio.json").write_text(json.dumps({"temi": {}, "storie": vecchie}), encoding="utf-8")
+    for x in vecchie:
+        (sito / "s" / (x["id"] + ".html")).write_text("<!doctype html><html><head><title>T</title></head><body><main>\n<article>Testo</article>\n</main></body></html>", encoding="utf-8")
+    share_pages.main(str(sito))
+    for f in ("archivio.json", "settimana.json"):
+        s = {x["id"]: x["s"] for x in json.loads(leggi(sito / "data" / f))["storie"]}
+        assert s["2026-12-07-it-senza-traduzione"] == prima and s["2026-12-05-uno"] == prima and s["2026-12-05-due"] == corto, f
+
+
 def test_le_pagine_vecchie_prendono_la_descrizione_a_frase_intera():
     vecchia = ('<title>Franco Freda has died</title>\n<meta name="description" content="Franco Freda, essayist and publisher of the neo-fascist '
                'far right, has died at 85. A 2005 Court of Cassation ruling considers him among the organisers of…">\n'

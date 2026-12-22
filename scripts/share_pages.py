@@ -245,6 +245,12 @@ def short(text, limit=200):
     return cut + "…"
 
 
+def senza_puntini(text):
+    """un sommario tagliato a metà frase (nell'indice dei giri passati) si ferma all'ultima frase intera, se ce n'è una"""
+    fini = [m.end() for m in re.finditer(r"[.!?](?=\s)", text) if m.end() >= 70] if text.endswith("…") else []
+    return text[:fini[-1]] if fini else text
+
+
 def quando(iso, lingua="it"):
     try:
         t = datetime.fromisoformat(str(iso).replace("Z", "+00:00"))
@@ -495,7 +501,7 @@ def leggi_indice(site, corretto=True):
             for k in ("t", "s"):
                 for vecchio, nuovo in ([c["titolo"]] if c.get("titolo") else []) + list(c.get("testo") or []):
                     x[k] = str(x.get(k) or "").replace(vecchio, nuovo)
-                x[k] = grafie(str(x.get(k) or ""))
+                x[k] = senza_puntini(grafie(str(x.get(k) or "")))
     return indice
 
 
@@ -710,7 +716,7 @@ def voce(s):
     """una storia nell'indice dell'archivio: quello che serve alla ricerca, all'archivio e alle pagine dei temi"""
     pub = s.get("firstSeen") if ISO.match(str(s.get("firstSeen") or "")) else ""
     mod = s.get("updated") if ISO.match(str(s.get("updated") or "")) else pub
-    v = {"id": s["id"], "t": " ".join(str(s["title"]).split()), "s": short(s.get("summary"), 220), "sec": str(s.get("section") or ""),
+    v = {"id": s["id"], "t": " ".join(str(s["title"]).split()), "s": descrizione(s.get("summary"), 220), "sec": str(s.get("section") or ""),
          "d": pub or mod, "u": mod or pub}
     tags = [" ".join(t.split()) for t in (s.get("tags") or []) if isinstance(t, str) and t.strip()][:8]
     if tags:
@@ -1158,11 +1164,11 @@ def llms(site, base, ed, prime, inglesi, temi, n_storie):
     righe = ["# GERICO", "", "> " + LLMS_IT, "", LLMS_EN, "", "## Il sito", ""]
     righe += [f"- [{n}]({base}{p}): {c}" for n, p, c in pagine]
     righe += ["", "## Le storie di oggi", ""]
-    righe += [f"- [{md(s['title'])}]({base}/s/{s['id']}): {md(short(s.get('summary'), 220))}" for s in prime]
+    righe += [f"- [{md(s['title'])}]({base}/s/{s['id']}): {md(descrizione(s.get('summary'), 220))}" for s in prime]
     en = [inglesi[s["id"]] for s in prime if s["id"] in inglesi]
     if en:
         righe += ["", "## Today's stories in English", ""]
-        righe += [f"- [{md(s['title'])}]({base}/en/s/{s['id']}): {md(short(s.get('summary'), 220))}" for s in en]
+        righe += [f"- [{md(s['title'])}]({base}/en/s/{s['id']}): {md(descrizione(s.get('summary'), 220))}" for s in en]
     if temi:
         righe += ["", "## Temi", ""]
         righe += [f"- [{md(n)}]({base}/tema/{k}): {len(l)} storie" for k, (n, l) in sorted(temi.items(), key=lambda kv: (-len(kv[1][1]), kv[1][0].lower()))[:25]]
@@ -1236,7 +1242,7 @@ def main(site):
     inglesi = {s["id"]: en for s in buone for en in [in_inglese(s, tr)] if en}
     # una pagina inglese scritta prima resta, anche quando il testo nuovo della storia non è ancora tradotto: il suo titolo
     # si legge dalla pagina
-    in_en = {x["id"]: {"t": x["t"], "s": x["s"]} for x in storie_inglesi(site)} | {sid: {"t": " ".join(en["title"].split()), "s": short(en["summary"], 220)} for sid, en in inglesi.items()}
+    in_en = {x["id"]: {"t": x["t"], "s": x["s"]} for x in storie_inglesi(site)} | {sid: {"t": " ".join(en["title"].split()), "s": descrizione(en["summary"], 220)} for sid, en in inglesi.items()}
     titoli_en = {sid: x["t"] for sid, x in in_en.items()}
     con_en = set(titoli_en)
     scrivi_settimana(site, list(per_id.values()), in_en)

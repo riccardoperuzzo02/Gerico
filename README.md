@@ -146,7 +146,8 @@ c'è anche il percorso (GERICO › tema della storia, o il mese dell'archivio) c
 pagina «Il parere di GERICO», come nell'app.
 
 Ogni storia ha anche la pagina in inglese, `site/en/s/<id>.html`, appena `data/tr/en.json` ha il titolo, il sommario e
-l'articolo tradotti (il workflow «Traduzione» parte dopo ogni giro: la pagina inglese nasce al giro dopo). Le due pagine si
+l'articolo tradotti: il workflow «Traduzione» parte dopo ogni giro e, se ha tradotto testi nuovi, fa ripartire la
+pubblicazione (giro «pubblica», senza Claude), così la pagina inglese esce pochi minuti dopo quella italiana. Le due pagine si
 indicano a vicenda con hreflang e la sitemap ha entrambe. Se una storia cambia e il testo nuovo non è ancora tradotto, la
 pagina inglese resta com'era fino alla traduzione.
 

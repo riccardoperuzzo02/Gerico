@@ -55,7 +55,7 @@ GIRI = {
     # il commento del giorno (redazione/pensiero.md), dopo l'edizione delle 7:18
     "pensiero": {"ore": {8: "8:40"}, "modello": "claude-opus-5-5", "turni": 60},
     "prova": {"ore": {}, "modello": "claude-sonnet-5-5", "turni": 1},
-    # solo la pubblicazione del database com'è, senza Claude (dopo una correzione a mano)
+    # solo la pubblicazione, senza Claude: dopo le traduzioni nuove (traduzione.yml, le pagine in inglese) o una correzione a mano
     "pubblica": {"ore": {}, "modello": "", "turni": 0},
 }
 # i cron sono in UTC: per ogni giro ce n'è uno per l'ora legale e uno per l'ora solare, e parte solo quello giusto
@@ -752,6 +752,11 @@ def esito_line(giro, outputs, gone, warnings, meta):
 def git_push():
     for i in range(4):
         ok, out = run(["git", "pull", "-q", "--rebase", "origin", "main"])
+        if not ok:
+            # le stesse righe cambiate da due parti (le pagine, rifatte anche da una versione nuova del sito): valgono quelle
+            # di questo giro, le altre si rifanno alla pubblicazione dopo. Così l'edizione non si perde
+            run(["git", "rebase", "--abort"])
+            ok, out = run(["git", "pull", "-q", "--rebase", "-X", "theirs", "origin", "main"])
         if ok:
             ok, out = run(["git", "push", "-q", "origin", "HEAD:main"])
             if ok:
@@ -822,13 +827,15 @@ def cmd_pubblica(giro):
     run(["git", "add", "-A", DB, SITE], check=True)
     ok, staged = run(["git", "diff", "--cached", "--name-only"])
     files = [f for f in staged.splitlines() if f]
-    if not files:
+    # le pagine rifatte senza novità cambiano solo l'ora nello stato: per quella non si pubblica il sito
+    if not files or (giro == "pubblica" and not error and files == [status_path]):
         print("Niente di nuovo.")
         return 1 if error else 0
     t = now_rome()
     on_site = any(f.startswith(SITE + "/") for f in files)
     msg = ((f"Notizie dei paesi del {t.day} {MESI[t.month - 1]} alle {t:%H:%M}" if giro == "paesi"
             else f"Risultati dell'agenda del {t.day} {MESI[t.month - 1]} alle {t:%H:%M}" if giro == "agenda"
+            else f"Pagine del {t.day} {MESI[t.month - 1]} alle {t:%H:%M}" if giro == "pubblica"
             else f"Edizione del {t.day} {MESI[t.month - 1]} alle {t:%H:%M}") if on_site
            else f"Database della redazione del {t.day}/{t.month} alle {t:%H:%M}")
     run(["git", "-c", "user.name=GERICO", "-c", "user.email=gerico@users.noreply.github.com",

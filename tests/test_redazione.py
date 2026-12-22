@@ -2,6 +2,7 @@
 
 Uso: python3 -m pytest -q tests/test_redazione.py -p no:cacheprovider"""
 import os
+import subprocess
 import sys
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -202,3 +203,61 @@ def test_due_nomi_per_la_stessa_carica():
     assert set(c["governatore di Zaporizhzhia"]) == {"Mykhailo Semikin", "Ivan Fedorov", "Oleh Rossi"}
     assert set(c["primo ministro britannico"]) == {"Andy Burnham"}
     assert set(c["sindaco di Kiev"]) == {"Vitali Klitschko"}
+
+
+# ---------- la pubblicazione su main ----------
+def _git(dove, *a):
+    return subprocess.run(["git", "-c", "user.name=x", "-c", "user.email=x@x", *a], cwd=dove, capture_output=True, text=True, check=True).stdout
+
+
+def _due_copie(tmp_path, file):
+    """un repository con un file, e due copie: quella del giro e quella di qualcun altro"""
+    _git(tmp_path, "init", "-q", "--bare", "-b", "main", "origine.git")
+    copie = []
+    for nome in ("giro", "altro"):
+        _git(tmp_path, "clone", "-q", "origine.git", nome)
+        copie.append(tmp_path / nome)
+        if nome == "giro":
+            for f, testo in file.items():
+                (copie[0] / f).parent.mkdir(parents=True, exist_ok=True)
+                (copie[0] / f).write_text(testo, encoding="utf-8")
+            _git(copie[0], "checkout", "-q", "-B", "main")
+            _git(copie[0], "add", "-A")
+            _git(copie[0], "commit", "-q", "-m", "inizio")
+            _git(copie[0], "push", "-q", "origin", "main")
+    return copie
+
+
+def test_un_giro_non_si_perde_se_intanto_qualcuno_ha_rifatto_le_stesse_pagine(tmp_path, monkeypatch):
+    """una versione nuova dei file cambia una riga di tutte le pagine: il giro che pubblicava in quel momento non riusciva più
+    a mettere le sue storie su main, e dopo quattro prove le perdeva"""
+    giro, altro = _due_copie(tmp_path, {"site/s/a.html": "<p>storia</p><script src=x?v=1>\n"})
+    (altro / "site/s/a.html").write_text("<p>storia</p><script src=x?v=2>\n", encoding="utf-8")
+    (altro / "site/nuovo.css").write_text("a{}\n", encoding="utf-8")
+    _git(altro, "add", "-A")
+    _git(altro, "commit", "-q", "-m", "versione 2")
+    _git(altro, "push", "-q", "origin", "HEAD:main")
+    (giro / "site/s/a.html").write_text("<p>storia aggiornata</p><script src=x?v=1>\n", encoding="utf-8")
+    _git(giro, "commit", "-q", "-am", "Edizione")
+    monkeypatch.chdir(giro)
+    monkeypatch.setattr(redazione.time, "sleep", lambda s: None)
+    for k in ("AUTHOR", "COMMITTER"):
+        monkeypatch.setenv(f"GIT_{k}_NAME", "GERICO")
+        monkeypatch.setenv(f"GIT_{k}_EMAIL", "x@x")
+    fatto, perche = redazione.git_push()
+    assert fatto, perche
+    _git(altro, "pull", "-q", "origin", "main")
+    assert "storia aggiornata" in (altro / "site/s/a.html").read_text(encoding="utf-8")
+    assert (altro / "site/nuovo.css").exists()  # e quello che ha fatto l'altro resta
+
+
+def test_pubblica_senza_novita_non_fa_un_commit(tmp_path, monkeypatch):
+    """dopo ogni traduzione si rifanno le pagine: se non cambia niente, non parte una pubblicazione del sito per la sola ora"""
+    giro, _altro = _due_copie(tmp_path, {"redazione/db/meta/status.json": "{}\n", "site/index.html": "<p>ciao</p>\n"})
+    monkeypatch.chdir(giro)
+    prima = _git(giro, "rev-parse", "HEAD")
+    assert redazione.cmd_pubblica("pubblica") == 0
+    assert _git(giro, "rev-parse", "HEAD") == prima
+    (giro / "site/index.html").write_text("<p>una pagina nuova</p>\n", encoding="utf-8")
+    assert redazione.cmd_pubblica("pubblica") == 0
+    assert "Pagine del" in _git(giro, "log", "-1", "--format=%s") and _git(giro, "status", "--short") == ""

@@ -243,14 +243,19 @@ def test_pensiero_titolo_descrizione_e_link(tmp_path):
         "date": "2026-12-08", "asOf": "2026-12-08T08:42:35+01:00", "title": lungo, "tema": "Stellantis",
         "summary": "Il secondo turno di Mirafiori era fatto di interinali, quindi la promessa di un milione di auto pesa su chi non ha "
                    "deciso niente e su chi ogni mattina entra in fabbrica senza sapere fino a quando.",
-        "text": "Un testo.\n\nUn altro paragrafo."}, ensure_ascii=False), encoding="utf-8")
+        "text": "Un testo.\n\nUn altro paragrafo.", "sources": [{"name": "Uno", "url": "https://uno.example/indulto/amp/"}, {"name": "Due", "url": "https://due.example/caso_1.amp.html"}]},
+        ensure_ascii=False), encoding="utf-8")
     pensiero.main(str(db), str(site))
     html = leggi(site / "pensiero" / "2026-12-08.html")
     assert f"<title>{lungo}</title>" in html
     desc = unescape(re.search(r'<meta name="description" content="([^"]*)"', html).group(1))
     assert len(desc) <= 155
-    assert 'href="/come-funziona"' in html and 'href="/privacy"' in html and ".html" not in "".join(re.findall(r'href="[^"]*"', html))
+    assert 'href="/come-funziona"' in html and 'href="/privacy"' in html and ".html" not in "".join(re.findall(r'href="/[^"]*"', html))
     assert "<title>Il pensiero del giorno · GERICO</title>" in leggi(site / "pensiero.html")
+    # chi legge le opinioni può chiedere la mail della domenica da lì, e le fonti si aprono nella versione normale
+    for t in (html, leggi(site / "pensiero.html")):
+        assert t.count('action="/api/mail/iscrivi"') == 1 and 'name="da" value="pensiero"' in t and t.index("</article>") < t.index("/api/mail/iscrivi")
+    assert 'href="https://uno.example/indulto/"' in html and 'href="https://due.example/caso_1.html"' in html
 
 
 def test_cambio_di_indirizzo_rifa_tutte_le_pagine(tmp_path):

@@ -835,7 +835,7 @@ async function pulizia(env) {
 // ---------- smistamento ----------
 // ---------- la mail della domenica (worker/mail.js) ----------
 const TOKEN_MAIL = /^[A-Za-z0-9_-]{32}$/;
-const MAIL_DA = new Set(["prima", "storia", "tema", "archivio"]); // il tipo di pagina da cui arriva l'iscrizione
+const MAIL_DA = new Set(["prima", "storia", "tema", "archivio", "pensiero"]); // il tipo di pagina da cui arriva l'iscrizione
 // Resend gratis manda 100 mail al giorno in tutto: la domenica al massimo 80, così le conferme trovano posto anche quel
 // giorno; e al massimo 60 conferme al giorno, così un robot che riempie il modulo non finisce le mail di tutti
 const DOMENICA_AL_GIORNO = 80, CONFERME_AL_GIORNO = 60;

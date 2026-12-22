@@ -16,7 +16,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from share_pages import site_base, versione, short, giorno_lungo, scrivi_se_cambia, titolo_pagina, DESC_MAX, menu_statico  # noqa: E402
+from share_pages import site_base, versione, short, giorno_lungo, scrivi_se_cambia, titolo_pagina, DESC_MAX, menu_statico, modulo_mail  # noqa: E402
 
 E = html.escape
 DATA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -75,6 +75,11 @@ def carica(db):
     return sorted(out, key=lambda p: p["date"], reverse=True)
 
 
+def senza_amp(url):
+    """l'articolo nella versione normale: quella «amp» è pensata per i telefoni e sul computer si legge male"""
+    return re.sub(r"\.amp\.html$", ".html", re.sub(r"/amp/?$", "/", url))
+
+
 def pagina(p, base, v, storie, prima, dopo):
     url = f"{base}/pensiero/{p['date']}"
     titolo = " ".join(str(p["title"]).split())
@@ -100,7 +105,7 @@ def pagina(p, base, v, storie, prima, dopo):
             f'<li><a href="/s/{E(s["id"])}"><time>{E((s.get("section") or "").capitalize())}</time><span>{E(" ".join(str(s["title"]).split()))}</span></a></li>' for s in collegate) + "</ol></section>")
     if fonti:
         corpo.append('<section class="blk s-piede-fonti"><h2 class="blk-h">Fonti</h2><ul class="s-fonti">' + "".join(
-            f'<li><b><a href="{E(x["url"])}" rel="noopener">{E(x["name"])}</a></b></li>' for x in fonti) + "</ul></section>")
+            f'<li><b><a href="{E(senza_amp(x["url"]))}" rel="noopener">{E(x["name"])}</a></b></li>' for x in fonti) + "</ul></section>")
     nav = []
     if prima:
         nav.append(f'<a href="/pensiero/{E(prima["date"])}"><span class="next-l">Il pensiero precedente</span><span class="next-t">{E(prima["title"])}</span></a>')
@@ -108,7 +113,7 @@ def pagina(p, base, v, storie, prima, dopo):
         nav.append(f'<a href="/pensiero/{E(dopo["date"])}"><span class="next-l">Il pensiero dopo</span><span class="next-t">{E(dopo["title"])}</span></a>')
     if nav:
         corpo.append('<nav class="next pz-nav" aria-label="Altri pensieri">' + "".join(nav) + "</nav>")
-    corpo.append("</article>")
+    corpo += ["</article>", modulo_mail("it", "pensiero")]
     return TESTA.format(menu=menu_statico("it"), title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), desc=E(short(desc, DESC_MAX)), og_desc=E(desc), url=url, base=base, v=v, ogtype="article",
                         jsonld='<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>") + "\n".join(x for x in corpo if x) + "\n" + PIEDE
 
@@ -120,7 +125,7 @@ def elenco(pensieri, base, v):
                         og_desc="Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa.",
                         url=f"{base}/pensiero", base=base, v=v, ogtype="website", jsonld="") + \
         ('<article class="story-main s-art pensiero"><h1>Il pensiero del giorno</h1><p class="sum">Ogni mattina GERICO sceglie un tema tra le notizie e dice come la pensa. '
-         "È un'opinione, distinta dagli articoli.</p>" + (f'<ol class="s-puntate">{righe}</ol>' if righe else "<p>Il primo pensiero arriva domattina.</p>") + "</article>\n") + PIEDE
+         "È un'opinione, distinta dagli articoli.</p>" + (f'<ol class="s-puntate">{righe}</ol>' if righe else "<p>Il primo pensiero arriva domattina.</p>") + "</article>\n") + modulo_mail("it", "pensiero") + "\n" + PIEDE
 
 
 def main(db, site):

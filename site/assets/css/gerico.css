@@ -402,7 +402,7 @@ html body a.skip:hover { color: var(--ground); }
 .tmap .tile.small .b { left: 5px; bottom: 5px; }
 .tmap .tile.small .nm { font-size: 0.75rem; }
 .tmap .tile.tiny .a { left: 3px; top: 3px; right: 3px; }
-.tmap .tile.tiny .nm { font-size: 0.625rem; }
+.tmap .tile.tiny .nm { font-size: 0.6875rem; }
 
 /* ---------- GERICO Terminal: scuro e pieno di dati, ma si legge come il resto ---------- */
 body.term {
@@ -2667,6 +2667,8 @@ html.nuova .media { overflow: hidden; }
 html.nuova body:not(.term) .listen, html.nuova body:not(.term) .ticker, html.nuova .ultim-in, html.nuova .list .item, html.nuova .lead,
 html.nuova body:not(.term) .blk, html.nuova body:not(.term) .mk-box, html.nuova body.term .t-panel, html.nuova .story-side > section:first-child,
 html.nuova .linked, html.nuova .div-item, html.nuova .next a, html.nuova .prose h2, html.nuova .sec-nav .seg, html.nuova .altre-l li, html.nuova .ls-bar, html.nuova .ls-bar i { border-radius: 0 !important; }
+html.nuova :is(.brevi, .srcs, .s-fonti, .s-lista, .s-puntate, .arch-l, .q-list, .t-news, .s-list, .s-news) > li, html.nuova .t-agenda > li:not(.next),
+html.nuova :is(.foot, .end, .art-fonti, .gl-v, .t-ff-week, .t-status, .pz-nota), html.nuova .mail-dom:not(.mail-s), html.nuova .mk-box > .more, html.nuova table tr { border-radius: 0 !important; }
 /* il riepilogo da ascoltare: il tasto ha il suo spazio e non viene tagliato quando si ingrandisce */
 html.nuova body:not(.term) .listen { overflow: visible; padding: 14px 2px 16px 4px; }
 
@@ -2777,6 +2779,8 @@ html.nuova body:not(.term) .listen { border-bottom-color: transparent; margin-bo
 .pagina-s .top-row { justify-content: flex-start; }
 .pagina-s .s-art { max-width: 720px; margin: 0 auto; padding: 26px 0 10px; }
 .pagina-s .blk, .pagina-s .altre { max-width: 720px; margin-left: auto; margin-right: auto; }
+/* sotto l'articolo la stessa colonna dell'articolo (41rem) */
+html.nuova .pagina-s .story-main ~ .blk, html.nuova .pagina-s .story-main ~ .mail-dom { max-width: 656px; }
 .s-occhiello { margin-bottom: 12px; font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
 .s-occhiello a { color: var(--accent, var(--palm)); text-decoration: none; }
 /* il link della sezione si riconosce anche senza il colore (WCAG 1.4.1): una sottolineatura leggera, piena al passaggio */

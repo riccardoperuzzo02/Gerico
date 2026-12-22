@@ -145,6 +145,7 @@
     "Conti pubblici": "Public finances", "BCE": "ECB", "Dazi": "Tariffs", "Tecnologia": "Technology", "Economia": "Economy",
     // tipi di fonte
     "agenzia": "news agency", "giornale": "newspaper", "giornale online": "online newspaper", "online": "online", "quotidiano": "daily", "tv": "TV",
+    "quotidiano online": "online newspaper", "stampa": "press", "testata": "news outlet", "emittente": "broadcaster", "rivista": "magazine", "istituzione": "official source",
     // strumenti e gruppi
     "Azioni": "Shares", "Cripto": "Crypto", "Tassi Usa": "US rates", "Indice del dollaro": "Dollar index", "Oro": "Gold",
     "Argento": "Silver", "Rame": "Copper", "Gas TTF": "TTF gas", "Gas Henry Hub": "Henry Hub gas", "Wti": "WTI",

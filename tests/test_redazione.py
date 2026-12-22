@@ -92,3 +92,62 @@ def test_titoli_corti_e_pareri_liberi_solo_per_le_storie_nuove(tmp_path, monkeyp
     corto = _controlla(tmp_path / "c", monkeypatch, "2026-12-22T13:20:00+01:00", "Porto di Beirut, arrestato l'ex capo dell'esercito libanese",
                        "È il primo militare di quel grado a finire in carcere per l'esplosione del 2020.")
     assert not any("caratteri" in p or ".view" in p for p in corto)
+
+
+def _edizione(tmp_path, monkeypatch, storie, variante="7:18"):
+    """i problemi segnalati su un'edizione finta. storie: [(sezione, ore fa, campi in più)]"""
+    import json
+    from datetime import timedelta
+    db = tmp_path / "db"
+    (db / "stories").mkdir(parents=True)
+    ora = redazione.now_rome().replace(hour=13 if variante == "13:18" else 8, minute=0, second=0, microsecond=0)
+    monkeypatch.setattr(redazione, "now_rome", lambda: ora)
+    monkeypatch.setenv("GIRO", "notizie")
+    monkeypatch.setenv("VARIANTE", variante)
+    tre = [{"name": n, "kind": "stampa", "url": f"https://www.esempio.it/{n}/articolo-1.html"} for n in ("Uno", "Due", "Tre")]
+    for i, (sez, ore, extra) in enumerate(storie):
+        t = (ora - timedelta(hours=ore)).isoformat()
+        (db / "stories" / f"s{i}.json").write_text(json.dumps({"status": "live", "rank": i + 1, "title": f"Titolo numero {i}", "summary": "Un sommario.", "article": "Un articolo.",
+                                                               "view": "Un parere.", "section": sez, "themes": [], "places": ["IT"], "firstSeen": t, "updated": t,
+                                                               "sources": tre, **extra}), encoding="utf-8")
+    return redazione.cmd_controlla(str(db), quiet=True)
+
+
+def test_poche_storie_al_giorno_bastano(tmp_path, monkeypatch):
+    # cinque nuove al mattino, due del giro di ieri a metà giornata, due di ieri mattina ancora vive
+    buona = [("italia", 0, {}), ("italia", 0, {}), ("mondo", 0, {}), ("mondo", 0, {}), ("economia", 0, {}), ("tecnologia", 19, {}), ("mondo", 19, {}), ("mercati", 25, {}), ("italia", 25, {})]
+    p = _edizione(tmp_path / "a", monkeypatch, buona)
+    assert not [x for x in p if "storie live:" in x or "storie nuove" in x or x.startswith("sezione")]
+
+
+def test_troppe_storie_in_un_giro_si_segnalano(tmp_path, monkeypatch):
+    p = _edizione(tmp_path / "a", monkeypatch, [("mondo", 0, {})] * 7 + [("italia", 20, {})] * 2)
+    assert any("7 storie nuove in questo giro (al massimo 5" in x for x in p)
+    # a metà giornata si contano solo quelle del giro, non quelle del mattino, che sono già sul sito
+    p = _edizione(tmp_path / "b", monkeypatch, [("mondo", 5, {})] * 8 + [("italia", 0, {})] * 2, "13:18")
+    assert not any("storie nuove in questo giro" in x for x in p)
+    p = _edizione(tmp_path / "c", monkeypatch, [("mondo", 5, {})] * 8 + [("italia", 0, {})] * 3, "13:18")
+    assert any("3 storie nuove in questo giro (al massimo 2" in x for x in p)
+
+
+def test_poche_storie_o_una_sezione_vuota_si_segnalano(tmp_path, monkeypatch):
+    p = _edizione(tmp_path / "a", monkeypatch, [("mondo", 0, {}), ("mondo", 0, {}), ("italia", 30, {})])
+    assert any("storie live: 3" in x for x in p) and any("storie nuove di oggi: 2" in x for x in p)
+    assert any(x.startswith("sezione italia: 0") for x in p)
+    assert any(x.startswith("sezione economia, mercati e tecnologia: 0") for x in p)
+    assert any("sezione tecnologia: nessuna storia live" in x for x in p) and any("sezione economia o mercati: nessuna storia live" in x for x in p)
+
+
+def test_una_storia_nuova_ha_abbastanza_fonti(tmp_path, monkeypatch):
+    def fonti(*tipi):
+        return [{"name": f"Fonte {i}", "kind": k, "url": f"https://www.esempio.it/{i}/articolo-1.html"} for i, k in enumerate(tipi)]
+    nuova, vecchia = "2027-01-10T08:00:00+01:00", "2026-12-20T08:00:00+01:00"
+    casi = [("mondo", {"firstSeen": nuova, "sources": fonti("stampa", "agenzia")}, True),
+            ("mondo", {"firstSeen": nuova, "sources": fonti("stampa", "agenzia", "emittente")}, False),
+            ("mondo", {"firstSeen": nuova, "sources": fonti("stampa", "istituzione")}, False),
+            ("mondo", {"firstSeen": nuova, "scope": "paese", "country": "FR", "sources": fonti("stampa", "emittente")}, False),
+            ("mondo", {"firstSeen": nuova, "scope": "paese", "country": "FR", "sources": fonti("stampa")}, True),
+            ("mondo", {"firstSeen": vecchia, "sources": fonti("stampa", "agenzia")}, False)]
+    p = _edizione(tmp_path / "a", monkeypatch, [(sez, 0, extra) for sez, extra, _x in casi])
+    for i, (_sez, _extra, segnalata) in enumerate(casi):
+        assert any(x.startswith(f"stories/s{i}: ") and "fonti indipendenti" in x for x in p) == segnalata, i

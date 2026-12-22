@@ -14,3 +14,14 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   primo giro conta quante rispettano le due regole, leggi dieci pareri e controlla che i fatti del passato citati
   stiano nelle fonti o nelle storie del database. Se i pareri hanno preso un'altra formula fissa, o un titolo corto ha
   perso un'attribuzione, scrivilo a Riccardo con due esempi. Togli questa voce quando è a posto.
+- **Meno storie e più forti, dal 22 dicembre.** Fino al 21 dicembre uscivano in media 18 storie al giorno: 10 della
+  redazione principale e 8 dei paesi. Dal giro delle 13:18 del 22 dicembre sono al massimo 5 nuove alle 7:18, 2 alle 13:18 e
+  2 per paese; una storia della redazione principale ha 3 testate, o 2 e la fonte primaria. Il taglio cade sulle notizie di
+  mondo, mercati e tecnologia perché tra il 1° e il 14 dicembre 86 di quelle storie hanno portato 1 clic da Google, le 98 dei
+  paesi 21. A ogni giro confronta con quel periodo la quota di storie viste su Google nei primi 3 giorni (solo giorni con
+  dati completi) e i clic per storia. Se dopo tre settimane la quota non è salita, il numero di storie non era il problema:
+  scrivilo a Riccardo.
+- **Testate dei paesi che si aprono.** Fino al 22 dicembre Regno Unito, Germania e Spagna erano scritte quasi sempre dai
+  titoli dei feed, perché le loro testate non si aprivano. Ora la redazione parte da ITV News, LBC, ZDFheute, taz, t-online,
+  elDiario.es e Infobae España. Leggi `paesiRun.esito` in `redazione/db/meta/status.json`: se una non si apre per tre giorni
+  di fila, proponi a Riccardo di toglierla da `redazione/paesi.md` e cercarne un'altra.

@@ -279,7 +279,7 @@ TESTATE = ["ANSA", "Adnkronos", "AGI", "LaPresse", "Reuters", "Associated Press"
            "Mediapart", "Le Parisien", "BFMTV", "Frankfurter Allgemeine", "Süddeutsche Zeitung", "Handelsblatt", "Bild", "Die Welt",
            "El Confidencial", "La Vanguardia", "The Times", "Telegraph", "Daily Mail", "Economist", "Forbes", "Business Insider",
            "MarketWatch", "Fox News", "NBC", "NBC News", "ABC News", "MSNBC", "NPR", "Semafor", "The Information", "TechCrunch",
-           "The Verge", "Kommersant", "Izvestia", "Vedomosti", "Meduza", "Novaya Gazeta", "Al Arabiya", "Asharq Al-Awsat", "Hurriyet",
+           "The Verge", "ITV", "ITV News", "LBC", "ZDF", "ZDFheute", "taz", "t-online", "elDiario.es", "Infobae", "Kommersant", "Izvestia", "Vedomosti", "Meduza", "Novaya Gazeta", "Al Arabiya", "Asharq Al-Awsat", "Hurriyet",
            "Daily Sabah", "Hindustan Times", "Straits Times", "Global Times", "Caixin", "Yomiuri", "Asahi", "Maariv", "Jerusalem Post"]
 # nomi di testata che sono anche parole italiane: si cercano solo con la maiuscola
 PAROLE_COMUNI = {"Libero", "Domani", "Open", "Fars", "Mehr"}
@@ -358,6 +358,9 @@ def frasi_fatte(testo):
 # dal 22 dicembre: titoli che Google non taglia e pareri che non seguono uno schema. Vale per le storie nate da qui in poi
 REGOLE_NUOVE_DAL = datetime(2026, 12, 22, 11, 0, tzinfo=ROME)
 TITOLO_CORTO = 65
+# poche storie e forti: le altre notizie sono brevi (QUANDO UNA NOTIZIA È UNA STORIA, SEZIONI E CRONACA e CONSUMO nel testo delle notizie)
+LIVE_MINIME = 8
+NUOVE_AL_MASSIMO = {"7:18": 5, "13:18": 2}
 FORMULE_PARERE = [
     (r"\bcon certezza\b", "«con certezza»"), (r"\bda guardare\b", "«da guardare»"), (r"\bv(?:a|anno) guardat[oaie]\b", "«vanno guardati»"),
     (r"(?:^|[.!?]\s+)resta(?:no)? apert[oaie]\b", "«restano aperti»"),
@@ -480,6 +483,11 @@ def cmd_controlla(db=DB, quiet=False):
             names.append(name.lower())
             if not re.match(r"^https?://", url) or front_page(url):
                 problems.append(f"{where}: la fonte «{name}» non ha l'indirizzo di un articolo ({url or 'vuoto'})")
+        # una pagina solo per la notizia che la regge: tre fonti, o due se una è quella primaria; per i paesi ne bastano due
+        servono = 2 if s.get("scope") == "paese" or any(str(x.get("kind") or "").strip().lower() == "istituzione" for x in s.get("sources") or []) else 3
+        if nuova and len(set(names)) < servono:
+            problems.append(f"{where}: {len(set(names))} fonti indipendenti (ne servono {servono}" + (", oppure 2 se una è la fonte primaria, con kind «istituzione»" if servono == 3 else "") +
+                            "): cercane un'altra, o la notizia diventa una breve")
         hist = s.get("history") or []
         if len(hist) > 10:
             problems.append(f"{where}: history ha {len(hist)} voci (al massimo 10)")
@@ -491,8 +499,8 @@ def cmd_controlla(db=DB, quiet=False):
     ranks = sorted(s.get("rank") for _sid, s in principali if isinstance(s.get("rank"), int))
     if ranks and ranks != list(range(1, len(ranks) + 1)):
         problems.append(f"rank delle storie live non vanno da 1 a {len(ranks)}: {ranks}")
-    if len(principali) < 10:
-        problems.append(f"storie live: {len(principali)} (ne servono almeno 10)")
+    if len(principali) < LIVE_MINIME:
+        problems.append(f"storie live: {len(principali)} (ne servono almeno {LIVE_MINIME})")
     per_paese = {}
     for sid, s in live:
         if s.get("scope") != "paese":
@@ -519,9 +527,16 @@ def cmd_controlla(db=DB, quiet=False):
             if fs and fs.astimezone(ROME).date() == oggi_ and not isinstance(s.get("photo"), dict) and not isinstance(s.get("figure"), dict):
                 if (s.get("scope") == "paese") == (os.environ.get("GIRO") == "paesi"):
                     problems.append(f"stories/{sid}: storia nuova senza immagine (photo con un luogo, oppure figure con il numero)")
+    # poche storie nuove per giro. A metà giornata si contano solo quelle del giro: le storie del mattino sono già sul sito
+    variante = os.environ.get("VARIANTE")
+    if os.environ.get("GIRO") == "notizie" and variante in NUOVE_AL_MASSIMO:
+        dalle = now_rome().replace(hour=12 if variante == "13:18" else 0, minute=0, second=0, microsecond=0)
+        del_giro = sum(1 for _sid, s in principali if (parse_time(s.get("firstSeen")) or datetime(2000, 1, 1, tzinfo=timezone.utc)) >= dalle)
+        if del_giro > NUOVE_AL_MASSIMO[variante]:
+            problems.append(f"{del_giro} storie nuove in questo giro (al massimo {NUOVE_AL_MASSIMO[variante]}, vedi CONSUMO): se non è un giorno eccezionale, le meno importanti diventano brevi")
     # dopo il giro delle 7:18 ogni sezione ha le sue notizie del giorno (SEZIONI E CRONACA nel testo delle notizie)
-    if os.environ.get("GIRO") == "notizie" and os.environ.get("VARIANTE") == "7:18":
-        limite = datetime.now(timezone.utc) - timedelta(hours=24)
+    if os.environ.get("GIRO") == "notizie" and variante == "7:18":
+        limite = now_rome() - timedelta(hours=24)
         conta = {}
         for _sid, s in principali:
             upd = parse_time(s.get("updated"))
@@ -529,12 +544,15 @@ def cmd_controlla(db=DB, quiet=False):
                 conta[s.get("section")] = conta.get(s.get("section"), 0) + 1
         oggi = now_rome().date()
         nuove = sum(1 for _sid, s in principali if (parse_time(s.get("firstSeen")) or datetime(2000, 1, 1, tzinfo=timezone.utc)).astimezone(ROME).date() == oggi)
-        if nuove < 4:
-            problems.append(f"storie nuove di oggi: {nuove} (al giro delle 7:18 ne servono almeno 4, vedi CONSUMO)")
-        for sec, minimo in (("italia", 3), ("mondo", 2), ("economia", 2), ("mercati", 2), ("tecnologia", 2)):
-            if conta.get(sec, 0) < minimo:
-                problems.append(f"sezione {sec}: {conta.get(sec, 0)} storie nuove o aggiornate nelle ultime 24 ore "
-                                f"(ne servono {minimo}, vedi SEZIONI E CRONACA)")
+        if nuove < 3:
+            problems.append(f"storie nuove di oggi: {nuove} (al giro delle 7:18 ne servono almeno 3, vedi CONSUMO)")
+        for nome, sezioni in (("italia", ["italia"]), ("mondo", ["mondo"]), ("economia, mercati e tecnologia", ["economia", "mercati", "tecnologia"])):
+            quante = sum(conta.get(k, 0) for k in sezioni)
+            if quante < 2:
+                problems.append(f"sezione {nome}: {quante} storie nuove o aggiornate nelle ultime 24 ore (ne servono 2, vedi SEZIONI E CRONACA)")
+        for scheda in (("italia",), ("mondo",), ("economia", "mercati"), ("tecnologia",)):  # le schede del sito
+            if not any(s.get("section") in scheda for _sid, s in principali):
+                problems.append(f"sezione {' o '.join(scheda)}: nessuna storia live (l'ultima resta finché non ne arriva una nuova, vedi SEZIONI E CRONACA)")
 
     markets = load(os.path.join(db, "markets", "snapshot.json"))
     if markets is not None:

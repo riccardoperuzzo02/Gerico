@@ -36,6 +36,12 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
 - **Link girati e altra lingua, dal 22 dicembre.** Sotto ogni storia ci sono i link per girarla e quello per leggerla nell'altra
   lingua. Chi apre un link girato si vede solo nel gestionale («Link girato da un lettore»). Su Google confronta le impressioni
   delle pagine inglesi prima e dopo: ora ognuna ha un link dalla sua pagina italiana.
+- **Dati usciti nell'agenda, dal 22 dicembre.** Dall'8 al 22 dicembre solo 8 eventi su 122 avevano il risultato (`actual`).
+  Ora la redazione lo legge dal calendario di Teleborsa. Conta gli eventi ad alto e medio impatto con il risultato nell'ultima
+  versione di ogni giorno di `redazione/db/agenda/today.json` (discorsi e verbali non ne hanno). Se sono meno della metà, la
+  pagina non si apre o è cambiata: leggi l'esito dei giri e correggi le istruzioni.
+- **Pagine inglesi, dal 22 dicembre.** Uscivano di solito più di due ore dopo quelle italiane. Ora la traduzione fa partire la
+  pubblicazione (giro «pubblica»). Il ritardo deve stare sotto la mezz'ora: se è di più, guarda i giri di Traduzione.
 - **Testate dei paesi che si aprono.** Fino al 22 dicembre Regno Unito, Germania e Spagna erano scritte quasi sempre dai
   titoli dei feed, perché le loro testate non si aprivano. Ora la redazione parte da ITV News, LBC, ZDFheute, taz, t-online,
   elDiario.es e Infobae España. Leggi `paesiRun.esito` in `redazione/db/meta/status.json`: se una non si apre per tre giorni

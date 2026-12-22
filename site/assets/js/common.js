@@ -110,7 +110,7 @@
     "Pagina non trovata · GERICO": "Page not found · GERICO",
     "Vai alle notizie": "Skip to the news", "Vai alla storia": "Skip to the story", "Vai alla mappa": "Skip to the map", "Vai al testo": "Skip to the text",
     "GERICO, prima pagina": "GERICO, front page", "Oggi": "Today", "Notizie o Terminal": "News or Terminal", "Notizie": "News",
-    "Menu": "Menu", "Ultim'ora": "Latest", "Ferma lo scorrimento": "Pause the ticker", "Chiudi il menu": "Close the menu", "Pagine": "Pages",
+    "Menu": "Menu", "Ultim'ora": "Latest", "Ferma lo scorrimento": "Pause the ticker", "Chiudi il menu": "Close the menu", "Pagine": "Pages", "Gruppi": "Groups", "GERICO, prima pagina": "GERICO, front page", "(si apre in un'altra scheda)": "(opens in a new tab)",
     "Come funziona": "How it works", "Collabora": "Collaborate", "Archivio": "Archive", "Glossario": "Glossary", "Tema": "Theme", "Chiaro": "Light", "Scuro": "Dark", "Testo": "Text", "Normale": "Normal",
     "Grande": "Large", "Molto grande": "Very large", "Lingua": "Language", "Ascolta il riepilogo": "Listen to the briefing",
     "Il riepilogo di oggi": "Today's briefing", "Notizie e mercati, con l'aggiornamento di oggi": "News and markets, from today's update",
@@ -165,7 +165,7 @@
     while (w.nextNode()) nodes.push(w.currentNode);
     nodes.forEach((n) => { const t = n.nodeValue.trim(); if (t && Object.prototype.hasOwnProperty.call(EN, t)) n.nodeValue = n.nodeValue.replace(t, EN[t]); });
     root.querySelectorAll("[aria-label], [placeholder], [title]").forEach((el) => {
-      if (el.closest(skip)) return;
+      if (el.closest(skip) && !el.matches(".brand")) return; // il nome non si traduce, «prima pagina» sì
       ["aria-label", "placeholder", "title"].forEach((a) => { const v = el.getAttribute(a); if (v && Object.prototype.hasOwnProperty.call(EN, v)) el.setAttribute(a, EN[v]); });
     });
     if (Object.prototype.hasOwnProperty.call(EN, document.title)) document.title = EN[document.title];

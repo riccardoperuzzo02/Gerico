@@ -372,6 +372,20 @@ def test_in_inglese_niente_parole_italiane_nei_prezzi_e_niente_pensiero_in_itali
         pg.close()
 
 
+def test_in_inglese_anche_i_nomi_per_chi_usa_un_lettore_di_schermo(browser, base):
+    for pagina, sel, attr, atteso in (("/index.html", "a.brand", "aria-label", "GERICO, front page"), ("/glossario.html", ".gl-ind", "aria-label", "Groups"),
+                                      ("/terminal.html", "#tv-top .sr-only", None, "(opens in a new tab)")):
+        pg = browser.new_page(viewport={"width": 1280, "height": 800})
+        pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+        pg.goto(base + pagina + "?lang=en")
+        e = pg.locator(sel).first
+        if attr:
+            expect(e).to_have_attribute(attr, atteso)
+        else:
+            expect(e).to_contain_text(atteso)
+        pg.close()
+
+
 @pytest.mark.parametrize("lingua, scritto", [("it", "220 mln €"), ("en", "€220m")])
 def test_il_numero_in_grande_nella_lingua_di_chi_legge(browser, base, lingua, scritto):
     ed = json.loads((SITO / "data" / "edition.json").read_text(encoding="utf-8"))

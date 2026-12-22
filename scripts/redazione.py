@@ -355,6 +355,20 @@ def frasi_fatte(testo):
     return out
 
 
+# dal 22 dicembre: titoli che Google non taglia e pareri che non seguono uno schema. Vale per le storie nate da qui in poi
+REGOLE_NUOVE_DAL = datetime(2026, 12, 22, 11, 0, tzinfo=ROME)
+TITOLO_CORTO = 65
+FORMULE_PARERE = [
+    (r"\bcon certezza\b", "«con certezza»"), (r"\bda guardare\b", "«da guardare»"), (r"\bv(?:a|anno) guardat[oaie]\b", "«vanno guardati»"),
+    (r"(?:^|[.!?]\s+)resta(?:no)? apert[oaie]\b", "«restano aperti»"),
+]
+
+
+def formule_parere(testo):
+    """le formule con cui i pareri si assomigliavano tutti (redazione/stile.md, IL PARERE)"""
+    return [nome for rx, nome in FORMULE_PARERE if re.search(rx, str(testo or ""), re.I)]
+
+
 def titolo_gia_usato(sid, titolo, altri):
     """L'id di un'altra storia con lo stesso titolo (altri: {id: titolo}), o None. Due titoli uguali confondono chi legge
     l'archivio e Google, che mostra due risultati identici"""
@@ -384,8 +398,13 @@ def cmd_controlla(db=DB, quiet=False):
         title = s.get("title") or ""
         if not title:
             problems.append(f"{where}: titolo vuoto")
-        elif len(title) > 80:
-            problems.append(f"{where}: titolo di {len(title)} caratteri (al massimo 80)")
+        nata = parse_time(s.get("firstSeen"))
+        nuova = bool(nata and nata >= REGOLE_NUOVE_DAL)
+        massimo = TITOLO_CORTO if nuova else 80
+        if len(title) > massimo:
+            problems.append(f"{where}: titolo di {len(title)} caratteri (al massimo {massimo})")
+        if nuova and formule_parere(s.get("view")):
+            problems.append(f"{where}.view: {', '.join(formule_parere(s.get('view')))}: il parere non segue uno schema (IL PARERE in STILE DI GERICO)")
         if ";" in title:
             problems.append(f"{where}: titolo con il punto e virgola")
         if len(s.get("summary") or "") > 300:

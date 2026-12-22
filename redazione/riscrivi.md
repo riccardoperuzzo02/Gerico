@@ -9,7 +9,7 @@ PROCEDURA
    - Usa solo i fatti che sono già nella storia (article, facts, sources con angle, history). Non aprire pagine: se per togliere il nome di una testata serve sapere chi è la fonte primaria e non lo sai, scrivi il fatto come confermato quando facts dice che lo riportano almeno due testate indipendenti, altrimenti come informazione non confermata («secondo indiscrezioni non confermate»).
    - Gli articoli già riscritti una volta hanno spesso un paragrafo che comincia con «Conta perché»: va riscritto dicendo direttamente il fatto che dà la portata, e ogni articolo deve cominciare quel paragrafo in modo diverso dagli altri.
    - Non cambiare i fatti, i numeri e le date. Non aggiungere niente che non c'era. Le citazioni di protagonisti restano.
-   - title al massimo 80 caratteri, senza punto e virgola; summary al massimo 2 frasi e 300 caratteri.
+   - title al massimo 65 caratteri, senza punto e virgola; summary al massimo 2 frasi e 300 caratteri.
    - Non toccare gli altri campi: sources, facts, firstSeen, updated, change, history, tags, themes, places, city, photo, figure, rank, status. In particolare updated resta com'è: è una revisione dello stile, non una notizia nuova.
    - Riscrivi il file tenendo tutti i campi che c'erano.
 3. Dopo ogni 5 storie esegui `python3 scripts/check_dump.py redazione/db`.

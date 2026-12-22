@@ -59,3 +59,36 @@ def test_titolo_gia_usato():
                                       "Stati Uniti: Van Hollen sfida Schumer per la guida dei democratici al Senato ", altri) == "2026-11-13-us-van-hollen-schumer"
     assert redazione.titolo_gia_usato("2026-11-13-us-van-hollen-schumer", altri["2026-11-13-us-van-hollen-schumer"], altri) is None
     assert redazione.titolo_gia_usato("x", "Un titolo diverso", altri) is None
+
+
+def test_formule_del_parere():
+    # al 22 dicembre 93 pareri su 115 cominciavano allo stesso modo e 112 finivano con cosa guardare
+    f = redazione.formule_parere
+    assert f("Si può dire con certezza che il voto c'è stato.")
+    assert f("Con certezza si può dire che il ponte è chiuso.")
+    assert f("Il ponte è chiuso.\n\nDa guardare: la risposta russa.")
+    assert f("Nei prossimi giorni vanno guardati i sondaggi.")
+    assert f("Restano aperti il bilancio e la dinamica.")
+    assert not f("È il terzo attacco al ponte dal 2022, e dopo i primi due il traffico era ripreso in pochi mesi.")
+    assert not f("Le banche restano aperte anche sabato.")
+
+
+def _controlla(tmp_path, monkeypatch, nata, titolo, parere):
+    import json
+    db = tmp_path / "db"
+    (db / "stories").mkdir(parents=True)
+    (db / "stories" / "x.json").write_text(json.dumps({"status": "live", "rank": 1, "title": titolo, "summary": "Un sommario.", "article": "Un articolo.",
+                                                       "view": parere, "firstSeen": nata, "updated": nata, "sources": []}), encoding="utf-8")
+    return [p for p in redazione.cmd_controlla(str(db), quiet=True) if p.startswith("stories/x")]
+
+
+def test_titoli_corti_e_pareri_liberi_solo_per_le_storie_nuove(tmp_path, monkeypatch):
+    lungo = "Libano: arrestato l'ex capo dell'esercito nell'inchiesta sul porto di Beirut"  # 76
+    parere = "Si può dire con certezza che c'è un arresto."
+    nuove = _controlla(tmp_path / "a", monkeypatch, "2026-12-22T13:20:00+01:00", lungo, parere)
+    assert any("al massimo 65" in p for p in nuove) and any(".view" in p for p in nuove)
+    vecchie = _controlla(tmp_path / "b", monkeypatch, "2026-12-21T13:20:00+01:00", lungo, parere)
+    assert not any("caratteri" in p or ".view" in p for p in vecchie)
+    corto = _controlla(tmp_path / "c", monkeypatch, "2026-12-22T13:20:00+01:00", "Porto di Beirut, arrestato l'ex capo dell'esercito libanese",
+                       "È il primo militare di quel grado a finire in carcere per l'esplosione del 2020.")
+    assert not any("caratteri" in p or ".view" in p for p in corto)

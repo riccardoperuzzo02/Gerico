@@ -598,6 +598,14 @@ def test_anche_i_temi_e_l_archivio_hanno_il_modulo(sito):
         assert 'name="da" value="archivio"' in m and f'name="l" value="{"en" if f.startswith("en") else "it"}"' in m
 
 
+def test_l_indice_inglese_per_la_ricerca(sito):
+    """i titoli e i sommari delle pagine inglesi: servono alla ricerca di chi legge in inglese"""
+    share_pages.main(str(sito))
+    x = json.loads(leggi(sito / "data" / "archivio-en.json"))
+    assert set(x) == {f.stem for f in (sito / "en" / "s").glob("*.html")}
+    assert x["2026-12-07-ua-cremlino"]["t"] in unescape(re.sub(r"<[^>]+>", "", leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html"))) and x["2026-12-07-ua-cremlino"]["s"]
+
+
 def test_le_storie_della_settimana_per_la_mail(sito):
     share_pages.main(str(sito))
     d = json.loads(leggi(sito / "data" / "settimana.json"))["storie"]

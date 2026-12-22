@@ -245,6 +245,39 @@ def test_cerca_accanto_a_tutte_e_nell_archivio(browser, base):
     ctx.close()
 
 
+def test_in_inglese_la_ricerca_trova_le_storie_passate_in_inglese(browser, base):
+    """una storia uscita dall'edizione aveva il titolo in italiano anche per chi legge in inglese, e il link apriva la pagina
+    italiana, anche quando quella inglese c'è"""
+    arch = json.load(open(SITO / "data" / "archivio.json", encoding="utf-8"))["storie"]
+    ed = json.load(open(SITO / "data" / "edition.json", encoding="utf-8"))
+    dentro = {s["id"] for s in ed["stories"] + ed["archive"]}
+    tradotta, italiana = [x["id"] for x in arch if x["id"] not in dentro][:2]
+    ctx = browser.new_context(viewport={"width": 390, "height": 800})
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.route("**/data/archivio.json", lambda r: r.fulfill(json={"temi": {}, "storie": [
+        {"id": italiana, "t": "Zanzibar: una storia solo in italiano", "s": "Nessuna traduzione.", "sec": "mondo", "d": "2026-12-21T10:00:00+01:00"},
+        {"id": tradotta, "t": "Zanzibar: il porto resta chiuso", "s": "La decisione del governo.", "sec": "mondo", "d": "2026-12-10T10:00:00+01:00"}]}))
+    pg.route("**/data/archivio-en.json", lambda r: r.fulfill(json={tradotta: {"t": "Zanzibar: the harbour stays closed", "s": "The government's decision."}}))
+    pg.goto(base + "/index.html?lang=en&cerca=zanzibar")
+    righe = pg.locator(".cerca-r a")
+    expect(righe).to_have_count(2, timeout=8000)
+    # prima quella in inglese, anche se è più vecchia; l'altra dice che è in italiano
+    expect(righe.nth(0)).to_contain_text("the harbour stays closed")
+    assert righe.nth(0).get_attribute("href") == "/en/s/" + tradotta
+    expect(righe.nth(1)).to_contain_text("in Italian")
+    assert righe.nth(1).get_attribute("href") == "/s/" + italiana
+    # e si trova con le parole inglesi
+    pg.locator(".cerca-q").fill("harbour")
+    expect(righe).to_have_count(1, timeout=3000)
+    # la pagina di una storia uscita dall'edizione, aperta da un link vecchio
+    pg.goto(base + "/storia.html?lang=en&id=" + tradotta)
+    expect(pg.locator("#story h1")).to_have_text("Zanzibar: the harbour stays closed", timeout=8000)
+    assert pg.locator("#story a.primario").get_attribute("href") == "/en/s/" + tradotta
+    ctx.close()
+
+
 def test_la_ricerca_mette_prima_le_storie_recenti(browser, base):
     """cercando «ucraina» le storie di novembre stavano sopra quella di ieri, solo perché avevano la parola anche nel sommario"""
     ctx = browser.new_context(viewport={"width": 390, "height": 800})
@@ -530,3 +563,25 @@ def test_account_nel_menu_corto_con_gestisci(browser, base):
     assert g.get_attribute("aria-expanded") == "true"
     assert "Cancella l'account" in visibili() and "I tuoi dati" in visibili()
     ctx.close()
+
+
+def test_un_titolo_lungo_si_legge_intero(browser, base):
+    # in inglese un titolo su otto passa gli 80 caratteri: in prima pagina e nella storia usciva tagliato («final vote on…»)
+    lungo = "Trieste: il Tar sospende il divieto di assistere i migranti in piazza della Libertà"
+    ed = json.load(open(SITO / "data/edition.json", encoding="utf-8"))
+    viva = next(s for s in ed["stories"] if s.get("status") != "archived")
+    viva["title"] = lungo
+    ctx = browser.new_context(viewport={"width": 390, "height": 800}, locale="it-IT", service_workers="block")
+    pg = ctx.new_page()
+    pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.route("**/data/edition.json*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(ed)))
+    pg.goto(base + "/index.html")
+    voce = pg.locator(f'a[data-id="{viva["id"]}"]').first
+    voce.wait_for(state="attached", timeout=8000)
+    in_prima = voce.inner_text().replace("\xa0", " ").strip()
+    pg.goto(base + "/storia.html?id=" + viva["id"])
+    pg.wait_for_selector("#st-title", timeout=8000)
+    nella_storia = pg.inner_text("#st-title").replace("\xa0", " ").strip()
+    ctx.close()
+    assert (in_prima, nella_storia) == (lungo, lungo)

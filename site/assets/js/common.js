@@ -235,9 +235,19 @@
   // i file con testi da tradurre passano dalla mappa della lingua (data/tr/<lingua>.json); il risultato si tiene per
   // lo stesso oggetto, così le pagine che lo chiedono di nuovo non rifanno il lavoro
   const done = new WeakMap();
+  // in inglese l'archivio prende i titoli e i sommari delle pagine inglesi: la mappa delle traduzioni tiene solo i testi
+  // dell'edizione di adesso. en: la storia ha la sua pagina in inglese
+  const archivioInglese = (a, en) => {
+    if (!a || !Array.isArray(a.storie) || !en) return a;
+    if (!done.has(a)) done.set(a, Object.assign({}, a, { storie: a.storie.map((x) => (x && en[x.id] ? Object.assign({}, x, en[x.id], { en: true }) : x)) }));
+    return done.get(a);
+  };
+  // la pagina di una storia dell'archivio, nella lingua di chi legge quando c'è
+  G.archUrl = (x) => (x.en ? "/en/s/" : "/s/") + encodeURIComponent(x.id);
   G.load = (name, fresh) => {
     const keys = (TR[G.lang] || {})[name];
     const p = loadRaw(name, fresh);
+    if (name === "archivio" && G.en) return Promise.all([p, loadRaw("archivio-en", fresh)]).then(([a, en]) => archivioInglese(a, en));
     if (!keys) return p;
     return Promise.all([p, loadRaw("tr/" + G.lang)]).then(([d, m]) => {
       if (!d || !m || typeof m !== "object") return d;
@@ -527,15 +537,8 @@
     });
   };
 
-  // titolo da mostrare: i titoli vecchi sono lunghi come riassunti, si tiene la parte prima del punto e virgola
-  G.headline = (s) => {
-    const t = String((s && s.title) || "").trim();
-    if (t.length <= 80) return t;
-    const semi = t.indexOf(";");
-    if (semi >= 20) return t.slice(0, semi).trim();
-    const cut = t.lastIndexOf(" ", 78);
-    return t.slice(0, cut > 40 ? cut : 78).replace(/[,:]$/, "") + "…";
-  };
+  // il titolo si mostra sempre intero: la redazione si ferma a 80 caratteri, le traduzioni in inglese ne hanno fino a un centinaio
+  G.headline = (s) => String((s && s.title) || "").trim();
   // il titolo in HTML: le parole corte con il trattino («Mar-a-Lago», «F-16») e il giorno con il suo mese («19 marzo») non si
   // spezzano a fine riga
   const MESE = /(\d{1,2}) (?=(?:gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|January|February|March|April|May|June|July|August|September|October|November|December)\b)/g;
@@ -3432,14 +3435,15 @@
         // è un sito di notizie: a parità di parole trovate viene prima la storia più recente (fino a 6 punti, che calano in un mese)
         storie.push({ r, p: p + 6 * Math.max(0, 1 - G.hoursAgo(r.x.d) / 720) });
       });
-      storie.sort((m, n) => n.p - m.p || String(n.r.x.d || "").localeCompare(String(m.r.x.d || "")));
+      // in inglese prima le storie tradotte (en), poi quelle che ci sono solo in italiano
+      storie.sort((m, n) => !!n.r.x.en - !!m.r.x.en || n.p - m.p || String(n.r.x.d || "").localeCompare(String(m.r.x.d || "")));
       const voci = ix.voci.filter((v) => ws.every((w) => dentro(v.n, w) === 2)).slice(0, 2);
       return { ws, storie: storie.slice(0, 30), voci };
     };
     const quando = (iso) => (G.isToday(iso) ? L("Oggi", "Today") : G.dayAge(iso) === 1 ? L("Ieri", "Yesterday") : G.day(iso));
     const riga = (h, ws) => {
-      const x = h.r.x, url = h.r.oggi ? G.storyUrl(x) : "/s/" + encodeURIComponent(x.id);
-      return '<li><a href="' + url + '"><span class="cr-k">' + G.esc(G.secLabel(x.sec)) + (x.d ? " · " + G.esc(quando(x.d)) : "") +
+      const x = h.r.x, url = h.r.oggi ? G.storyUrl(x) : G.archUrl(x);
+      return '<li><a href="' + url + '"><span class="cr-k">' + G.esc(G.secLabel(x.sec)) + (x.d ? " · " + G.esc(quando(x.d)) : "") + (G.en && !x.en ? " · in Italian" : "") +
         '</span><span class="cr-t">' + segna(x.t, ws) + "</span></a></li>";
     };
     const apri = (iniziale) => {

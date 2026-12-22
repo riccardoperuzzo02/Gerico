@@ -207,8 +207,11 @@ def market_time(ts):
 
 
 def market_state(meta):
-    """«aperta» o «chiusa» in questo momento, dagli orari della seduta che Yahoo manda insieme ai prezzi ("" se mancano)"""
-    reg = ((meta or {}).get("currentTradingPeriod") or {}).get("regular") or {}
+    """«aperta» o «chiusa» in questo momento, dagli orari della seduta che Yahoo manda insieme ai prezzi ("" se non si sa).
+    I prezzi delle Borse europee arrivano con un quarto d'ora di ritardo: alle 17:38 l'ultimo è delle 17:23, e la chiusura
+    non c'è ancora. Un prezzo fermo da mezz'ora durante l'orario solito (una seduta corta) non dice né aperta né chiusa"""
+    meta = meta or {}
+    reg = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
 
     def sec(x):
         if hasattr(x, "timestamp"):
@@ -220,7 +223,15 @@ def market_state(meta):
     except (TypeError, ValueError):
         return ""
     t = time.time()
-    return "aperta" if start <= t < end else "chiusa"
+    try:
+        ultimo = sec(meta.get("regularMarketTime"))
+    except (TypeError, ValueError):
+        ultimo = t
+    if t < start or ultimo >= end:
+        return "chiusa"
+    if t - ultimo < 1800:
+        return "aperta"
+    return "" if t < end else "chiusa"
 
 
 def one_quote(yf, sym, name, key):

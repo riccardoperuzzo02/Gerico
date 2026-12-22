@@ -156,7 +156,7 @@
     const q = G.nomeBreve(nome);
     if (!q || !G.cerca || !G.cerca.indice) return Promise.resolve([]);
     return G.cerca.indice().then((n) => (n && n.storie ? G.ricercaNotizie(G.cerca.trova(n, q).storie, q) : []).slice(0, max || 3).map((h) => ({
-      t: h.r.x.t, url: h.r.oggi ? G.storyUrl(h.r.x) : "/s/" + encodeURIComponent(h.r.x.id),
+      t: h.r.x.t, url: h.r.oggi ? G.storyUrl(h.r.x) : G.archUrl(h.r.x),
       sotto: G.secLabel(h.r.x.sec) + (h.r.x.d ? " · " + G.cerca.quando(h.r.x.d) : "")
     }))).catch(() => []);
   };
@@ -288,7 +288,7 @@
         .sort((a, b) => b.righe[0].p - a.righe[0].p || ORDINE.indexOf(a.k) - ORDINE.indexOf(b.k));
       if (storie.length) {
         gruppi.push({ k: "notizie", righe: storie.map((h) => ({ tipo: "notizia", nome: h.r.x.t,
-          sotto: G.secLabel(h.r.x.sec) + (h.r.x.d ? " · " + G.cerca.quando(h.r.x.d) : ""), rif: { url: h.r.oggi ? G.storyUrl(h.r.x) : "/s/" + encodeURIComponent(h.r.x.id) } })) });
+          sotto: G.secLabel(h.r.x.sec) + (h.r.x.d ? " · " + G.cerca.quando(h.r.x.d) : ""), rif: { url: h.r.oggi ? G.storyUrl(h.r.x) : G.archUrl(h.r.x) } })) });
       }
       // gli altri titoli di Yahoo: senza quelli che GERICO ha già mostrato
       const y = yh.get(testo.toLowerCase()), visti = new Set(r.titoli.concat(r.strumenti).map((o) => String(o.rif.sym).toUpperCase()));

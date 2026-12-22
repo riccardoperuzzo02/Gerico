@@ -157,7 +157,8 @@ non li mostra tra i risultati (`X-Robots-Tag: noindex` in `_headers`). robots.tx
 assistenti.
 
 Le storie restano anche quando escono dall'edizione: `share_pages.py` tiene l'indice `data/archivio.json` (le storie con una
-pagina in `/s/`, i temi) e ne fa l'archivio statico, un mese per pagina e una pagina per ogni tema con almeno tre storie. Lo stesso indice serve alla ricerca del menu, che si fa tutta nel browser. Il glossario sta in
+pagina in `/s/`, i temi) e ne fa l'archivio statico, un mese per pagina e una pagina per ogni tema con almeno tre storie. Lo stesso indice serve alla ricerca del menu, che si fa tutta nel browser;
+per chi legge in inglese i titoli e i sommari vengono da `data/archivio-en.json`. Il glossario sta in
 `data/glossario.json`: `share_pages.py` ne scrive la pagina (`glossario.html`, tra i segni `<!--glossario-->`) e collega la prima
 volta di ogni parola negli articoli di `/s/`; nell'app lo fa `G.glossario` in `common.js`.
 

@@ -13,7 +13,8 @@ Le pagine delle storie uscite dall'edizione restano com'erano: un link vecchio p
 si rifà solo «Leggi anche», le storie vicine per argomento (funzione vicine), in italiano e in inglese.
 Scrive anche:
 - site/data/archivio.json, l'indice di tutte le storie uscite (anche quelle già fuori dall'edizione): titolo, sommario,
-  sezione, temi, date. Lo usano la ricerca del sito e le pagine qui sotto;
+  sezione, temi, date. Lo usano la ricerca del sito e le pagine qui sotto. site/data/archivio-en.json ha i titoli e i
+  sommari inglesi delle storie tradotte, per la ricerca di chi legge in inglese;
 - l'archivio: site/archivio.html (i mesi e i temi) e site/archivio-<anno-mese>.html (le storie del mese, giorno per giorno;
   un file accanto e non una cartella archivio/, che con archivio.html renderebbe ambiguo l'indirizzo /archivio);
 - una pagina per tema, site/tema/<nome>.html, con tutte le storie del tema: i temi caldi della redazione e i temi delle
@@ -1267,6 +1268,8 @@ def main(site):
     titoli_en = {sid: x["t"] for sid, x in in_en.items()}
     con_en = set(titoli_en)
     scrivi_settimana(site, list(per_id.values()), in_en)
+    # i titoli e i sommari inglesi di tutte le storie tradotte: la ricerca di chi legge in inglese (G.load in common.js)
+    scrivi_se_cambia(os.path.join(site, "data", "archivio-en.json"), json.dumps(dict(sorted(in_en.items())), ensure_ascii=False, separators=(",", ":")) + "\n")
 
     def puntata_en(x):
         return (f"/en/s/{x['id']}", titoli_en[x["id"]]) if x["id"] in con_en else None

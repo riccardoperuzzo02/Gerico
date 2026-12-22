@@ -74,6 +74,13 @@ def chiave(s, img):
                                     fig.get("value"), fig.get("label")], ensure_ascii=False).encode()).hexdigest()[:12]
 
 
+def equilibrate(testo, f, largo):
+    """le righe di un testo, lunghe circa uguali: la larghezza più stretta che non ne aggiunge una («... voto finale» e sotto
+    «oggi» da solo)"""
+    n = len(a_capo(testo, f, largo))
+    return next((r for w in range(largo // 2, largo, 10) for r in [a_capo(testo, f, w)] if len(r) == n), a_capo(testo, f, largo))
+
+
 def disegna(s, site, path):
     from PIL import Image, ImageDraw
     img = s.get("img") if isinstance(s.get("img"), dict) else {}
@@ -100,7 +107,7 @@ def disegna(s, site, path):
     titolo = " ".join(str(s.get("title") or "").split())
     for size in range(62, 37, -2):
         tf = _f("Newsreader-Display-SemiBold.ttf", size)
-        righe = a_capo(titolo, tf, largo)
+        righe = equilibrate(titolo, tf, largo)
         if len(righe) <= 4 and len(righe) * size * 1.12 <= 300:
             break
     righe = righe[:4]
@@ -119,7 +126,7 @@ def disegna(s, site, path):
         d.text((W - M - nf.getlength(v), 210), v, font=nf, fill=CREMA)
         lf = _f("AtkinsonNext-Medium.ttf", 24)
         yy = 230 + nsize
-        for r in a_capo(lab, lf, W - 760 - M)[:3]:
+        for r in equilibrate(lab, lf, W - 760 - M)[:3]:
             d.text((W - M - lf.getlength(r), yy), r, font=lf, fill=GRIGIO)
             yy += 32
     else:

@@ -1,0 +1,98 @@
+{
+ "title": "Il Congresso Usa approva le leggi sull'export di chip, ora tocca a Trump",
+ "figure": {
+  "value": "331-0",
+  "label": "il voto della Camera Usa sui controlli ai chip"
+ },
+ "section": "tecnologia",
+ "rank": 7,
+ "status": "live",
+ "summary": "La Camera ha approvato 331 a 0 il pacchetto sull'export di chip per l'intelligenza artificiale, già passato al Senato. Le norme arrivano dopo lo scandalo che coinvolge Nvidia e Megaspeed.",
+ "article": "La Camera dei rappresentanti degli Stati Uniti ha approvato lunedì con 331 voti a favore e nessun contrario il pacchetto di leggi sul controllo delle esportazioni di chip per l'intelligenza artificiale, già approvato all'unanimità dal Senato domenica. Il testo, chiamato Export Controls Modernization Act, passa ora al presidente Donald Trump per la firma. Non è stato detto quando né se firmerà.\n\nIl pacchetto riunisce tre misure. La prima, il Chip Security Act, obbliga le aziende a rendere tracciabili alcuni chip e a segnalare alle autorità i casi in cui non riescono a verificare che non siano stati deviati illegalmente. La seconda, l'AI Overwatch Act, dà al Congresso più controllo: per vendere chip avanzati di intelligenza artificiale a Cina e altri paesi considerati a rischio, tra cui Iran, Corea del Nord e Russia, serve una licenza, e il dipartimento del Commercio deve avvisare il Congresso almeno 15 giorni prima di concederla. La terza, il Match Act, vieta la vendita e l'assistenza di macchinari per produrre chip alle aziende di quei paesi e chiede a Washington di cercare limiti analoghi con gli alleati. I parlamentari volevano inserire le norme nella legge annuale sulla difesa; quando è saltata, il Senato le ha approvate a parte.\n\nIl Congresso insiste da novembre, quando è emerso che l'amministratore delegato di Nvidia, Jensen Huang, ha avuto una relazione con Alice Huang, ex dirigente di Megaspeed, società con sede a Singapore che ha acquistato chip avanzati per miliardi di dollari; secondo l'accusa una parte è finita di contrabbando in Cina. Alcuni funzionari americani ritengono che Alice Huang fosse un'agente dell'intelligence cinese, e Pechino lo nega. Jensen Huang ha lasciato l'incarico a novembre ed è stato reintegrato undici giorni dopo, dopo l'intervento di Trump. Huang nega di aver condiviso informazioni sensibili e dice che Nvidia sta ancora indagando.\n\n«Ci è voluto uno scandalo di Nvidia per svegliare gli americani», ha detto il deputato repubblicano Michael McCaul, sostenendo che il Congresso deve intervenire quando non lo fa l'esecutivo. Il ministero degli Esteri cinese ha chiesto a Washington di «smettere di politicizzare e usare come arma» le questioni commerciali e dice di opporsi fermamente all'abuso dei controlli sulle esportazioni.",
+ "facts": [
+  {
+   "text": "La Camera Usa ha approvato 331 a 0 il pacchetto sull'export di chip, già approvato dal Senato.",
+   "who": [
+    "Camera dei rappresentanti degli Stati Uniti"
+   ]
+  },
+  {
+   "text": "Per vendere chip avanzati alla Cina serve una licenza, con preavviso di 15 giorni al Congresso.",
+   "who": [
+    "AI Overwatch Act"
+   ]
+  },
+  {
+   "text": "Il testo passa ora a Trump per la firma.",
+   "who": [
+    "Congresso degli Stati Uniti"
+   ]
+  },
+  {
+   "text": "La Cina chiede a Washington di smettere di politicizzare e usare come arma il commercio.",
+   "who": [
+    "Ministero degli Esteri cinese"
+   ]
+  }
+ ],
+ "view": "Si può dire con certezza che il Congresso ha approvato i testi con un consenso raro. Resta aperto se Trump firmerà, dato che ha difeso Huang e in passato ha sostenuto un allentamento delle restrizioni alla Cina.\n\nPer le aziende dei chip le nuove regole significano più obblighi di tracciamento e licenze. Da guardare: la firma o un eventuale veto, e i tempi con cui il Commercio applicherà le norme.",
+ "open": [
+  "Trump firmerà il pacchetto?",
+  "Quando entreranno in vigore le nuove regole e per quali chip?",
+  "Quanti chip sono finiti in Cina tramite Megaspeed?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+   "angle": "Voto della Camera, contenuto delle tre misure, scandalo Nvidia e posizione cinese.",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "Il Post",
+   "kind": "testata",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/21/congresso-stati-uniti-legge-restrizioni-esportazioni-microchip-nvidia/",
+   "angle": "La legge per tenere i chip più avanzati lontani dalla Cina.",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/il-congresso-usa-approva-i-controlli-per-lexport-di-chip-per-lia_2111258d-ec1c-40f1-87d6-cdfed4974a27.html",
+   "angle": "L'approvazione dei controlli dopo lo scandalo Nvidia.",
+   "at": "2026-12-21T22:56:00+01:00"
+  }
+ ],
+ "firstSeen": "2026-12-22T07:26:24+01:00",
+ "updated": "2026-12-22T07:26:24+01:00",
+ "change": "",
+ "tags": [
+  "Chip",
+  "Nvidia",
+  "Stati Uniti",
+  "Cina"
+ ],
+ "themes": [
+  "borse-ia"
+ ],
+ "places": [
+  "US",
+  "CN"
+ ],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {
+   "at": "2026-12-22T07:26:24+01:00",
+   "text": "Prima notizia: la Camera Usa approva 331 a 0 le leggi sull'export di chip, ora tocca a Trump."
+  }
+ ],
+ "prev": "2026-12-21-us-senato-export-chip-nvidia"
+}

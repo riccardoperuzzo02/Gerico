@@ -1,22 +1,14 @@
 {
- "asOf": "2026-12-21T18:46:54+01:00",
- "label": "Chiusura delle Borse europee",
+ "asOf": "2026-12-22T07:26:24+01:00",
+ "label": "Chiusure di ieri",
  "indices": [
   {
    "code": "USA",
    "index": "S&P 500",
-   "chg": 1.46,
+   "chg": 0.66,
    "time": "22:00",
-   "note": "",
-   "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"
-  },
-  {
-   "code": "JPN",
-   "index": "Nikkei 225",
-   "chg": 1.08,
-   "time": "01:23",
-   "note": "Dato di apertura, seduta di lunedì in corso",
-   "story": "2026-12-21-us-wall-street-chiusura-18-dicembre"
+   "note": "Chiusura di lunedì 21 dicembre",
+   "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
   },
   {
    "code": "ITA",
@@ -24,7 +16,7 @@
    "chg": 1.13,
    "time": "17:41",
    "note": "Chiusura",
-   "story": ""
+   "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
   },
   {
    "code": "DEU",
@@ -49,14 +41,6 @@
    "time": "17:48",
    "note": "Chiusura",
    "story": ""
-  },
-  {
-   "code": "NLD",
-   "index": "AEX",
-   "chg": 1.3,
-   "time": "17:45",
-   "note": "Chiusura di venerdì",
-   "story": ""
   }
  ],
  "sources": [
@@ -69,12 +53,8 @@
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-leuropa-termina-in-rialzo-francoforte-126_d2004982-6a5d-4ab3-906d-463726e2ac65.html"
   },
   {
-   "name": "ANSA, Borsa: Tokyo, apertura in rialzo (+1,08%) (21 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/borsa-tokyo-apertura-in-rialzo-108_13313b5c-3060-413d-968f-b3fcaffa6da2.html"
-  },
-  {
-   "name": "La Nación (Ap), How major US stock indexes fared Friday (18 dicembre)",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+   "name": "La Nación (Ap), How major US stock indexes fared Monday (21 dicembre)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12212026-nid21122026/"
   }
  ]
 }

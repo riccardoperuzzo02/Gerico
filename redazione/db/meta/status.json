@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: loan prime rate della Cina non trovato (la ricerca non dà il dato di oggi). Bundesbank senza numero. Fiducia consumatori area euro alle 16:00, non ancora uscita. Nel calendario di oggi non ci sono altri eventi da aggiungere. Agenda ferma a 4 voci."
   },
   "lastPublish": {
-    "at": "2026-12-21T18:47:11+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (246 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-22T07:30:09+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (251 parole); titoli.py: nessun titolo nel database; cancellate 9 storie archiviate da più di 7 giorni; controlla: 1 cose da sistemare."
   },
-  "lastRun": "2026-12-21T13:22:17+01:00",
+  "lastRun": "2026-12-22T07:28:00+01:00",
   "marketsRun": {
     "at": "2026-12-21T18:46:54+01:00",
     "esito": "Aggiornati Ftse Mib (+1,13%, 50.336), Dax (+1,26%), Cac 40 (+0,82%), Ftse 100 (+0,64%), spread Btp-Bund (101) e gas TTF (circa 68), chiusura del 21 dicembre da ANSA. Aex, Smi, Btp, Bund, euro/dollaro e Brent non trovati; agenda: nessun dato nuovo."
@@ -20,19 +20,10 @@
     "Il Post",
     "Open",
     "Euronews",
-    "Teleborsa",
-    "CNBC",
     "Times of Israel",
     "Domani",
-    "Il Sole 24 Ore",
-    "Avvenire",
     "Arab News",
-    "Axios",
-    "Money.it",
-    "TrendForce",
-    "La Nación (Ap)",
-    "EasyBourse",
-    "Forbes Italia"
+    "La Nación (Ap)"
   ],
   "paesiRun": {
     "at": "2026-12-21T09:50:45+01:00",
@@ -40,18 +31,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 22,
-    "at": "2026-12-21T13:22:17+01:00",
-    "factsChecked": 6,
+    "articlesRead": 36,
+    "at": "2026-12-22T07:28:00+01:00",
+    "factsChecked": 8,
     "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 3,
-    "storiesUpdated": 2
+    "storiesArchived": 13,
+    "storiesNew": 8,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 33
+  "storiesLive": 28
 }

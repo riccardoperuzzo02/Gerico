@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-22-us-sussidi-genitori-a-casa-hhs",
+  "title": "Stati Uniti: sussidi per l'infanzia anche ai genitori che restano a casa",
+  "figure": {"value": "3,9%", "label": "i beneficiari attuali che potrebbero perdere il sussidio"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Washington", "lat": 38.9, "lon": -77.04},
+  "rank": 102,
+  "summary": "La norma proposta esclude le famiglie con genitori non sposati o senza cittadinanza, anche se i figli sono cittadini americani. I commenti pubblici restano aperti per 60 giorni.",
+  "article": "Il dipartimento della Salute e dei servizi umani (Hhs) ha proposto una regola che estende i sussidi federali per la cura dei bambini ad alcune famiglie in cui un genitore sposato resta a casa. La misura riguarda il Fondo per la cura e lo sviluppo dell'infanzia (Ccdf), finora destinato ai genitori che lavorano o studiano, e non prevede finanziamenti nuovi.\n\nSecondo il testo proposto, i genitori devono essere cittadini americani o «stranieri qualificati» e uno dei due deve lavorare almeno 35 ore a settimana. Il reddito familiare non può superare l'85 per cento di quello mediano dello stato, il patrimonio non può superare un milione di dollari e i bambini devono avere meno di 13 anni. Il sussidio medio supera gli 8.000 dollari l'anno per bambino. Gli stati potranno decidere se applicare la novità.\n\nLa regola esclude le famiglie con genitori non sposati o senza cittadinanza o status qualificato. Oggi i figli cittadini americani di immigrati irregolari possono ricevere il sussidio. L'Hhs stima che il 3,9 per cento dei beneficiari attuali perderebbe il diritto.\n\nIl vicepresidente JD Vance, per cui la misura è una priorità secondo le ricostruzioni giornalistiche, ha scritto su X che «i genitori, non il governo federale, devono decidere come crescere i figli». Alex Adams, il sottosegretario dell'Hhs, ha detto che la riforma dà flessibilità agli stati, toglie vincoli onerosi e serve a fermare «i truffatori». L'Hhs cita ricerche secondo cui molti genitori preferiscono occuparsi dei figli in casa.\n\nIl pubblico può inviare commenti per 60 giorni, poi l'Hhs deciderà se rendere definitiva la regola.",
+  "facts": [
+    {"text": "L'Hhs propone sussidi per la cura dei bambini anche a famiglie con un genitore sposato che resta a casa.", "who": ["Dipartimento della Salute e dei servizi umani (Hhs)"]},
+    {"text": "Requisiti: un genitore con almeno 35 ore di lavoro a settimana, reddito entro l'85% del mediano statale, patrimonio sotto un milione di dollari.", "who": ["Hhs, testo della regola proposta"]},
+    {"text": "Le famiglie con genitori non sposati o senza cittadinanza o status qualificato sarebbero escluse.", "who": ["Hhs, testo della regola proposta"]},
+    {"text": "Il 3,9% dei beneficiari attuali potrebbe perdere il sussidio.", "who": ["Stima dell'Hhs"]},
+    {"text": "I commenti pubblici restano aperti per 60 giorni.", "who": ["Hhs"]}
+  ],
+  "view": "Si può dire con certezza che la regola è solo una proposta, con 60 giorni di commenti, e che non stanzia fondi nuovi. Restano aperti i costi e il numero di famiglie che entrerebbero nel programma, perché i soldi sono quelli già destinati ai genitori che lavorano.\n\nLa misura cambia chi può chiedere il sussidio sia per chi resta a casa sia per chi viene escluso per lo status dei genitori. Da guardare: i commenti degli stati, che possono rifiutare la novità, e le eventuali cause sulla parte che riguarda i figli di immigrati.",
+  "open": [
+    "Quante famiglie entrerebbero nel programma con i soli fondi attuali?",
+    "Quanti stati accetteranno di applicare la novità?",
+    "La parte sui genitori senza cittadinanza reggerà in tribunale?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/trump-rule-stay-at-home-parents-childcare-subsidies/", "angle": "Requisiti, importi, esclusione delle famiglie di immigrati e dichiarazioni di Vance e Adams.", "at": "2026-12-21T20:00:43+00:00"},
+    {"name": "New York Times", "kind": "stampa", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html", "angle": "La regola è una priorità di Vance e usa il fondo per i genitori a basso reddito che lavorano.", "at": "2026-12-21T21:48:37+00:00"}
+  ],
+  "firstSeen": "2026-12-22T09:49:39+01:00",
+  "updated": "2026-12-22T09:49:39+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-22T09:49:39+01:00", "text": "Prima notizia: l'Hhs propone sussidi per la cura dei bambini anche ai genitori che restano a casa."}
+  ],
+  "tags": ["Stati Uniti", "Famiglia", "Immigrazione"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-22-de-merz-no-gruppo-lavoro-divieto-afd",
+  "title": "Germania: Merz respinge il gruppo Stato-Länder sul divieto dell'AfD",
+  "figure": {"value": "Un no", "label": "la risposta del cancelliere al Bundesrat"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "rank": 406,
+  "summary": "Il Bundesrat voleva un gruppo di lavoro per valutare la richiesta di divieto. Il ministro dell'Interno Dobrindt preferisce un collegio di giudici.",
+  "article": "Il cancelliere tedesco Friedrich Merz ha detto che il gruppo di lavoro tra governo federale e Länder sul possibile divieto dell'AfD, il partito di estrema destra, non ci sarà. Il Bundesrat, la camera che rappresenta i Länder, ne aveva deciso la creazione. «Un gruppo così non ci sarà», ha detto Merz.\n\nIl gruppo doveva valutare se avviare un procedimento di divieto davanti alla Corte costituzionale. Secondo i media tedeschi, la maggioranza dei Länder è a favore, circa una dozzina, come la Spd, il partito socialdemocratico, alleato della Cdu di Merz nel governo. Altre voci dell'Unione, il blocco di Cdu e Csu, giudicano la strada sbagliata nel rapporto con l'AfD.\n\nIl ministro dell'Interno, Alexander Dobrindt, pensa poco del gruppo e punta invece su un collegio di giudici che esamini la questione. Negli ultimi giorni era sembrato che bloccasse ogni verifica, ma secondo un'analisi uscita ieri non è così.\n\nIeri la Spd ha proposto un gruppo sul divieto di cui l'AfD non farebbe parte. Non è chiaro quale organo valuterà ora il divieto e con quali tempi.",
+  "facts": [
+    {"text": "Merz dice che il gruppo di lavoro Stato-Länder sul divieto dell'AfD non ci sarà.", "who": ["Friedrich Merz, cancelliere"]},
+    {"text": "Il Bundesrat aveva deciso di creare il gruppo.", "who": ["Bundesrat"]},
+    {"text": "Dobrindt preferisce un collegio di giudici al gruppo di lavoro.", "who": ["Alexander Dobrindt, ministro dell'Interno"]},
+    {"text": "Una dozzina di Länder e la Spd sono favorevoli alla verifica.", "who": ["Länder", "Spd"]}
+  ],
+  "view": "Si può dire con certezza che Merz ha detto no al gruppo di lavoro deciso dal Bundesrat. Restano aperti il ruolo del collegio di giudici proposto da Dobrindt e i tempi di un'eventuale richiesta alla Corte costituzionale.\n\nIl no mostra che governo e Länder non sono d'accordo sul percorso da seguire. Da guardare: la risposta dei Länder e la proposta di gruppo senza l'AfD avanzata dalla Spd.",
+  "open": [
+    "Il Bundesrat proseguirà senza il governo federale?",
+    "Come sarebbe composto il collegio di giudici di Dobrindt?",
+    "Quando si deciderà se chiedere il divieto alla Corte costituzionale?"
+  ],
+  "sources": [
+    {"name": "Tagesschau", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html", "angle": "Il no di Merz e le reazioni di altre voci dell'Unione.", "at": "2026-12-22T07:04:29+00:00"},
+    {"name": "Die Zeit", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-bundesrat-cdu", "angle": "La frase di Merz e la decisione del Bundesrat.", "at": "2026-12-22T04:12:37+00:00"},
+    {"name": "Der Spiegel", "kind": "stampa", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/afd-was-wird-jetzt-aus-der-neuen-pruef-ag-a-8318a127-f5cc-4e4d-8ee1-655f6f29153d", "angle": "La posizione di Dobrindt e il collegio di giudici.", "at": "2026-12-21T17:30:00+00:00"}
+  ],
+  "prev": "2026-12-21-de-afd-eichwede-gruppo-senza-afd",
+  "firstSeen": "2026-12-22T09:49:39+01:00",
+  "updated": "2026-12-22T09:49:39+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-22T09:49:39+01:00", "text": "Prima notizia: Merz dice no al gruppo di lavoro Stato-Länder sul divieto dell'AfD."}
+  ],
+  "tags": ["Germania", "Politica", "Giustizia"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

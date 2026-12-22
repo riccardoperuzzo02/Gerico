@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-22-es-indulto-garcia-ortiz-scontro-pp-supremo",
+  "title": "Spagna: l'indulto a García Ortiz accende lo scontro tra Pp e governo uscente",
+  "figure": {"value": "202", "label": "gli indulti dei due governi Sánchez"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.42, "lon": -3.7},
+  "rank": 505,
+  "summary": "Il Pp accusa il governo di nascondere informazioni nel passaggio di poteri. Il Supremo esaminerà l'indulto con un'Avvocatura dello Stato scelta dal nuovo governo.",
+  "article": "Il Consiglio dei ministri spagnolo ha approvato lunedì 21 dicembre l'indulto parziale per Álvaro García Ortiz, l'ex procuratore generale dello Stato condannato dal Tribunale supremo. Il governo uscente di Pedro Sánchez ha parlato di «ragioni di giustizia e di equità». Il giorno dopo il Partito popolare (Pp) di Alberto Núñez Feijóo ha alzato i toni.\n\nIl Pp chiama García Ortiz «corrotto» e dice che il governo nasconde informazioni sul passaggio di poteri «per vendetta». Secondo il partito, senza quei dati la delegazione andrà «venduta» al Consiglio europeo del 21 e 22 gennaio. Il Pp ripeterà la richiesta martedì nella riunione settoriale sugli Esteri. Il Partito socialista (Psoe) risponde che i popolari cercano di distrarre l'attenzione dalla trattativa con Vox e dalla condanna nel caso Kitchen. Anche Emiliano García-Page, presidente socialista della Castiglia-La Mancia, ha detto di non condividere l'indulto.\n\nL'indulto sarà esaminato dal Supremo in un procedimento amministrativo. L'Avvocatura dello Stato e il procuratore generale saranno scelti dal nuovo governo. Il precedente è l'indulto concesso dal governo Rajoy a un automobilista nel 2012 e annullato dal Supremo per mancanza di motivazione. Nel Supremo, secondo le ricostruzioni, la misura è vista come una decisione politica per correggere una sentenza definitiva. Il Tribunale costituzionale deve invece esaminare il ricorso dello stesso García Ortiz contro la condanna.\n\nI due governi Sánchez hanno concesso 202 indulti in totale.",
+  "facts": [
+    {"text": "Il Consiglio dei ministri ha concesso l'indulto parziale a García Ortiz «per ragioni di giustizia e di equità».", "who": ["Governo spagnolo"]},
+    {"text": "Il Pp accusa il governo di nascondere informazioni nel passaggio di poteri e chiama García Ortiz «corrotto».", "who": ["Partito popolare"]},
+    {"text": "Il Psoe dice che il Pp vuole distrarre dalla trattativa con Vox e dal caso Kitchen.", "who": ["Partito socialista"]},
+    {"text": "Il Supremo esaminerà l'indulto con Avvocatura dello Stato e procuratore generale scelti dal nuovo governo.", "who": ["Tribunale supremo"]},
+    {"text": "I governi Sánchez hanno approvato 202 indulti in due legislature.", "who": ["Governo spagnolo, dati sugli indulti"]}
+  ],
+  "view": "Si può dire con certezza che l'indulto è stato concesso e che Pp e Psoe lo leggono in modo opposto. Non è chiaro se il Supremo lo annullerà né come la nuova Avvocatura dello Stato si comporterà nel procedimento.\n\nLa vicenda si somma alle tensioni sul passaggio di poteri. Da guardare: il ricorso al Supremo, la riunione sugli Esteri e il giudizio del Tribunale costituzionale sul ricorso di García Ortiz.",
+  "open": [
+    "Il Supremo annullerà l'indulto?",
+    "Come si comporterà la nuova Avvocatura dello Stato?",
+    "Il governo uscente consegnerà le informazioni chieste dal Pp?"
+  ],
+  "sources": [
+    {"name": "El País", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html", "angle": "Le accuse del Pp e la replica del Psoe.", "at": "2026-12-22T04:30:01+00:00"},
+    {"name": "20minutos", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/supremo-examinara-indulto-garcia-ortiz-con-una-abogacia-estado-un-fiscal-general-nombrados-por-nuevo-gobierno_7076321_0.html", "angle": "Il procedimento davanti al Supremo e il precedente del 2012.", "at": "2026-12-22T04:00:00+00:00"},
+    {"name": "El Mundo", "kind": "stampa", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html", "angle": "Come il Supremo legge l'indulto.", "at": "2026-12-21T21:41:49+00:00"}
+  ],
+  "prev": "2026-12-21-es-indulto-garcia-ortiz-consiglio-ministri",
+  "firstSeen": "2026-12-22T09:49:39+01:00",
+  "updated": "2026-12-22T09:49:39+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-22T09:49:39+01:00", "text": "Prima notizia: dopo l'indulto a García Ortiz, scontro tra Pp e governo uscente."}
+  ],
+  "tags": ["Spagna", "Giustizia", "Governo"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

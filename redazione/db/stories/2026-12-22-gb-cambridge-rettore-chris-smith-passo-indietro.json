@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-22-gb-cambridge-rettore-chris-smith-passo-indietro",
+  "title": "Regno Unito: Cambridge chiede al cancelliere Smith di lasciare gli incarichi",
+  "figure": {"value": "2018", "label": "l'anno dei fatti contestati"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Cambridge", "lat": 52.2, "lon": 0.12},
+  "rank": 203,
+  "summary": "Il consiglio dell'università dice che sono emerse altre preoccupazioni. Smith, ex ministro laburista, nega le accuse.",
+  "article": "L'università di Cambridge ha chiesto al suo cancelliere, il laburista Chris Smith, di «farsi da parte da tutti gli incarichi ufficiali». La richiesta è stata resa nota lunedì 21 dicembre, dopo un'indagine su un'accusa di condotta sessuale scorretta. Smith è un pari laburista ed ex ministro.\n\nL'accusa riguarda un episodio del 2018, quando Smith era direttore del Pembroke College: avrebbe baciato una studentessa. Smith nega l'accusa. Si era già ritirato da alcuni impegni a contatto con gli studenti.\n\nIl consiglio dell'università, l'organo che la governa, ha spiegato che sono state sollevate altre preoccupazioni su Smith. Non ha detto quali.\n\nNon è stato annunciato quando si concluderà l'indagine né se Smith si dimetterà.",
+  "facts": [
+    {"text": "L'università ha chiesto a Chris Smith di lasciare tutti gli incarichi ufficiali.", "who": ["Consiglio dell'università di Cambridge"]},
+    {"text": "L'accusa riguarda un bacio a una studentessa nel 2018, quando era direttore del Pembroke College.", "who": ["Università di Cambridge"]},
+    {"text": "Smith nega le accuse.", "who": ["Chris Smith"]},
+    {"text": "Il consiglio parla di altre preoccupazioni non precisate.", "who": ["Consiglio dell'università di Cambridge"]}
+  ],
+  "view": "Si può dire con certezza che l'università ha chiesto a Smith di lasciare gli incarichi e che lui nega. Non si sa quali siano le altre preoccupazioni citate dal consiglio né come finirà l'indagine; finché non c'è un esito, vale la sua versione.\n\nLa richiesta sale di livello rispetto al ritiro parziale di prima. Da guardare: l'esito dell'indagine e l'eventuale decisione di Smith sulle dimissioni.",
+  "open": [
+    "Quali sono le altre preoccupazioni citate dal consiglio?",
+    "Quando si concluderà l'indagine?",
+    "Smith si dimetterà da cancelliere?"
+  ],
+  "sources": [
+    {"name": "Sky News", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619", "angle": "La richiesta di farsi da parte e la smentita di Smith.", "at": "2026-12-21T20:25:00+00:00"},
+    {"name": "The Guardian", "kind": "stampa", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties", "angle": "L'accusa del 2018 e il ritiro già avvenuto dagli incarichi con gli studenti.", "at": "2026-12-21T20:00:57+00:00"}
+  ],
+  "firstSeen": "2026-12-22T09:49:39+01:00",
+  "updated": "2026-12-22T09:49:39+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-22T09:49:39+01:00", "text": "Prima notizia: Cambridge chiede a Chris Smith di lasciare gli incarichi."}
+  ],
+  "tags": ["Regno Unito", "Università", "Giustizia"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

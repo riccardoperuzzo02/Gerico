@@ -628,11 +628,11 @@ G.page("home", async function (P) {
   // ---------- il pensiero del giorno: il commento di GERICO, sotto l'apertura (scripts/pensiero.py) ----------
   // si mostra il pensiero di oggi o di ieri; è un'opinione e lo dice
   function pensieroHTML() {
-    const u = pz && pz.ultimo;
+    const u = !G.en && pz && pz.ultimo; // esce solo in italiano: nella prima pagina in inglese non c'è
     if (!u || !u.title || !/^pensiero\/\d{4}-\d{2}-\d{2}$/.test(String(u.url || "")) || G.dayAge(u.date + "T12:00:00+01:00") > 1) return "";
-    return '<a class="pz-card" href="' + esc(u.url) + '"><span class="pz-k">' + G.L("Il pensiero del giorno", "Today's opinion") + "</span>" +
+    return '<a class="pz-card" href="' + esc(u.url) + '"><span class="pz-k">Il pensiero del giorno</span>' +
       '<span class="pz-t">' + esc(u.title) + "</span>" + (u.summary ? '<span class="pz-s">' + esc(u.summary) + "</span>" : "") +
-      '<span class="pz-m">' + esc([u.tema, G.L("Opinione di GERICO", "GERICO's opinion")].filter(Boolean).join(" · ")) + "</span></a>";
+      '<span class="pz-m">' + esc([u.tema, "Opinione di GERICO"].filter(Boolean).join(" · ")) + "</span></a>";
   }
 
   // ---------- ultim'ora: le notizie delle ultime ore scorrono in una fascia, come nei canali all-news ----------

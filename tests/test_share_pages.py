@@ -156,6 +156,23 @@ def test_pagina_italiana_rimanda_all_inglese(sito):
     assert jsonld(it, "NewsArticle")["workTranslation"]["@id"] == BASE + "/en/s/2026-12-07-ua-cremlino"
 
 
+def test_chi_legge_passa_all_altra_lingua_con_un_link(sito):
+    # una pagina di un giro passato, con la sua versione inglese, e una senza
+    for d, sid in (("s", "2026-12-01-vecchia"), ("en/s", "2026-12-01-vecchia"), ("s", "2026-12-01-sola")):
+        (sito / d).mkdir(parents=True, exist_ok=True)
+        firma = "Edited by" if d == "en/s" else "A cura di"
+        (sito / d / f"{sid}.html").write_text(f'<!doctype html><html><head><title>T</title></head><body><main>\n<article><p class="byline">{firma} <span class="by">R.P.</span></p></article>\n</main></body></html>', encoding="utf-8")
+    al_inglese = '<a href="/en/s/{0}" hreflang="en" lang="en">Read in English</a></p>'
+    al_italiano = '<a href="/s/{0}" hreflang="it" lang="it">Leggi in italiano</a></p>'
+    for _giro in range(2):
+        share_pages.main(str(sito))
+        for sid in ("2026-12-07-ua-cremlino", "2026-12-01-vecchia"):
+            assert leggi(sito / "s" / f"{sid}.html").count(al_inglese.format(sid)) == 1, sid
+            assert leggi(sito / "en" / "s" / f"{sid}.html").count(al_italiano.format(sid)) == 1, sid
+        for sid in ("2026-12-07-it-senza-traduzione", "2026-12-01-sola"):
+            assert "Read in English" not in leggi(sito / "s" / f"{sid}.html"), sid
+
+
 def test_senza_traduzione_niente_pagina_inglese(sito):
     share_pages.main(str(sito))
     assert not (sito / "en" / "s" / "2026-12-07-it-senza-traduzione.html").exists()

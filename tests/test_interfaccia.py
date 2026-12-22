@@ -151,6 +151,21 @@ def test_terminal_senza_filo_sopra_i_primi_riquadri(browser, base):
     assert pc["map-panel"] == "none" and pc["p-agenda"] == "none" and pc["p-grafici"] != "none", pc
 
 
+def test_chi_legge_in_inglese_trova_l_archivio_in_inglese(browser, base):
+    for lingua, archivio, pensiero in (("it", "archivio", True), ("en", "/en/archivio", False)):
+        pg = browser.new_page(viewport={"width": 1280, "height": 800})
+        pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+        pg.goto(base + "/glossario.html?lang=" + lingua)
+        pg.wait_for_function("() => window.G && document.readyState === 'complete' && !/intro/.test(document.documentElement.className)", timeout=8000)
+        pg.locator(".menu-btn:visible").first.click()
+        nome = "Archivio" if lingua == "it" else "Archive"
+        for dove in ("#menu .menu-links a", ".foot-line a"):
+            assert pg.locator(dove, has_text=nome).first.get_attribute("href") == archivio, (lingua, dove)
+        # il pensiero del giorno, solo in italiano, si trova anche dal menu
+        assert pg.locator("#menu .menu-links a", has_text="Il pensiero del giorno").is_visible() == pensiero, lingua
+        pg.close()
+
+
 def test_il_menu_c_e_ovunque_e_porta_alla_prima_pagina(browser, base):
     from playwright.sync_api import expect
     # nelle pagine del sito il menu ha in cima Prima pagina e Terminal
@@ -338,6 +353,23 @@ def test_mail_della_domenica_email_sbagliata(browser, base):
     box.locator("button[type=submit]").click()
     expect(box.locator("[role=status]")).to_contain_text("email")
     pg.close()
+
+
+def test_in_inglese_niente_parole_italiane_nei_prezzi_e_niente_pensiero_in_italiano(browser, base):
+    for lingua, pensieri in (("it", 1), ("en", 0)):
+        pg = browser.new_page(viewport={"width": 390, "height": 800})
+        pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+        oggi = pg.goto(base + "/data/pensiero.json").json()
+        oggi["ultimo"]["date"] = pg.evaluate("new Date().toLocaleDateString('sv', { timeZone: 'Europe/Rome' })")
+        pg.route("**/data/pensiero.json*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(oggi)))
+        pg.goto(base + "/index.html?lang=" + lingua)
+        expect(pg.locator("#feed .item").first).to_be_visible()
+        # il pensiero del giorno esce solo in italiano: nella prima pagina in inglese non c'è
+        assert pg.locator("#feed .pz-card").count() == pensieri, lingua
+        letti = pg.evaluate("['101 punti', 'circa 68 $', 'poco sotto 50.000 punti', 'oltre 4.000 $', '23,8 mila', '107 pb'].map(G.numText)")
+        assert letti == (["101 punti", "circa 68 $", "poco sotto 50.000 punti", "oltre 4.000 $", "23,8 mila", "107 pb"] if lingua == "it"
+                         else ["101 points", "about 68 $", "just below 50,000 points", "over 4,000 $", "23.8K", "107 bp"])
+        pg.close()
 
 
 @pytest.mark.parametrize("lingua, scritto", [("it", "220 mln €"), ("en", "€220m")])

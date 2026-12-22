@@ -169,11 +169,14 @@
       ["aria-label", "placeholder", "title"].forEach((a) => { const v = el.getAttribute(a); if (v && Object.prototype.hasOwnProperty.call(EN, v)) el.setAttribute(a, EN[v]); });
     });
     if (Object.prototype.hasOwnProperty.call(EN, document.title)) document.title = EN[document.title];
+    root.querySelectorAll('a[href="archivio"]').forEach((a) => a.setAttribute("href", "/en/archivio")); // le storie in inglese hanno il loro archivio
   };
-  // un numero scritto all'italiana nei dati («4,33%», «50.053», «107 pb», «23,8 mila»), in inglese: «4.33%», «50,053»,
-  // «107 bp», «23.8K»
+  // un numero scritto all'italiana nei dati («4,33%», «50.053», «107 pb», «23,8 mila», «circa 68 $»), in inglese: «4.33%»,
+  // «50,053», «107 bp», «23.8K», «about 68 $»
+  const DEI_NUMERI = { circa: "about", oltre: "over", sotto: "below", sopra: "above", "poco sotto": "just below", "poco sopra": "just above", quasi: "almost", punti: "points" };
   G.numText = (v) => (!G.en || !v ? v : String(v).replace(/\d[\d.,]*\d/g, (m) => m.replace(/[.,]/g, (c) => (c === "." ? "," : "."))).replace(/(\d) pb\b/g, "$1 bp")
-    .replace(/(\d) mila\b/g, "$1K").replace(/(\d) (mln|milioni)\b/g, "$1M").replace(/(\d) (mld|miliardi)\b/g, "$1B"));
+    .replace(/(\d) mila\b/g, "$1K").replace(/(\d) (mln|milioni)\b/g, "$1M").replace(/(\d) (mld|miliardi)\b/g, "$1B")
+    .replace(/\b(poco sotto|poco sopra|circa|oltre|sotto|sopra|quasi|punti)\b/gi, (m) => DEI_NUMERI[m.toLowerCase()]));
 
   // impronta di un testo (cyrb53, la stessa di scripts/traduci.py): la chiave delle traduzioni
   G.hash = (str) => {
@@ -1979,7 +1982,7 @@
           const nl = document.createElement("nav");
           nl.className = "menu-links";
           // in cima la prima pagina e il Terminal: da qualunque pagina si torna lì dal menu, non solo dal nome
-          [links.querySelector('a[href="./"]'), links.querySelector('a[href="terminal"]'), links.querySelector("[data-seguiti]"), links.querySelector('a[href="archivio"]'), links.querySelector('a[href="glossario"]')]
+          [links.querySelector('a[href="./"]'), links.querySelector('a[href="terminal"]'), links.querySelector("[data-seguiti]"), links.querySelector('a[href$="archivio"]'), links.querySelector('a[href="pensiero"]'), links.querySelector('a[href="glossario"]')]
             .forEach((x) => { if (x) nl.appendChild(x); });
           const leggi = gruppo("menu-leggi", "opt-leggi", G.L("Leggi", "Read"), nl);
           [links.querySelector('a[href="come-funziona.html"]'), links.querySelector('a[href="collabora"]'), links.querySelector('a[href="privacy.html"]'), links.querySelector("[data-app]")]
@@ -3433,7 +3436,7 @@
         '<form class="cerca-f" role="search" action="#" novalidate><input class="paesi-q cerca-q" type="search" name="q" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="' +
         L("Parole, persone, paesi o temi…", "Words, people, countries or topics…") + '" aria-label="' + L("Cerca tra le notizie", "Search the news") + '" aria-describedby="cerca-n"></form>' +
         '<p class="cerca-n" id="cerca-n" role="status">' + L("Cerca tra tutte le storie di GERICO, anche quelle dei giorni scorsi.", "Search every GERICO story, including those from past days.") + "</p>" +
-        '<div class="cerca-r"></div><p class="cerca-a"><a href="/archivio">' + L("Tutto l'archivio, giorno per giorno", "The whole archive, day by day") + "</a></p>");
+        '<div class="cerca-r"></div><p class="cerca-a"><a href="' + L("/archivio", "/en/archivio") + '">' + L("Tutto l'archivio, giorno per giorno", "The whole archive, day by day") + "</a></p>");
       const d = f.d, q = d.querySelector(".cerca-q"), nota = d.querySelector(".cerca-n"), box = d.querySelector(".cerca-r");
       const base = nota.textContent;
       let t = 0, giro = 0;

@@ -27,7 +27,7 @@ G.page("story", async function (P) {
       document.title = x.t + " · GERICO";
       $("story").innerHTML = back + '<div class="empty arch-vec"><p class="meta">' + esc(G.secLabel(x.sec)) + (x.d ? " · " + esc(G.dayOnly(x.d)) : "") + "</p><h1>" + esc(x.t) + "</h1>" +
         (x.s ? '<p class="sum">' + esc(x.s) + "</p>" : "") + "<p>" + G.L("La storia non è più nell'edizione di oggi: si legge intera nell'archivio.", "The story is no longer in today's edition: you can read it in full in the archive.") + "</p>" +
-        '<p><a class="conto-b primario" href="/s/' + esc(x.id) + '">' + G.L("Leggi la storia nell'archivio", "Read the story in the archive") + '</a></p><p><a href="/archivio">' + G.L("Tutto l'archivio", "The whole archive") + "</a></p></div>";
+        '<p><a class="conto-b primario" href="/s/' + esc(x.id) + '">' + G.L("Leggi la storia nell'archivio", "Read the story in the archive") + '</a></p><p><a href="' + G.L("/archivio", "/en/archivio") + '">' + G.L("Tutto l'archivio", "The whole archive") + "</a></p></div>";
       return;
     }
     $("story").innerHTML = back + '<div class="empty"><h1>' + G.L("Questa storia non c'è più.", "This story is no longer here.") + "</h1><p>" + G.L("Non è nell'edizione di oggi né nell'archivio.", "It's neither in today's edition nor in the archive.") + ' <a href="index.html">' + G.L("Torna alla prima pagina", "Back to the front page") + "</a>.</p></div>";

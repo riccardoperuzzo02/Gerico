@@ -1794,6 +1794,7 @@ html:not([lang="en"]) [data-only="en"], html[lang="en"] [data-only="it"] { displ
 .byline { margin-top: var(--f13, 13px); font-size: 0.8125rem; line-height: 1.5; color: var(--muted); }
 .byline .by { font-weight: 700; color: var(--ink); }
 .byline .sep { margin: 0 6px; }
+.byline a { color: var(--ink); font-weight: 700; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 /* computer: le brevi che non stanno nella colonna di destra */
 .more-brevi {
   display: flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; margin: var(--f8, 8px) 0 var(--f13, 13px);

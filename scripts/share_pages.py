@@ -658,7 +658,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
                          published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"], menu=menu_statico(lingua),
                          quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, correzioni=corr, condividi=condividi(titolo, url, lingua), open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
                          vicine=elenco_datato(L["vicine"], leggi_anche, lingua, " vicine"), mail=modulo_mail(lingua, "storia"),
-                         temi=temi_storia(s, temi or {}) if lingua == "it" else "", byline=L["byline"], seguito=seguito_html, puntate=puntate_html,
+                         temi=temi_storia(s, temi or {}) if lingua == "it" else "", byline=firma(lingua, sid, traduzione), seguito=seguito_html, puntate=puntate_html,
                          apri=L["apri"], apri_s=L["apri_s"], apri_q=L["apri_q"], piede=L["piede"],
                          jsonld=json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/"))
 
@@ -932,7 +932,7 @@ def pagine_archivio(site, base, v, indice):
 
 
 BYLINE = '<p class="byline">A cura di <span class="by">R.P.</span></p>'
-BYLINE_IA = '<p class="byline">A cura di <span class="by">R.P.</span><span class="sep" aria-hidden="true">·</span><span class="ia">Scritto con l\'intelligenza artificiale</span></p>'
+BYLINE_EN = '<p class="byline">Edited by <span class="by">R.P.</span></p>'
 PIEDE_IA = "<span>Articoli scritti con l'intelligenza artificiale</span>"
 PIEDE = "<span>Articoli scritti con l'intelligenza artificiale, voce sintetica</span>"
 # il menu delle pagine statiche (storie, archivio, temi, pensiero, 404): senza script, con <details>, così si apre anche
@@ -960,7 +960,7 @@ TESTI = {
            "altre": "Le altre notizie di oggi", "vicine": "Leggi anche", "condividi": "Condividi", "mail_t": "La mail della domenica", "mail_e": "La tua email", "mail_b": "Iscriviti",
            "mail_s": "Ogni domenica mattina le storie più lette della settimana. Niente pubblicità, ti cancelli con un clic.",
            "seguito": "La vicenda è andata avanti:", "foto": "Foto", "commons": "da Wikimedia Commons",
-           "apri": "Apri la storia in GERICO", "apri_s": "con la mappa, i temi da seguire e gli aggiornamenti", "apri_q": "", "byline": BYLINE,
+           "apri": "Apri la storia in GERICO", "apri_s": "con la mappa, i temi da seguire e gli aggiornamenti", "apri_q": "",
            "piede": '<a href="/">Prima pagina</a><a href="/archivio">Archivio</a><a href="/glossario">Glossario</a><a href="/come-funziona">Come funziona</a>'
                     '<a href="/privacy">Privacy</a><span>Nessun consiglio di investimento</span>' + PIEDE},
     "en": {"dir": "/en/s/", "locale": "en_GB", "home": "/?lang=en", "brand": "GERICO, front page", "sezioni": SEZIONI_EN, "notizie": "News",
@@ -969,7 +969,6 @@ TESTI = {
            "mail_s": "Every Sunday morning, the most read stories of the week. No ads, unsubscribe in one click.",
            "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
            "apri": "Read it in GERICO", "apri_s": "with the map, the topics to follow and the updates", "apri_q": "&amp;lang=en",
-           "byline": '<p class="byline">Edited by <span class="by">R.P.</span></p>',
            "piede": '<a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a><a href="/glossario?lang=en">Glossary</a><a href="/come-funziona?lang=en">How it works</a>'
                     '<a href="/privacy?lang=en">Privacy</a><span>Not investment advice</span><span>Articles written with artificial intelligence, synthetic voice</span>'},
 }
@@ -1087,7 +1086,8 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
     for path in pagine:
         f = os.path.basename(path)
         # le pagine appena scritte sono già a posto (in inglese: quelle rifatte in questo giro)
-        fatte = in_edizione if os.path.basename(os.path.dirname(os.path.dirname(path))) != "en" else (en_fatte or set())
+        lingua = "en" if os.path.basename(os.path.dirname(os.path.dirname(path))) == "en" else "it"
+        fatte = in_edizione if lingua == "it" else (en_fatte or set())
         if not f.endswith(".html") or f[:-5] in fatte:
             continue
         t = t2 = open(path, encoding="utf-8").read()
@@ -1102,19 +1102,19 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
             t2 = re.sub(r'(/assets/css/gerico\.css)\?v=[\w-]+', lambda x: x.group(1) + v, t2)
         # la firma resta «A cura di R.P.»: che il testo è scritto con l'intelligenza artificiale lo dice il piede (anche nelle
         # pagine vecchie)
-        t2 = t2.replace(BYLINE_IA, BYLINE, 1)
+        altra = os.path.exists(os.path.join(site, "en" if lingua == "it" else "", "s", f))
+        t2 = re.sub(r'<p class="byline">.*?</p>', lambda m: firma(lingua, f[:-5], altra), t2, count=1, flags=re.S)
         if PIEDE not in t2:
             t2 = t2.replace(PIEDE_IA, PIEDE)
         for vecchio, nuovo in LINK_VECCHI:
             t2 = t2.replace(vecchio, nuovo)
-        if fatte is in_edizione:
+        if lingua == "it":
             t2 = aggiorna_vecchia(t2, (indice or {}).get(f[:-5]), temi, base)
         else:
             t2 = ripara_descrizione(t2)  # le storie in inglese: metà di quello che Google mostra di GERICO
             t2 = t2.replace('<a href="/archivio">Archive (in Italian)</a>', '<a href="/en/archivio">Archive</a>')
             if not re.search(r'<p class="foot-line">.*?href="/en/archivio"', t2, re.S):
                 t2 = t2.replace('<p class="foot-line"><a href="/?lang=en">Front page</a>', '<p class="foot-line"><a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a>', 1)
-        lingua = "it" if fatte is in_edizione else "en"
         t2 = correggi(t2, f[:-5], lingua, da_correggere)
         # lang="en" dice che il numero in grande è già scritto all'inglese
         t2 = grafie(t2) if lingua == "it" else re.sub(r'<b class="(cf-v[^"]*)">([^<]*)</b>', lambda m: f'<b class="{m.group(1)}" lang="en">{E(cifra_inglese(html.unescape(m.group(2))))}</b>', virgolette_inglesi(t2))
@@ -1129,6 +1129,14 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
         if t2 != t:
             n += scrivi_se_cambia(path, t2)
     return n
+
+
+def firma(lingua, sid, altra):
+    """chi cura la storia e, se la pagina c'è anche nell'altra lingua, il link per passarci: serve a chi legge e a Google, che
+    dall'italiano trova l'inglese"""
+    link = (f'<a href="/en/s/{sid}" hreflang="en" lang="en">Read in English</a>' if lingua == "it" else f'<a href="/s/{sid}" hreflang="it" lang="it">Leggi in italiano</a>')
+    testo = BYLINE if lingua == "it" else BYLINE_EN
+    return testo.replace("</p>", f'<span class="sep" aria-hidden="true">·</span>{link}</p>') if altra else testo
 
 
 def virgolette_inglesi(t):

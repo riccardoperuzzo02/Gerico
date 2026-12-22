@@ -1,20 +1,300 @@
 {
  "code": "US",
- "asOf": "2026-12-21T21:17:41+00:00",
+ "asOf": "2026-12-22T05:17:41+00:00",
  "items": [
   {
+   "source": "New York Times",
+   "title": "Lauren Boebert Resigns from Congress Early After Midterm Loss",
+   "desc": "The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democrat challenger.",
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html",
+   "at": "2026-12-22T04:46:47+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Abdul El-Sayed will take oath in January using Michigan's oldest known Quran",
+   "desc": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director says that, as far as is known, it has the oldest provenance in the state.",
+   "url": "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/",
+   "at": "2026-12-22T04:18:24+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+   "desc": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+   "at": "2026-12-22T04:08:48+00:00"
+  },
+  {
    "source": "CNBC",
-   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-   "desc": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "at": "2026-12-21T21:07:17+00:00"
+   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+   "desc": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+   "at": "2026-12-22T04:04:18+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
+   "desc": "Victor Manuel Rocha was arrested in 2023 and later sentenced to 15 years in federal prison after admitting he worked for decades as a covert agent for Cuba.",
+   "url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
+   "at": "2026-12-22T03:35:37+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+   "desc": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "at": "2026-12-22T03:10:35+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+   "desc": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "at": "2026-12-22T03:06:50+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+   "desc": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "at": "2026-12-22T02:53:49+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "desc": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "at": "2026-12-22T02:48:32+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Judge orders release of woman in ICE arrest video at Seattle airport",
+   "desc": "Sofia Larrondo Hernandez Mejia, 25, and her father were arrested in November while traveling with other immediate family members to a baptism in California.",
+   "url": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order/",
+   "at": "2026-12-22T02:10:28+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Bill Gothard, Evangelical Leader Accused of Sexual Misconduct, Dies at 92",
+   "desc": "A force in the home-schooling movement, he influenced millions, including the Duggar reality-TV family. He resigned after dozens of women alleged he had abused them.",
+   "url": "https://www.nytimes.com/2026/12/21/us/bill-gothard-dead.html",
+   "at": "2026-12-22T01:55:38+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+   "desc": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+   "at": "2026-12-22T01:26:43+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
+   "desc": "Payton Gendron, who killed 10 people and wounded three others in a Buffalo, New York, mass shooting, has been found guilty of federal hate crimes and firearms violations.",
+   "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
+   "at": "2026-12-22T01:18:42+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "desc": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "at": "2026-12-22T01:14:14+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Thieves stole homeless kids' bags of toys, but not the spirit that fills them",
+   "desc": "Thieves smashed a window and stole dozens of bags of toys and bicycles for kids in Atlanta's homeless shelters. Word about the \"gang of Grinches\" spread, and the group received more donated toys than it had before.",
+   "url": "https://www.cbsnews.com/video/thieves-stole-homeless-kids-bags-toys-not-spirit/",
+   "at": "2026-12-22T00:51:30+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Surfers try out giant waves hitting California coast: \"Worst wipeout\"",
+   "desc": "Over the weekend, waves as high as 30 feet rolled into Mavericks, 25 miles south of San Francisco. Jonathan Vigliotti shows how some surfers took on the giant waves.",
+   "url": "https://www.cbsnews.com/video/surfers-try-out-giant-waves-hitting-california-coast-worst-wipeout/",
+   "at": "2026-12-22T00:49:00+00:00"
   },
   {
    "source": "CBS News",
    "title": "Frankie Valli, Four Seasons frontman, dies at 92",
    "desc": "Known for hits like \"Sherry,\" \"Can't Take My Eyes Off You\" and \"Grease,\" Frankie Valli's professional singing career spanned more than seven decades.",
    "url": "https://www.cbsnews.com/news/frankie-valli-dies-age-92-four-seasons-singer/",
-   "at": "2026-12-21T21:06:58+00:00"
+   "at": "2026-12-22T00:48:31+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "How Frankie Valli skyrocketed to fame and created hits like \"Sherry\"",
+   "desc": "Iconic singer Frankie Valli died of pneumonia over the weekend at age 92. Anthony Mason takes a look at his life and music.",
+   "url": "https://www.cbsnews.com/video/how-frankie-valli-skyrocketed-fame-created-hits-like-sherry/",
+   "at": "2026-12-22T00:47:15+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Timothée Chalamet calls for AI guardrails on SNL appearance",
+   "desc": "The star of \"Dune\" made the appeal in an impassioned speech that included an on-air expletive.",
+   "url": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
+   "at": "2026-12-22T00:45:14+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Timothée Chalamet makes AI plea hours before OpenAI announces model shutdown",
+   "desc": "Timothée Chalamet did not mince words during his \"Saturday Night Live\" sign-off, pleading for guardrails on artificial intelligence development. This came hours before OpenAI announced it was shutting down an experimental model. Kelly O'Grady has more.",
+   "url": "https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/",
+   "at": "2026-12-22T00:43:15+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "SpaceX shares donated by company, Musk land in Trump Accounts",
+   "desc": "Shares donated by SpaceX and Elon Musk have been deposited into kids' Trump Accounts that are currently active, the Treasury Department announced.",
+   "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/",
+   "at": "2026-12-22T00:42:27+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Elon Musk, SpaceX begin gifting shares of stock into Trump Accounts for American children",
+   "desc": "President Trump touted his administration's investment program for children under 18, known as Trump Accounts, in Palm Beach on Monday. Jonah Kaplan has more on this and Vice President JD Vance's rough weekend at a Turning Point USA conference this weekend.",
+   "url": "https://www.cbsnews.com/video/elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children/",
+   "at": "2026-12-22T00:39:09+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ruby Franke, YouTuber convicted of child abuse, denied parole",
+   "desc": "Ruby Franke and her codefendant Jodi Hildebrandt will next have an opportunity to make their cases for parole at hearings in April 2032.",
+   "url": "https://www.cbsnews.com/news/ruby-franke-denied-parole-utah-2032/",
+   "at": "2026-12-22T00:38:38+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Alleged burglar caught on camera at former Britney Spears manager's home",
+   "desc": "Police say burglaries across Los Angeles were down this year, but in the richer neighborhoods where celebrities live, there were nearly 30 targeted break-ins and home invasions this month alone. Jericka Duncan has the latest.",
+   "url": "https://www.cbsnews.com/video/alleged-burglar-caught-camera-former-britney-spears-managers-home/",
+   "at": "2026-12-22T00:36:01+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Winter storm moves across U.S., bringing messy holiday travel",
+   "desc": "Monday marked the first day of winter, the shortest day of the year and the start to what shaped up to be a messy holiday travel week. Heavy snow blanketed roads, stranded cars and canceled flights along the West Coast. Skyler Henry has more and Rob Marciano has the forecast.",
+   "url": "https://www.cbsnews.com/video/winter-storm-moves-across-us-bringing-messy-holiday-travel/",
+   "at": "2026-12-22T00:34:28+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "desc": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "at": "2026-12-22T00:32:05+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "U.S.C. Must Pay $25 Million After U.S. News Rankings Manipulation",
+   "desc": "A jury awarded the sum to former students of the University of Southern California’s education school, which was accused of trying to inflate its worth by submitting false rankings data.",
+   "url": "https://www.nytimes.com/2026/12/21/us/usc-us-news-rankings-manipulation.html",
+   "at": "2026-12-22T00:06:55+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+   "desc": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
+   "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+   "at": "2026-12-21T23:59:51+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "In This U.S. Boat Strike, a Rare Case of Survivors",
+   "desc": "Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.",
+   "url": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
+   "at": "2026-12-21T23:59:29+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+   "desc": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+   "at": "2026-12-21T23:38:07+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "12/21: CBS Evening News",
+   "desc": "Half a foot of snow causes holiday travel chaos; cameras catch a thief stealing a high-end car from an LA neighborhood.",
+   "url": "https://www.cbsnews.com/video/122126-cbs-evening-news/",
+   "at": "2026-12-21T23:30:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+   "desc": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "at": "2026-12-21T23:25:01+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "More staffers departing as Miller puts his mark on White House",
+   "desc": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
+   "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
+   "at": "2026-12-21T23:19:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "desc": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+   "at": "2026-12-21T22:29:58+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Lawmakers Leave Town Without Taking Up Bill Protecting Organ Donors",
+   "desc": "House lawmakers declined to vote on a measure meant to shield organ donors from insurance and job discrimination, despite broad bipartisan support.",
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/organ-donors-insurance-house.html",
+   "at": "2026-12-21T22:24:59+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Feds shut down New York adult daycare program, citing fraud",
+   "desc": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one neighborhood in Queens, leading to questions. Now, a federal agency is ending the program.",
+   "url": "https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/",
+   "at": "2026-12-21T22:16:51+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
+   "desc": "Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”",
+   "url": "https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html",
+   "at": "2026-12-21T22:15:37+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+   "desc": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+   "at": "2026-12-21T22:08:11+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "SpaceX launches Starship to orbit in latest test",
+   "desc": "SpaceX engineers hope to recover the rocket's two stages in a first for orbit-class space vehicles.",
+   "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
+   "at": "2026-12-21T21:58:00+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+   "desc": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.",
+   "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+   "at": "2026-12-21T21:48:37+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "desc": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "at": "2026-12-21T21:47:30+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "desc": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "at": "2026-12-21T21:07:17+00:00"
   },
   {
    "source": "CNBC",
@@ -29,34 +309,6 @@
    "desc": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
    "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
    "at": "2026-12-21T21:04:44+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "More staffers departing as Miller puts his mark on White House",
-   "desc": "The White House political team is departing in the wake of Republicans' worst midterm elections performance in decades.",
-   "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
-   "at": "2026-12-21T21:02:28+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-   "desc": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
-   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-   "at": "2026-12-21T20:57:21+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
-   "desc": "Gov. Ron DeSantis, a Republican, accused Monique H. Worrell, a Democrat, of neglect of duty and incompetence. She called the suspension “political retaliation.”",
-   "url": "https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html",
-   "at": "2026-12-21T20:45:19+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Buffalo mass shooter convicted of hate crimes, could get death sentence",
-   "desc": "The white supremacist who killed 10 people and wounded three others in a Buffalo, New York, mass shooting has been found guilty of federal hate crimes and firearms violations.",
-   "url": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
-   "at": "2026-12-21T20:37:32+00:00"
   },
   {
    "source": "NPR",
@@ -88,13 +340,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "desc": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
-   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-   "at": "2026-12-21T20:09:14+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
    "desc": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
    "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
@@ -108,13 +353,6 @@
    "at": "2026-12-21T20:03:45+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "desc": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "at": "2026-12-21T20:02:08+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Trump admin. would give some stay-at-home parents subsidies",
    "desc": "The Health and Human Services Department has proposed a rule to give some stay-at-home families a subsidy, but it would also cut off some immigrant families from childcare benefits.",
@@ -123,17 +361,10 @@
   },
   {
    "source": "CBS News",
-   "title": "It's not that hard for AI to dig up your secrets",
+   "title": "Sniffing out your secrets with AI isn't hard. It costs about $100.",
    "desc": "Researchers used AI to build detailed dossiers on 89 volunteers. Most said they were shocked by at least one thing the AI found.",
    "url": "https://www.cbsnews.com/news/ai-dossier-personal-information-study/",
-   "at": "2026-12-21T19:57:48+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-   "desc": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "at": "2026-12-21T19:56:26+00:00"
+   "at": "2026-12-21T19:57:00+00:00"
   },
   {
    "source": "CNBC",
@@ -150,6 +381,13 @@
    "at": "2026-12-21T19:09:18+00:00"
   },
   {
+   "source": "CBS News",
+   "title": "Will There Be Baseball Next Season?",
+   "desc": "Major League Baseball and its players are in the middle of their most contentious labor fight in decades, and the two sides remain far apart on a salary cap. Marcus Semien, Mets infielder and longtime player rep, and Bruce Meyer, interim executive director and chief negotiator of the MLB Players Association, argue a salary cap would hurt players at every level, while the league says it would raise pay at the bottom and level the field for smaller markets. If the two sides can't agree before the start of the season, it will be the fans who pay the price.",
+   "url": "https://www.cbsnews.com/video/will-there-be-baseball-next-season/",
+   "at": "2026-12-21T19:00:00+00:00"
+  },
+  {
    "source": "New York Times",
    "title": "Hampshire College Closes Down After a Final, Emotional Commencement",
    "desc": "The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.",
@@ -157,18 +395,18 @@
    "at": "2026-12-21T18:51:54+00:00"
   },
   {
+   "source": "CNBC",
+   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "desc": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+   "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "at": "2026-12-21T18:45:08+00:00"
+  },
+  {
    "source": "New York Times",
    "title": "4 Men Charged After Florida Camper Is Fatally Shot in Tent From 160 Yards Away",
    "desc": "The men face charges of tampering with evidence and of providing false evidence in connection with the Nov. 22 shooting of Carey Vinson, 19, a Florida State University student.",
    "url": "https://www.nytimes.com/2026/12/21/us/florida-campsite-shooting-arrests.html",
    "at": "2026-12-21T18:41:40+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Feds shut down New York adult daycare program, citing fraud",
-   "desc": "Social adult daycares offer meals, personal care, social activities and other assistance. A CBS News investigation found dozens packed into one neighborhood in Queens, leading to questions. Now, a federal agency is ending the program.",
-   "url": "https://www.cbsnews.com/news/new-york-social-adult-daycare-shut-down-fraud/",
-   "at": "2026-12-21T18:37:05+00:00"
   },
   {
    "source": "New York Times",
@@ -206,18 +444,11 @@
    "at": "2026-12-21T17:29:04+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-   "desc": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "at": "2026-12-21T17:18:09+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
    "desc": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.",
    "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
-   "at": "2026-12-21T17:12:04+00:00"
+   "at": "2026-12-21T17:12:05+00:00"
   },
   {
    "source": "New York Times",
@@ -228,45 +459,10 @@
   },
   {
    "source": "New York Times",
-   "title": "JD Vance Heckled at Turning Point Conference",
-   "desc": "A year after Charlie Kirk’s widow endorsed him for president at Turning Point’s AmericaFest, Vice President JD Vance was met with hecklers and mixed reactions at the event. Our political correspondent Emily Davies was in attendance.",
-   "url": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
-   "at": "2026-12-21T16:44:56+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
-   "desc": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
-   "at": "2026-12-21T16:38:55+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Abdul El-Sayed will take oath in January using Michigan's oldest known Quran",
-   "desc": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director says that, as far as is known, it has the oldest provenance in the state.",
-   "url": "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/",
-   "at": "2026-12-21T16:25:00+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence",
    "desc": "A special election will be held on Tuesday using a map drawn in 2022. Republican lawmakers redrew the map this month for the 2027 elections.",
    "url": "https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html",
    "at": "2026-12-21T16:22:35+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
-   "desc": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
-   "url": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
-   "at": "2026-12-21T16:10:06+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-   "desc": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.",
-   "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
-   "at": "2026-12-21T16:07:49+00:00"
   },
   {
    "source": "CNBC",
@@ -297,25 +493,11 @@
    "at": "2026-12-21T15:56:00+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "desc": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "at": "2026-12-21T15:53:48+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "\"Aliens\" actor Lance Henriksen dies at 86",
    "desc": "A statement on Lance Henriksen confirmed the actor's passing and paid homage to his work in movies such as \"Aliens.\"",
    "url": "https://www.cbsnews.com/news/lance-henriksen-aliens-millenium-dies-86/",
    "at": "2026-12-21T15:51:55+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "What's next for Luigi Mangione after federal sentencing as he faces possible state trial",
-   "desc": "CBS News legal analyst Caroline Polisi explains what's next for Luigi Mangione as he faces a possible state trial. Mangione was sentenced to 35 years and five months in prison for UnitedHealthcare CEO Brian Thompson's murder.",
-   "url": "https://www.cbsnews.com/video/whats-next-for-luigi-mangione-after-federal-sentencing-as-he-faces-possible-state-trial/",
-   "at": "2026-12-21T15:37:19+00:00"
   },
   {
    "source": "New York Times",
@@ -332,25 +514,11 @@
    "at": "2026-12-21T15:16:25+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-   "desc": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
-   "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-   "at": "2026-12-21T15:13:09+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
    "desc": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
    "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
    "at": "2026-12-21T15:09:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Christmas week storm threatens to disrupt record holiday travel rush",
-   "desc": "A Christmas week storm is threatening to disrupt what the FAA projects will be the busiest holiday travel period in 20 years, with bad weather expected from coast to coast. CBS News chief meteorologist Rob Marciano is tracking the storm.",
-   "url": "https://www.cbsnews.com/video/christmas-week-storm-threatens-to-disrupt-record-holiday-travel-rush/",
-   "at": "2026-12-21T15:05:57+00:00"
   },
   {
    "source": "CNBC",
@@ -431,13 +599,6 @@
   },
   {
    "source": "NPR",
-   "title": "A new generation of conservatives face an uncertain future after Trump",
-   "desc": "Young conservatives gathered at Turning Point's America Fest this weekend were split on who should lead the Republican party into the future.",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
-   "at": "2026-12-21T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
    "title": "Doomsday prepping is having a mainstream moment. Here's why",
    "desc": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
    "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
@@ -452,101 +613,17 @@
   },
   {
    "source": "NPR",
-   "title": "How Trump administration visa policy has led to a new wave of family separations",
-   "desc": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
-   "url": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
-   "at": "2026-12-21T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
    "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
    "desc": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
    "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
    "at": "2026-12-21T10:00:00+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "After Long Standstill, Federal Election Commission Can Resume Its Work",
-   "desc": "The Senate confirmed two new Federal Election Commission members, restoring the agency’s ability to resume its work after nearly 20 months at a standstill. But it could still face gridlock.",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
-   "at": "2026-12-21T02:32:58+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Family uses AI-powered Christmas decorations to \"tech the halls\"",
-   "desc": "A California family is using artificial intelligence to power their Christmas decorations. Itay Hod has the story.",
-   "url": "https://www.cbsnews.com/video/family-uses-ai-powered-christmas-decorations-tech-halls/",
-   "at": "2026-12-21T01:15:03+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
-   "desc": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
-   "url": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
-   "at": "2026-12-21T01:10:53+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Prospective homeowners finding \"huge gamechanger\" workarounds amid high mortgage rates",
-   "desc": "Historically, high mortgage rates have kept prospective homeowners on the sidelines, but some are finding success by opting to buy a fraction of a home. Akiko Fujita explains.",
-   "url": "https://www.cbsnews.com/video/prospective-homeowners-finding-huge-gamechanger-workarounds-amid-high-mortgage-rates/",
-   "at": "2026-12-21T00:56:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Trump admin. launching online tool for name changes after marriage",
-   "desc": "The federal government on Monday will launch an online starting point for name changes with the goal of ending in-person visits to the Social Security office.",
-   "url": "https://www.cbsnews.com/news/name-change-marriage-online-tool/",
-   "at": "2026-12-21T00:26:01+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Dozens of Trump nominees confirmed before GOP loses Senate majority",
-   "desc": "The Senate has confirmed a package of more than 100 of President Donald Trump's executive branch nominees.",
-   "url": "https://www.cbsnews.com/news/trump-nominees-confirmed-senate-republicans-lose-majority/",
-   "at": "2026-12-21T00:20:59+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Republican-controlled Senate moves at breakneck speed before Democrats take over",
-   "desc": "The Republican-controlled Senate pushed through a number of President Trump's priorities overnight, scrambling before losing its majority in January. Cristian Benavides has the details on the congressional all-nighter.",
-   "url": "https://www.cbsnews.com/video/republican-controlled-senate-moves-breakneck-speed-before-democrats-take-over/",
-   "at": "2026-12-21T00:19:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Powerful storm already grounding flights, impacting holiday week travel",
-   "desc": "With just five days until Christmas and its accompanying travel rush, a powerful winter storm is moving in. Shanelle Kaul reports on the cross-country storm and Andrew Kozak has the forecast.",
-   "url": "https://www.cbsnews.com/video/powerful-storm-already-grounding-flights-impacting-holiday-week-travel/",
-   "at": "2026-12-21T00:10:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "12/20/2026: Up In Smoke; Singapore; Olivia Rodrigo",
-   "desc": "First, examining the FDA's stance change on flavored vapes. Then, Singapore caught between the U.S. and China on AI. And, Olivia Rodrigo: The 60 Minutes Interview.",
-   "url": "https://www.cbsnews.com/video/60minutes-2026-12-20/",
-   "at": "2026-12-21T00:00:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Senate Declines to Vote on Trump Nominee Under Fire Over Pregnancy Law",
-   "desc": "Matthew Zandi, nominated to an Equal Employment Opportunity Commission, had declined to say in written remarks whether it was illegal to fire workers for becoming pregnant.",
-   "url": "https://www.nytimes.com/2026/12/20/us/senate-trump-nominee-eeoc-zandi.html",
-   "at": "2026-12-20T23:42:07+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "12/20: CBS Weekend News",
-   "desc": "Cross-country storm threatens winter travel; Congress scrambles to finish its session.",
-   "url": "https://www.cbsnews.com/video/122026-cbs-weekend-news/",
-   "at": "2026-12-20T23:30:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "SpaceX aborts Starship test flight due to fuel leak",
-   "desc": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "at": "2026-12-20T22:39:30+00:00"
+   "source": "NPR",
+   "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+   "desc": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+   "at": "2026-12-21T10:00:00+00:00"
   }
  ]
 }

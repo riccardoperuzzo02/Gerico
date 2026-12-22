@@ -842,7 +842,7 @@ def introduzione(k, ids, temi):
     return (f'<div class="tema-intro">{corpo}<p class="tema-agg">A che punto siamo al <time datetime="{g}">{int(g[8:])} {MESI[int(g[5:7]) - 1]} {g[:4]}</time></p></div>')
 
 
-def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco, ld_in_piu=None, indice=True):
+def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco, ld_in_piu=None, indice=True, altra=""):
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "description": desc, "url": base + path, "inLanguage": "it",
           **(ld_in_piu or {}),
           "isPartOf": {"@type": "WebSite", "name": "GERICO", "url": base + "/"},
@@ -851,7 +851,7 @@ def pagina_lista(base, v, path, title, desc, h1, intro, corpo, briciole, elenco,
     bric = "".join(f'<a href="{E(u)}">{E(n)}</a>' if u else f'<span aria-current="page">{E(n)}</span>' for n, u in briciole)
     # l'introduzione è già HTML; la frase delle altre pagine no
     return LISTA.format(menu=menu_statico("it"), title=E(title), desc=E(desc), base=base, path=path, v=v, h1=E(h1), corpo=corpo, briciole=bric,
-                        intro=intro if intro.startswith("<div") else f'<p class="sum">{E(intro)}</p>', robots="max-image-preview:large" if indice else "noindex, follow",
+                        intro=intro if intro.startswith("<div") else f'<p class="sum">{E(intro)}{altra}</p>', robots="max-image-preview:large" if indice else "noindex, follow",
                         piede=TESTI["it"]["piede"], jsonld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"))
 
 
@@ -926,7 +926,7 @@ def pagine_archivio(site, base, v, indice):
                      "".join(riga_lista(x, False) for x in ultimi[g]) + "</ul></section>" for g in sorted(ultimi, reverse=True)) + modulo_mail("it", "archivio"))
     testo = pagina_lista(base, v, "/archivio", "Archivio", f"Tutte le {len(storie)} storie di GERICO, mese per mese e tema per tema.", "Archivio",
                          f"Tutte le {len(storie)} storie uscite su GERICO, anche quelle che non sono più in prima pagina: per mese, per tema e, qui sotto, gli ultimi giorni.",
-                         corpo, [("Prima pagina", "/"), ("Archivio", "")], storie)
+                         corpo, [("Prima pagina", "/"), ("Archivio", "")], storie, altra=' <a href="/en/archivio" hreflang="en" lang="en">Read them in English</a>')
     scrivi_se_cambia(os.path.join(site, "archivio.html"), testo)
     return [("/archivio", ultima(storie))] + indirizzi, temi
 
@@ -1013,7 +1013,8 @@ def pagina_archivio_en(site, base, v):
                     for x in elenco)
     titolo, desc = "All GERICO stories in English", "Every GERICO story in English, newest first: Italian and international news, with the facts, each side's view and the sources."
     t = pagina_lista(base, v, "/en/archivio", titolo, desc, "Archive", f"{len(elenco)} stories in English, newest first.",
-                     f'<section class="arch-g"><ol class="arch-l">{righe}</ol></section>' + modulo_mail("en", "archivio"), [("GERICO", "/?lang=en"), ("Archive", None)], elenco)
+                     f'<section class="arch-g"><ol class="arch-l">{righe}</ol></section>' + modulo_mail("en", "archivio"), [("GERICO", "/?lang=en"), ("Archive", None)], elenco,
+                     altra=' <a href="/archivio" hreflang="it" lang="it">Leggile in italiano</a>')
     # la pagina delle liste è in italiano: lingua, menu, ricerca (solo in italiano) e piede in inglese
     t = re.sub(r'<form class="arch-cerca".*?</form>\n', "", t, flags=re.S)
     t = t.replace('<html lang="it"', '<html lang="en"', 1).replace('content="it_IT"', 'content="en_GB"', 1).replace('"inLanguage": "it"', '"inLanguage": "en"', 1)

@@ -173,6 +173,12 @@ def test_chi_legge_passa_all_altra_lingua_con_un_link(sito):
             assert "Read in English" not in leggi(sito / "s" / f"{sid}.html"), sid
 
 
+def test_i_due_archivi_si_collegano(sito):
+    share_pages.main(str(sito))
+    assert '<a href="/en/archivio" hreflang="en" lang="en">Read them in English</a>' in leggi(sito / "archivio.html")
+    assert '<a href="/archivio" hreflang="it" lang="it">Leggile in italiano</a>' in leggi(sito / "en" / "archivio.html")
+
+
 def test_senza_traduzione_niente_pagina_inglese(sito):
     share_pages.main(str(sito))
     assert not (sito / "en" / "s" / "2026-12-07-it-senza-traduzione.html").exists()

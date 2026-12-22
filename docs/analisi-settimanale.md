@@ -29,6 +29,13 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   `python3 scripts/redazione.py cariche` elenca le cariche con due nomi: controlla quelle nuove nelle fonti.
 - **Iscritti alla mail.** Dal 22 dicembre il riquadro è sotto ogni storia, nei temi e nell'archivio, in due lingue. I numeri li
   vede solo Riccardo nel gestionale. Oltre circa 560 iscritti il piano gratuito di Resend non basta più.
+- **Giro delle 13:18, dal 22 dicembre.** La prima volta con le regole nuove ha letto 9 articoli e non ha scritto storie nuove. Ora,
+  prima di lasciare nelle brevi una notizia della mattina, cerca altre fonti per le due candidate più forti. Conta le storie nate
+  a metà giornata: se in una settimana sono meno di 3, a quell'ora la regola delle 3 testate è troppo stretta. Scrivilo a
+  Riccardo con gli esempi.
+- **Link girati e altra lingua, dal 22 dicembre.** Sotto ogni storia ci sono i link per girarla e quello per leggerla nell'altra
+  lingua. Chi apre un link girato si vede solo nel gestionale («Link girato da un lettore»). Su Google confronta le impressioni
+  delle pagine inglesi prima e dopo: ora ognuna ha un link dalla sua pagina italiana.
 - **Testate dei paesi che si aprono.** Fino al 22 dicembre Regno Unito, Germania e Spagna erano scritte quasi sempre dai
   titoli dei feed, perché le loro testate non si aprivano. Ora la redazione parte da ITV News, LBC, ZDFheute, taz, t-online,
   elDiario.es e Infobae España. Leggi `paesiRun.esito` in `redazione/db/meta/status.json`: se una non si apre per tre giorni

@@ -9,7 +9,8 @@ con un titolo generico. Per ogni storia dell'edizione questo script scrive site/
 (titolo, sommario, foto, testo, cosa non si sa, fonti), con i dati strutturati di una notizia (NewsArticle) e i suoi
 meta. È l'indirizzo canonico della storia: quello che finisce su Google e quello del pulsante Condividi. Da lì un
 link porta alla storia dentro GERICO (storia.html?id=), con mappa, temi e aggiornamenti.
-Le pagine delle storie uscite dall'edizione restano com'erano: un link vecchio porta comunque a qualcosa.
+Le pagine delle storie uscite dall'edizione restano com'erano: un link vecchio porta comunque a qualcosa. A ogni giro
+si rifà solo «Leggi anche», le storie vicine per argomento (funzione vicine), in italiano e in inglese.
 Scrive anche:
 - site/data/archivio.json, l'indice di tutte le storie uscite (anche quelle già fuori dall'edizione): titolo, sommario,
   sezione, temi, date. Lo usano la ricerca del sito e le pagine qui sotto;
@@ -30,6 +31,7 @@ Scrive anche:
 L'indirizzo del sito lo prende da og:url di index.html (lo scrive set_site_url.py)."""
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -56,6 +58,7 @@ DESC_MAX = 155
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,60}$")
 MIN_TEMA = 3  # una pagina per un tema delle storie solo da tre storie in su
 TEMI_IN_VISTA = 20  # nell'archivio i temi con più storie; gli altri sotto «Tutti i temi»
+SOGLIA_VICINE = 5  # quanto devono avere in comune due storie per stare sotto «Leggi anche»: un'etichetta larga non basta
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$")
 E = html.escape
 
@@ -109,6 +112,7 @@ PAGINA = """<!doctype html>
 {temi}
 <p class="s-apri"><a class="conto-b primario" href="/storia?id={id}{apri_q}">{apri}</a><span>{apri_s}</span></p>
 </article>
+{vicine}
 {altre}
 </main>
 <footer class="foot"><div class="wrap">
@@ -337,6 +341,63 @@ def puntate(sid, indice):
     return prima, (dopo[0] if dopo else None)
 
 
+def vicine(storie):
+    """trova(id, salta, quali, n): le storie dell'indice che parlano della stessa cosa, dalla più vicina. Conta quello che due
+    storie hanno in comune (etichette, temi caldi, nomi propri nel titolo), e più è raro nell'archivio più pesa: «Garlasco»
+    vale molto, «Stati Uniti» quasi niente. Pesano di più quelle uscite negli stessi giorni: così le liste delle pagine
+    vecchie restano quasi ferme e a ogni giro se ne riscrivono poche. quali: solo queste (in inglese, le storie tradotte)"""
+    per_id = {x["id"]: x for x in storie}
+    segni, giorno, dove = {}, {}, {}
+    for sid, x in per_id.items():
+        segni[sid] = ({("tema", slug(k)) for k in (x.get("tags") or []) + (x.get("th") or [])} |
+                      {("nome", k.lower()) for k in re.findall(r"\b[A-ZÀ-Ý][\wÀ-ÿ]{2,}", str(x.get("t") or ""))})
+        try:
+            giorno[sid] = datetime.strptime(giorno_di(x.get("d")), "%Y-%m-%d").toordinal()
+        except ValueError:
+            giorno[sid] = 0
+        for k in segni[sid]:
+            dove.setdefault(k, []).append(sid)
+
+    def trova(sid, salta=(), quali=None, n=5):
+        punti = {}
+        for k in segni.get(sid, ()):
+            quante = len(dove[k])
+            peso = 0.5 if quante > len(per_id) * 0.15 else math.log(len(per_id) / quante) * (0.8 if k[0] == "nome" else 1)
+            for altra in dove[k]:
+                punti[altra] = punti.get(altra, 0) + peso
+        lista = [(-p / (1 + abs(giorno[sid] - giorno[i]) / 21), -giorno[i], i) for i, p in punti.items()
+                 if p >= SOGLIA_VICINE and i != sid and i not in salta and (quali is None or i in quali)]
+        return [per_id[i] for _p, _g, i in sorted(lista)[:n]]
+    return trova
+
+
+def elenco_datato(titolo, righe, lingua, classe=""):
+    """un riquadro con una lista di storie e la loro data: righe = [(storia dell'indice, (indirizzo, titolo))]"""
+    return (f'<section class="blk{classe}"><h2 class="blk-h">{titolo}</h2><ol class="s-puntate">' +
+            "".join(f'<li><a href="{E(r[0])}"><time datetime="{E(x.get("d") or "")}">{E(giorno_lungo(giorno_di(x.get("d")), lingua) if x.get("d") else "")}</time>'
+                    f'<span>{E(r[1])}</span></a></li>' for x, r in righe) + "</ol></section>") if righe else ""
+
+
+def con_vicine(t, righe, lingua):
+    """una pagina scritta in un giro passato: «Leggi anche», rifatto a ogni giro. «Le altre notizie di oggi»
+    erano quelle dell'ultimo giorno in cui la pagina è stata scritta: se ne vanno, o prendono la loro data"""
+    t = re.sub(r'<section class="blk vicine">.*?</section>\n?', "", t, flags=re.S)
+    altre = re.search(r'<section class="blk altre"><h2 class="blk-h">(.*?)</h2>.*?</section>\n?', t, re.S)
+    if altre and len(righe) >= 3:
+        t = t.replace(altre.group(0), "", 1)
+    elif altre:
+        g = max(re.findall(r'/s/(\d{4}-\d{2}-\d{2})', altre.group(0)), default="")
+        if g:
+            n, m = int(g[8:]), int(g[5:7]) - 1
+            nome = f"Other news from {n} {MONTHS[m]}" if lingua == "en" else f"Le altre notizie {'dell' + chr(39) if n in (8, 11) else 'del '}{n} {MESI[m]}"
+            t = t.replace(altre.group(0), altre.group(0).replace(f'<h2 class="blk-h">{altre.group(1)}</h2>', f'<h2 class="blk-h">{nome}</h2>', 1), 1)
+    nuovo = elenco_datato(TESTI[lingua]["vicine"], righe, lingua, " vicine")
+    if nuovo:
+        punto = '<section class="blk altre">' if '<section class="blk altre">' in t else "</main>"
+        t = t.replace(punto, nuovo + "\n" + punto, 1)
+    return t
+
+
 def nome_mese(m):
     """«2026-12» → «Dicembre 2026»"""
     return f"{MESI[int(m[5:7]) - 1].capitalize()} {m[:4]}"
@@ -358,10 +419,10 @@ def alternative(base, sid):
     return "".join(f'\n<link rel="alternate" hreflang="{h}" href="{base}{d}{sid}">' for h, d in (("it", "/s/"), ("en", "/en/s/"), ("x-default", "/s/")))
 
 
-def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingua="it", traduzione=False, puntata=None):
+def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingua="it", traduzione=False, puntata=None, leggi_anche=()):
     """la pagina di una storia nella lingua «lingua»: s e altre sono già in quella lingua (in inglese: in_inglese).
     traduzione: c'è anche la pagina nell'altra lingua. puntata(x): (indirizzo, titolo) di una storia dell'indice nella
-    lingua della pagina, o None se in quella lingua non c'è"""
+    lingua della pagina, o None se in quella lingua non c'è. leggi_anche: le storie vicine, come le vuole elenco_datato"""
     L = TESTI[lingua]
     sid = s["id"]
     url = f"{base}{L['dir']}{sid}"
@@ -408,9 +469,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
     dopo_r = voce_p(dopo) if dopo else None
     seguito_html = (f'<p class="s-seguito">{L["seguito"]} <a href="{E(dopo_r[0])}">{E(dopo_r[1])}</a>'
                     + (f' <span>({E(quando(dopo.get("d"), lingua) or "")})</span>' if dopo.get("d") else "") + "</p>") if dopo_r else ""
-    puntate_html = (f'<section class="blk"><h2 class="blk-h">{L["puntate"]}</h2><ol class="s-puntate">' +
-                    "".join(f'<li><a href="{E(r[0])}"><time datetime="{E(x.get("d") or "")}">{E(giorno_lungo(giorno_di(x.get("d")), lingua) if x.get("d") else "")}</time>'
-                            f'<span>{E(r[1])}</span></a></li>' for x, r in prima) + "</ol></section>") if prima else ""
+    puntate_html = elenco_datato(L["puntate"], prima, lingua)
     altre_html = (f'<section class="blk altre"><h2 class="blk-h">{L["altre"]}</h2><ol class="altre-l">' +
                   "".join(f'<li><a href="{L["dir"]}{E(a["id"])}"><span class="altre-n" aria-hidden="true">{i + 1:02d}</span><span class="altre-c"><span class="altre-k">{E(L["sezioni"].get(a.get("section"), L["notizie"]))}</span>'
                           f'<span class="altre-t">{E(" ".join(str(a["title"]).split()))}</span></span></a></li>' for i, a in enumerate(altre)) + "</ol></section>") if altre else ""
@@ -443,6 +502,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
                          image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',
                          published=E(pub or ""), modified=E(mod or ""), section=E(sezione), sec_id=E(str(s.get("section") or "")), home=L["home"], brand=L["brand"], menu=menu_statico(lingua),
                          quando=E(quando(mod, lingua) or ""), v=v, media=media, article=articolo, open=open_html, parere=parere_html, fonti=fonti_html, altre=altre_html,
+                         vicine=elenco_datato(L["vicine"], leggi_anche, lingua, " vicine"),
                          temi=temi_storia(s, temi or {}) if lingua == "it" else "", byline=L["byline"], seguito=seguito_html, puntate=puntate_html,
                          apri=L["apri"], apri_s=L["apri_s"], apri_q=L["apri_q"], piede=L["piede"],
                          jsonld=json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/"))
@@ -678,7 +738,7 @@ PIEDE = "<span>Articoli scritti con l'intelligenza artificiale, voce sintetica</
 VOCI_MENU = {
     "it": [("/", "Prima pagina"), ("/terminal", "Terminal"), ("/archivio", "Archivio"), ("/pensiero", "Il pensiero del giorno"), ("/glossario", "Glossario"),
            ("/come-funziona", "Come funziona"), ("/collabora", "Collabora"), ("/privacy", "Privacy")],
-    "en": [("/?lang=en", "Front page"), ("/terminal?lang=en", "Terminal"), ("/archivio", "Archive (in Italian)"), ("/glossario?lang=en", "Glossary"),
+    "en": [("/?lang=en", "Front page"), ("/terminal?lang=en", "Terminal"), ("/en/archivio", "Archive"), ("/glossario?lang=en", "Glossary"),
            ("/come-funziona?lang=en", "How it works"), ("/collabora?lang=en", "Collaborate"), ("/privacy?lang=en", "Privacy")],
 }
 
@@ -695,13 +755,13 @@ def menu_statico(lingua="it"):
 TESTI = {
     "it": {"dir": "/s/", "locale": "it_IT", "home": "/", "brand": "GERICO, prima pagina", "sezioni": SEZIONI, "notizie": "Notizie",
            "aperte": "Cosa non si sa ancora", "parere": "Il parere di GERICO", "fonti": "Fonti", "puntate": "Le puntate precedenti",
-           "altre": "Le altre notizie di oggi", "seguito": "La vicenda è andata avanti:", "foto": "Foto", "commons": "da Wikimedia Commons",
+           "altre": "Le altre notizie di oggi", "vicine": "Leggi anche", "seguito": "La vicenda è andata avanti:", "foto": "Foto", "commons": "da Wikimedia Commons",
            "apri": "Apri la storia in GERICO", "apri_s": "con la mappa, i temi da seguire e gli aggiornamenti", "apri_q": "", "byline": BYLINE,
            "piede": '<a href="/">Prima pagina</a><a href="/archivio">Archivio</a><a href="/glossario">Glossario</a><a href="/come-funziona">Come funziona</a>'
                     '<a href="/privacy">Privacy</a><span>Nessun consiglio di investimento</span>' + PIEDE},
     "en": {"dir": "/en/s/", "locale": "en_GB", "home": "/?lang=en", "brand": "GERICO, front page", "sezioni": SEZIONI_EN, "notizie": "News",
            "aperte": "What is not known yet", "parere": "GERICO's view", "fonti": "Sources", "puntate": "Previous instalments",
-           "altre": "Other news today", "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
+           "altre": "Other news today", "vicine": "Related stories", "seguito": "This story has moved on:", "foto": "Photo", "commons": "from Wikimedia Commons",
            "apri": "Read it in GERICO", "apri_s": "with the map, the topics to follow and the updates", "apri_q": "&amp;lang=en",
            "byline": '<p class="byline">Edited by <span class="by">R.P.</span></p>',
            "piede": '<a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a><a href="/glossario?lang=en">Glossary</a><a href="/come-funziona?lang=en">How it works</a>'
@@ -721,9 +781,8 @@ def con_menu(t):
     return re.sub(r'(<div class="wrap top-row"><a class="brand"[^>]*>GERICO</a>)(</div></header>)', lambda m: m.group(1) + menu_statico("en" if en else "it") + m.group(2), t, count=1)
 
 
-def pagina_archivio_en(site, base, v):
-    """/en/archivio: tutte le storie in inglese, dalla più recente. Chi arriva da Google su una storia in inglese trova le
-    altre senza passare dall'italiano"""
+def storie_inglesi(site):
+    """le storie che hanno la pagina in inglese, con il titolo, la descrizione e la data scritti nella pagina, dalla più recente"""
     cartella = os.path.join(site, "en", "s")
     elenco = []
     for f in os.listdir(cartella) if os.path.isdir(cartella) else []:
@@ -737,7 +796,13 @@ def pagina_archivio_en(site, base, v):
         desc = re.search(r'<meta name="description" content="([^"]*)">', t)
         elenco.append({"id": f[:-5], "t": html.unescape(tit.group(1)), "s": html.unescape(desc.group(1)) if desc else "",
                        "d": quando_.group(1) if quando_ else f[:10]})
-    elenco.sort(key=lambda x: (x["d"], x["id"]), reverse=True)
+    return sorted(elenco, key=lambda x: (x["d"], x["id"]), reverse=True)
+
+
+def pagina_archivio_en(site, base, v):
+    """/en/archivio: tutte le storie in inglese, dalla più recente. Chi arriva da Google su una storia in inglese trova le
+    altre senza passare dall'italiano"""
+    elenco = storie_inglesi(site)
     righe = "".join(f'<li><a href="/en/s/{E(x["id"])}"><span class="arch-k">{E(giorno_lungo(giorno_di(x["d"]), "en"))}</span>'
                     f'<span class="arch-t">{E(x["t"])}</span>' + (f'<span class="arch-s">{E(x["s"])}</span>' if x["s"] else "") + "</a></li>"
                     for x in elenco)
@@ -803,7 +868,7 @@ def aggiorna_vecchia(t, x, temi, base):
     return t.replace(m.group(0), f'<script type="application/ld+json">{nuovo}</script>', 1)
 
 
-def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None):
+def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, leggi_anche=None):
     """le pagine delle storie uscite dall'edizione restano, ma la loro foto può essere stata tolta (foto.py tiene solo
     quelle delle storie in corso): via il riquadro della foto e, come immagine dell'anteprima, quella di GERICO.
     Prendono anche la versione del foglio di stile di adesso e il manifest del sito installabile"""
@@ -839,8 +904,12 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None):
             t2 = aggiorna_vecchia(t2, (indice or {}).get(f[:-5]), temi, base)
         else:
             t2 = ripara_descrizione(t2)  # le storie in inglese: metà di quello che Google mostra di GERICO
-            if 'href="/en/archivio"' not in t2:
-                t2 = t2.replace('<a href="/?lang=en">Front page</a>', '<a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a>', 1)
+            t2 = t2.replace('<a href="/archivio">Archive (in Italian)</a>', '<a href="/en/archivio">Archive</a>')
+            if not re.search(r'<p class="foot-line">.*?href="/en/archivio"', t2, re.S):
+                t2 = t2.replace('<p class="foot-line"><a href="/?lang=en">Front page</a>', '<p class="foot-line"><a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a>', 1)
+        if leggi_anche:
+            lingua = "it" if fatte is in_edizione else "en"
+            t2 = con_vicine(t2, leggi_anche(f[:-5], lingua), lingua)
         t2 = con_menu(t2)
         if 'rel="manifest"' not in t2 and "noindex" not in t2:
             t2 = t2.replace('<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">\n',
@@ -961,24 +1030,38 @@ def main(site):
     out_en = os.path.join(site, "en", "s")
     os.makedirs(out_en, exist_ok=True)
     inglesi = {s["id"]: en for s in buone for en in [in_inglese(s, tr)] if en}
-    # una pagina inglese scritta prima resta, anche quando il testo nuovo della storia non è ancora tradotto
-    con_en = set(inglesi) | {f[:-5] for f in os.listdir(out_en) if f.endswith(".html")}
+    # una pagina inglese scritta prima resta, anche quando il testo nuovo della storia non è ancora tradotto: il suo titolo
+    # si legge dalla pagina
+    titoli_en = {x["id"]: x["t"] for x in storie_inglesi(site)} | {sid: " ".join(en["title"].split()) for sid, en in inglesi.items()}
+    con_en = set(titoli_en)
 
     def puntata_en(x):
-        if x["id"] not in con_en:
-            return None
-        t = inglesi[x["id"]]["title"] if x["id"] in inglesi else tr.get(impronta(str(x.get("t") or "")))
-        return (f"/en/s/{x['id']}", " ".join(t.split())) if t else None
+        return (f"/en/s/{x['id']}", titoli_en[x["id"]]) if x["id"] in con_en else None
+
+    trova = vicine(list(per_id.values()))
+
+    def leggi_anche(sid, lingua):
+        """«Leggi anche» per la pagina di sid, senza le puntate della vicenda, che la pagina elenca già"""
+        prima, dopo = puntate(sid, per_id)
+        salta = {x["id"] for x in prima} | ({dopo["id"]} if dopo else set())
+        return [(x, puntata_en(x) if lingua == "en" else (f"/s/{x['id']}", x.get("t") or "")) for x in trova(sid, salta, con_en if lingua == "en" else None)]
+
+    def altre_di(sid, gruppo, elenco):
+        """le altre notizie di oggi: tre se in «Leggi anche» ce ne sono già tre, altrimenti sei"""
+        gia = {sid} | {x["id"] for x, _r in gruppo}
+        return [a for a in elenco if a["id"] not in gia][:3 if len(gruppo) >= 3 else 6]
 
     written = 0
     for s in buone:
-        altre = [a for a in prime if a["id"] != s["id"]][:6]
-        written += scrivi_se_cambia(os.path.join(out, s["id"] + ".html"), pagina(s, base, v, altre, temi_prima, gloss=gloss, og=og.get(s["id"]), indice=per_id,
-                                                                               traduzione=s["id"] in con_en))
+        gruppo = leggi_anche(s["id"], "it")
+        written += scrivi_se_cambia(os.path.join(out, s["id"] + ".html"), pagina(s, base, v, altre_di(s["id"], gruppo, prime), temi_prima, gloss=gloss, og=og.get(s["id"]), indice=per_id,
+                                                                               traduzione=s["id"] in con_en, leggi_anche=gruppo))
+    prime_en = [inglesi[a["id"]] for a in prime if a["id"] in inglesi]
     for sid, en in inglesi.items():
-        altre = [inglesi[a["id"]] for a in prime if a["id"] != sid and a["id"] in inglesi][:6]
-        written += scrivi_se_cambia(os.path.join(out_en, sid + ".html"), pagina(en, base, v, altre, indice=per_id, lingua="en", traduzione=True, puntata=puntata_en))
-    ripara_foto(site, {s["id"] for s in buone}, v, en_fatte=set(inglesi), indice=per_id, temi=temi_prima)
+        gruppo = leggi_anche(sid, "en")
+        written += scrivi_se_cambia(os.path.join(out_en, sid + ".html"), pagina(en, base, v, altre_di(sid, gruppo, prime_en), indice=per_id, lingua="en", traduzione=True,
+                                                                               puntata=puntata_en, leggi_anche=gruppo))
+    ripara_foto(site, {s["id"] for s in buone}, v, en_fatte=set(inglesi), indice=per_id, temi=temi_prima, leggi_anche=leggi_anche)
     indice = aggiorna_archivio(site, buone, ed.get("themes"))
     extra, temi_ora = pagine_archivio(site, base, v, indice)
     extra = list(extra) + [pagina_archivio_en(site, base, v)]

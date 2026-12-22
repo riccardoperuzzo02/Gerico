@@ -172,7 +172,9 @@ def test_pagina_inglese_resta_se_la_traduzione_nuova_manca(sito):
     ed["stories"][0]["article"] = "Un articolo nuovo, non ancora tradotto."
     (sito / "data" / "edition.json").write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
     share_pages.main(str(sito))
-    assert leggi(path) == prima
+    # il testo resta quello di prima; sotto l'articolo cambiano solo le liste (non sono più le notizie «di oggi»)
+    assert leggi(path).split("</article>")[0] == prima.split("</article>")[0]
+    assert "Other news from 7 December" in leggi(path)
     assert 'hreflang="en"' in leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
 
 
@@ -401,3 +403,89 @@ def test_c_e_un_archivio_in_inglese_e_le_storie_inglesi_lo_collegano(sito):
     vecchia.write_text(en.replace('href="/en/archivio">Archive</a>', ""), encoding="utf-8")
     share_pages.main(str(sito))
     assert 'href="/en/archivio"' in leggi(vecchia)
+
+
+# ---------- storie collegate per tema (22 dicembre) ----------
+
+def _archivio_finto():
+    """due vicende vere e ottanta storie che non c'entrano, un terzo con la stessa etichetta larga"""
+    altre = [{"id": f"2026-12-{i % 20 + 1:02d}-riempitivo-{i}", "t": f"Notizia numero {i} senza legami", "sec": "mondo",
+              "d": f"2026-12-{i % 20 + 1:02d}T08:00:00+01:00", "tags": [f"Argomento {i}", "Giustizia" if i % 3 == 0 else "Governo"]} for i in range(80)]
+    garlasco = [{"id": f"2026-12-{g}-it-garlasco-{n}", "t": t, "sec": "italia", "d": f"2026-12-{g}T09:00:00+01:00", "tags": ["Garlasco", "Giustizia"]}
+                for g, n, t in (("05", "uno", "Garlasco: indagato un ufficiale del Ris di Parma"), ("09", "due", "Garlasco: l'Arma rimuove l'ufficiale del Ris"),
+                                ("16", "tre", "Garlasco: indagato il perito del Dna"), ("18", "quattro", "Garlasco: la procura sente il perito"))]
+    return altre + garlasco
+
+
+def test_le_storie_vicine_sono_quelle_della_stessa_vicenda():
+    trova = share_pages.vicine(_archivio_finto())
+    ids = [x["id"] for x in trova("2026-12-16-it-garlasco-tre")]
+    # prima quella uscita negli stessi giorni; chi ha in comune solo l'etichetta larga «Giustizia» resta fuori
+    assert ids == ["2026-12-18-it-garlasco-quattro", "2026-12-09-it-garlasco-due", "2026-12-05-it-garlasco-uno"]
+    # le puntate già elencate nella pagina non si ripetono, e in inglese contano solo le storie tradotte
+    assert [x["id"] for x in trova("2026-12-16-it-garlasco-tre", {"2026-12-18-it-garlasco-quattro"})][0] == "2026-12-09-it-garlasco-due"
+    assert [x["id"] for x in trova("2026-12-16-it-garlasco-tre", (), {"2026-12-05-it-garlasco-uno"})] == ["2026-12-05-it-garlasco-uno"]
+    assert trova("2026-12-01-riempitivo-0") == [] and trova("non-esiste") == []
+
+
+def _con_archivio(sito, vecchie=()):
+    """mette nell'edizione le storie finte (una pagina per ciascuna); «vecchie» restano solo nell'archivio"""
+    f = sito / "data" / "edition.json"
+    ed = json.loads(f.read_text(encoding="utf-8"))
+    voci = _archivio_finto()
+    for i, x in enumerate(voci):
+        if x["id"] not in vecchie:
+            ed["stories"].append(storia(x["id"], x["t"], "Un sommario.", "Un articolo.", tags=x["tags"], section=x["sec"], rank=10 + i,
+                                        firstSeen=x["d"], updated=x["d"]))
+    f.write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
+    (sito / "data" / "archivio.json").write_text(json.dumps({"temi": {}, "storie": [x for x in voci if x["id"] in vecchie]}, ensure_ascii=False), encoding="utf-8")
+
+
+def test_in_fondo_a_una_storia_ci_sono_quelle_vicine(sito):
+    _con_archivio(sito)
+    share_pages.main(str(sito))
+    html = leggi(sito / "s" / "2026-12-16-it-garlasco-tre.html")
+    blocco = html.split('<section class="blk vicine">')[1].split("</section>")[0]
+    assert "Leggi anche" in blocco and blocco.count("<li>") == 3
+    assert blocco.index("garlasco-quattro") < blocco.index("garlasco-due") < blocco.index("garlasco-uno")
+    # le altre notizie di oggi restano, ma tre e non sei, e non ripetono quelle di sopra
+    altre = html.split('<section class="blk altre">')[1].split("</section>")[0]
+    assert altre.count("<li>") == 3 and "garlasco" not in altre
+    # una storia senza legami tiene le sei notizie del giorno
+    sola = leggi(sito / "s" / "2026-12-07-borse-inflazione.html")
+    assert "blk vicine" not in sola and sola.split('<section class="blk altre">')[1].split("</section>")[0].count("<li>") == 6
+
+
+def test_le_pagine_vecchie_prendono_le_storie_vicine_e_non_dicono_oggi(sito):
+    vecchia = "2026-12-05-it-garlasco-uno"
+    _con_archivio(sito, vecchie={vecchia, "2026-12-01-riempitivo-0"})
+    altre = ('<section class="blk altre"><h2 class="blk-h">Le altre notizie di oggi</h2><ol class="altre-l"><li><a href="/s/2026-12-11-uno">Uno</a></li>'
+             '<li><a href="/s/2026-12-10-due">Due</a></li></ol></section>')
+    for sid in (vecchia, "2026-12-01-riempitivo-0"):
+        (sito / "s" / f"{sid}.html").write_text(f"<!doctype html><html><head><title>T</title></head><body><main>\n<article>Testo</article>\n{altre}\n</main></body></html>", encoding="utf-8")
+    share_pages.main(str(sito))
+    html = leggi(sito / "s" / f"{vecchia}.html")
+    assert html.count('<section class="blk vicine">') == 1 and "it-garlasco-due" in html
+    assert "notizie di oggi" not in html and "2026-12-11-uno" not in html
+    # senza storie vicine restano le notizie di allora, con la loro data
+    assert "Le altre notizie dell'11 dicembre" in leggi(sito / "s" / "2026-12-01-riempitivo-0.html")
+    # rifarlo non aggiunge niente
+    share_pages.main(str(sito))
+    assert leggi(sito / "s" / f"{vecchia}.html") == html
+
+
+def test_le_storie_vicine_ci_sono_anche_in_inglese(sito):
+    _con_archivio(sito)
+    f = sito / "data" / "tr" / "en.json"
+    tr = json.loads(f.read_text(encoding="utf-8"))
+    tr.update({impronta("Un sommario."): "A summary.", impronta("Un articolo."): "An article.",
+               impronta("Garlasco: indagato il perito del Dna"): "Garlasco: DNA expert under investigation",
+               impronta("Garlasco: la procura sente il perito"): "Garlasco: prosecutors question the expert"})
+    f.write_text(json.dumps(tr, ensure_ascii=False), encoding="utf-8")
+    share_pages.main(str(sito))
+    html = leggi(sito / "en" / "s" / "2026-12-16-it-garlasco-tre.html")
+    blocco = html.split('<section class="blk vicine">')[1].split("</section>")[0]
+    assert "Related stories" in blocco and 'href="/en/s/2026-12-18-it-garlasco-quattro"' in blocco
+    assert "Garlasco: prosecutors question the expert" in blocco and "garlasco-due" not in blocco
+    # il menu delle pagine inglesi porta all'archivio in inglese
+    assert '<a href="/en/archivio">Archive</a>' in html and "in Italian" not in html

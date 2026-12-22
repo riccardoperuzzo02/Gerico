@@ -16,7 +16,7 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   perso un'attribuzione, scrivilo a Riccardo con due esempi. Togli questa voce quando è a posto.
 - **Meno storie e più forti, dal 22 dicembre.** Fino al 21 dicembre uscivano in media 18 storie al giorno: 10 della
   redazione principale e 8 dei paesi. Dal giro delle 13:18 del 22 dicembre sono al massimo 5 nuove alle 7:18, 2 alle 13:18 e
-  2 per paese; una storia della redazione principale ha 3 testate, o 2 e la fonte primaria. Il taglio cade sulle notizie di
+  2 per paese. Per una storia bastano 2 o 3 fonti (deciso da Riccardo il 22 dicembre). Il taglio cade sulle notizie di
   mondo, mercati e tecnologia perché tra il 1° e il 14 dicembre 86 di quelle storie hanno portato 1 clic da Google, le 98 dei
   paesi 21. A ogni giro confronta con quel periodo la quota di storie viste su Google nei primi 3 giorni (solo giorni con
   dati completi) e i clic per storia. Se dopo tre settimane la quota non è salita, il numero di storie non era il problema:
@@ -30,9 +30,9 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
 - **Iscritti alla mail.** Dal 22 dicembre il riquadro è sotto ogni storia, nei temi e nell'archivio, in due lingue. I numeri li
   vede solo Riccardo nel gestionale. Oltre circa 560 iscritti il piano gratuito di Resend non basta più.
 - **Giro delle 13:18, dal 22 dicembre.** La prima volta con le regole nuove ha letto 9 articoli e non ha scritto storie nuove. Ora,
-  prima di lasciare nelle brevi una notizia della mattina, cerca altre fonti per le due candidate più forti. Conta le storie nate
-  a metà giornata: se in una settimana sono meno di 3, a quell'ora la regola delle 3 testate è troppo stretta. Scrivilo a
-  Riccardo con gli esempi.
+  prima di lasciare nelle brevi una notizia della mattina, cerca altre fonti per le due candidate più forti. Bastano 2 fonti. Conta
+  le storie nate a metà giornata: se in una settimana sono meno di 3, il problema non erano le fonti. Scrivilo a Riccardo
+  con gli esempi.
 - **Link girati e altra lingua, dal 22 dicembre.** Sotto ogni storia ci sono i link per girarla e quello per leggerla nell'altra
   lingua. Chi apre un link girato si vede solo nel gestionale («Link girato da un lettore»). Su Google confronta le impressioni
   delle pagine inglesi prima e dopo: ora ognuna ha un link dalla sua pagina italiana.

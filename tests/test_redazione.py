@@ -151,16 +151,17 @@ def test_i_temi_hanno_un_nome_solo(tmp_path, monkeypatch):
     assert any("«Migranti»" in x and "«Immigrazione»" in x for x in p)
 
 
-def test_una_storia_nuova_ha_abbastanza_fonti(tmp_path, monkeypatch):
+def test_una_storia_nuova_ha_almeno_due_fonti(tmp_path, monkeypatch):
+    # due o tre fonti bastano (deciso da Riccardo il 22 dicembre)
     def fonti(*tipi):
         return [{"name": f"Fonte {i}", "kind": k, "url": f"https://www.esempio.it/{i}/articolo-1.html"} for i, k in enumerate(tipi)]
     nuova, vecchia = "2027-01-10T08:00:00+01:00", "2026-12-20T08:00:00+01:00"
-    casi = [("mondo", {"firstSeen": nuova, "sources": fonti("stampa", "agenzia")}, True),
-            ("mondo", {"firstSeen": nuova, "sources": fonti("stampa", "agenzia", "emittente")}, False),
+    casi = [("mondo", {"firstSeen": nuova, "sources": fonti("stampa", "agenzia")}, False),
+            ("mondo", {"firstSeen": nuova, "sources": fonti("stampa")}, True),
             ("mondo", {"firstSeen": nuova, "sources": fonti("stampa", "istituzione")}, False),
             ("mondo", {"firstSeen": nuova, "scope": "paese", "country": "FR", "sources": fonti("stampa", "emittente")}, False),
             ("mondo", {"firstSeen": nuova, "scope": "paese", "country": "FR", "sources": fonti("stampa")}, True),
-            ("mondo", {"firstSeen": vecchia, "sources": fonti("stampa", "agenzia")}, False)]
+            ("mondo", {"firstSeen": vecchia, "sources": fonti("stampa")}, False)]
     p = _edizione(tmp_path / "a", monkeypatch, [(sez, 0, extra) for sez, extra, _x in casi])
     for i, (_sez, _extra, segnalata) in enumerate(casi):
         assert any(x.startswith(f"stories/s{i}: ") and "fonti indipendenti" in x for x in p) == segnalata, i

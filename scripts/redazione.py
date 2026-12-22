@@ -551,11 +551,9 @@ def cmd_controlla(db=DB, quiet=False):
             names.append(name.lower())
             if not re.match(r"^https?://", url) or front_page(url):
                 problems.append(f"{where}: la fonte «{name}» non ha l'indirizzo di un articolo ({url or 'vuoto'})")
-        # una pagina solo per la notizia che la regge: tre fonti, o due se una è quella primaria; per i paesi ne bastano due
-        servono = 2 if s.get("scope") == "paese" or any(str(x.get("kind") or "").strip().lower() == "istituzione" for x in s.get("sources") or []) else 3
-        if nuova and len(set(names)) < servono:
-            problems.append(f"{where}: {len(set(names))} fonti indipendenti (ne servono {servono}" + (", oppure 2 se una è la fonte primaria, con kind «istituzione»" if servono == 3 else "") +
-                            "): cercane un'altra, o la notizia diventa una breve")
+        # due o tre fonti bastano; con una sola la notizia resta una breve
+        if nuova and len(set(names)) < 2:
+            problems.append(f"{where}: {len(set(names))} fonti indipendenti (ne servono 2): cercane un'altra, o la notizia diventa una breve")
         hist = s.get("history") or []
         if len(hist) > 10:
             problems.append(f"{where}: history ha {len(hist)} voci (al massimo 10)")

@@ -52,7 +52,7 @@ def browser():
         b.close()
 
 
-def pagina(browser, base, dentro=False):
+def pagina(browser, base, dentro=False, mail=False):
     """una pagina con le API finte: chiamate registra in pg.chiamate [(via, corpo)]"""
     ctx = browser.new_context(viewport={"width": 1280, "height": 900})
     pg = ctx.new_page()
@@ -71,8 +71,12 @@ def pagina(browser, base, dentro=False):
         corpo = json.loads(req.post_data) if req.post_data else None
         pg.chiamate.append((via, corpo))
         if via == "io":
-            return route.fulfill(json={"attivo": True, "utente": UTENTE if dentro else None})
-        if via == "passkey/opzioni":
+            return route.fulfill(json={"attivo": True, "utente": UTENTE if dentro else None, "mail": mail})
+        if via == "registra/verifica":
+            return route.fulfill(json={"utente": dict(UTENTE, nome="Gaia", admin=False)})
+        if via == "mail/iscrivi":
+            return route.fulfill(json={"fatto": True})
+        if via in ("passkey/opzioni", "registra/opzioni"):
             return route.fulfill(json={"sfida": "s" * 22, "publicKey": {
                 "challenge": "Y2hhbGxlbmdlLWRpLXByb3ZhLWRpLXRyZW50YWR1ZQ", "rp": {"name": "GERICO", "id": "localhost"},
                 "user": {"id": "dXRlbnRlLWRpLXByb3Zh", "name": "Riccardo", "displayName": "Riccardo"},
@@ -179,3 +183,33 @@ def test_entra_con_un_codice_c_e_anche_senza_passkey(browser, base):
     apri_menu(pg)
     expect(pg.get_by_role("button", name="Entra con un codice")).to_be_visible()
     ctx.close()
+
+
+def test_chi_crea_l_account_puo_chiedere_anche_la_mail_della_domenica(browser, base):
+    """la casella c'è solo se la mail parte davvero, non è spuntata, e senza di lei l'email dell'account non serve a scrivere"""
+    for mail, spunta, email in ((True, True, "gaia@example.com"), (True, False, "gaia@example.com"), (False, False, "")):
+        ctx, pg = pagina(browser, base, mail=mail)
+        pg.goto(base + "/index.html")
+        pg.wait_for_function("() => sessionStorage.getItem('gerico.mail') === " + ("'1'" if mail else "'0'") + " || !" + str(mail).lower(), timeout=8000)
+        apri_menu(pg)
+        pg.get_by_role("button", name="Crea l'account").first.click()
+        foglio = pg.locator("#conto-d")
+        casella = foglio.get_by_label(re.compile("mail della domenica"))
+        expect(casella).to_have_count(1 if mail else 0)
+        foglio.locator("input[name=nome]").fill("Gaia")
+        if mail:
+            expect(casella).not_to_be_checked()
+        if spunta:
+            casella.check()
+            foglio.get_by_role("button", name="Crea l'account con una passkey").click()
+            expect(foglio.locator(".conto-err")).to_contain_text("email")
+        foglio.locator("input[name=email]").fill(email)
+        foglio.get_by_role("button", name="Crea l'account con una passkey").click()
+        for _ in range(60):
+            if any(v == "registra/verifica" for v, _c in pg.chiamate):
+                break
+            pg.wait_for_timeout(100)
+        pg.wait_for_timeout(400)
+        inviate = [c for v, c in pg.chiamate if v == "mail/iscrivi"]
+        assert inviate == ([{"email": email, "l": "it", "da": "account"}] if spunta else []), (mail, spunta)
+        ctx.close()

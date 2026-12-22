@@ -2833,7 +2833,8 @@
     };
 
     // ---------- passkey ----------
-    const iscriviti = async (nome, email) => {
+    // mail: chi crea l'account ha spuntato anche la mail della domenica (arriva comunque la richiesta di conferma)
+    const iscriviti = async (nome, email, mail) => {
       const o = await api("registra/opzioni", { nome, email });
       const pk = o.publicKey;
       const cred = await navigator.credentials.create({ publicKey: Object.assign({}, pk, { challenge: da64u(pk.challenge), user: Object.assign({}, pk.user, { id: da64u(pk.user.id) }) }) });
@@ -2843,7 +2844,27 @@
         credenziale: { id: cred.id, rawId: b64u(cred.rawId), type: cred.type, response: { clientDataJSON: b64u(r.clientDataJSON), attestationObject: b64u(r.attestationObject), transports: r.getTransports ? r.getTransports() : [] } }
       });
       entrato(d.utente);
+      if (mail && email) {
+        api("mail/iscrivi", { email, l: G.en ? "en" : "it", da: "account" }).then(() => {
+          G.ls.set("gerico.mailFatta", true);
+          G.toast(L("Controlla la posta: ti abbiamo scritto per confermare la mail della domenica.", "Check your inbox: we've sent you a link to confirm the Sunday email."));
+        }, () => { /* l'account c'è comunque: la mail si può chiedere da ogni storia */ });
+      }
       return d.utente;
+    };
+    // la mail della domenica parte davvero (lo dice /api/io) e da qui non l'ha ancora chiesta nessuno
+    const mailAttiva = () => { try { return sessionStorage.getItem("gerico.mail") === "1" && !G.ls.get("gerico.mailFatta", false); } catch (e) { return false; } };
+    const spuntaMail = () => (mailAttiva() ? '<label class="conto-spunta"><input name="mail" type="checkbox"><span>' +
+      L("Mandami anche la mail della domenica, con le storie più lette della settimana", "Also send me the Sunday email, with the most read stories of the week") + "</span></label>" : "");
+    // i campi di un modulo dell'account, controllati: null se qualcosa manca (e il modulo dice cosa)
+    const campi = (form, err) => {
+      const nome = form.nome.value.trim(), email = form.email.value.trim(), mail = !!(form.mail && form.mail.checked);
+      const no = (campo, testo) => { err.textContent = testo; campo.focus(); return null; };
+      err.textContent = "";
+      if (!nome) return no(form.nome, spiega(new Error("nome")));
+      if (email && !form.email.checkValidity()) return no(form.email, spiega(new Error("email")));
+      if (mail && !email) return no(form.email, L("Per la mail della domenica serve l'email.", "The Sunday email needs your email address."));
+      return [nome, email, mail];
     };
     const accedi = async () => {
       const o = await api("accedi/opzioni", {});
@@ -2994,7 +3015,8 @@
         '<form class="conto-form" novalidate>' +
         '<label class="conto-campo"><span>' + L("Il nome da mostrare", "Display name") + '</span><input name="nome" required maxlength="40" autocomplete="nickname" autocapitalize="words" spellcheck="false"></label>' +
         '<label class="conto-campo"><span>' + L("Email", "Email") + " <small>" + L("(facoltativa)", "(optional)") + '</small></span><input name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" spellcheck="false"></label>' +
-        '<p class="conto-nota">' + L("L'email la vede solo Riccardo, che cura GERICO, per sapere chi è iscritto. Non la usiamo per scriverti.", "Only Riccardo, who edits GERICO, sees the email, to know who has signed up. We don't use it to write to you.") + "</p>" +
+        '<p class="conto-nota">' + L("L'email la vede solo Riccardo, che cura GERICO, per sapere chi è iscritto. Non la usiamo per scriverti", "Only Riccardo, who edits GERICO, sees the email, to know who has signed up. We don't use it to write to you") +
+        (mailAttiva() ? L(", a meno che tu non chieda la mail della domenica.", ", unless you ask for the Sunday email.") : ".") + "</p>" + spuntaMail() +
         '<button type="submit" class="conto-b primario">' + L("Crea l'account con una passkey", "Create the account with a passkey") + "</button>" +
         '<p class="conto-err" role="alert"></p></form>' +
         '<p class="conto-nota">' + L("Si entra con Face ID, Touch ID, l'impronta o il codice del telefono: nessuna password. ", "You sign in with Face ID, Touch ID, your fingerprint or your phone's passcode: no password. ") +
@@ -3016,13 +3038,11 @@
       };
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
-        const nome = form.nome.value.trim(), email = form.email.value.trim();
-        err.textContent = "";
-        if (!nome) { err.textContent = spiega(new Error("nome")); form.nome.focus(); return; }
-        if (email && !form.email.checkValidity()) { err.textContent = spiega(new Error("email")); form.email.focus(); return; }
+        const x = campi(form, err);
+        if (!x) return;
         const b = form.querySelector("[type=submit]");
         b.disabled = true;
-        try { fatto(await iscriviti(nome, email)); }
+        try { fatto(await iscriviti(...x)); }
         catch (x) { if (err.isConnected) err.textContent = spiega(x); }
         finally { if (b.isConnected) b.disabled = false; }
       });
@@ -3320,7 +3340,7 @@
     };
 
     return {
-      api, spiega, accedi, iscriviti, esci, cancella, apri, menu, pagina, mail, foglio, passkeyOk,
+      api, spiega, accedi, iscriviti, campi, spuntaMail, esci, cancella, apri, menu, pagina, mail, foglio, passkeyOk,
       entrato: () => !!G.ls.get(K, null),
       rimandata: () => { const p = G.ls.get(PROP, {}) || {}; G.ls.set(PROP, { ultima: Date.now(), no: (p.no || 0) + 1 }); },
       io: chiedi,
@@ -3386,9 +3406,10 @@
         for (const w of ws) {
           const a = dentro(r.t, w), b = dentro(r.g, w), c = dentro(r.s, w);
           if (!a && !b && !c) return;
-          p += a * 5 + b * 3 + c;
+          p += a * 5 + b * 3 + (a ? 0 : c); // il sommario conta solo quando la parola non è già nel titolo
         }
-        storie.push({ r, p });
+        // è un sito di notizie: a parità di parole trovate viene prima la storia più recente (fino a 6 punti, che calano in un mese)
+        storie.push({ r, p: p + 6 * Math.max(0, 1 - G.hoursAgo(r.x.d) / 720) });
       });
       storie.sort((m, n) => n.p - m.p || String(n.r.x.d || "").localeCompare(String(m.r.x.d || "")));
       const voci = ix.voci.filter((v) => ws.every((w) => dentro(v.n, w) === 2)).slice(0, 2);
@@ -3677,7 +3698,7 @@
     const account = () => '<form class="conto-form pc-form" novalidate>' +
       '<label class="conto-campo"><span>' + L("Il nome da mostrare", "Display name") + '</span><input name="nome" required maxlength="40" autocomplete="nickname" autocapitalize="words" spellcheck="false"></label>' +
       '<label class="conto-campo"><span>' + L("Email", "Email") + " <small>" + L("(facoltativa)", "(optional)") + '</small></span><input name="email" type="email" maxlength="160" autocomplete="email" inputmode="email" spellcheck="false"></label>' +
-      '<button type="submit" class="conto-b primario">' + L("Crea l'account con una passkey", "Create the account with a passkey") + "</button>" +
+      C.spuntaMail() + '<button type="submit" class="conto-b primario">' + L("Crea l'account con una passkey", "Create the account with a passkey") + "</button>" +
       '<button type="button" class="conto-b" data-pc="accedi">' + L("Ho già un account", "I already have an account") + "</button>" +
       '<p class="conto-err" role="alert"></p>' +
       '<p class="conto-nota">' + L("Si entra con Face ID, Touch ID, l'impronta o il codice del telefono: nessuna password. L'email la vede solo Riccardo, che cura GERICO. ", "You sign in with Face ID, Touch ID, your fingerprint or your phone's passcode: no password. Only Riccardo, who edits GERICO, sees the email. ") +
@@ -3800,13 +3821,11 @@
       const form = e.target.closest(".pc-form");
       if (!form) return;
       e.preventDefault();
-      const st = stato, err = form.querySelector(".conto-err"), nome = form.nome.value.trim(), email = form.email.value.trim();
-      err.textContent = "";
-      if (!nome) { err.textContent = C.spiega(new Error("nome")); form.nome.focus(); return; }
-      if (email && !form.email.checkValidity()) { err.textContent = C.spiega(new Error("email")); form.email.focus(); return; }
+      const st = stato, err = form.querySelector(".conto-err"), x = C.campi(form, err);
+      if (!x) return;
       const b = form.querySelector("[type=submit]");
       b.disabled = true;
-      try { await C.iscriviti(nome, email); if (stato === st) vai("fine", "avanti"); }
+      try { await C.iscriviti(...x); if (stato === st) vai("fine", "avanti"); }
       catch (x) { if (err.isConnected) err.textContent = C.spiega(x); }
       finally { if (b.isConnected) b.disabled = false; }
     };

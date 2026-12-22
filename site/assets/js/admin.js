@@ -388,7 +388,7 @@ G.page("admin", async function (P) {
   };
 
   // la mail della domenica: quanti la ricevono, da che pagina si iscrivono, cosa è partito
-  const DA_MAIL = { storia: L("Sotto una storia", "Below a story"), prima: L("Prima pagina", "Front page"), tema: L("Pagina di un tema", "Topic page"), archivio: L("Archivio", "Archive"), pensiero: L("Il pensiero del giorno", "Today's opinion"), "": L("Prima del 22 dicembre", "Before 22 December") };
+  const DA_MAIL = { storia: L("Sotto una storia", "Below a story"), prima: L("Prima pagina", "Front page"), tema: L("Pagina di un tema", "Topic page"), archivio: L("Archivio", "Archive"), pensiero: L("Il pensiero del giorno", "Today's opinion"), account: L("Creando l'account", "Creating an account"), "": L("Prima del 22 dicembre", "Before 22 December") };
   const mailDom = (m) => {
     if (!m) return "";
     const giorni = Math.ceil(m.attivi / m.alGiorno);

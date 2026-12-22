@@ -230,6 +230,25 @@ def test_cerca_accanto_a_tutte_e_nell_archivio(browser, base):
     ctx.close()
 
 
+def test_la_ricerca_mette_prima_le_storie_recenti(browser, base):
+    """cercando «ucraina» le storie di novembre stavano sopra quella di ieri, solo perché avevano la parola anche nel sommario"""
+    ctx = browser.new_context(viewport={"width": 390, "height": 800})
+    pg = ctx.new_page()
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.goto(base + "/index.html")
+    pg.wait_for_function("() => window.G && G.cerca && G.cerca.trova", timeout=8000)
+    ordine = pg.evaluate("""() => {
+      const giorni = (n) => new Date(Date.now() - n * 864e5).toISOString();
+      const v = (id, n, t, g, s) => ({ x: { id, d: giorni(n), t }, t, g, s });
+      const ix = { voci: [], storie: [v("novembre", 40, "ucraina: attacco su kiev", "ucraina", "in ucraina otto morti"), v("ieri", 1, "ucraina: fermo il ponte di crimea", "ucraina", "il traffico e sospeso"),
+        v("citata", 0, "ue: vertice sul bilancio", "unione europea", "si parla anche di ucraina"), v("settimana", 7, "ucraina: tregua per le feste", "ucraina", "l'ucraina accetta")] };
+      return [G.cerca.trova(ix, "ucraina").storie.map((x) => x.r.x.id), G.cerca.trova(ix, "ucraina kiev").storie.map((x) => x.r.x.id)];
+    }""")
+    assert ordine[0] == ["ieri", "settimana", "novembre", "citata"]
+    assert ordine[1] == ["novembre"]
+    ctx.close()
+
+
 def _contrasto(a, b):
     def lum(c):
         v = [int(x) / 255 for x in re.findall(r"\d+", c)[:3]]

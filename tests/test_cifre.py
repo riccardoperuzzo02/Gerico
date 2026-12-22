@@ -21,7 +21,12 @@ from traduci import cifra_inglese  # noqa: E402
     ("14 milioni", "14 million"), ("4,2 mln", "4.2 million"), ("50 miliardi", "50 billion"), ("130mila", "130,000"), ("500 mila", "500,000"),
     ("13 anni", "13 years"), ("1 mese", "1 month"), ("oltre 12 ore", "over 12 hours"), ("Più di 1.000", "Over 1,000"), ("146 sì", "146 yes"), ("54 voti", "54 votes"),
     ("23 dic", "23 Dec"), ("8 dicembre", "8 December"), ("17-18 dic", "17-18 Dec"), ("17 e 18", "17 and 18"), ("260 a 175", "260 to 175"), ("11 su 21", "11 out of 21"),
-    ("0,25 punti", "0.25 points"), ("7.000 t", "7,000 t"), ("22°", "22°"), ("6 morti", "6 dead"), ("3 navi", "3 ships")])
+    ("0,25 punti", "0.25 points"), ("7.000 t", "7,000 t"), ("22°", "22°"), ("6 morti", "6 dead"), ("3 navi", "3 ships"),
+    # la virgola davanti a «mila»: usciva «23.8,000»
+    ("23,8 mila", "23,800"), ("2,5 mila", "2,500"), ("1,25 mila", "1,250"), ("30 mila euro", "€30,000"),
+    ("100 milioni di euro", "€100m"), ("1,5 miliardi di dollari", "$1.5bn"), ("12 mld di $", "$12bn"), ("15 mln di sterline", "£15m"),
+    ("Gennaio", "January"), ("Metà gennaio", "Mid-January"), ("metà dicembre", "mid-December"), ("Un no", "One no"), ("almeno 40", "at least 40"), ("Quasi 200", "Almost 200"),
+    ("fino a 5 anni", "up to 5 years"), ("meno di 10", "under 10")])
 def test_un_numero_all_italiana_diventa_inglese(it, en):
     assert cifra_inglese(it) == en
 

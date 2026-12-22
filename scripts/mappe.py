@@ -390,8 +390,9 @@ def disegna(sigle, city=None):
         if k and k not in chiavi:
             chiavi.append(k)
     eu = len(chiavi) > 10
-    primi = set(chiavi[:1]) if not eu else set(chiavi)
-    altri = set(chiavi[1:]) - primi
+    # elenchi e non insiemi: l'ordine di un insieme cambia a ogni esecuzione, e con lui il disegno e l'indirizzo della mappa
+    primi = chiavi if eu else chiavi[:1]
+    altri = [k for k in chiavi if k not in primi]
     punto = None
     if city and chiavi and isinstance(city.get("lat"), (int, float)) and isinstance(city.get("lon"), (int, float)):
         pt = (float(city["lon"]), float(city["lat"]))

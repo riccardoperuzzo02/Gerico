@@ -467,6 +467,15 @@ def correzioni():
         return []
 
 
+def cambia(t, vecchio, nuovo, gia=()):
+    """vecchio → nuovo, ma non dove nuovo c'è già (gia: gli altri modi in cui è scritto): le correzioni si rifanno a ogni
+    pubblicazione, e una che aggiunge parole («Rossi» → «Mario Rossi») le aggiungerebbe ogni volta"""
+    fatti = sorted({x for x in (nuovo, *gia) if vecchio in x}, key=len, reverse=True)
+    if not fatti:
+        return t.replace(vecchio, nuovo)
+    return re.sub("(" + "|".join(map(re.escape, fatti)) + ")|" + re.escape(vecchio), lambda m: m.group(1) or nuovo, t)
+
+
 def correggi(t, sid, lingua, elenco):
     """una pagina già scritta, con le correzioni della sua storia. I titoli si correggono anche dove un'altra pagina li cita"""
     k = "_en" if lingua == "en" else ""
@@ -474,8 +483,9 @@ def correggi(t, sid, lingua, elenco):
         coppie = ([c["titolo" + k]] if c.get("titolo" + k) else []) + (list(c.get("testo" + k) or []) if c["id"] == sid else [])
         for vecchio, nuovo in coppie:
             # nel testo, nei titoli, negli attributi (con le virgolette protette) e nei dati per i motori di ricerca
-            for forma in (lambda x: E(x), titolo_intero, lambda x: E(x, quote=False), lambda x: json.dumps(x, ensure_ascii=False)[1:-1].replace("</", "<\\/")):
-                t = t.replace(forma(vecchio), forma(nuovo))
+            forme = (lambda x: E(x), titolo_intero, lambda x: E(x, quote=False), lambda x: json.dumps(x, ensure_ascii=False)[1:-1].replace("</", "<\\/"))
+            for forma in forme:
+                t = cambia(t, forma(vecchio), forma(nuovo), [f(nuovo) for f in forme])
         nota = nota_correzione(str(c.get("giorno") or ""), c.get("nota" + k), lingua) if c["id"] == sid else ""
         if nota and nota not in t:
             t = re.sub(r'(<div class="s-testo">.*?</div>\n?)', lambda m: m.group(1) + nota + "\n", t, count=1, flags=re.S)
@@ -500,7 +510,7 @@ def leggi_indice(site, corretto=True):
             c = per_id.get(x.get("id")) or {}
             for k in ("t", "s"):
                 for vecchio, nuovo in ([c["titolo"]] if c.get("titolo") else []) + list(c.get("testo") or []):
-                    x[k] = str(x.get(k) or "").replace(vecchio, nuovo)
+                    x[k] = cambia(str(x.get(k) or ""), vecchio, nuovo)
                 x[k] = senza_puntini(grafie(str(x.get(k) or "")))
     return indice
 

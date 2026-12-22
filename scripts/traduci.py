@@ -96,20 +96,28 @@ PAROLE_CIFRE = {
     "arresti": "arrests", "persone": "people", "paesi": "countries", "nave": "ship", "navi": "ships", "droni": "drones", "missili": "missiles", "voto": "vote", "voti": "votes",
     "seggio": "seat", "seggi": "seats", "punto": "point", "punti": "points", "filiali": "branches", "entità": "entities", "avamposti": "outposts", "reattori": "reactors",
     "ricorsi": "appeals", "volte": "times", "gradi": "degrees", "sì": "yes", "e": "and", "a": "to", "su": "out of", "oltre": "over", "circa": "about", "pb": "bp",
-    "milioni": "million", "mln": "million", "miliardi": "billion", "mld": "billion",
+    "milioni": "million", "mln": "million", "miliardi": "billion", "mld": "billion", "un": "one", "uno": "one", "una": "one", "almeno": "at least", "quasi": "almost",
+    "più di": "over", "meno di": "under", "fino a": "up to",
 } | dict(zip(MESI, MONTHS)) | {m[:3]: e[:3] for m, e in zip(MESI, MONTHS)}
 
 
 def cifra_inglese(v):
     """il numero in grande di una storia come si scrive in inglese: «-2,9%» «-2.9%», «1,1 mld A$» «A$1.1bn», «13 anni» «13 years»"""
-    v = re.sub(r"\d[\d.,]*\d", lambda m: m.group(0).translate(str.maketrans(".,", ",.")), str(v or "").strip())
+    v = re.sub(r"(\d),(\d{1,3}) ?mila\b", lambda m: f"{m.group(1)}.{m.group(2):0<3}", str(v or "").strip())  # «23,8 mila» è 23.800
+    v = re.sub(r"\d[\d.,]*\d", lambda m: m.group(0).translate(str.maketrans(".,", ",.")), v)
     v = re.sub(r"(\d) ?mila\b", r"\1,000", v)
-    m = re.fullmatch(r"([+-]?)([\d.,]+(?:-[\d.,]+)?) ?(mln|milioni|mld|miliardi)? ?(€|euro|A\$|\$|£)", v)
+    m = re.fullmatch(r"([+-]?)([\d.,]+(?:-[\d.,]+)?) ?(mln|milioni|mld|miliardi)?(?: di)? ?(€|euro|A\$|\$|dollari|£|sterline)", v)
     if m:
         segno, n, quanti, valuta = m.groups()
-        return segno + ("€" if valuta == "euro" else valuta) + n + {"mln": "m", "milioni": "m", "mld": "bn", "miliardi": "bn"}.get(quanti, "")
-    v = re.sub(r"\b[Pp]iù di\b", lambda m: "Over" if m.group(0)[0] == "P" else "over", v)
-    return re.sub(r"[A-Za-zà-ú]+", lambda m: PAROLE_CIFRE.get(m.group(0), m.group(0)), v)
+        return segno + {"euro": "€", "dollari": "$", "sterline": "£"}.get(valuta, valuta) + n + {"mln": "m", "milioni": "m", "mld": "bn", "miliardi": "bn"}.get(quanti, "")
+    v = re.sub(r"\b([Mm])età (?=" + "|".join(MESI) + ")", r"\1id-", v)
+
+    def parola(m):
+        en = PAROLE_CIFRE.get(m.group(0).lower())
+        if not en or m.group(0) in "AE":  # «Serie A» resta com'è
+            return m.group(0)
+        return en[0].upper() + en[1:] if m.group(0)[0].isupper() else en
+    return re.sub(r"(?i:più di|meno di|fino a)\b|[A-Za-zà-ú]+", parola, v)
 
 
 def testi(dato, campi):

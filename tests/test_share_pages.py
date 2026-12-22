@@ -742,6 +742,24 @@ def test_un_titolo_con_il_trattino_si_corregge_anche_in_testa_alla_pagina():
     assert share_pages.correggi("<h1>" + share_pages.titolo_intero(c[0]["titolo"][0]) + "</h1>", "x", "it", c) == "<h1>" + share_pages.titolo_intero(c[0]["titolo"][1]) + "</h1>"
 
 
+def test_una_correzione_che_aggiunge_parole_si_applica_una_volta_sola(tmp_path, monkeypatch):
+    """la correzione si rifà a ogni pubblicazione: «Rossi» → «Mario Rossi» diventava «Mario Mario Mario Rossi»"""
+    c = [{"id": "x", "giorno": "2026-12-22", "titolo": ["Rossi parla", "Rossi parla a Roma"], "testo": [["Rossi ha", "Mario Rossi ha"], [" nella notte", ""]]}]
+    t = '<h1>Rossi parla</h1><div class="s-testo"><p>Ieri Rossi ha parlato nella notte.</p></div>'
+    for _giro in range(3):
+        t = share_pages.correggi(t, "x", "it", c)
+        assert t == '<h1>Rossi parla a Roma</h1><div class="s-testo"><p>Ieri Mario Rossi ha parlato.</p></div>'
+    # il titolo nuovo si scrive in più modi («19&nbsp;marzo» in testa alla pagina, «19 marzo» nei dati): anche così una volta sola
+    d = [{"id": "x", "titolo": ["Rossi parla", "Rossi parla a Mar-a-Lago il 19 marzo"]}]
+    t = share_pages.correggi("<title>Rossi parla</title>", "x", "it", d)
+    assert t.count("marzo") == 1 and share_pages.correggi(t, "x", "it", d) == t
+    monkeypatch.setattr(share_pages, "correzioni", lambda: c)
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "archivio.json").write_text(json.dumps({"temi": {}, "storie": [{"id": "x", "t": "Rossi parla a Roma", "s": "Ieri Mario Rossi ha parlato."}]}), encoding="utf-8")
+    x = share_pages.leggi_indice(str(tmp_path))["storie"][0]
+    assert (x["t"], x["s"]) == ("Rossi parla a Roma", "Ieri Mario Rossi ha parlato.")
+
+
 def test_una_grafia_sola_per_nome_senza_toccare_indirizzi_e_testate():
     g = share_pages.grafie
     assert g('<p>Droni su Kyiv, dicono gli houthi a Hodeidah.</p>') == '<p>Droni su Kiev, dicono gli Houthi a Hodeida.</p>'
@@ -756,7 +774,7 @@ def test_il_file_delle_correzioni_del_sito_e_in_ordine():
         assert (radice / "site" / "s" / (c["id"] + ".html")).exists(), c["id"]
         assert re.match(r"^\d{4}-\d{2}-\d{2}$", c["giorno"])
         coppie = c.get("testo", []) + c.get("testo_en", []) + [c[k] for k in ("titolo", "titolo_en") if k in c]
-        assert coppie and all(len(p) == 2 and p[0] and p[0] != p[1] and p[0] not in p[1] for p in coppie), c["id"]
+        assert coppie and all(len(p) == 2 and p[0] and p[0] != p[1] for p in coppie), c["id"]
         assert all(len(c[k][0]) > 25 for k in ("titolo", "titolo_en") if k in c), "un titolo si cambia in tutte le pagine: intero"
         assert set(c) <= {"id", "giorno", "titolo", "titolo_en", "testo", "testo_en", "nota", "nota_en"}
         assert bool(c.get("nota")) == bool(c.get("nota_en")) or not (radice / "site" / "en" / "s" / (c["id"] + ".html")).exists()

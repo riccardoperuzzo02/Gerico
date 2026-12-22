@@ -340,6 +340,22 @@ def test_mail_della_domenica_email_sbagliata(browser, base):
     pg.close()
 
 
+@pytest.mark.parametrize("lingua, scritto", [("it", "220 mln €"), ("en", "€220m")])
+def test_il_numero_in_grande_nella_lingua_di_chi_legge(browser, base, lingua, scritto):
+    ed = json.loads((SITO / "data" / "edition.json").read_text(encoding="utf-8"))
+    s = sorted(ed["stories"], key=lambda x: x["rank"])[1]
+    s.update(section="economia", photo=None, figure={"value": "220 mln €", "label": "il valore dell'offerta", "en": "€220m"})
+    pg = browser.new_page(viewport={"width": 390, "height": 800})
+    pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+    pg.route("**/data/edition.json*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(ed)))
+    pg.goto(base + "/index.html?lang=" + lingua)
+    n = pg.locator(".item .cf-v").first
+    expect(n).to_have_text(scritto)
+    # nella miniatura il numero sta tutto dentro il riquadro
+    assert n.evaluate("e => { const r = document.createRange(); r.selectNodeContents(e); return e.closest('figure').getBoundingClientRect().width - r.getBoundingClientRect().width; }") >= 10
+    pg.close()
+
+
 @pytest.mark.parametrize("lingua", ["it", "en"])
 def test_l_ora_delle_brevi_sta_su_una_riga(browser, base, lingua):
     from datetime import datetime, timedelta

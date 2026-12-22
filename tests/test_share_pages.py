@@ -739,6 +739,23 @@ def test_il_file_delle_correzioni_del_sito_e_in_ordine():
         assert bool(c.get("nota")) == bool(c.get("nota_en")) or not (radice / "site" / "en" / "s" / (c["id"] + ".html")).exists()
 
 
+def test_il_numero_in_grande_e_all_inglese_solo_nelle_pagine_inglesi(sito):
+    ed = json.loads(leggi(sito / "data" / "edition.json"))
+    ed["stories"][1]["figure"] = {"value": "-2,9%", "label": "il calo delle Borse"}
+    (sito / "data" / "edition.json").write_text(json.dumps(ed), encoding="utf-8")
+    f = sito / "data" / "tr" / "en.json"
+    f.write_text(json.dumps(json.loads(leggi(f)) | {impronta("il calo delle Borse"): "the fall in stocks"}), encoding="utf-8")
+    # una pagina inglese di un giro passato, con il numero all'italiana
+    (sito / "en" / "s").mkdir(parents=True)
+    vecchia = sito / "en" / "s" / "2026-12-01-vecchia.html"
+    vecchia.write_text('<!doctype html><html lang="en"><head><title>T</title></head><body><main>\n<article><b class="cf-v lungo">1,1 mld A$</b></article>\n</main></body></html>', encoding="utf-8")
+    for _giro in range(2):  # al secondo giro il numero già inglese non si tocca
+        share_pages.main(str(sito))
+        assert '<b class="cf-v" lang="en">-2.9%</b>' in leggi(sito / "en" / "s" / "2026-12-07-borse-inflazione.html")
+        assert '<b class="cf-v">-2,9%</b>' in leggi(sito / "s" / "2026-12-07-borse-inflazione.html")
+        assert '<b class="cf-v lungo" lang="en">A$1.1bn</b>' in leggi(vecchia)
+
+
 def test_le_pagine_inglesi_usano_le_virgolette_inglesi(sito):
     tr = json.loads((sito / "data" / "tr" / "en.json").read_text(encoding="utf-8"))
     tr[impronta(ARTICOLO_A)] = "The spokesman said: «No talks»."

@@ -483,7 +483,9 @@
     // economia, mercati e tecnologia: se la redazione ha scritto il numero della notizia, l'immagine è quel numero
     const f = s && s.figure;
     if (f && typeof f.value === "string" && typeof f.label === "string" && ["economia", "mercati", "tecnologia"].includes(s.section)) {
-      return '<figure class="media cifra' + (o && o.cls ? " " + o.cls : "") + '"><div class="cf-in"><b class="cf-v' + (f.value.length > 8 ? " lungo" : "") + '" style="--c:' + f.value.length + '">' + G.esc(f.value) + '</b><span class="cf-l">' + G.esc(G.tn ? G.tn(f.label) : f.label) + "</span></div></figure>";
+      // in inglese «-2.9%», non «-2,9%» (scripts/export.py). --c è quanto è lungo, per la misura nelle miniature: la m di «€220m» vale due
+      const v = G.en && typeof f.en === "string" ? f.en : f.value, c = (G.en ? v.replace(/m/g, "mm") : v).length;
+      return '<figure class="media cifra' + (o && o.cls ? " " + o.cls : "") + '"><div class="cf-in"><b class="cf-v' + (v.length > 8 ? " lungo" : "") + '" style="--c:' + c + '">' + G.esc(v) + '</b><span class="cf-l">' + G.esc(G.tn ? G.tn(f.label) : f.label) + "</span></div></figure>";
     }
     // la foto del luogo della notizia, da Wikimedia Commons, tenuta sul sito; sotto, autore e licenza
     const ph = s && s.photo;

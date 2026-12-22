@@ -88,6 +88,30 @@ def impronta(s):
             return out
 
 
+MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
+MONTHS = "January February March April May June July August September October November December".split()
+PAROLE_CIFRE = {
+    "anno": "year", "anni": "years", "mese": "month", "mesi": "months", "settimana": "week", "settimane": "weeks", "giorno": "day", "giorni": "days", "ora": "hour",
+    "ore": "hours", "minuto": "minute", "minuti": "minutes", "morto": "dead", "morta": "dead", "morti": "dead", "ferito": "injured", "feriti": "injured", "dispersi": "missing",
+    "arresti": "arrests", "persone": "people", "paesi": "countries", "nave": "ship", "navi": "ships", "droni": "drones", "missili": "missiles", "voto": "vote", "voti": "votes",
+    "seggio": "seat", "seggi": "seats", "punto": "point", "punti": "points", "filiali": "branches", "entità": "entities", "avamposti": "outposts", "reattori": "reactors",
+    "ricorsi": "appeals", "volte": "times", "gradi": "degrees", "sì": "yes", "e": "and", "a": "to", "su": "out of", "oltre": "over", "circa": "about", "pb": "bp",
+    "milioni": "million", "mln": "million", "miliardi": "billion", "mld": "billion",
+} | dict(zip(MESI, MONTHS)) | {m[:3]: e[:3] for m, e in zip(MESI, MONTHS)}
+
+
+def cifra_inglese(v):
+    """il numero in grande di una storia come si scrive in inglese: «-2,9%» «-2.9%», «1,1 mld A$» «A$1.1bn», «13 anni» «13 years»"""
+    v = re.sub(r"\d[\d.,]*\d", lambda m: m.group(0).translate(str.maketrans(".,", ",.")), str(v or "").strip())
+    v = re.sub(r"(\d) ?mila\b", r"\1,000", v)
+    m = re.fullmatch(r"([+-]?)([\d.,]+(?:-[\d.,]+)?) ?(mln|milioni|mld|miliardi)? ?(€|euro|A\$|\$|£)", v)
+    if m:
+        segno, n, quanti, valuta = m.groups()
+        return segno + ("€" if valuta == "euro" else valuta) + n + {"mln": "m", "milioni": "m", "mld": "bn", "miliardi": "bn"}.get(quanti, "")
+    v = re.sub(r"\b[Pp]iù di\b", lambda m: "Over" if m.group(0)[0] == "P" else "over", v)
+    return re.sub(r"[A-Za-zà-ú]+", lambda m: PAROLE_CIFRE.get(m.group(0), m.group(0)), v)
+
+
 def testi(dato, campi):
     """I testi da tradurre: i valori stringa dei campi scelti, a qualunque profondità (come il giro di G.load)."""
     want, out = set(campi), []

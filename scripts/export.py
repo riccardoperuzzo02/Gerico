@@ -19,6 +19,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 from testo import pulisci, senza_lineette
+from traduci import cifra_inglese
 
 try:
     import mappe
@@ -88,6 +89,10 @@ def clean_story(raw, sid):
     if isinstance(fig, dict) and isinstance(fig.get("value"), str) and isinstance(fig.get("label"), str) \
             and 0 < len(fig["value"].strip()) <= 14 and 0 < len(fig["label"].strip()) <= 70 and any(ch.isdigit() for ch in fig["value"]):
         s["figure"] = {"value": fig["value"].strip(), "label": fig["label"].strip()}
+        # come si scrive in inglese, quando cambia («-2,9%» «-2.9%»): lo usa il sito in inglese
+        en = cifra_inglese(fig["value"])
+        if en != s["figure"]["value"]:
+            s["figure"]["en"] = en
     s["id"] = sid
     paese = str(raw.get("country") or "").strip().upper()
     if paese not in PAESI:

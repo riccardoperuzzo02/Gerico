@@ -42,7 +42,7 @@ from email.utils import format_datetime
 from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from traduci import impronta  # noqa: E402  la stessa impronta delle traduzioni (G.hash nel sito)
+from traduci import cifra_inglese, impronta  # noqa: E402  la stessa impronta delle traduzioni (G.hash nel sito)
 
 SAFE_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,150}$")
 FALLBACK = "https://gericonews.com"
@@ -593,7 +593,8 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
         media = (f'<figure class="media foto st-media"><img class="in" src="/{E(ph["src"])}" alt="{E(str(ph.get("alt") or ""))}" width="{larga}" height="{alta}" fetchpriority="high">'
                  f'<figcaption class="m-cred">' + (f'<a href="{E(pag)}" rel="noopener">{E(cred)}</a>' if pag else E(cred)) + "</figcaption></figure>")
     elif fig and isinstance(fig.get("value"), str) and isinstance(fig.get("label"), str):
-        media = f'<figure class="media cifra st-media"><div class="cf-in"><b class="cf-v{" lungo" if len(fig["value"]) > 8 else ""}">{E(fig["value"])}</b><span class="cf-l">{E(fig["label"])}</span></div></figure>'
+        lungo, inglese = " lungo" if len(fig["value"]) > 8 else "", ' lang="en"' if lingua == "en" else ""
+        media = f'<figure class="media cifra st-media"><div class="cf-in"><b class="cf-v{lungo}"{inglese}>{E(fig["value"])}</b><span class="cf-l">{E(fig["label"])}</span></div></figure>'
     else:
         media = ""
     testo = str(s.get("article") or "").strip() or str(s.get("summary") or "")
@@ -680,7 +681,7 @@ def in_inglese(s, tr):
     en["history"] = [dict(h, text=t(h.get("text"))) for h in (s.get("history") or []) if isinstance(h, dict) and t(h.get("text"))]
     if isinstance(s.get("figure"), dict):
         lab = t(s["figure"].get("label"))
-        en["figure"] = dict(s["figure"], label=lab) if lab else None
+        en["figure"] = dict(s["figure"], label=lab, value=cifra_inglese(s["figure"].get("value"))) if lab else None
     if isinstance(s.get("photo"), dict):
         en["photo"] = dict(s["photo"], alt=t(s["photo"].get("alt")) or "")
     return en
@@ -1115,7 +1116,8 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
                 t2 = t2.replace('<p class="foot-line"><a href="/?lang=en">Front page</a>', '<p class="foot-line"><a href="/?lang=en">Front page</a><a href="/en/archivio">Archive</a>', 1)
         lingua = "it" if fatte is in_edizione else "en"
         t2 = correggi(t2, f[:-5], lingua, da_correggere)
-        t2 = grafie(t2) if lingua == "it" else virgolette_inglesi(t2)
+        # lang="en" dice che il numero in grande è già scritto all'inglese
+        t2 = grafie(t2) if lingua == "it" else re.sub(r'<b class="(cf-v[^"]*)">([^<]*)</b>', lambda m: f'<b class="{m.group(1)}" lang="en">{E(cifra_inglese(html.unescape(m.group(2))))}</b>', virgolette_inglesi(t2))
         t2 = con_condividi(t2, lingua)
         t2 = con_mail(t2, lingua)
         if leggi_anche:

@@ -316,6 +316,21 @@ def test_mail_della_domenica_email_sbagliata(browser, base):
     pg.close()
 
 
+def test_la_correzione_ha_la_stessa_etichetta_della_pagina_statica(browser, base):
+    ed = json.loads((SITO / "data" / "edition.json").read_text(encoding="utf-8"))
+    s = ed["stories"][0]
+    for giorno, etichetta in (("2026-12-22T11:20:00+01:00", "Correzione del 22 dicembre 2026."), ("2026-12-08T11:20:00+01:00", "Correzione dell'8 dicembre 2026.")):
+        s["history"] = [{"at": giorno, "text": "Correzione: il nome giusto è Bianchi."}] + [h for h in s.get("history") or [] if not h["text"].startswith("Correzione")]
+        pg = browser.new_page(viewport={"width": 390, "height": 800})
+        pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+        pg.route("**/data/edition.json*", lambda r: r.fulfill(status=200, content_type="application/json", body=json.dumps(ed)))
+        pg.goto(base + "/storia.html?id=" + s["id"])
+        expect(pg.locator("#story .s-corr").first).to_have_text(etichetta + " Il nome giusto è Bianchi.")
+        # le altre notizie in fondo non sono una classifica: niente numeri
+        assert pg.locator("#story .altre-n").count() == 0
+        pg.close()
+
+
 def test_mail_della_domenica_sotto_una_storia_aperta_in_gerico(browser, base):
     ed = json.loads((Path(__file__).resolve().parent.parent / "site" / "data" / "edition.json").read_text(encoding="utf-8"))
     pg = browser.new_page(viewport={"width": 390, "height": 800})

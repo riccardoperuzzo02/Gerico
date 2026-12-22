@@ -660,6 +660,25 @@ def test_il_titolo_non_si_spezza_dentro_le_parole_e_le_date():
     assert f("Sassonia-Anhalt, l'F-16 & 3 morti") == 'Sassonia-Anhalt, l&#x27;<span class="nb">F-16</span> &amp; 3 morti'
 
 
+def test_i_titoli_non_si_spezzano_nemmeno_nelle_liste(sito):
+    ed = json.loads(leggi(sito / "data" / "edition.json"))
+    titolo, intero = "Eisenkot incontra Trump a Mar-a-Lago il 22 dicembre", '>Eisenkot incontra Trump a <span class="nb">Mar-a-Lago</span> il 22&nbsp;dicembre</span>'
+    ed["stories"][1]["title"] = titolo
+    (sito / "data" / "edition.json").write_text(json.dumps(ed), encoding="utf-8")
+    share_pages.main(str(sito))
+    x = {"id": "a", "t": titolo, "d": "2026-12-22", "sec": "mondo"}
+    altre = leggi(sito / "s" / (ed["stories"][0]["id"] + ".html")).split('<section class="blk altre">')[1].split("</section>")[0]
+    for dove in (altre, share_pages.riga_lista(x), share_pages.elenco_datato("Leggi anche", [(x, ("/s/a", titolo))], "it")):
+        assert intero in dove, dove[:300]
+    # non è una classifica: niente numeri
+    assert "altre-n" not in altre
+
+
+def test_un_titolo_con_il_trattino_si_corregge_anche_in_testa_alla_pagina():
+    c = [{"id": "x", "titolo": ["Trump Trump a Mar-a-Lago il 19 marzo", "Trump a Mar-a-Lago il 19 marzo"]}]
+    assert share_pages.correggi("<h1>" + share_pages.titolo_intero(c[0]["titolo"][0]) + "</h1>", "x", "it", c) == "<h1>" + share_pages.titolo_intero(c[0]["titolo"][1]) + "</h1>"
+
+
 def test_una_grafia_sola_per_nome_senza_toccare_indirizzi_e_testate():
     g = share_pages.grafie
     assert g('<p>Droni su Kyiv, dicono gli houthi a Hodeidah.</p>') == '<p>Droni su Kiev, dicono gli Houthi a Hodeida.</p>'

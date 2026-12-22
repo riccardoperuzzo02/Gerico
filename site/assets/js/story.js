@@ -159,14 +159,14 @@ G.page("story", async function (P) {
   // l'immagine sotto il sommario, come nei quotidiani: la mappa del luogo della notizia
   // una correzione si legge subito sotto l'articolo, con la data (il resto della cronologia sta in «Come è cambiata»)
   const corrHTML = histList.filter((h) => /^\s*corre(zione|ction)\s*:/i.test(h.text || "")).map((h) => {
-    const x = h.text.replace(/^[^:]*:\s*/, "");
-    return '<p class="s-corr"><b>' + G.L("Correzione, ", "Correction, ") + esc(G.longDay(h.at)) + ".</b> " + esc(x.charAt(0).toUpperCase() + x.slice(1)) + "</p>";
+    const x = h.text.replace(/^[^:]*:\s*/, ""), g = G.longDay(h.at).replace(/^\S+ /, "");
+    return '<p class="s-corr"><b>' + G.L("Correzione " + (/^(8|11) /.test(g) ? "dell'" : "del "), "Correction, ") + esc(g) + ".</b> " + esc(x.charAt(0).toUpperCase() + x.slice(1)) + "</p>";
   }).join("");
   const body = '<p class="sum">' + esc(s.summary) + "</p>" + G.storyImg(s, { cls: "st-media", eager: true, credito: true }) + byline + seguitoHTML + latest + (articleHTML || factsHTML) + corrHTML + piedeFonti + puntataHTML;
   // sotto la prossima notizia, altre quattro da leggere: prima quelle della stessa sezione, poi le più importanti
   const altre = order.filter((x) => x.id !== s.id && (!nx || x.id !== nx.id)).sort((a, b) => (b.section === s.section) - (a.section === s.section) || (a.rank || 99) - (b.rank || 99)).slice(0, 4);
   const altreHTML = altre.length >= 2 ? '<section class="blk altre" aria-labelledby="altre-h"><h2 class="blk-h" id="altre-h">' + G.L("Potrebbe interessarti anche", "You might also like") + '</h2><ol class="altre-l">' +
-    altre.map((x, i) => '<li><a href="' + G.storyUrl(x) + '"><span class="altre-n" aria-hidden="true">' + String(i + 1).padStart(2, "0") + '</span><span class="altre-c"><span class="altre-k">' + esc(G.secLabel(x.section)) +
+    altre.map((x) => '<li><a href="' + G.storyUrl(x) + '"><span class="altre-c"><span class="altre-k">' + esc(G.secLabel(x.section)) +
       '</span><span class="altre-t">' + G.hl(x) + "</span></span></a></li>").join("") + "</ol></section>" : "";
   // un errore nella storia: chi legge lo dice in due righe, arriva nel gestionale
   const segnalaHTML = '<p class="segnala"><button type="button" class="btn-text" id="segnala">' + G.L("Hai trovato un errore? Segnalalo", "Spotted a mistake? Report it") + "</button></p>";

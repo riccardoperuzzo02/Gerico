@@ -119,7 +119,7 @@ test("la domenica alle 9 parte una mail sola, solo a chi ha confermato, con le s
   const lotto = inviate[0].corpo;
   assert.deepEqual(lotto.map((x) => x.to[0]), ["cara@example.com"]);
   const m = lotto[0];
-  assert.ok(m.html.indexOf("Manovra: il voto in Senato") < m.html.indexOf("Ue: accordo sul bilancio"));
+  assert.ok(m.html.indexOf("/s/2026-12-16-it-manovra") < m.html.indexOf("/s/2026-12-18-ue-bilancio"));
   assert.ok(!m.html.includes("tre settimane fa"));
   assert.ok(m.html.includes('href="https://gericonews.com/s/2026-12-16-it-manovra"'));
   assert.match(m.headers["List-Unsubscribe"], /^<https:\/\/gericonews\.com\/api\/mail\/via\?t=[\w-]+>$/);
@@ -278,6 +278,29 @@ test("chi si è iscritto in inglese riceve la mail in inglese, con le storie tra
   assert.ok(k.html.includes("EU: deal on the budget") && k.html.includes('href="https://gericonews.com/en/s/2026-12-18-ue-bilancio"'));
   assert.ok(!k.html.includes("Manovra") && k.html.includes("20 December 2026") && k.html.includes("The week in 1 story"));
   assert.ok(l.html.includes("Ue: accordo sul bilancio") && l.html.includes("La settimana in 2 storie"));
+});
+
+test("l'oggetto comincia dalla notizia, l'anteprima dice le altre e chi riceve la mail girata trova dove iscriversi", async () => {
+  const { mailDomenica } = await import("../worker/mail.js");
+  const s = (t) => ({ id: "2026-12-18-x", t, s: "", sec: "mondo" }), via = SITO + "/api/mail/via?t=x";
+  const sei = mailDomenica(["Stati Uniti: i sussidi", "Milano sale", "La fiducia", "Quattro", "Cinque", "Sei"].map(s), "2026-12-20", via);
+  assert.equal(sei.subject, "Stati Uniti: i sussidi e altre 5 storie");
+  // le prime parole della mail sono quelle che il telefono mostra accanto all'oggetto, prima di aprirla
+  assert.match(sei.html.slice(sei.html.indexOf("<body")), /^<body[^>]*><div style="display:none[^"]*">Milano sale · La fiducia · Quattro/);
+  for (const x of [sei.html, sei.text]) assert.ok(x.includes("https://gericonews.com/archivio#mail-h"), x.slice(-300));
+  assert.equal(mailDomenica([s("Uno"), s("Due")], "2026-12-20", via).subject, "Uno e un'altra storia");
+  assert.equal(mailDomenica([s("Uno")], "2026-12-20", via).subject, "Uno");
+  const en = mailDomenica([s("One"), s("Two"), s("Three")], "2026-12-20", via, "en");
+  assert.equal(en.subject, "One, and 2 more stories");
+  assert.ok(en.html.includes("https://gericonews.com/en/archivio#mail-h"));
+});
+
+test("dopo la conferma la pagina dice come non perdere la mail nello spam", async () => {
+  inviate = [];
+  const env = nuovoEnv();
+  await modulo(env, { email: "nora@example.com", l: "it", da: "storia" });
+  const u = linkIn(inviate[0].corpo.html, "/api/mail/conferma");
+  assert.ok((await (await chiedi(env, "POST", u.pathname + u.search, "")).text()).includes("redazione@gericonews.com"));
 });
 
 test("il gestionale dice quanti iscritti ha la mail, da che pagina arrivano e cosa è partito", async () => {

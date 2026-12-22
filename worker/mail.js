@@ -14,7 +14,8 @@ const MESI = {
 const TESTI = {
   it: {
     sezioni: { italia: "Italia", mondo: "Mondo", economia: "Economia", mercati: "Mercati", tecnologia: "Tecnologia" }, notizie: "Notizie", prima: "/", domenica: "Domenica",
-    settimana: (n) => `La settimana in ${n} ${n === 1 ? "storia" : "storie"}`, oggetto: (x) => `La settimana: ${x}`, nome: "La settimana di GERICO", tutte: "Tutte le notizie di oggi su GERICO",
+    settimana: (n) => `La settimana in ${n} ${n === 1 ? "storia" : "storie"}`, oggetto: (x, n) => x + (n > 2 ? ` e altre ${n - 1} storie` : n === 2 ? " e un'altra storia" : ""), nome: "La settimana di GERICO", tutte: "Tutte le notizie di oggi su GERICO",
+    girata: "Te l'ha girata qualcuno?", girataLink: "Iscriviti alla mail della domenica", iscriviti: "/archivio#mail-h",
     piede: "Le storie più lette della settimana su GERICO. Articoli scritti con l'intelligenza artificiale a partire dalle fonti citate.", via: "Non voglio più ricevere questa mail",
     piedeTesto: "Articoli scritti con l'intelligenza artificiale a partire dalle fonti citate.\nPer non ricevere più questa mail:",
     conferma: {
@@ -33,7 +34,7 @@ const TESTI = {
       nonValido: ["Link non valido", "Questo link non vale più: forse è scaduto. Puoi iscriverti di nuovo dalla prima pagina di GERICO."],
       gia: ["Iscrizione già confermata", "Ricevi già le storie più lette della settimana, ogni domenica mattina."],
       chiedi: ["Conferma l'iscrizione", "Un tocco e ogni domenica mattina ricevi le storie più lette della settimana. In ogni mail c'è il link per smettere."],
-      fatta: ["Iscrizione confermata", "Da domenica prossima ricevi le storie più lette della settimana. In ogni mail c'è il link per smettere."],
+      fatta: ["Iscrizione confermata", "Da domenica prossima ricevi le storie più lette della settimana. Per non perderle nello spam salva redazione@gericonews.com tra i contatti. In ogni mail c'è il link per smettere."],
       nonIscritto: ["Non sei iscritto", "Questo indirizzo non riceve la mail della domenica. Se cambi idea, ti puoi iscrivere dalla prima pagina."],
       smetti: ["Smettere di ricevere la mail?", "Con un tocco togliamo il tuo indirizzo e non ti scriviamo più."],
       via: ["Non ricevi più la mail", "Abbiamo tolto il tuo indirizzo: non ti scriveremo più. Se cambi idea, ti puoi iscrivere di nuovo dalla prima pagina."]
@@ -42,7 +43,8 @@ const TESTI = {
   },
   en: {
     sezioni: { italia: "Italy", mondo: "World", economia: "Economy", mercati: "Markets", tecnologia: "Technology" }, notizie: "News", prima: "/?lang=en", domenica: "Sunday",
-    settimana: (n) => `The week in ${n} ${n === 1 ? "story" : "stories"}`, oggetto: (x) => `The week: ${x}`, nome: "The week on GERICO", tutte: "All of today's news on GERICO",
+    settimana: (n) => `The week in ${n} ${n === 1 ? "story" : "stories"}`, oggetto: (x, n) => x + (n > 2 ? `, and ${n - 1} more stories` : n === 2 ? ", and one more story" : ""), nome: "The week on GERICO", tutte: "All of today's news on GERICO",
+    girata: "Did someone forward this to you?", girataLink: "Sign up for the Sunday email", iscriviti: "/en/archivio#mail-h",
     piede: "The most read stories of the week on GERICO. Articles written with artificial intelligence from the sources cited.", via: "I don't want this email any more",
     piedeTesto: "Articles written with artificial intelligence from the sources cited.\nTo stop receiving this email:",
     conferma: {
@@ -61,7 +63,7 @@ const TESTI = {
       nonValido: ["This link isn't valid", "This link no longer works: it may have expired. You can sign up again from GERICO's front page."],
       gia: ["Already confirmed", "You already receive the most read stories of the week, every Sunday morning."],
       chiedi: ["Confirm your subscription", "One tap and every Sunday morning you get the most read stories of the week. Every email has a link to stop."],
-      fatta: ["You're subscribed", "From next Sunday you'll get the most read stories of the week. Every email has a link to stop."],
+      fatta: ["You're subscribed", "From next Sunday you'll get the most read stories of the week. To keep them out of spam, save redazione@gericonews.com in your contacts. Every email has a link to stop."],
       nonIscritto: ["You're not subscribed", "This address doesn't receive the Sunday email. If you change your mind, you can sign up from the front page."],
       smetti: ["Stop receiving the email?", "One tap and we remove your address and stop writing to you."],
       via: ["You won't get the email any more", "We've removed your address and won't write to you again. If you change your mind, you can sign up again from the front page."]
@@ -84,9 +86,11 @@ export function scegliStorie(archivio, letture, oggi, lingua = "it", quante = 6)
     .map((x) => (lingua === "it" ? x : { ...x, t: x.en.t, s: x.en.s || "" }));
 }
 
-function guscio(lingua, titolo, corpo, piede) {
+// anteprima: le parole che il telefono mostra accanto all'oggetto, prima di aprire la mail; dentro la mail non si vedono
+function guscio(lingua, titolo, corpo, piede, anteprima = "") {
   return `<!doctype html><html lang="${lingua}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${E(titolo)}</title></head>` +
     `<body style="margin:0;padding:0;background:#F3F5F9;">` +
+    (anteprima ? `<div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">${E(anteprima)}</div>` : "") +
     `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F3F5F9;"><tr><td align="center" style="padding:24px 12px;">` +
     `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#FFFFFF;border:1px solid rgba(15,34,94,0.12);border-radius:10px;">` +
     `<tr><td style="padding:22px 28px;border-bottom:1px solid rgba(15,34,94,0.12);font-family:Georgia,'Times New Roman',serif;font-size:28px;font-weight:700;letter-spacing:-0.018em;color:${NAVY};">Gerico.</td></tr>` +
@@ -113,11 +117,12 @@ export function mailDomenica(storie, oggi, via, lingua = "it") {
   const corpo = `<p style="margin:0 0 4px;font-size:13px;color:#5E6472;">${E(data)}</p>` +
     `<p style="margin:0 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:24px;line-height:1.25;font-weight:700;color:#1F2430;">${E(titolo)}</p>` +
     `<table role="presentation" width="100%" cellpadding="0" cellspacing="0">${righe}</table>` +
-    `<p style="margin:20px 0 0;"><a href="${SITO}${L.prima}" style="color:${NAVY};font-weight:600;">${E(L.tutte)}</a></p>`;
+    `<p style="margin:20px 0 0;"><a href="${SITO}${L.prima}" style="color:${NAVY};font-weight:600;">${E(L.tutte)}</a></p>` +
+    `<p style="margin:12px 0 0;font-size:14px;color:#5E6472;">${E(L.girata)} <a href="${SITO}${L.iscriviti}" style="color:${NAVY};font-weight:600;">${E(L.girataLink)}</a></p>`;
   return {
-    subject: storie.length ? L.oggetto(storie[0].t) : L.nome,
-    html: guscio(lingua, L.nome, corpo, `${E(L.piede)} <a href="${E(via)}" style="color:#5E6472;">${E(L.via)}</a>`),
-    text: `GERICO. ${titolo} (${data})\n\n` + storie.map((x) => `${x.t}\n${x.s || ""}\n${url(x)}`).join("\n\n") + `\n\n${L.piedeTesto} ${via}`
+    subject: storie.length ? L.oggetto(storie[0].t, storie.length) : L.nome,
+    html: guscio(lingua, L.nome, corpo, `${E(L.piede)} <a href="${E(via)}" style="color:#5E6472;">${E(L.via)}</a>`, storie.slice(1).map((x) => x.t).join(" · ")),
+    text: `GERICO. ${titolo} (${data})\n\n` + storie.map((x) => `${x.t}\n${x.s || ""}\n${url(x)}`).join("\n\n") + `\n\n${L.girata} ${L.girataLink}: ${SITO}${L.iscriviti}\n\n${L.piedeTesto} ${via}`
   };
 }
 

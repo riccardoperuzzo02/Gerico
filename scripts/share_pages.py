@@ -415,7 +415,7 @@ def elenco_datato(titolo, righe, lingua, classe=""):
     """un riquadro con una lista di storie e la loro data: righe = [(storia dell'indice, (indirizzo, titolo))]"""
     return (f'<section class="blk{classe}"><h2 class="blk-h">{titolo}</h2><ol class="s-puntate">' +
             "".join(f'<li><a href="{E(r[0])}"><time datetime="{E(x.get("d") or "")}">{E(giorno_lungo(giorno_di(x.get("d")), lingua) if x.get("d") else "")}</time>'
-                    f'<span>{E(r[1])}</span></a></li>' for x, r in righe) + "</ol></section>") if righe else ""
+                    f'<span>{titolo_intero(r[1])}</span></a></li>' for x, r in righe) + "</ol></section>") if righe else ""
 
 
 def con_vicine(t, righe, lingua):
@@ -466,8 +466,8 @@ def correggi(t, sid, lingua, elenco):
     for c in elenco:
         coppie = ([c["titolo" + k]] if c.get("titolo" + k) else []) + (list(c.get("testo" + k) or []) if c["id"] == sid else [])
         for vecchio, nuovo in coppie:
-            # nel testo, negli attributi (con le virgolette protette) e nei dati per i motori di ricerca
-            for forma in (lambda x: E(x), lambda x: E(x, quote=False), lambda x: json.dumps(x, ensure_ascii=False)[1:-1].replace("</", "<\\/")):
+            # nel testo, nei titoli, negli attributi (con le virgolette protette) e nei dati per i motori di ricerca
+            for forma in (lambda x: E(x), titolo_intero, lambda x: E(x, quote=False), lambda x: json.dumps(x, ensure_ascii=False)[1:-1].replace("</", "<\\/")):
                 t = t.replace(forma(vecchio), forma(nuovo))
         nota = nota_correzione(str(c.get("giorno") or ""), c.get("nota" + k), lingua) if c["id"] == sid else ""
         if nota and nota not in t:
@@ -598,8 +598,8 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
                     + (f' <span>({E(quando(dopo.get("d"), lingua) or "")})</span>' if dopo.get("d") else "") + "</p>") if dopo_r else ""
     puntate_html = elenco_datato(L["puntate"], prima, lingua)
     altre_html = (f'<section class="blk altre"><h2 class="blk-h">{L["altre"]}</h2><ol class="altre-l">' +
-                  "".join(f'<li><a href="{L["dir"]}{E(a["id"])}"><span class="altre-n" aria-hidden="true">{i + 1:02d}</span><span class="altre-c"><span class="altre-k">{E(L["sezioni"].get(a.get("section"), L["notizie"]))}</span>'
-                          f'<span class="altre-t">{E(" ".join(str(a["title"]).split()))}</span></span></a></li>' for i, a in enumerate(altre)) + "</ol></section>") if altre else ""
+                  "".join(f'<li><a href="{L["dir"]}{E(a["id"])}"><span class="altre-c"><span class="altre-k">{E(L["sezioni"].get(a.get("section"), L["notizie"]))}</span>'
+                          f'<span class="altre-t">{titolo_intero(" ".join(str(a["title"]).split()))}</span></span></a></li>' for a in altre) + "</ol></section>") if altre else ""
     ld = {"@type": "NewsArticle", "headline": titolo[:110], "description": short(s.get("summary"), 300),
           "image": [immagine], "articleSection": sezione, "inLanguage": lingua, "isAccessibleForFree": True,
           "mainEntityOfPage": {"@type": "WebPage", "@id": url},
@@ -788,7 +788,7 @@ def riga_lista(x, con_giorno=True):
     sez = SEZIONI.get(x.get("sec"), "Notizie")
     g = giorno_di(x.get("d"))
     meta = (E(giorno_lungo(g)) + " · " if con_giorno and g else "") + E(sez)
-    return (f'<li><a href="/s/{E(x["id"])}"><span class="arch-k">{meta}</span><span class="arch-t">{E(x["t"])}</span>' +
+    return (f'<li><a href="/s/{E(x["id"])}"><span class="arch-k">{meta}</span><span class="arch-t">{titolo_intero(x["t"])}</span>' +
             (f'<span class="arch-s">{E(x["s"])}</span>' if x.get("s") else "") + "</a></li>")
 
 
@@ -982,7 +982,7 @@ def pagina_archivio_en(site, base, v):
     altre senza passare dall'italiano"""
     elenco = storie_inglesi(site)
     righe = "".join(f'<li><a href="/en/s/{E(x["id"])}"><span class="arch-k">{E(giorno_lungo(giorno_di(x["d"]), "en"))}</span>'
-                    f'<span class="arch-t">{E(x["t"])}</span>' + (f'<span class="arch-s">{E(x["s"])}</span>' if x["s"] else "") + "</a></li>"
+                    f'<span class="arch-t">{titolo_intero(x["t"])}</span>' + (f'<span class="arch-s">{E(x["s"])}</span>' if x["s"] else "") + "</a></li>"
                     for x in elenco)
     titolo, desc = "All GERICO stories in English", "Every GERICO story in English, newest first: Italian and international news, with the facts, each side's view and the sources."
     t = pagina_lista(base, v, "/en/archivio", titolo, desc, "Archive", f"{len(elenco)} stories in English, newest first.",

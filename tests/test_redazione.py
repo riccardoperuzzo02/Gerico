@@ -20,6 +20,14 @@ def test_stime_raccolte_da_una_testata():
     assert redazione.testate_nel_testo("Secondo stime raccolte da Bloomberg, il calo sarà dell'1,2 per cento.", T) == ["Bloomberg"]
 
 
+def test_dati_e_ricostruzioni_di_una_testata():
+    for frase, nome in (("Alle 21:40, secondo i dati di Teleborsa, aveva superato l'11%.", "Teleborsa"), ("Secondo la ricostruzione di Open, un ufficiale sapeva.", "Open"),
+                        ("Secondo le elaborazioni del Sole 24 Ore il conto è di 2 miliardi.", "Sole 24 Ore"), ("Secondo le stime della Cnn il Senato resta in bilico.", "Cnn")):
+        assert nome in redazione.testate_nel_testo(frase, T), frase
+    for frase in ("Secondo i dati della Repubblica Ceca gli arrivi calano.", "Secondo i dati di Eurostat i prezzi salgono.", "Secondo la classifica di Forbes era il decimo.", "Secondo i dati di domani si deciderà."):
+        assert redazione.testate_nel_testo(frase, T) == [], frase
+
+
 def test_testata_che_non_e_nella_lista():
     assert "Bernama" not in T and "Yediot Ahronot" not in T
     assert redazione.testate_nel_testo("Secondo l'agenzia di stampa Bernama i feriti sono dodici.", T) == ["Bernama"]

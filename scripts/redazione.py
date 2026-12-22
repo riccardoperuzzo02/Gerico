@@ -294,6 +294,9 @@ VERBI_FONTE = (r"(?:secondo|riferisce|riferiscono|riferito|riporta|riportano|rip
                r"anticipat[aoie]|anticipa|pubblicat[aoie]|diffus[aoie]|trasmess[aoie]|sostiene|sostengono|spiega|spiegano|aggiunge|"
                r"aggiungono|afferma|affermano|nota|osserva|segnala|segnalano|segnalat[aoie]|racconta|raccontano|"
                r"per|fonte|fonti|stando a|come (?:scrive|riporta|riferisce))")
+# «secondo i dati di Teleborsa», «secondo la ricostruzione di Open»
+DATI_FONTE = (r"(?:(?:i|gli|le|la|il|un|una)\s+(?:dati|numeri|calcoli|conti|conteggi|conteggio|elaborazioni|rilevazioni|stime|stima|ricostruzione|ricostruzioni)\s+"
+              r"(?:di\s+|del\s+|dell'|dell’|della\s+(?!repubblica)))?")
 # «dall'agenzia russa Interfax», «il quotidiano israeliano Maariv»: il tipo di testata e i suoi aggettivi tra l'articolo e il
 # nome. Fuori le agenzie di rating e spaziali e le istituzioni («agenzia delle Entrate»): sono fonti primarie
 TIPO_TESTATA = (r"(?:agenzia|agenzie|quotidiano|quotidiani|giornale|giornali|emittente|emittenti|tv|televisione|rete|sito|radio|"
@@ -315,11 +318,11 @@ def testate_nel_testo(testo, nomi):
     # non è una fonte
     testo = re.sub(r"\b(?:intervist\w*|ha detto|ha dichiarato|ha spiegato|ha raccontato|ha confermato|sentit[aoie]|interpellat[aoie]|contattat[aoie])"
                    r"\s+(?:concessa\s+)?(?:a|al|alla|allo|all'|all’|da|dal|dalla|dall'|dall’)\s*", "", testo, flags=re.I)
-    prima = r"\b" + VERBI_FONTE + r"\s+" + ARTICOLO_FONTE + r"(?:" + TIPO_TESTATA + AGGETTIVO + r"\s+)?"
+    # le parole prima del nome senza badare alle maiuscole («Secondo Open» a inizio frase), i nomi corti o comuni solo com'è scritto
+    prima = r"(?i:\b" + VERBI_FONTE + r"\s+" + DATI_FONTE + ARTICOLO_FONTE + r"(?:" + TIPO_TESTATA + AGGETTIVO + r"\s+)?)"
     for n in sorted({x for x in nomi if x and len(x) >= 2}, key=len, reverse=True):
-        nome = re.escape(n)
-        rx = re.compile(r"(?:" + prima + nome + r"\b|\(" + nome + r"\)|\b(?:dall'|dall’|dalla\s+|dal\s+)" + nome + r"\b)",
-                        re.I if len(n) > 3 and n not in PAROLE_COMUNI else 0)
+        nome = r"(?i:" + re.escape(n) + ")" if len(n) > 3 and n not in PAROLE_COMUNI else re.escape(n)
+        rx = re.compile(r"(?:" + prima + nome + r"\b|\(" + nome + r"\)|\b(?i:dall'|dall’|dalla\s+|dal\s+)" + nome + r"\b)")
         if rx.search(testo):
             trovate.append(n)
     # una testata che non è nella lista: il testo dice che è un giornale o un'agenzia, e dopo c'è un nome con la maiuscola

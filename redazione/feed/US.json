@@ -1,13 +1,55 @@
 {
  "code": "US",
- "asOf": "2026-12-23T11:17:38+00:00",
+ "asOf": "2026-12-23T13:17:39+00:00",
  "items": [
+  {
+   "source": "NPR",
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "desc": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "at": "2026-12-23T12:14:37+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
+   "desc": "Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.",
+   "url": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
+   "at": "2026-12-23T12:04:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "desc": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+   "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "at": "2026-12-23T12:00:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "desc": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "at": "2026-12-23T12:00:01+00:00"
+  },
   {
    "source": "CNBC",
    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
    "desc": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
    "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "at": "2026-12-23T11:08:41+00:00"
+   "at": "2026-12-23T11:40:56+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+   "desc": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "at": "2026-12-23T11:35:28+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Police Use of Force on Students Surges in Houston School District",
+   "desc": "The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.",
+   "url": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
+   "at": "2026-12-23T11:28:12+00:00"
   },
   {
    "source": "New York Times",
@@ -25,13 +67,6 @@
   },
   {
    "source": "New York Times",
-   "title": "Police Use of Force on Students Surges in Houston School District",
-   "desc": "The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.",
-   "url": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
-   "at": "2026-12-23T10:02:27+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Napa 84-Year-Old Could Lose His ‘Christmas Tree House’",
    "desc": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.",
    "url": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
@@ -43,13 +78,6 @@
    "desc": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.",
    "url": "https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html",
    "at": "2026-12-23T10:02:02+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Women are becoming grandmothers later. What that means for families",
-   "desc": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-   "at": "2026-12-23T10:00:00+00:00"
   },
   {
    "source": "NPR",
@@ -87,11 +115,18 @@
    "at": "2026-12-23T10:00:00+00:00"
   },
   {
+   "source": "NPR",
+   "title": "Women are becoming grandmothers later. What that means for families",
+   "desc": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+   "at": "2026-12-23T10:00:00+00:00"
+  },
+  {
    "source": "CBS News",
    "title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
    "desc": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
    "url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
-   "at": "2026-12-23T09:46:16+00:00"
+   "at": "2026-12-23T09:46:00+00:00"
   },
   {
    "source": "CNBC",
@@ -127,13 +162,6 @@
    "desc": "The chip giant has been given the nickname the \"central bank of AI.\"",
    "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
    "at": "2026-12-23T08:46:15+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-   "desc": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "at": "2026-12-23T08:33:19+00:00"
   },
   {
    "source": "CBS News",
@@ -197,13 +225,6 @@
    "desc": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
    "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
    "at": "2026-12-23T03:11:07+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
-   "desc": "Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.",
-   "url": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
-   "at": "2026-12-23T03:00:37+00:00"
   },
   {
    "source": "CBS News",
@@ -438,13 +459,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-   "desc": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
-   "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "at": "2026-12-22T21:19:22+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "desc": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
    "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
@@ -546,7 +560,7 @@
    "title": "Trucking groups push for more action on dangerous \"chameleon carriers\"",
    "desc": "Chameleon carriers, trucking companies that evade regulators by changing their names and registrations, have left a trail of deadly crashes on America's roadways for decades.",
    "url": "https://www.cbsnews.com/news/chameleon-carriers-trucking-groups-federal-efforts/",
-   "at": "2026-12-22T18:00:56+00:00"
+   "at": "2026-12-22T18:00:00+00:00"
   },
   {
    "source": "NPR",
@@ -570,13 +584,6 @@
    "at": "2026-12-22T17:03:30+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
-   "desc": "Eduardo Garcia helped grow Helados La Azteca, a Mexican ice pop company started by his father, into a five-location business that brings in millions of dollars per year.",
-   "url": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
-   "at": "2026-12-22T16:54:39+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Young Memphis judge overturns murder conviction amid new evidence",
    "desc": "A young judge in Memphis, Tennessee, overturned a murder conviction amid new evidence brought forward by the victim's own son.",
@@ -596,13 +603,6 @@
    "desc": "Jacob Turner, a 19-year-old pro surfer, wiped out in a massive 30-foot wave this weekend at California's famed surf break point, Mavericks, and lived to tell the tale. Jonathan Vigliotti reports.",
    "url": "https://www.cbsnews.com/video/surfer-says-wipeout-on-massive-30-foot-wave-was-like-falling-off-a-cliff/",
    "at": "2026-12-22T16:44:52+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-   "desc": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-   "at": "2026-12-22T16:12:09+00:00"
   },
   {
    "source": "New York Times",

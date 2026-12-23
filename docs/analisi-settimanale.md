@@ -4,6 +4,12 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
 
 ## Da controllare a ogni giro
 
+- **Google non legge le storie nuove, dal 19-20 dicembre.** Controlla con l'azione di sola lettura `inspect_url` di Windsor
+  (connettore `searchconsole`, `execute_action`): prendi due storie per ogni giorno della settimana, in italiano e in inglese, e la
+  prima pagina. Il 23 dicembre le storie provate del 15, del 16 e del 18 erano indicizzate, quella del 20 era «Discovered, currently
+  not indexed» e quelle del 21, del 22 e del 23 «unknown to Google». Dal 23 dicembre la prima pagina porta di nuovo a `/s/<id>`
+  anche dopo lo script (`G.storyLink`). Se le storie nate dal 24 dicembre in poi entrano nell'indice, il link era la causa o una
+  parte; se dopo due settimane non entrano, non lo era: guarda «Azioni manuali» e «Statistiche di scansione» con Riccardo.
 - **Preferiti di Google.** Il 21 dicembre GERICO non compariva nello strumento dei preferiti
   (https://www.google.com/preferences/favorites). Serve un account Google, quindi il controllo lo fa
   Riccardo: ricordaglielo nel messaggio solo una volta al mese. Quando compare, nel piede delle pagine va il
@@ -11,7 +17,7 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   Google»: solo il link, senza lo script di news.google.com (niente script di terzi).
 - **Titoli e pareri nuovi, dal 22 dicembre.** Le storie nate dopo le 11 del 22 dicembre hanno titoli di al massimo
   65 caratteri e un parere che dice una cosa sola che l'articolo non dice (IL PARERE in `redazione/stile.md`). Al
-  primo giro conta quante rispettano le due regole, leggi dieci pareri e controlla che i fatti del passato citati
+  primo giro (23 dicembre: 13 titoli su 13 a posto) conta quante rispettano le due regole, leggi dieci pareri e controlla che i fatti del passato citati
   stiano nelle fonti o nelle storie del database. Se i pareri hanno preso un'altra formula fissa, o un titolo corto ha
   perso un'attribuzione, scrivilo a Riccardo con due esempi. Togli questa voce quando è a posto.
 - **Meno storie e più forti, dal 22 dicembre.** Fino al 21 dicembre uscivano in media 18 storie al giorno: 10 della
@@ -38,11 +44,39 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   delle pagine inglesi prima e dopo: ora ognuna ha un link dalla sua pagina italiana.
 - **Dati usciti nell'agenda, dal 22 dicembre.** Dall'8 al 22 dicembre solo 8 eventi su 122 avevano il risultato (`actual`).
   Ora la redazione lo legge dal calendario di Teleborsa. Conta gli eventi ad alto e medio impatto con il risultato nell'ultima
-  versione di ogni giorno di `redazione/db/agenda/today.json` (discorsi e verbali non ne hanno). Se sono meno della metà, la
-  pagina non si apre o è cambiata: leggi l'esito dei giri e correggi le istruzioni.
+  versione di ogni giorno di `redazione/db/agenda/today.json` (discorsi e verbali non ne hanno). Il 22 dicembre erano 2 su 5, il 23
+  0 su 5: la pagina si apre, ma alle 18:48 non aveva ancora i dati americani delle 14:30. Serve una seconda fonte: proposta a
+  Riccardo il 23 dicembre, perché le istruzioni stanno in `redazione/agenda.md`.
 - **Pagine inglesi, dal 22 dicembre.** Uscivano di solito più di due ore dopo quelle italiane. Ora la traduzione fa partire la
   pubblicazione (giro «pubblica»). Il ritardo deve stare sotto la mezz'ora: se è di più, guarda i giri di Traduzione.
 - **Testate dei paesi che si aprono.** Fino al 22 dicembre Regno Unito, Germania e Spagna erano scritte quasi sempre dai
   titoli dei feed, perché le loro testate non si aprivano. Ora la redazione parte da ITV News, LBC, ZDFheute, taz, t-online,
   elDiario.es e Infobae España. Leggi `paesiRun.esito` in `redazione/db/meta/status.json`: se una non si apre per tre giorni
   di fila, proponi a Riccardo di toglierla da `redazione/paesi.md` e cercarne un'altra.
+
+## 23 dicembre 2026
+
+**Salute.** Dal 16 dicembre nessuna run fallita (una sola Traduzione annullata). Edizioni complete ogni giorno: 4 nei feriali, 3 nel
+weekend. Prove tutte verdi, `check_site.py` senza avvisi, build di Cloudflare riuscite. Le pagine pubbliche non si sono potute aprire da
+questo giro (permesso di lettura non concesso): che la prima pagina rispondeva lo dice Google, che l'ha letta il 22 dicembre.
+
+**Ricerca.** Apparizioni in forte calo, fino quasi a zero dal 18 dicembre, in italiano e in inglese, storie e temi insieme. Le pagine già
+indicizzate lo sono ancora, senza errori, con il canonico giusto; robots.txt e sitemap sono a posto e Google scarica la sitemap ogni
+giorno. Il problema sono le storie nuove, che non vengono più lette. Un guasto vero trovato: lo script della prima pagina cambiava i link
+da `/s/<id>` a `/storia?id=`, noindex dal 14 dicembre, quindi Google da lì non arrivava a nessuna storia. È una causa probabile, non
+provata: anche le pagine indicizzate hanno perso apparizioni, e un sito nato il 9 dicembre può calare da solo dopo i primi giorni.
+Cercando su un altro motore i titoli di tre storie della settimana e «ultime notizie» per Garlasco, Nvidia e manovra, GERICO non compare:
+al suo posto ci sono La Nazione, Il Foglio, Il Sole 24 Ore, Sky TG24, Arab News e Reuters su Internazionale.
+
+**Temi.** Aggiornati Manovra, Spagna, Israele, Gaza, Iran-Usa, Nvidia, Medio Oriente e Ucraina. Nuove introduzioni: Wall Street e
+Immigrazione.
+
+**Correzioni.** La tregua di Natale in Ucraina dura 48 ore, non tre giorni. Per Calenzano il sommario dava per deciso un processo che è
+stato solo chiesto, e il parere dimenticava un imputato di Eni. Le quattro cariche con due nomi sono a posto: Hanzha è il governatore di
+Dnipropetrovsk, nominato in un articolo che parla anche di Zaporizhzhia.
+
+**Cambiato.** I link alle storie in prima pagina, nel Terminal e dentro una storia hanno l'indirizzo pubblico. Con un tocco la storia si
+apre come prima; in una scheda nuova si apre la sua pagina.
+
+**Da misurare.** Quante storie nate dal 24 dicembre Google indicizza, e se le apparizioni risalgono. Nei pareri conta le frasi che
+cominciano con «Finché»: il 23 dicembre erano 3 su 13. Le storie nate a metà giornata: nessuna il 22, una il 23.

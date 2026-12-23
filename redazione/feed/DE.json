@@ -1,13 +1,55 @@
 {
  "code": "DE",
- "asOf": "2026-12-22T21:17:41+00:00",
+ "asOf": "2026-12-23T05:17:41+00:00",
  "items": [
+  {
+   "source": "Der Spiegel",
+   "title": "News: Sicherheitslücken bei Anthropic, Feuerpause in der Ukraine, Jobverlust in der Autoindustrie",
+   "desc": "Eine Studie enthüllt eklatante Sicherheitslücken bei Anthropic. In der Ukraine beginnt eine Feuerpause. In der Autoindustrie sind über 40.000 Jobs verloren gegangen. Das ist die Lage am Mittwochmorgen.",
+   "url": "https://www.spiegel.de/politik/deutschland/news-sicherheitsluecken-bei-anthropic-feuerpause-in-der-ukraine-jobverlust-in-der-autoindustrie-a-9de79bf7-6c23-470f-9740-7858e37a386e",
+   "at": "2026-12-23T05:02:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Siedlergewalt im Westjordanland: Wie ein Priester im Westjordanland trotz Angriffen Weihnachten feiert",
+   "desc": "Nach einem Brandanschlag von Siedlern ist eine Kirche schwer beschädigt. Wie wird dort trotzdem Weihnachten gefeiert? Und: Ist die Erkältungswelle schlimmer als sonst?",
+   "url": "https://www.zeit.de/politik/2026-12/siedlergewalt-westjordanland-kirche-christen-nachrichtenpodcast",
+   "at": "2026-12-23T05:00:21+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran",
+   "desc": "Der US-Präsident sprach mit Israels Ministerpräsident über den Iran. Militärisches Vorgehen sei derzeit unnötig, sagte Trump. Ein Kriegsende war jedoch kein Thema.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-gadi-eisenkot-treffen-iran-usa-israel",
+   "at": "2026-12-23T04:54:12+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
+   "desc": "Deutsche Hilfsorganisationen haben 2026 eine anhaltend hohe Spendenbereitschaft verzeichnet. Sowohl die Diakonie Katastrophenhilfe, als auch Caritas international und Welthungerhilfe betonten, die Solidarität sei bemerkenswert.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html",
+   "at": "2026-12-23T04:30:46+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "Krieg gegen die Ukraine: Selenskyj kündigt Austausch weiterer 700 Kriegsgefangener an",
    "desc": "Nach einem Telefonat mit Donald Trump hat Wolodymyr Selenskyj zwei gute Nachrichten. Der IWF billigt weitere Milliardenhilfen für die Ukraine. Das Liveblog",
    "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-   "at": "2026-12-22T20:46:28+00:00"
+   "at": "2026-12-23T03:41:22+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Serbien: Belgrads Bürgermeister nach Korruptionsvorwürfen festgenommen",
+   "desc": "Aleksandar Šapić soll den Behörden Vermögen verheimlicht haben. Erst vor zwei Tagen war Ex-Ministerpräsident Miloš Vučević unter Korruptionsverdacht festgenommen worden.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/aleksandar-sapic-buergermeister-belgrad-festnahme-vermoegensangabe",
+   "at": "2026-12-22T23:12:55+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
+   "desc": "Die AfD stellt Laurens Nothdurfts Zeit bei der rechtsextremen Jugendorganisation HDJ gern als »Jugendsünde« dar. Laut einem Zeitungsbericht war der Staatskanzleichef jedoch noch bis vor Kurzem Jugendschutzbeauftragter eines rechtsextremen Verlags.",
+   "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce",
+   "at": "2026-12-22T21:19:00+00:00"
   },
   {
    "source": "Die Zeit",
@@ -157,32 +199,11 @@
    "at": "2026-12-22T15:22:20+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Anschlagsversuch: Offenbar Anschlag auf Rüstungsfirma in Südbaden vereitelt",
-   "desc": "Weil sie einen Anschlag auf ein Unternehmen in Südbaden geplant haben sollen, sind zwei Letten in U‑Haft. Die Firma baut Drohnenteile, die in der Ukraine verbaut werden.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/brandanschlag-suedsbaden-ruestungsunternehmen-festnahme-gxe",
-   "at": "2026-12-22T15:09:04+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Südbaden – Breisgau-Hochschwarzwald: Tatverdächtige sollen Molotowcocktails vorbereitet haben",
    "desc": "Bei den Ermittlungen wegen mutmaßlicher Anschlagspläne auf ein Drohnenunternehmen in Südbaden hätten die Behörden in Baden-Württemberg »auch ausländische Mächte fest im Blick«. Landesinnenminister Manuel Hagel dankt den Behörden.",
    "url": "https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben-a-ee046e36-d494-4dc5-a29c-8f8aaf5f9494",
    "at": "2026-12-22T15:00:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Christoph Möllers: »Das ist halt die Kehrseite unserer politischen Handlungsarmut«",
-   "desc": "Richter, die für Bund und Länder ein AfD-Verbot prüfen, wie es der Innenminister vorschlägt? »Das ist evident verfassungswidrig«, sagt Staatsrechtler Christoph Möllers.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/christoph-moellers-verfassungsrecht-afd-verbot-demokratie",
-   "at": "2026-12-22T14:59:26+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Berlin: Berliner Grüne befragen Mitglieder zu Koalitionsvertrag und Regierung",
-   "desc": "Die Grünen in Berlin planen, ihre Mitglieder zum Koalitionsvertrag mit Linken und SPD zu befragen. Sie wollen wissen, wie das zukünftige Regierungsteam bewertet wird.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/gruene-berlin-mitgliederbefragung-koalitionsvertrag-spd-linke",
-   "at": "2026-12-22T14:30:31+00:00"
   },
   {
    "source": "Der Spiegel",
@@ -225,13 +246,6 @@
    "desc": "Die abschlagsfreie Rente nach 45 Beitragsjahren ist bereits 2014 vom Bundestag verabschiedet worden. Zwölf Jahre später blickt Thorsten Frei mit Reue auf seine damalige Zustimmung – wegen der Lasten für jüngere Generationen.",
    "url": "https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63-a-00248018-1f79-404d-abda-81f095a28804",
    "at": "2026-12-22T05:47:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "News: Gadi Eisenkot, Donald Trump, Catherine Pollard, Uno, Peta, Frank Zander",
-   "desc": "Israels neuer Premier reist zum Antrittsbesuch in die USA. Die Uno bekommt eine kommissarische Leitung. Und Tierschützer kritisieren Frank Zanders Weihnachtsessen für Obdachlose. Das ist die Lage am Dienstagmorgen.",
-   "url": "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285",
-   "at": "2026-12-22T04:40:00+00:00"
   }
  ]
 }

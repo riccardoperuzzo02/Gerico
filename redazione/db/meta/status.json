@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: Pil finale del Regno Unito e fiducia dei consumatori del Conference Board non trovati (le ricerche danno solo dati di anni passati o la stima di novembre). Nel calendario di oggi non ci sono altri eventi da aggiungere. Agenda ferma a 7 voci."
   },
   "lastPublish": {
-    "at": "2026-12-22T18:47:01+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (251 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-23T07:27:00+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 3 cose da sistemare."
   },
-  "lastRun": "2026-12-22T13:22:00+01:00",
+  "lastRun": "2026-12-23T07:24:37+01:00",
   "marketsRun": {
     "at": "2026-12-22T18:46:44+01:00",
     "esito": "Aggiornati Ftse Mib (+0,59%, 50.635), Dax (+0,59%), Cac 40 (+0,55%), Ftse 100 (+0,45%) e spread Btp-Bund (105), chiusura del 22 dicembre da ANSA. Aex, Smi, Btp, Bund, euro/dollaro, Brent e gas non trovati (gas lasciato a ieri). Agenda: compilati Pil Regno Unito, fiducia Conference Board e indice Richmond da Teleborsa."
@@ -31,18 +31,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 9,
-    "at": "2026-12-22T13:22:00+01:00",
-    "factsChecked": 3,
+    "articlesRead": 22,
+    "at": "2026-12-23T07:24:37+01:00",
+    "factsChecked": 5,
     "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 0,
-    "storiesUpdated": 1
+    "storiesArchived": 10,
+    "storiesNew": 6,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 28
+  "storiesLive": 20
 }

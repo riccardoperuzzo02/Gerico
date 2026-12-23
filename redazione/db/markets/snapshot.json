@@ -1,35 +1,35 @@
 {
- "asOf": "2026-12-22T18:46:44+01:00",
- "label": "Chiusura delle Borse europee",
- "summary": "Le Borse europee hanno chiuso in rialzo, nonostante il calo di Wall Street sui titoli tecnologici: Piazza Affari +0,59% a 50.635 punti, Francoforte +0,59%, Parigi +0,55%, Londra +0,45%. Lo spread Btp-Bund chiude a 105 punti.",
+ "asOf": "2026-12-23T07:21:39+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
+ "summary": "Le Borse europee hanno chiuso martedì in rialzo, con Piazza Affari a 50.635 punti (+0,59%). Wall Street è scesa durante la seduta sui titoli dei chip, con Nvidia a -5%, dopo il voto della Camera Usa sui controlli all'export. Stamattina Tokyo cede circa l'1% e Hong Kong sale di oltre il 3%.",
  "classes": [
   {
    "key": "indici",
    "label": "Indici",
    "items": [
     {
-     "name": "Dow Jones",
-     "chg": 0.45,
-     "value": "49.799,83",
-     "note": "New York, chiusura di lunedì 21 dicembre",
-     "why": "Ritorno degli acquisti sui titoli legati all'intelligenza artificiale.",
-     "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
-    },
-    {
      "name": "S&P 500",
-     "chg": 0.66,
-     "value": "7.349,16",
-     "note": "New York, chiusura di lunedì 21 dicembre",
-     "why": "Ritorno degli acquisti sui titoli legati all'intelligenza artificiale.",
-     "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
+     "chg": -0.86,
+     "value": "7.286",
+     "note": "New York, dato in corso di seduta di martedì 22 dicembre, chiusura non verificata",
+     "why": "Vendite sui titoli dei semiconduttori dopo il voto della Camera Usa sui controlli all'export di chip.",
+     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
     },
     {
-     "name": "Nasdaq Composite",
-     "chg": 0.52,
-     "value": "25.017,28",
-     "note": "New York, chiusura di lunedì 21 dicembre",
+     "name": "Dow Jones",
+     "chg": -0.33,
+     "value": "n.d.",
+     "note": "New York, dato in corso di seduta di martedì 22 dicembre, chiusura non verificata",
      "why": "",
-     "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
+     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
+    },
+    {
+     "name": "Nasdaq 100",
+     "chg": -2.01,
+     "value": "n.d.",
+     "note": "New York, dato in corso di seduta di martedì 22 dicembre, chiusura non verificata",
+     "why": "Calo dei chip: Nvidia -4,96%, Marvell e Cadence tra i più colpiti.",
+     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
     },
     {
      "name": "Ftse Mib",
@@ -62,45 +62,45 @@
      "note": "Londra, chiusura di martedì 22 dicembre",
      "why": "",
      "story": ""
+    },
+    {
+     "name": "Nikkei 225",
+     "chg": -1.09,
+     "value": "n.d.",
+     "note": "Tokyo, dato in corso di seduta di mercoledì 23 dicembre alle 03:50, non è la chiusura",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Hang Seng",
+     "chg": 3.07,
+     "value": "n.d.",
+     "note": "Hong Kong, dato in corso di seduta di mercoledì 23 dicembre alle 06:20, non è la chiusura",
+     "why": "",
+     "story": ""
     }
    ],
-   "note": "Nessun dato verificato su Tokyo e Hong Kong stamattina."
+   "note": ""
   },
   {
    "key": "azioni",
    "label": "Azioni",
    "items": [
     {
-     "name": "Stellantis",
-     "chg": 5.25,
+     "name": "Nvidia",
+     "chg": -4.96,
      "value": "n.d.",
-     "note": "Milano, chiusura di lunedì 21 dicembre",
-     "why": "Recupera dopo le perdite della settimana scorsa.",
-     "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
+     "note": "New York, dato in corso di seduta di martedì 22 dicembre",
+     "why": "Vendite sui chip dopo il voto della Camera Usa sui controlli all'export.",
+     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
     },
     {
-     "name": "Leonardo",
-     "chg": 4.71,
+     "name": "Cadence Design Systems",
+     "chg": -11.65,
      "value": "n.d.",
-     "note": "Milano, chiusura di lunedì 21 dicembre",
-     "why": "Rialzo dei titoli della difesa.",
-     "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
-    },
-    {
-     "name": "Fincantieri",
-     "chg": 2.87,
-     "value": "n.d.",
-     "note": "Milano, chiusura di lunedì 21 dicembre",
-     "why": "Dopo un grande contratto con la Marina americana.",
-     "story": "2026-12-22-us-borse-milano-50000-wall-street-21-dicembre"
-    },
-    {
-     "name": "Campari",
-     "chg": -2.02,
-     "value": "n.d.",
-     "note": "Milano, chiusura di lunedì 21 dicembre",
-     "why": "Calo del settore dei beni di consumo.",
-     "story": ""
+     "note": "New York, dato in corso di seduta di martedì 22 dicembre",
+     "why": "",
+     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
     }
    ],
    "note": ""
@@ -128,17 +128,8 @@
   {
    "key": "materie",
    "label": "Materie prime",
-   "items": [
-    {
-     "name": "Gas TTF",
-     "chg": -3.3,
-     "value": "68 €/MWh",
-     "note": "Amsterdam, lunedì 21 dicembre alle 18:12, circa 68 euro; variazione rispetto a venerdì (70,3)",
-     "why": "Il prezzo scende ai livelli di fine agosto.",
-     "story": ""
-    }
-   ],
-   "note": "Nessuna quotazione verificata di oggi per Brent, Wti e oro."
+   "items": [],
+   "note": "Nessun dato verificato in questo aggiornamento"
   },
   {
    "key": "cripto",
@@ -161,28 +152,12 @@
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/lo-spread-btp-bund-chiude-in-rialzo-a-105-punti-base_8f505b0c-fb13-4d04-a4ec-983432320475.html"
   },
   {
-   "name": "La Nación (Ap), How major US stock indexes fared Monday (21 dicembre)",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12212026-nid21122026/"
+   "name": "Teleborsa, Wall Street in rosso, crollano i chip (22 dicembre)",
+   "url": "https://www.teleborsa.it/News/2026/12/22/wall-street-in-rosso-crollano-i-chip-nuove-restrizioni-usa-frenano-il-rally-dell-ai-217.html"
   },
   {
-   "name": "ANSA, Borsa: Milano torna sopra 50.000 punti (21 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-torna-sopra-50.000-punti-spinta-da-stellantis-e-dalla-difesa_c4003485-8e57-4100-b83f-c2957c5387b2.html"
-  },
-  {
-   "name": "ANSA, Borsa: Milano chiude positiva (+1,13%) (21 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-milano-chiude-positiva-113_ee30b3c3-75c0-4a34-a075-2c6c16b36412.html"
-  },
-  {
-   "name": "ANSA, Borsa: l'Europa termina in rialzo, Francoforte +1,26% (21 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/borsa-leuropa-termina-in-rialzo-francoforte-126_d2004982-6a5d-4ab3-906d-463726e2ac65.html"
-  },
-  {
-   "name": "ANSA, Lo spread Btp-Bund chiude in aumento a 101 punti (21 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/lo-spread-btp-bund-chiude-in-aumento-a-101-punti_2d5f26b1-561a-472c-8212-a4651fd9a807.html"
-  },
-  {
-   "name": "ANSA, Il prezzo del gas è in deciso calo ad Amsterdam a 68 euro (21 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/21/il-prezzo-del-gas-e-in-deciso-calo-ad-amsterdam-a-68-euro_9cad9e64-4234-40dc-98af-71a01117caf4.html"
+   "name": "Teleborsa, notizie sulle Borse asiatiche (23 dicembre)",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-23-dicembre-2026-1_2026-12-23_TLB-BIT.html"
   }
  ]
 }

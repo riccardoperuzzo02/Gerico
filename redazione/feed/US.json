@@ -1,7 +1,105 @@
 {
  "code": "US",
- "asOf": "2026-12-23T15:17:39+00:00",
+ "asOf": "2026-12-23T17:17:41+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "desc": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "at": "2026-12-23T17:10:51+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "desc": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "at": "2026-12-23T17:10:38+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Used Cybertruck prices jump as Tesla prepares to end production",
+   "desc": "Buyers are anteing up for Cybertrucks now that Tesla is pulling the plug on the electric pickup in 2027.",
+   "url": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/",
+   "at": "2026-12-23T17:07:38+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+   "desc": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+   "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+   "at": "2026-12-23T16:40:33+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "America Needs More Missiles. Why Isn’t This City Making Them Booming?",
+   "desc": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.",
+   "url": "https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html",
+   "at": "2026-12-23T16:34:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+   "desc": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
+   "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+   "at": "2026-12-23T16:30:04+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+   "desc": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
+   "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+   "at": "2026-12-23T16:24:24+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+   "desc": "Mike Khouw breaks down an options trade in Chewy.",
+   "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+   "at": "2026-12-23T16:22:33+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "desc": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "at": "2026-12-23T16:04:16+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+   "desc": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+   "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+   "at": "2026-12-23T15:59:18+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Ways to keep heating costs down this winter",
+   "desc": "While oil costs have dropped in recent weeks, winter weather has arrived with higher heating bills not far behind. Ash-har Quraishi reports on ways to keep costs down this season.",
+   "url": "https://www.cbsnews.com/video/ways-to-keep-heating-costs-down-this-winter/",
+   "at": "2026-12-23T15:54:53+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries",
+   "desc": "The storm damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.",
+   "url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
+   "at": "2026-12-23T15:41:06+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "AI brain devices could enable \"mental surveillance,\" experts warn",
+   "desc": "Could AI-driven devices one day monitor people's thoughts? Neuroscientist Narayan Sankaran discusses the enormous potential — and risks — of brain interface technology.",
+   "url": "https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surveillance-risks/",
+   "at": "2026-12-23T15:34:48+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
+   "desc": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
+   "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
+   "at": "2026-12-23T15:26:46+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -59,13 +157,6 @@
    "at": "2026-12-23T15:00:04+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-   "desc": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-   "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-   "at": "2026-12-23T14:53:32+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "How 2028 hopefuls are laying the groundwork for White House bids",
    "desc": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
@@ -99,13 +190,6 @@
    "desc": "President Trump defended his administration's apparent deal with the American Red Cross to acquire its historic headquarters site, which the nonprofit says it was not consulted on. Jonah Kaplan reports.",
    "url": "https://www.cbsnews.com/video/trump-defends-apparent-deal-for-red-cross-site-says-it-would-be-good-for-white-house-expansion/",
    "at": "2026-12-23T14:30:28+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "desc": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "at": "2026-12-23T14:23:44+00:00"
   },
   {
    "source": "New York Times",
@@ -168,7 +252,7 @@
    "title": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
    "desc": "Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.",
    "url": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
-   "at": "2026-12-23T12:04:02+00:00"
+   "at": "2026-12-23T12:04:03+00:00"
   },
   {
    "source": "CNBC",
@@ -178,18 +262,18 @@
    "at": "2026-12-23T12:00:01+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "desc": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
-   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "at": "2026-12-23T11:40:56+00:00"
+   "source": "NPR",
+   "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+   "desc": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+   "at": "2026-12-23T11:41:43+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
-   "desc": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
-   "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
-   "at": "2026-12-23T11:00:21+00:00"
+   "source": "NPR",
+   "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+   "desc": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+   "at": "2026-12-23T11:41:34+00:00"
   },
   {
    "source": "New York Times",
@@ -199,24 +283,10 @@
    "at": "2026-12-23T10:02:21+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "America Needs More Missiles. The City Making Them Isn’t Booming.",
-   "desc": "Raytheon is ramping up production in Arizona, part of the Pentagon’s plan to replenish its depleted missile supply. Outside the factory, there are few signs of a military boomtown.",
-   "url": "https://www.nytimes.com/2026/12/23/us/tucson-missile-factory-raytheon.html",
-   "at": "2026-12-23T10:02:02+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Trump upended education in America. What can a new Congress do about it?",
    "desc": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
    "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "at": "2026-12-23T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
-   "desc": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
    "at": "2026-12-23T10:00:00+00:00"
   },
   {
@@ -262,25 +332,11 @@
    "at": "2026-12-23T09:44:20+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Morning news brief",
-   "desc": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
-   "at": "2026-12-23T09:42:10+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
    "desc": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
    "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
    "at": "2026-12-23T09:38:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "One Killed, Several Injured as Tornado Rips Through East Texas",
-   "desc": "The tornado damaged an estimated 100 to 150 homes, and another person remained in critical condition, local officials said.",
-   "url": "https://www.nytimes.com/2026/12/23/us/texas-tornado-buna.html",
-   "at": "2026-12-23T09:02:07+00:00"
   },
   {
    "source": "CNBC",
@@ -329,7 +385,7 @@
    "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
    "desc": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.",
    "url": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
-   "at": "2026-12-23T03:58:02+00:00"
+   "at": "2026-12-23T03:58:03+00:00"
   },
   {
    "source": "New York Times",
@@ -344,13 +400,6 @@
    "desc": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
    "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
    "at": "2026-12-23T03:11:07+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-   "desc": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-   "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-   "at": "2026-12-23T01:36:00+00:00"
   },
   {
    "source": "New York Times",
@@ -403,31 +452,10 @@
   },
   {
    "source": "CBS News",
-   "title": "U.S. deportees sent to war-torn African country they're not from",
-   "desc": "The Trump administration sends some deportees to countries other than the ones they came from, like the Central African Republic, one of the most dangerous in the world. Camilo Montoya-Galvez traveled to the war-torn country and spoke with deportees there.",
-   "url": "https://www.cbsnews.com/video/us-deportees-sent-war-torn-african-country-not-from/",
-   "at": "2026-12-23T00:21:44+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Details on Trump's controversial plan to sell Red Cross HQ to his library foundation",
-   "desc": "President Trump arranged a purchase of the Red Cross headquarters, a prime piece of real estate just a few blocks from the White House, though Red Cross officials said they were not consulted. Jonah Kaplan has the details.",
-   "url": "https://www.cbsnews.com/video/details-trumps-controversial-plan-sell-red-cross-hq-library-foundation/",
-   "at": "2026-12-23T00:17:45+00:00"
-  },
-  {
-   "source": "CBS News",
    "title": "SpaceX successfully executes historic double-catch",
    "desc": "In a historic first, SpaceX caught a Starship on its return flight from space, matching the catch of the Super Heavy booster rocket on Monday. Jason Allen has more details.",
    "url": "https://www.cbsnews.com/video/spacex-successfully-executes-historic-double-catch/",
    "at": "2026-12-23T00:14:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Dozens trapped in cars as cold and icy storm moved through California mountains",
-   "desc": "A foot of snow is expected in places like Kansas City, Des Moines and Minneapolis, and there are tornado watches and hail predictions along the Gulf Coast and into the Ohio Valley. Ash-har Quraishi has more, and Rob Marciano has the forecast.",
-   "url": "https://www.cbsnews.com/video/dozens-trapped-cars-cold-icy-storm-moved-through-california-mountains/",
-   "at": "2026-12-23T00:11:46+00:00"
   },
   {
    "source": "CBS News",
@@ -487,13 +515,6 @@
   },
   {
    "source": "New York Times",
-   "title": "Is Everyone You Know Getting Sick? This Might Be Why.",
-   "desc": "Some experts are worried that we’re heading into a “tripledemic,” a season in which influenza, R.S.V. and Covid-19 are circulating at the same time and overwhelming the U.S. health care system. Our health reporter Apoorva Mandavilli explains.",
-   "url": "https://www.nytimes.com/video/us/100000011339524/is-everyone-you-know-getting-sick-this-might-be-why.html",
-   "at": "2026-12-22T23:28:06+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes",
    "desc": "Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in a state legislative race.",
    "url": "https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html",
@@ -515,31 +536,17 @@
   },
   {
    "source": "New York Times",
-   "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
-   "desc": "The woman, Sofia Larrondo Hernandez Mejia, had been held since she and her father were arrested on Nov. 21 as they headed to a baptism in California.",
-   "url": "https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html",
-   "at": "2026-12-22T23:07:01+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
    "desc": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
    "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
-   "at": "2026-12-22T22:56:56+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "desc": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "at": "2026-12-22T22:38:03+00:00"
+   "at": "2026-12-22T22:56:57+00:00"
   },
   {
    "source": "New York Times",
    "title": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
    "desc": "Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.",
    "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
-   "at": "2026-12-22T22:24:58+00:00"
+   "at": "2026-12-22T22:24:59+00:00"
   },
   {
    "source": "New York Times",
@@ -624,13 +631,6 @@
    "desc": "Chameleon carriers, trucking companies that evade regulators by changing their names and registrations, have left a trail of deadly crashes on America's roadways for decades.",
    "url": "https://www.cbsnews.com/news/chameleon-carriers-trucking-groups-federal-efforts/",
    "at": "2026-12-22T18:00:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-   "desc": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
-   "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-   "at": "2026-12-22T17:03:30+00:00"
   }
  ]
 }

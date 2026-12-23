@@ -79,9 +79,9 @@ G.page("story", async function (P) {
   const tutte = (ed.stories || []).concat(ed.archive || []);
   const prima = s.prev ? tutte.find((x) => x.id === s.prev) : null;
   const dopo = tutte.filter((x) => x.prev === s.id).sort((a, b) => String(b.firstSeen || "").localeCompare(String(a.firstSeen || "")))[0];
-  const seguitoHTML = dopo ? '<p class="s-seguito">' + G.L("La vicenda è andata avanti: ", "This story has moved on: ") + '<a href="' + G.storyUrl(dopo) + '">' + G.hl(dopo) + "</a></p>" : "";
+  const seguitoHTML = dopo ? '<p class="s-seguito">' + G.L("La vicenda è andata avanti: ", "This story has moved on: ") + '<a ' + G.storyLink(dopo) + '>' + G.hl(dopo) + "</a></p>" : "";
   const puntataHTML = s.prev ? '<p class="art-prev"><span class="art-fonti-l">' + G.L("La puntata precedente", "The previous instalment") + "</span> " +
-    (prima ? '<a href="' + G.storyUrl(prima) + '">' + G.hl(prima) + "</a>" + (prima.firstSeen ? " <span>(" + esc(G.day(prima.firstSeen)) + ")</span>" : "")
+    (prima ? '<a ' + G.storyLink(prima) + '>' + G.hl(prima) + "</a>" + (prima.firstSeen ? " <span>(" + esc(G.day(prima.firstSeen)) + ")</span>" : "")
       : '<a href="/s/' + esc(s.prev) + '">' + G.L("leggila nell'archivio", "read it in the archive") + "</a>") + "</p>" : "";
   // le storie scritte prima del formato nuovo non hanno l'articolo: i fatti in fila, ognuno con le sue fonti,
   // e le versioni diverse quando ci sono
@@ -149,7 +149,7 @@ G.page("story", async function (P) {
   const nx = at >= 0 ? order[at + 1] : null;
   const pv = at > 0 ? order[at - 1] : null;
   const nextHTML = nx
-    ? '<nav class="next" aria-label="' + G.L("Prossima notizia", "Next story") + '"><a href="' + G.storyUrl(nx) + '" data-id="' + esc(nx.id) + '" data-sec="' + esc(G.secLabel(nx.section)) + '">' +
+    ? '<nav class="next" aria-label="' + G.L("Prossima notizia", "Next story") + '"><a ' + G.storyLink(nx) + ' data-id="' + esc(nx.id) + '" data-sec="' + esc(G.secLabel(nx.section)) + '">' +
       '<span class="next-l">' + G.L("Prossima notizia", "Next story") + '</span><span class="next-t">' + G.hl(nx) + '</span><span class="next-m">' +
       esc([G.secLabel(nx.section), G.srcCount(nx.sources)].filter(Boolean).join(" · ")) + "</span></a></nav>"
     : at >= 0 ? '<nav class="next" aria-label="' + G.L("Fine dell'edizione", "End of the edition") + '"><a href="index.html"><span class="next-l">' + G.L("Fine dell'edizione", "End of the edition") + '</span><span class="next-t">' + G.L("Torna alla prima pagina", "Back to the front page") + "</span></a></nav>" : "";
@@ -166,7 +166,7 @@ G.page("story", async function (P) {
   // sotto la prossima notizia, altre quattro da leggere: prima quelle della stessa sezione, poi le più importanti
   const altre = order.filter((x) => x.id !== s.id && (!nx || x.id !== nx.id)).sort((a, b) => (b.section === s.section) - (a.section === s.section) || (a.rank || 99) - (b.rank || 99)).slice(0, 4);
   const altreHTML = altre.length >= 2 ? '<section class="blk altre" aria-labelledby="altre-h"><h2 class="blk-h" id="altre-h">' + G.L("Potrebbe interessarti anche", "You might also like") + '</h2><ol class="altre-l">' +
-    altre.map((x) => '<li><a href="' + G.storyUrl(x) + '"><span class="altre-c"><span class="altre-k">' + esc(G.secLabel(x.section)) +
+    altre.map((x) => '<li><a ' + G.storyLink(x) + '><span class="altre-c"><span class="altre-k">' + esc(G.secLabel(x.section)) +
       '</span><span class="altre-t">' + G.hl(x) + "</span></span></a></li>").join("") + "</ol></section>" : "";
   // un errore nella storia: chi legge lo dice in due righe, arriva nel gestionale
   const segnalaHTML = '<p class="segnala"><button type="button" class="btn-text" id="segnala">' + G.L("Hai trovato un errore? Segnalalo", "Spotted a mistake? Report it") + "</button></p>";

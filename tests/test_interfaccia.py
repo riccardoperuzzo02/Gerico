@@ -659,3 +659,34 @@ def test_il_titolo_di_un_foglio_su_due_righe_sta_insieme(browser, base):
       return [[...r.getClientRects()].length, parseFloat(getComputedStyle(h).lineHeight) / parseFloat(getComputedStyle(h).fontSize)]; }""")
     ctx.close()
     assert righe[0] == 2 and righe[1] <= 1.3, righe
+
+
+def test_i_link_alle_storie_portano_alla_pagina_che_google_indicizza(browser, base):
+    """Google esegue lo script della prima pagina: i link alle storie devono avere l'indirizzo pubblico (/s/<id>), non
+    /storia?id=, che è noindex dal 14 dicembre 2026. Con un tocco la storia si apre comunque dentro l'app."""
+    for lingua in ("it", "en"):
+        ctx = browser.new_context(viewport={"width": 390, "height": 800})
+        pg = ctx.new_page()
+        pg.add_init_script("try{sessionStorage.setItem('gerico.intro','1')}catch(e){}")
+        pg.route("**/api/**", lambda r: r.fulfill(status=404, body="{}"))
+        for pagina in ("/index.html", "/terminal.html"):
+            pg.goto(base + pagina + "?lang=" + lingua)
+            pg.wait_for_selector("a[data-app]", state="attached", timeout=8000)
+            link = pg.evaluate("() => [...document.querySelectorAll('a[href]')].map(a => a.getAttribute('href'))")
+            assert not [h for h in link if h.startswith("storia.html")], (lingua, pagina)
+            storie = [h for h in link if re.match(r"^/(en/)?s/", h)]
+            assert storie, (lingua, pagina)
+            for h in set(storie):
+                assert (SITO / (h.lstrip("/") + ".html")).exists(), h
+            assert any(h.startswith("/en/s/") for h in storie) == (lingua == "en"), (lingua, pagina)
+        pg.goto(base + "/index.html")
+        pg.evaluate("() => { window.stessaPagina = 1; }")
+        a = pg.locator("#main a[data-app][data-id]").first
+        sid = a.get_attribute("data-id")
+        a.click()
+        pg.wait_for_url("**/storia.html?id=" + sid, timeout=8000)
+        assert pg.evaluate("() => window.stessaPagina") == 1, "la storia si apre senza ricaricare la pagina"
+        # dalla storia, anche i link alle altre
+        pg.wait_for_selector("#story a[data-app]", state="attached", timeout=8000)
+        assert pg.locator("a[href^='storia.html']").count() == 0
+        ctx.close()

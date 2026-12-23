@@ -482,6 +482,9 @@
     : { mondo: "Mondo", italia: "Italia", economia: "Economia", mercati: "Mercati", tecnologia: "Tecnologia" };
   G.secLabel = (k) => G.SECTIONS[k] || G.L("Notizie", "News");
   G.storyUrl = (s) => "storia.html?id=" + encodeURIComponent(s.id);
+  // gli attributi di un link a una storia: l'indirizzo è quello pubblico, la pagina che i motori di ricerca indicizzano
+  // (/storia è noindex: dalla prima pagina Google non arrivava alle storie); con un tocco si apre data-app, dentro l'app
+  G.storyLink = (s) => 'href="' + (G.en && !s.untranslated ? "/en/s/" : "/s/") + encodeURIComponent(s.id) + '" data-app="' + G.storyUrl(s) + '"';
   // la firma di tutti gli articoli: «A cura di R.P.». Che sono scritti con l'intelligenza artificiale (e che la voce del
   // riepilogo è sintetica) lo dice il piede di ogni pagina: scelta di Riccardo, niente dicitura nella firma
   G.FIRMA = "R.P.";
@@ -1354,7 +1357,7 @@
   const isPageLink = (a) => {
     if (!a || !a.href || a.target || a.hasAttribute("download") || a.dataset.full !== undefined) return null;
     let u;
-    try { u = new URL(a.href, location.href); } catch (e) { return null; }
+    try { u = new URL(a.dataset.app || a.href, location.href); } catch (e) { return null; }
     if (u.origin !== location.origin || !PAGE_RE.test(u.pathname)) return null;
     return u;
   };

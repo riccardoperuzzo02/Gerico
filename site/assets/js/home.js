@@ -295,7 +295,7 @@ G.page("home", async function (P) {
     }
     return parts.length ? '<p class="kick">' + parts.join("") + "</p>" : "";
   }
-  const link = (s) => '<a href="' + G.storyUrl(s) + '" data-id="' + esc(s.id) + '" data-sec="' + esc(G.secLabel(s.section)) + '">' + G.hl(s) + "</a>";
+  const link = (s) => '<a ' + G.storyLink(s) + ' data-id="' + esc(s.id) + '" data-sec="' + esc(G.secLabel(s.section)) + '">' + G.hl(s) + "</a>";
   // al primo caricamento le notizie entrano una dopo l'altra (le prime 8); cambiando sezione solo una dissolvenza
   // arrivando da un'altra pagina del sito c'è già la transizione: niente entrata a cascata
   let first = !G.soft;
@@ -335,7 +335,7 @@ G.page("home", async function (P) {
     return '<section class="blk" aria-labelledby="past-h"><h2 class="blk-h" id="past-h">' + G.L("Nei giorni scorsi", "In recent days") + '</h2><ul class="brevi past">' +
       items.map((s) => {
         const meta = [showSection ? G.secLabel(s.section) : "", s.updated ? G.cap(G.weekday(s.updated)) + " " + G.day(s.updated) : ""].filter(Boolean).map(esc).join(" · ");
-        return '<li><a href="' + G.storyUrl(s) + '">' + G.hl(s) + "</a>" + (meta ? '<p class="b-m">' + meta + "</p>" : "") + "</li>";
+        return '<li><a ' + G.storyLink(s) + '>' + G.hl(s) + "</a>" + (meta ? '<p class="b-m">' + meta + "</p>" : "") + "</li>";
       }).join("") + "</ul></section>";
   }
   // titoli da seguire: un segnale sui prezzi e una notizia; in Tutte, Economia e Mercati
@@ -643,7 +643,7 @@ G.page("home", async function (P) {
     brevi.forEach((b) => { if (ok(b.at)) items.push({ at: b.at, title: b.title, url: G.safeUrl(b.url), ext: true }); });
     mie().forEach((s) => {
       const at = G.realChange(s) ? s.updated : s.firstSeen;
-      if (ok(at)) items.push({ at, title: G.headline(s), url: G.storyUrl(s) });
+      if (ok(at)) items.push({ at, title: G.headline(s), link: G.storyLink(s) });
     });
     items.sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
     const recent = items.filter((it) => G.hoursAgo(it.at) < 18);
@@ -651,7 +651,7 @@ G.page("home", async function (P) {
     // la fascia è nella pagina da subito, per non spingere giù le notizie quando arriva: senza notizie si toglie
     if (!list.length) { $("ultim").hidden = true; return; }
     const when = (iso) => { const a = G.dayAge(iso); return (a === 0 ? "" : a === 1 ? G.L("ieri ", "yesterday ") : G.day(iso) + " ") + G.hm(iso); };
-    const copy = (dup) => list.map((it) => '<a href="' + esc(it.url) + '"' + (it.ext ? ' target="_blank" rel="noopener"' : "") + (dup ? ' tabindex="-1"' : "") +
+    const copy = (dup) => list.map((it) => '<a ' + (it.link || 'href="' + esc(it.url) + '"') + (it.ext ? ' target="_blank" rel="noopener"' : "") + (dup ? ' tabindex="-1"' : "") +
       "><b>" + esc(when(it.at)) + "</b>" + esc(it.title) + "</a>").join("");
     const t = $("ultim-t");
     t.innerHTML = '<span class="ultim-s">' + copy(false) + '</span><span class="ultim-s dup" aria-hidden="true">' + copy(true) + "</span>";

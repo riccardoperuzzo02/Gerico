@@ -5,7 +5,7 @@
 //  - file del sito con la versione (?v=) e caratteri: la copia, che non cambia mai (una versione nuova ha un indirizzo nuovo)
 //  - immagini: la copia se c'è, altrimenti la rete (e se ne tiene un numero limitato)
 // E mostra l'avviso del mattino a chi l'ha attivato dal menu (in fondo al file).
-const V = "20261223-1";
+const V = "20261223-2";
 const STATICI = "gerico-statici-" + V, CARATTERI = "gerico-caratteri", PAGINE = "gerico-pagine", DATI = "gerico-dati", IMMAGINI = "gerico-immagini", AVVISI = "gerico-avvisi";
 const TENUTE = [STATICI, CARATTERI, PAGINE, DATI, IMMAGINI, AVVISI];
 // senza .html: Cloudflare rimanda /offline.html a /offline, e il browser non mostra una copia passata da un rinvio

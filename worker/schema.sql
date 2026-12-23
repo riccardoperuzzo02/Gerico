@@ -142,3 +142,11 @@ CREATE TABLE IF NOT EXISTS chiavi (
   nome TEXT PRIMARY KEY,
   valore TEXT NOT NULL
 );
+
+-- migrazione 7: le visite sospette. unici: quante pagine ha aperto ogni visitatore del giorno (n) e se ha fatto almeno
+-- una cosa da lettore (vera, vedi conta() in worker/index.js). giorni: a fine giornata, quando le impronte si cancellano,
+-- restano i visitatori sospetti e le loro visite. I giorni prima di questa migrazione restano tutti tra i lettori
+ALTER TABLE unici ADD COLUMN n INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE unici ADD COLUMN vera INTEGER NOT NULL DEFAULT 1;
+ALTER TABLE giorni ADD COLUMN sospetti INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE giorni ADD COLUMN sospette INTEGER NOT NULL DEFAULT 0;

@@ -298,8 +298,10 @@ G.page("admin", async function (P) {
     const note = [];
     if (s.conteggioNuovo) note.push(L("Dal 18 dicembre si contano anche le storie, i temi, l'archivio e i pensieri aperti da un link o da Google (prima no): il confronto con la settimana prima sale per questo, non per i lettori.",
       "Since 18 December stories, topics, archive and thoughts opened from a link or from Google are counted too (before they weren't): the comparison rises because of this, not because of readers."));
+    if (!s.separate) note.push(L("I probabili programmi automatici si tolgono dal 24 dicembre: i giorni prima li contano ancora tra i lettori, quindi per due settimane il confronto inganna. Un calo può essere solo questo.",
+      "Likely automated programs have been set apart since 24 December: earlier days still count them as readers, so for two weeks the comparison misleads. A drop may be just this."));
     if (s.parziale) note.push(L("Una parte della settimana prima è prima del giorno da cui conti le visite: il confronto vale poco.", "Part of the previous week is before the day you count visits from: the comparison means little."));
-    if (!s.conteggioNuovo && s.visitePrima >= 20 && s.visite < s.visitePrima * 0.8) {
+    if (!s.conteggioNuovo && s.separate && s.visitePrima >= 20 && s.visite < s.visitePrima * 0.8) {
       const giu = gruppiPrima.map((x) => ({ k: x.k, d: x.n - ((gruppiOra.find((y) => y.k === x.k) || { n: 0 }).n) })).sort((a, b) => b.d - a.d)[0];
       note.push(L("Le visite calano: ", "Visits are falling: ") + variaz(s.visite, s.visitePrima) + (giu && giu.d > 0 ? L(". Il calo più forte è da «", ". The biggest drop is from «") + giu.k + L("» (", "» (") + "−" + n(giu.d) + ")." : "."));
     }
@@ -316,6 +318,7 @@ G.page("admin", async function (P) {
       '<div class="ad-tiles">' +
       tessera(L("Visite", "Visits"), n(s.visite), variaz(s.visite, s.visitePrima) + L(" (prima ", " (before ") + n(s.visitePrima) + ")") +
       tessera(L("Persone diverse", "Different people"), n(s.unici), variaz(s.unici, s.uniciPrima) + L(" (prima ", " (before ") + n(s.uniciPrima) + ")") +
+      tessera(L("Probabili programmi", "Likely programs"), n(s.sospette), L("visite a parte, da ", "visits set apart, from ") + n(s.sospetti) + L(" «visitatori»", " “visitors”")) +
       (m ? tessera(L("Iscritti nuovi alla mail", "New email subscribers"), n(m.nuovi), variaz(m.nuovi, m.nuoviPrima) + L(" (prima ", " (before ") + n(m.nuoviPrima) + ")") : "") +
       (s.iscritti != null ? tessera(L("Account nuovi", "New accounts"), n(s.iscritti), variaz(s.iscritti, s.iscrittiPrima) + L(" (prima ", " (before ") + n(s.iscrittiPrima) + ")") : "") + "</div>" +
       (gruppiOra.length || gruppiPrima.length ? '<ul class="ad-sett">' + gruppiOra.concat(gruppiPrima.filter((x) => !gruppiOra.some((y) => y.k === x.k)).map((x) => ({ k: x.k, n: 0 })))
@@ -427,6 +430,7 @@ G.page("admin", async function (P) {
       tessera(L("Visitatori unici oggi", "Unique visitors today"), oggi.unici === null || oggi.unici === undefined ? "—" : n(oggi.unici),
         !d.segreti.statsSalt ? L("serve STATS_SALT", "needs STATS_SALT") : oggi.unici === null ? L("contati dal ", "counted from ") + giornoTxt(d.visiteDal, true) : L("persone diverse, più o meno, senza di te", "different people, roughly, without you")) +
       tessera(L("Visite oggi", "Visits today"), oggi.visite === null || oggi.visite === undefined ? "—" : n(oggi.visite), n(periodo) + L(" nel periodo", " in the period")) +
+      tessera(L("Probabili programmi oggi", "Likely programs today"), n(oggi.sospette || 0), L("visite a parte, non contate tra i lettori", "visits set apart, not counted as readers")) +
       tessera(L("Problemi nelle ultime 24 ore", "Problems in the last 24 hours"), n(recenti), recenti ? L("errori diversi", "distinct errors") : L("nessun errore", "no errors")) +
       tessera(L("Segnalazioni da leggere", "Reports to read"), n(daLeggere), segn.length ? n(segn.length) + L(" in tutto", " in total") : L("nessuna", "none")) + "</div>";
     h += settimana(d.settimana, d.mail);
@@ -443,7 +447,9 @@ G.page("admin", async function (P) {
       classifica(L("Da dove arrivano, per gruppo", "Where they come from, by group"), perGruppo(d.provenienze || []), esc) +
       classifica(L("Da dove arrivano", "Where they come from"), d.provenienze || [], (k) => esc(FONTE[k] || k)) +
       classifica(L("Le storie più lette", "Most read stories"), d.letture || [], (k) => '<a href="/s/' + esc(k) + '">' + esc(titolo(k)) + "</a>") +
-      '</div><p class="ad-nota">' + L("Le visite si contano senza cookie e senza salvare indirizzi IP; i visitatori unici con un hash che cambia ogni giorno.", "Visits are counted without cookies and without storing IP addresses; unique visitors with a hash that changes every day.") + "</p></section>";
+      '</div><p class="ad-nota">' + L("Le visite si contano senza cookie e senza salvare indirizzi IP; i visitatori unici con un hash che cambia ogni giorno.", "Visits are counted without cookies and without storing IP addresses; unique visitors with a hash that changes every day.") + "</p>" +
+      '<p class="ad-nota">' + L("Dal 24 dicembre i probabili programmi automatici stanno a parte: chi in un giorno apre solo storie, temi o archivio senza che si sappia da dove arriva. È una stima: ci può finire anche chi apre un link da una chat. Pagine, lingua, dispositivo e storie più lette comprendono anche loro.",
+        "Since 24 December likely automated programs are set apart: those who in a day only open stories, topics or the archive without it being known where they come from. It's an estimate: someone opening a link from a chat can end up there too. Pages, language, device and most read stories include them too.") + "</p></section>";
     h += sezMie(d);
     h += '<section class="ad-sec" aria-labelledby="ad-h-seg"><h2 id="ad-h-seg">' + L("Segnalazioni di errori", "Error reports") + "</h2>" + segnalazioni(segn) + "</section>";
     h += '<section class="ad-sec" aria-labelledby="ad-h-soc"><h2 id="ad-h-soc">' + L("Per Instagram", "For Instagram") + "</h2>" + kitSocial(social) + "</section>";

@@ -553,8 +553,11 @@ async function visita(c) {
   await conta(c, { p, paese, lingua, disp, fonte: typeof b.r === "string" ? fonteDi(b.r) : "", storia: p === "storia" && typeof b.s === "string" ? b.s : "" });
   return vuota();
 }
-// una visita: la conta /api/visita (pagine con lo script) o il Worker quando consegna una pagina statica
-async function conta(c, { p, paese, lingua, disp, fonte, storia }) {
+// una visita: la conta /api/visita (pagine con lo script) o il Worker quando consegna una pagina statica.
+// sospetta: una pagina statica aperta senza dire da dove si arriva. Chi in un giorno fa solo visite così è probabilmente un
+// programma che si finge un browser, e nel gestionale sta a parte; una provenienza, un'altra pagina aperta da GERICO o una
+// pagina con lo script lo rimettono tra i lettori, con tutte le sue visite di quel giorno. È una stima
+async function conta(c, { p, paese, lingua, disp, fonte, storia, sospetta }) {
   if (robot(c.request) || await dellAmministratore(c)) return;
   const giorno = giornoRoma(c.ora);
   const chi = await impronta(c.request, c.env, giorno, true);
@@ -565,7 +568,7 @@ async function conta(c, { p, paese, lingua, disp, fonte, storia }) {
   if (storia && STORIA.test(storia)) {
     st.push(c.db.prepare("INSERT INTO letture (giorno, storia, n) VALUES (?1, ?2, 1) ON CONFLICT (giorno, storia) DO UPDATE SET n = n + 1").bind(giorno, storia));
   }
-  if (c.env.STATS_SALT) st.push(c.db.prepare("INSERT OR IGNORE INTO unici (giorno, hash) VALUES (?1, ?2)").bind(giorno, chi));
+  if (c.env.STATS_SALT) st.push(c.db.prepare("INSERT INTO unici (giorno, hash, n, vera) VALUES (?1, ?2, 1, ?3) ON CONFLICT (giorno, hash) DO UPDATE SET n = n + 1, vera = MAX(vera, excluded.vera)").bind(giorno, chi, sospetta ? 0 : 1));
   await c.db.batch(st);
   if (c.ora - ultimaPulizia > 3600000) { ultimaPulizia = c.ora; c.ctx.waitUntil(pulizia(c.env).catch(() => {})); }
 }
@@ -596,7 +599,8 @@ async function contaStatica(request, env, ctx, pagina, m) {
   // il paese no: la privacy promette quello scelto nel sito, non quello della connessione, e qui non c'è una scelta
   await conta(c, {
     p: pagina, paese: "XX", lingua: m[1] ? "en" : "it",
-    disp: dispositivoDi(request.headers.get("User-Agent") || ""), fonte, storia: pagina === "storia" ? m[2] : ""
+    disp: dispositivoDi(request.headers.get("User-Agent") || ""), fonte, storia: pagina === "storia" ? m[2] : "",
+    sospetta: fonte === "diretto" && dest === "document" // «empty» è il service worker: su quel dispositivo GERICO c'era già stato
   });
 }
 
@@ -674,6 +678,8 @@ async function adminAttiva(c) {
   return json({ admin: true });
 }
 
+// il primo giorno intero con le visite sospette a parte (conta()): prima sono mescolate ai lettori
+const SEPARATE_DAL = "2026-12-24";
 async function adminDati(c) {
   const s = await c.serveAdmin();
   const giorni = Math.min(400, Math.max(7, Number(c.url.searchParams.get("giorni")) || 30));
@@ -693,8 +699,8 @@ async function adminDati(c) {
     q("SELECT paese AS k, SUM(n) AS n FROM visite WHERE giorno >= ?1 GROUP BY paese ORDER BY n DESC", dalV),
     q("SELECT lingua AS k, SUM(n) AS n FROM visite WHERE giorno >= ?1 GROUP BY lingua ORDER BY n DESC", dalV),
     q("SELECT dispositivo AS k, SUM(n) AS n FROM visite WHERE giorno >= ?1 GROUP BY dispositivo ORDER BY n DESC", dalV),
-    q("SELECT giorno, unici FROM giorni WHERE giorno >= ?1", dalV),
-    q("SELECT COUNT(*) AS n FROM unici WHERE giorno = ?1 AND giorno >= ?2", oggi, dalV),
+    q("SELECT giorno, unici, sospetti, sospette FROM giorni WHERE giorno >= ?1", dalV),
+    q("SELECT COUNT(*) AS unici, COALESCE(SUM(vera = 0), 0) AS sospetti, COALESCE(SUM(CASE WHEN vera = 0 THEN n END), 0) AS sospette FROM unici WHERE giorno = ?1 AND giorno >= ?2", oggi, dalV),
     q("SELECT firma, tipo, messaggio, file, riga, pagina, n, primo, ultimo FROM errori ORDER BY ultimo DESC LIMIT 200"),
     q("SELECT fonte AS k, SUM(n) AS n FROM provenienze WHERE giorno >= ?1 GROUP BY fonte ORDER BY n DESC LIMIT 40", dalV),
     q("SELECT storia AS k, SUM(n) AS n FROM letture WHERE giorno >= ?1 GROUP BY storia ORDER BY n DESC LIMIT 25", dalV),
@@ -703,7 +709,9 @@ async function adminDati(c) {
     q("SELECT COUNT(*) AS n FROM esclusi WHERE scade > ?1", c.ora),
     // la settimana: gli ultimi sette giorni pieni (oggi no, non è finito) contro i sette prima
     q("SELECT (SELECT COALESCE(SUM(n), 0) FROM visite WHERE giorno >= ?1 AND giorno < ?2) AS v, (SELECT COALESCE(SUM(n), 0) FROM visite WHERE giorno >= ?3 AND giorno < ?1) AS vp, " +
-      "(SELECT COALESCE(SUM(unici), 0) FROM giorni WHERE giorno >= ?1 AND giorno < ?2) AS u, (SELECT COALESCE(SUM(unici), 0) FROM giorni WHERE giorno >= ?3 AND giorno < ?1) AS up", s7, oggi, s14),
+      "(SELECT COALESCE(SUM(unici), 0) FROM giorni WHERE giorno >= ?1 AND giorno < ?2) AS u, (SELECT COALESCE(SUM(unici), 0) FROM giorni WHERE giorno >= ?3 AND giorno < ?1) AS up, " +
+      "(SELECT COALESCE(SUM(sospette), 0) FROM giorni WHERE giorno >= ?1 AND giorno < ?2) AS sv, (SELECT COALESCE(SUM(sospette), 0) FROM giorni WHERE giorno >= ?3 AND giorno < ?1) AS svp, " +
+      "(SELECT COALESCE(SUM(sospetti), 0) FROM giorni WHERE giorno >= ?1 AND giorno < ?2) AS su, (SELECT COALESCE(SUM(sospetti), 0) FROM giorni WHERE giorno >= ?3 AND giorno < ?1) AS sup", s7, oggi, s14),
     q("SELECT fonte AS k, SUM(CASE WHEN giorno >= ?1 THEN n ELSE 0 END) AS ora, SUM(CASE WHEN giorno < ?1 THEN n ELSE 0 END) AS prima FROM provenienze WHERE giorno >= ?3 AND giorno < ?2 GROUP BY fonte ORDER BY ora DESC, prima DESC LIMIT 40", s7, oggi, s14),
     q("SELECT storia AS k, SUM(n) AS n FROM letture WHERE giorno >= ?1 AND giorno < ?2 GROUP BY storia ORDER BY n DESC LIMIT 5", s7, oggi),
     // le iscrizioni degli ultimi 16 giorni: il giorno di Roma di ognuna si calcola qui sotto
@@ -717,25 +725,33 @@ async function adminDati(c) {
     if (g >= dal) iscrittiGiorno[g] = (iscrittiGiorno[g] || 0) + 1;
     return { nome: u.nome, email: u.email || "", admin: !!u.admin, creato: u.creato, ultimo: u.ultimo, passkey: u.passkey, paese: p.paese || "", temi: (p.temi || []).length, interessi: p.interessi || null };
   });
-  const unici = {};
-  righe(7).forEach((x) => { unici[x.giorno] = x.unici; });
-  if (c.env.STATS_SALT) unici[oggi] = (unici[oggi] || 0) + ((righe(8)[0] || {}).n || 0);
+  // i visitatori di ogni giorno, i sospetti a parte (oggi le impronte ci sono ancora)
+  const gente = {};
+  for (const x of righe(7).concat(c.env.STATS_SALT ? righe(8).map((y) => ({ giorno: oggi, ...y })) : [])) {
+    const g = gente[x.giorno] || (gente[x.giorno] = { unici: 0, sospetti: 0, sospette: 0 });
+    for (const k of Object.keys(g)) g[k] += x[k];
+  }
+  // una visita sospetta è sempre «diretta»: dalle provenienze si toglie lì
+  const senzaSospette = (lista, campo, tolte) => lista.map((x) => (x.k === "diretto" ? { ...x, [campo]: Math.max(0, x[campo] - tolte) } : x));
   const visite = {};
   righe(2).forEach((x) => { visite[x.giorno] = x.n; });
   const serie = [];
   for (let i = 1 - giorni; i <= 0; i++) {
     const g = spostaGiorno(oggi, i);
-    const contato = g >= dalV;
-    serie.push({ giorno: g, iscritti: iscrittiGiorno[g] || 0, visite: contato ? visite[g] || 0 : null, unici: c.env.STATS_SALT && contato ? unici[g] || 0 : null });
+    const contato = g >= dalV, chi = gente[g] || { unici: 0, sospetti: 0, sospette: 0 };
+    serie.push({ giorno: g, iscritti: iscrittiGiorno[g] || 0, visite: contato ? Math.max(0, (visite[g] || 0) - chi.sospette) : null,
+      unici: c.env.STATS_SALT && contato ? chi.unici - chi.sospetti : null, sospette: contato ? chi.sospette : 0, sospetti: contato ? chi.sospetti : 0 });
   }
   const nuovi = righe(r.length - 1).map((x) => giornoRoma(x.creato));
   const sett = righe(r.length - 4)[0] || {};
   const settimana = {
-    dal: s7, al: spostaGiorno(oggi, -1), visite: sett.v || 0, visitePrima: sett.vp || 0, unici: sett.u || 0, uniciPrima: sett.up || 0,
-    fonti: righe(r.length - 3), storie: righe(r.length - 2),
+    dal: s7, al: spostaGiorno(oggi, -1), visite: Math.max(0, sett.v - sett.sv), visitePrima: Math.max(0, sett.vp - sett.svp), unici: sett.u - sett.su, uniciPrima: sett.up - sett.sup,
+    sospette: sett.sv, sospetti: sett.su,
+    fonti: senzaSospette(senzaSospette(righe(r.length - 3), "ora", sett.sv), "prima", sett.svp), storie: righe(r.length - 2),
     iscritti: nuovi.filter((g) => g >= s7 && g < oggi).length, iscrittiPrima: nuovi.filter((g) => g >= s14 && g < s7).length,
     // dal 18 dicembre 2026 si contano anche le pagine statiche: un confronto a cavallo di quel giorno sale per il conteggio
-    conteggioNuovo: s14 < "2026-12-18" && oggi > "2026-12-18", parziale: !!visiteDal && visiteDal > s14
+    conteggioNuovo: s14 < "2026-12-18" && oggi > "2026-12-18", parziale: !!visiteDal && visiteDal > s14,
+    separate: s14 >= SEPARATE_DAL
   };
   // la mail della domenica: iscritti confermati, quanti negli ultimi sette giorni e nei sette prima, da che pagina, e gli ultimi invii
   const m = (await c.db.batch([
@@ -753,7 +769,7 @@ async function adminDati(c) {
     iscritti: { totale: (righe(0)[0] || {}).n || 0, elenco },
     serie,
     pagine: righe(3), paesi: righe(4), lingue: righe(5), dispositivi: righe(6),
-    errori: righe(9), provenienze: righe(10), letture: righe(11), segnalazioni: righe(12),
+    errori: righe(9), provenienze: senzaSospette(righe(10), "n", serie.reduce((a, x) => a + x.sospette, 0)).filter((x) => x.n > 0), letture: righe(11), segnalazioni: righe(12),
     visiteDal, rete: { esclusa: righe(13).length > 0, scade: (righe(13)[0] || {}).scade || null }, retiEscluse: (righe(14)[0] || {}).n || 0
   });
 }
@@ -828,7 +844,8 @@ async function pulizia(env) {
     env.DB.prepare("DELETE FROM sessioni WHERE scade < ?1").bind(ora),
     env.DB.prepare("DELETE FROM sfide WHERE scade < ?1").bind(ora),
     env.DB.prepare("DELETE FROM limiti WHERE minuto < ?1").bind(Math.floor(ora / 60000) - 60),
-    env.DB.prepare("INSERT INTO giorni (giorno, unici) SELECT giorno, COUNT(*) FROM unici WHERE giorno < ?1 GROUP BY giorno ON CONFLICT (giorno) DO UPDATE SET unici = giorni.unici + excluded.unici").bind(oggi),
+    env.DB.prepare("INSERT INTO giorni (giorno, unici, sospetti, sospette) SELECT giorno, COUNT(*), SUM(vera = 0), COALESCE(SUM(CASE WHEN vera = 0 THEN n END), 0) FROM unici WHERE giorno < ?1 GROUP BY giorno " +
+      "ON CONFLICT (giorno) DO UPDATE SET unici = giorni.unici + excluded.unici, sospetti = giorni.sospetti + excluded.sospetti, sospette = giorni.sospette + excluded.sospette").bind(oggi),
     env.DB.prepare("DELETE FROM unici WHERE giorno < ?1").bind(oggi),
     env.DB.prepare("DELETE FROM errori WHERE ultimo < ?1").bind(ora - 30 * 864e5),
     env.DB.prepare("DELETE FROM visite WHERE giorno < ?1").bind(vecchio),

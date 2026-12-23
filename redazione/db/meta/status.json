@@ -4,13 +4,13 @@
     "esito": "Nessun risultato nuovo: su Teleborsa i dati Usa delle 14:30 (Pce, Pil, beni durevoli, redditi e spesa) e i prezzi all'importazione tedeschi non hanno ancora il dato uscito; nessuna fonte affidabile trovata altrove."
   },
   "lastPublish": {
-    "at": "2026-12-23T17:43:14+01:00",
-    "esito": "Giro pubblica su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
+    "at": "2026-12-23T18:47:20+01:00",
+    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
   },
   "lastRun": "2026-12-23T13:21:00+01:00",
   "marketsRun": {
-    "at": "2026-12-22T18:46:44+01:00",
-    "esito": "Aggiornati Ftse Mib (+0,59%, 50.635), Dax (+0,59%), Cac 40 (+0,55%), Ftse 100 (+0,45%) e spread Btp-Bund (105), chiusura del 22 dicembre da ANSA. Aex, Smi, Btp, Bund, euro/dollaro, Brent e gas non trovati (gas lasciato a ieri). Agenda: compilati Pil Regno Unito, fiducia Conference Board e indice Richmond da Teleborsa."
+    "at": "2026-12-23T18:48:00+01:00",
+    "esito": "Aggiornati Ftse Mib (+1,1%), Dax (+1,41%), Cac 40 (+1,07%), Ftse 100 (+0,97%), spread Btp-Bund (106), Btp (4,32%), euro/dollaro (-0,37%) e petrolio Wti, chiusura del 23 dicembre da Teleborsa e ANSA. Aex, Smi, Bund, Brent e gas non trovati. Agenda: nessun dato nuovo, i dati Usa su Teleborsa non hanno ancora il valore uscito."
   },
   "outlets": [
     "ANSA",

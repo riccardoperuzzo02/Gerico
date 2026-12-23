@@ -1,48 +1,48 @@
 {
- "asOf": "2026-12-23T07:21:39+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
+ "asOf": "2026-12-23T18:47:00+01:00",
+ "label": "Chiusura delle Borse europee",
  "indices": [
   {
    "code": "ITA",
    "index": "FTSE MIB",
-   "chg": 0.59,
-   "time": "17:35",
-   "note": "Chiusura di martedì 22 dicembre",
+   "chg": 1.1,
+   "time": "chiusura",
+   "note": "Chiusura di mercoledì 23 dicembre",
    "story": ""
   },
   {
    "code": "DEU",
    "index": "DAX",
-   "chg": 0.59,
-   "time": "17:35",
-   "note": "Chiusura di martedì 22 dicembre",
+   "chg": 1.41,
+   "time": "chiusura",
+   "note": "Chiusura di mercoledì 23 dicembre",
    "story": ""
   },
   {
    "code": "FRA",
    "index": "CAC 40",
-   "chg": 0.55,
-   "time": "17:35",
-   "note": "Chiusura di martedì 22 dicembre",
+   "chg": 1.07,
+   "time": "chiusura",
+   "note": "Chiusura di mercoledì 23 dicembre",
    "story": ""
   },
   {
    "code": "GBR",
    "index": "FTSE 100",
-   "chg": 0.45,
-   "time": "17:35",
-   "note": "Chiusura di martedì 22 dicembre",
+   "chg": 0.97,
+   "time": "chiusura",
+   "note": "Chiusura di mercoledì 23 dicembre",
    "story": ""
   }
  ],
  "sources": [
   {
-   "name": "ANSA, Borsa: Milano chiude in rialzo (+0,59%) (22 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-chiude-in-rialzo-059_224e08ff-08b3-4e85-9959-567606a774ef.html"
+   "name": "Teleborsa, Chiusura in denaro per Milano e il resto dell'Europa (23 dicembre)",
+   "url": "https://teleborsa.ansa.it/notiziario/finanza/chiusura-in-denaro-per-milano-e-il-resto-delleuropa/"
   },
   {
-   "name": "ANSA, Borsa: l'Europa chiude in rialzo, Francoforte +0,59% (22 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-chiude-in-rialzo-francoforte-059_8987a979-9eb7-4839-bf8a-3426b8ef0628.html"
+   "name": "ANSA, Borsa: Milano chiude in rialzo prima del Natale, +1,1% (23 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-milano-chiude-in-rialzo-prima-del-natale-11_6e4a79eb-3d5f-40c2-b7da-187e5fee83b6.html"
   }
  ]
 }

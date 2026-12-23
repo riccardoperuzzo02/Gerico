@@ -1,7 +1,35 @@
 {
  "code": "DE",
- "asOf": "2026-12-23T07:17:55+00:00",
+ "asOf": "2026-12-23T09:17:50+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Dejan Šoškić: Serbische Studenten benennen Ex-Banker als künftigen Regierungschef",
+   "desc": "Die serbische Studentenbewegung gewann die Parlamentswahl mit absoluter Mehrheit. Zum Ministerpräsidenten will sie bald einen Wirtschaftswissenschaftler wählen.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/serbische-studentenbewegung-dejan-soskic-parlamentswahl-gxe",
+   "at": "2026-12-23T09:02:05+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Joachim Gauck: Früherer Bundespräsident stellt Führungsfähigkeit von Friedrich Merz infrage",
+   "desc": "Joachim Gauck äußert sich ungewöhnlich kritisch über den Kanzler. Bei Friedrich Merz sei zwar der Wille erkennbar, das Land aus der Krise zu führen, aber »das Vermögen bislang nicht«.",
+   "url": "https://www.spiegel.de/politik/deutschland/joachim-gauck-frueherer-bundespraesident-stellt-fuehrungsfaehigkeit-von-friedrich-merz-infrage-a-9d83da7e-5098-48bd-a0c4-791fb809096f",
+   "at": "2026-12-23T08:47:00+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "AfD-Verbotsverfahren: CDU-Regierungschefs hoffen auf weitere Gespräche mit dem Bund",
+   "desc": "Eine Mehrheit der Bundesländer will eine Arbeitsgruppe zur Prüfung eines AfD-Verbots, Bundeskanzler Friedrich Merz ist dagegen. Nun versuchen mehrere CDU-Ministerpräsidenten, die Wogen zu glätten.",
+   "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-cdu-regierungschefs-hoffen-auf-weitere-gespraeche-mit-dem-bund-a-5481e8bb-d612-411e-816f-71024851788c",
+   "at": "2026-12-23T08:25:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Ukrainekarte aktuell: Ukrainische Truppen stoßen in Kostjantyniwka vor",
+   "desc": "Entgegen russischen Behauptungen hält die Ukraine noch eine Präsenz im umkämpften Kostjantyniwka. Russland intensiviert seine Kämpfe auch um Dobropillja.",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-russland-frontverlauf-krieg-karte-aktuell",
+   "at": "2026-12-23T08:22:36+00:00"
+  },
   {
    "source": "Der Spiegel",
    "title": "Deutschland: CDU-Politiker Hendrik Streeck rät zu Notfallplan für Ausfälle im Gesundheitswesen",
@@ -25,7 +53,7 @@
   },
   {
    "source": "Der Spiegel",
-   "title": "News: Sicherheitslücken bei Anthropic, Feuerpause in der Ukraine, Jobverlust in der Autoindustrie",
+   "title": "News: Anthropic, Feuerpause in der Ukraine, Jobverlust in der Autoindustrie",
    "desc": "Eine Studie enthüllt eklatante Sicherheitslücken bei Anthropic. In der Ukraine beginnt eine Feuerpause. In der Autoindustrie sind über 40.000 Jobs verloren gegangen. Das ist die Lage am Mittwochmorgen.",
    "url": "https://www.spiegel.de/politik/deutschland/news-sicherheitsluecken-bei-anthropic-feuerpause-in-der-ukraine-jobverlust-in-der-autoindustrie-a-9de79bf7-6c23-470f-9740-7858e37a386e",
    "at": "2026-12-23T05:02:00+00:00"
@@ -60,7 +88,7 @@
   },
   {
    "source": "Der Spiegel",
-   "title": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
+   "title": "AfD in Sachsen-Anhalt: Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
    "desc": "Die AfD stellt Laurens Nothdurfts Zeit bei der rechtsextremen Jugendorganisation HDJ gern als »Jugendsünde« dar. Laut einem Zeitungsbericht war der Staatskanzleichef jedoch noch bis vor Kurzem Jugendschutzbeauftragter eines rechtsextremen Verlags.",
    "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce",
    "at": "2026-12-22T21:19:00+00:00"
@@ -130,7 +158,7 @@
   },
   {
    "source": "Der Spiegel",
-   "title": "Rechtsextremer Gewalttäter wird Büroleiter des Justizministers",
+   "title": "AfD in Sachsen-Anhalt: Rechtsextremer Gewalttäter wird Büroleiter des Justizministers",
    "desc": "Felix Cassel fuhr einen Gegendemonstranten an, arbeitete für einen der radikalsten AfD-Bundestagsabgeordneten – und darf nun nach SPIEGEL-Informationen das Büro von Justizminister Bennet Brämer in Magdeburg leiten.",
    "url": "https://www.spiegel.de/politik/deutschland/rechtsextremer-gewalttaeter-wird-bueroleiter-des-justizministers-a-fc73b9e6-4387-4646-8afc-7366e0b57017",
    "at": "2026-12-22T17:26:00+00:00"
@@ -178,20 +206,6 @@
    "at": "2026-12-22T16:09:56+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Wladimir Klitschko: »Das Leben kann man nicht stoppen«",
-   "desc": "Einst Boxweltmeister fragt sich Wladimir Klitschko heute, wo die Grenzen seiner Stärke liegen. Hier erzählt er von Weihnachten in Kyjiw und gibt den Deutschen einen Rat.",
-   "url": "https://www.zeit.de/2026/56/wladimir-klitschko-ukraine-krieg-kyjiw-vitali-klitschko-russland",
-   "at": "2026-12-22T15:47:29+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Familie Paul in Dresden: Sie hatten keinen anderen Raum",
-   "desc": "Eine Familie wollte sich vom Staat abmelden. Jetzt lebt sie unter einer Brücke. Musste das sein?",
-   "url": "https://www.zeit.de/2026/56/familie-paul-dresden-abmeldung-staat-obdachlosigkeit-zwangsversteigerung",
-   "at": "2026-12-22T15:47:09+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Friedrich Merz: Mit seiner Unprofessionalität stärkt der Kanzler die AfD",
    "desc": "Der Kanzler will nicht, dass die Chancen eines AfD-Verbots geprüft werden, wie es die eigenen Leute im Bundesrat beschlossen haben. Friedrich Merz spricht ein Machtwort. Und macht damit alles nur noch schlimmer.",
@@ -232,20 +246,6 @@
    "desc": "In Baden-Württemberg sind zwei Männer festgenommen worden. Nach SPIEGEL-Informationen wird ihnen Agententätigkeit zu Sabotagezwecken vorgeworfen.",
    "url": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce",
    "at": "2026-12-22T09:50:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-   "desc": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
-   "at": "2026-12-22T09:14:24+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
-   "desc": "Krankenhausaufenthalte sind für Kinder oft beängstigend. Sie bekommen schmerzhafte Behandlungen, sind in ihrer Bewegung eingeschränkt und müssen oft lange warten. Um ihnen beizustehen, erprobt eine Klinik den Einsatz von Roboterhunden. Von Anke Hahn.",
-   "url": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html",
-   "at": "2026-12-22T08:06:00+00:00"
   }
  ]
 }

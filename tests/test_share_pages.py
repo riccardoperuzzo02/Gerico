@@ -619,6 +619,19 @@ def test_l_indice_inglese_per_la_ricerca(sito):
     assert x["2026-12-07-ua-cremlino"]["t"] in unescape(re.sub(r"<[^>]+>", "", leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html"))) and x["2026-12-07-ua-cremlino"]["s"]
 
 
+def test_il_testo_dell_avviso_del_mattino(sito):
+    """le storie dell'ultimo giorno, nell'ordine della prima pagina; un titolo non ancora tradotto resta in italiano"""
+    ed = json.loads(leggi(sito / "data" / "edition.json"))
+    ed["stories"].append(storia("2026-12-06-prima", "La storia di ieri, ancora prima in classifica", "Sommario.", "Testo.", rank=0, updated="2026-12-06T13:21:16+01:00"))
+    ed["stories"].append(storia("2026-12-07-fr-paese", "Una storia di un paese", "Sommario.", "Testo.", rank=0, scope="paese"))
+    (sito / "data" / "edition.json").write_text(json.dumps(ed, ensure_ascii=False), encoding="utf-8")
+    share_pages.main(str(sito))
+    d = json.loads(leggi(sito / "data" / "avviso.json"))
+    terza = "Una storia appena uscita e non ancora tradotta in inglese"
+    assert d == {"giorno": "2026-12-07", "it": {"t": TITOLO_LUNGO, "b": TITOLO_CORTO + " · " + terza},
+                 "en": {"t": EN[TITOLO_LUNGO], "b": EN[TITOLO_CORTO] + " · " + terza}}
+
+
 def test_le_storie_della_settimana_per_la_mail(sito):
     share_pages.main(str(sito))
     d = json.loads(leggi(sito / "data" / "settimana.json"))["storie"]

@@ -1970,6 +1970,15 @@
           P.on(document, "gerico:app", vedi);
           b.addEventListener("click", (e) => { e.stopPropagation(); G.app.installa(); });
         }
+        // «Avvisi del mattino» (G.avvisi): solo dove il browser sa mostrarli
+        if (!links.querySelector("[data-avvisi]") && G.avvisi.puo()) {
+          const b = document.createElement("button");
+          b.type = "button";
+          b.dataset.avvisi = "1";
+          b.textContent = G.L("Avvisi del mattino", "Morning alerts");
+          links.appendChild(b);
+          b.addEventListener("click", (e) => { e.stopPropagation(); G.avvisi.apri(); });
+        }
         // l'ordine del menu: cercare; leggere (Seguiti, Archivio, Glossario); le tue scelte (paese, interessi); l'account;
         // come si vede il sito (lingua, tema, testo); in fondo GERICO (come funziona, collabora, privacy, l'app)
         const inner = menu.querySelector(".menu-in");
@@ -1989,7 +1998,7 @@
           const nl = document.createElement("nav");
           nl.className = "menu-links";
           // in cima la prima pagina e il Terminal: da qualunque pagina si torna lì dal menu, non solo dal nome
-          [links.querySelector('a[href="./"]'), links.querySelector('a[href="terminal"]'), links.querySelector("[data-seguiti]"), links.querySelector('a[href$="archivio"]'), links.querySelector('a[href="pensiero"]'), links.querySelector('a[href="glossario"]')]
+          [links.querySelector('a[href="./"]'), links.querySelector('a[href="terminal"]'), links.querySelector("[data-seguiti]"), links.querySelector('a[href$="archivio"]'), links.querySelector('a[href="pensiero"]'), links.querySelector('a[href="glossario"]'), links.querySelector("[data-avvisi]")]
             .forEach((x) => { if (x) nl.appendChild(x); });
           const leggi = gruppo("menu-leggi", "opt-leggi", G.L("Leggi", "Read"), nl);
           [links.querySelector('a[href="come-funziona.html"]'), links.querySelector('a[href="collabora"]'), links.querySelector('a[href="privacy.html"]'), links.querySelector("[data-app]")]
@@ -3244,7 +3253,7 @@
           let r = "";
           try { const u = new URL(document.referrer); r = u.origin === location.origin ? null : u.hostname; } catch (e) { r = ""; }
           const da = new URLSearchParams(location.search).get("da"); // nei link che escono da GERICO (worker/index.js, DA)
-          if (r !== null && da === "m") r = "domenica"; else if (r === "" && da === "c") r = "condiviso";
+          if (r !== null && da === "m") r = "domenica"; else if (r !== null && da === "a") r = "avviso"; else if (r === "" && da === "c") r = "condiviso";
           if (r !== null) dati.r = r;
         }
       } catch (e) { /* niente */ }
@@ -3365,7 +3374,7 @@
     };
 
     return {
-      api, spiega, accedi, iscriviti, campi, spuntaMail, daConfermare: () => chiesta && scritto(chiesta), esci, cancella, apri, menu, pagina, mail, foglio, passkeyOk,
+      api, da64u, spiega, accedi, iscriviti, campi, spuntaMail, daConfermare: () => chiesta && scritto(chiesta), esci, cancella, apri, menu, pagina, mail, foglio, passkeyOk,
       entrato: () => !!G.ls.get(K, null),
       rimandata: () => { const p = G.ls.get(PROP, {}) || {}; G.ls.set(PROP, { ultima: Date.now(), no: (p.no || 0) + 1 }); },
       io: chiedi,
@@ -3683,6 +3692,9 @@
     const dopo = () => setTimeout(registra, 2500);
     if (document.readyState === "complete") dopo(); else window.addEventListener("load", dopo, { once: true });
     const puo = () => !installata() && (!!invito || ios);
+    // Safari e gli altri browser su iPhone e iPad: si aggiunge dalla condivisione
+    const passi = "<li>" + L("Tocca il pulsante Condividi del browser (il quadrato con la freccia in su).", "Tap the browser's Share button (the square with the up arrow).") + "</li><li>" +
+      L("Scegli «Aggiungi alla schermata Home».", "Choose \u201cAdd to Home Screen\u201d.") + "</li><li>" + L("Tocca «Aggiungi».", "Tap \u201cAdd\u201d.") + "</li>";
     const installa = async () => {
       if (invito) {
         const e = invito;
@@ -3691,13 +3703,80 @@
         avvisa();
         return;
       }
-      // Safari e gli altri browser su iPhone e iPad: si aggiunge dalla condivisione
       G.conto.foglio(L("Installa GERICO", "Install GERICO"),
         '<p class="conto-p">' + L("Su iPhone e iPad GERICO si aggiunge alla schermata Home e si apre come un'app, anche senza connessione per le pagine già lette.", "On iPhone and iPad you can add GERICO to the Home Screen and open it like an app, even offline for pages you've already read.") + "</p>" +
-        '<ol class="app-passi"><li>' + L("Tocca il pulsante Condividi del browser (il quadrato con la freccia in su).", "Tap the browser's Share button (the square with the up arrow).") + "</li><li>" +
-        L("Scegli «Aggiungi alla schermata Home».", "Choose \u201cAdd to Home Screen\u201d.") + "</li><li>" + L("Tocca «Aggiungi».", "Tap \u201cAdd\u201d.") + "</li></ol>");
+        '<ol class="app-passi">' + passi + "</ol>");
     };
-    return { puo, installa, installata };
+    return { puo, installa, installata, ios, passi };
+  })();
+
+  // ---------- gli avvisi del mattino: una notifica al giorno, quando esce l'edizione ----------
+  // Si attivano solo dal menu, mai con una richiesta a sorpresa. Il browser dà un indirizzo a cui mandare l'avviso, e
+  // al Worker va solo quello (worker/avvisi.js); la notifica la mostra sw.js, che legge la lingua da una copia sul
+  // dispositivo. Su iPhone e iPad funzionano solo dalla schermata Home
+  G.avvisi = (() => {
+    const L = G.L, K = "gerico.avvisi";
+    const sa = "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+    const puo = () => !!G.CONTI && (sa || (G.app.ios && !G.app.installata()));
+    const lingua = async () => { try { await (await caches.open("gerico-avvisi")).put("/lingua", new Response(G.lang)); } catch (e) { /* resta l'italiano */ } };
+    const attuale = async () => { const r = await navigator.serviceWorker.getRegistration(); return r ? r.pushManager.getSubscription() : null; };
+    const iscrivi = async (zitto) => {
+      await navigator.serviceWorker.register("/sw.js");
+      const r = await navigator.serviceWorker.ready;
+      await lingua();
+      const s = (await r.pushManager.getSubscription()) || (await r.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: G.conto.da64u((await G.conto.api("avvisi")).k) }));
+      await G.conto.api("avvisi", Object.assign({ e: s.endpoint }, zitto ? { zitto: true } : {}));
+      G.ls.set(K, true);
+    };
+    const spegni = async () => {
+      G.ls.set(K, false);
+      const s = await attuale();
+      if (!s) return;
+      // prima sul dispositivo: se il server non risponde l'avviso non arriva lo stesso
+      await s.unsubscribe();
+      await G.conto.api("avvisi/via", { e: s.endpoint }).catch(() => {});
+    };
+    const apri = () => {
+      const titolo = L("Avvisi del mattino", "Morning alerts");
+      const cosa = '<p class="conto-p">' + L("Una notifica al giorno, verso le 7:40, quando esce l'edizione del mattino. Senza account.", "One notification a day, around 7:40 Italian time, when the morning edition is out. No account needed.") + "</p>";
+      if (!sa) {
+        G.conto.foglio(titolo, cosa + '<p class="conto-p">' + L("Su iPhone e iPad funzionano dopo aver messo GERICO nella schermata Home:", "On iPhone and iPad they work once GERICO is on your Home Screen:") + '</p><ol class="app-passi">' + G.app.passi +
+          "<li>" + L("Apri GERICO da lì e torna qui: Menu, «Avvisi del mattino».", "Open GERICO from there and come back here: Menu, \u201cMorning alerts\u201d.") + "</li></ol>");
+        return;
+      }
+      const f = G.conto.foglio(titolo, cosa + '<p class="conto-p" role="status"></p><div class="conto-az"><button type="button" class="conto-b"></button></div><p class="conto-err" role="alert"></p>' +
+        '<p class="conto-nota">' + L("Li spegni da qui quando vuoi.", "You can turn them off here whenever you like.") + ' <a href="privacy#avvisi' + (G.en ? "-en" : "") + '">Privacy</a></p>');
+      const b = f.d.querySelector(".conto-az .conto-b"), stato = f.d.querySelector("[role=status]"), err = f.d.querySelector(".conto-err");
+      const accesi = () => !!G.ls.get(K, false) && Notification.permission === "granted";
+      const disegna = (appena) => {
+        const si = accesi();
+        stato.hidden = !si;
+        stato.textContent = !si ? "" : appena ? L("Gli avvisi sono attivi. Il primo ti arriva adesso, per prova.", "Alerts are on. The first one is coming now, as a test.") : L("Gli avvisi sono attivi.", "Alerts are on.");
+        b.textContent = si ? L("Spegni gli avvisi", "Turn off alerts") : L("Attiva gli avvisi", "Turn on alerts");
+        b.classList.toggle("primario", !si);
+      };
+      disegna();
+      b.addEventListener("click", async () => {
+        err.textContent = "";
+        b.disabled = true;
+        const prima = accesi();
+        try {
+          if (prima) await spegni();
+          // il permesso si chiede dentro il tocco, prima di ogni attesa: Safari non lo accetta altrimenti
+          else if ((await Notification.requestPermission()) !== "granted") {
+            err.textContent = L("Il browser non ha il permesso di mostrare le notifiche di GERICO. Si cambia nelle impostazioni del telefono o del browser, alla voce Notifiche.", "The browser isn't allowed to show GERICO's notifications. You can change this in your phone or browser settings, under Notifications.");
+            return;
+          } else await iscrivi();
+        } catch (e) { err.textContent = L("Non è andata. Riprova tra poco.", "That didn't work. Try again shortly."); }
+        finally { b.disabled = false; disegna(!prima); }
+      });
+    };
+    // a ogni visita: la lingua di adesso e, se il browser ha perso l'iscrizione, una nuova
+    window.addEventListener("load", () => setTimeout(async () => {
+      if (!sa || !G.ls.get(K, false) || Notification.permission !== "granted") return;
+      try { if (await attuale()) await lingua(); else await iscrivi(true); } catch (e) { /* alla prossima visita */ }
+    }, 4000), { once: true });
+    return { puo, apri };
   })();
 
   // ---------- il percorso: le scelte a tutto schermo, una per schermata ----------

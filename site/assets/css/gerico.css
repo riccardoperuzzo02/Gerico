@@ -2190,7 +2190,7 @@ body.term .t-detail, body.term .t-vals button { background: var(--t-panel); }
 .menu-links button:focus-visible { outline-offset: -3px; }
 .menu-links button[disabled] { opacity: 0.55; cursor: progress; }
 .menu-links button[hidden] { display: none; }
-.app-passi { margin: 0 4px 8px; padding-left: 1.4em; font-size: 0.9375rem; line-height: 1.5; color: var(--ink-2); }
+.app-passi { list-style: decimal; margin: 0 4px 8px; padding-left: 1.4em; font-size: 0.9375rem; line-height: 1.5; color: var(--ink-2); }
 .app-passi li + li { margin-top: 6px; }
 .conto-chi { display: flex; align-items: center; gap: 12px; min-height: 62px; padding: 8px 16px; }
 .conto-chi > span:last-child { display: grid; min-width: 0; }

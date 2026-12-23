@@ -287,7 +287,7 @@ def test_chi_si_iscrive_alla_mail_rilegge_l_indirizzo_che_ha_scritto(browser, ba
 
 
 def test_chi_arriva_dalla_mail_della_domenica_si_conta_come_tale(browser, base):
-    for via, fonte in (("/index.html?da=m", "domenica"), ("/index.html?da=c", "condiviso"), ("/index.html?da=altro", "")):
+    for via, fonte in (("/index.html?da=m", "domenica"), ("/index.html?da=c", "condiviso"), ("/index.html?da=a", "avviso"), ("/index.html?da=altro", "")):
         ctx, pg = pagina(browser, base)
         pg.goto(base + via)
         for _ in range(60):

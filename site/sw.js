@@ -4,9 +4,10 @@
 //  - dati (/data): prima la rete, poi la copia
 //  - file del sito con la versione (?v=) e caratteri: la copia, che non cambia mai (una versione nuova ha un indirizzo nuovo)
 //  - immagini: la copia se c'è, altrimenti la rete (e se ne tiene un numero limitato)
-const V = "20261222-17";
-const STATICI = "gerico-statici-" + V, CARATTERI = "gerico-caratteri", PAGINE = "gerico-pagine", DATI = "gerico-dati", IMMAGINI = "gerico-immagini";
-const TENUTE = [STATICI, CARATTERI, PAGINE, DATI, IMMAGINI];
+// E mostra l'avviso del mattino a chi l'ha attivato dal menu (in fondo al file).
+const V = "20261223-1";
+const STATICI = "gerico-statici-" + V, CARATTERI = "gerico-caratteri", PAGINE = "gerico-pagine", DATI = "gerico-dati", IMMAGINI = "gerico-immagini", AVVISI = "gerico-avvisi";
+const TENUTE = [STATICI, CARATTERI, PAGINE, DATI, IMMAGINI, AVVISI];
 // senza .html: Cloudflare rimanda /offline.html a /offline, e il browser non mostra una copia passata da un rinvio
 const PRIMA = ["/", "/storia", "/offline", "/assets/css/gerico.css?v=" + V, "/assets/js/common.js?v=" + V, "/assets/js/home.js?v=" + V, "/assets/js/story.js?v=" + V];
 // le pagine dell'app sono gusci: la storia è nell'indirizzo (?id=), il contenuto nei dati
@@ -101,4 +102,20 @@ self.addEventListener("fetch", (e) => {
   if (p.startsWith("/assets/") && u.searchParams.has("v")) { e.respondWith(fisso(e, STATICI)); return; }
   // l'immagine del giorno per Instagram cambia durante il giorno: sempre dalla rete
   if ((p.startsWith("/img/") && !p.startsWith("/img/social/")) || p.startsWith("/assets/img/")) e.respondWith(fisso(e, IMMAGINI));
+});
+
+// ---------- l'avviso del mattino ----------
+// Il segnale arriva vuoto (worker/avvisi.js): il testo sta in /data/avviso.json, la lingua l'ha scritta la pagina
+// (G.avvisi in common.js). Un avviso si mostra sempre, anche se il testo non arriva: chi non lo fa perde il permesso
+async function mostraAvviso() {
+  let lang = "it", x = null;
+  try { const l = await (await caches.open(AVVISI)).match("/lingua"); if (l && (await l.text()) === "en") lang = "en"; } catch (e) { /* italiano */ }
+  try { x = (await (await rete(new Request("/data/avviso.json", { cache: "no-store" }), 8000)).json())[lang]; } catch (e) { /* il testo di riserva */ }
+  if (!x || !x.t) x = { t: "GERICO", b: lang === "en" ? "The morning edition is out." : "È uscita l'edizione del mattino." };
+  await self.registration.showNotification(x.t, { body: x.b, lang, tag: "edizione", icon: "/assets/img/icon-192.png" });
+}
+self.addEventListener("push", (e) => e.waitUntil(mostraAvviso()));
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  e.waitUntil(self.clients.openWindow("/?da=a"));
 });

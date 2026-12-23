@@ -14,6 +14,7 @@ import { verificaIscrizione, verificaAccesso, ErrorePasskey, ALGORITMI, b64u, ca
 import { avvia, quandoRoma } from "./orari.js";
 import { SITO, scegliStorie, mailConferma, mailDomenica, pagina as paginaMail, linguaDi, resend, mittente } from "./mail.js";
 import { creaYahoo } from "./yahoo.js";
+import { indirizzo, chiavi, manda } from "./avvisi.js";
 
 const COOKIE = "__Host-gerico_s";
 const SESSIONE_MS = 400 * 864e5;     // chi entra resta dentro finché non esce: l'accesso dura 400 giorni (il massimo che un browser
@@ -478,12 +479,12 @@ const FONTI = [
 // i due indirizzi di GERICO sono lo stesso sito: chi passa dall'uno all'altro non arriva da nessuna parte
 const NOSTRI = /^(gericonews\.com|gerico\.financialnews\.workers\.dev)$/;
 // ?da= nei link che escono da GERICO: i pulsanti «Condividi» (WhatsApp e Telegram non dicono da dove si arriva) e la mail
-// della domenica (Gmail nel browser sembra Google)
-const DA = { c: "condiviso", m: "domenica" };
+// della domenica (Gmail nel browser sembra Google); «a» è l'avviso del mattino
+const DA = { c: "condiviso", m: "domenica", a: "avviso" };
 const fonteDi = (r) => {
   const h = String(r || "").toLowerCase().replace(/^www\./, "");
   if (!h) return "diretto";
-  if (h === DA.m || h === DA.c) return h; // le pagine con lo script leggono ?da= da sole
+  if (Object.values(DA).includes(h)) return h; // le pagine con lo script leggono ?da= da sole
   if (NOSTRI.test(h)) return "";
   if (!/^[a-z0-9.-]{1,80}$/.test(h) || !h.includes(".")) return "";
   for (const [re, k] of FONTI) if (re.test(h)) return k;
@@ -742,10 +743,11 @@ async function adminDati(c) {
       "COALESCE(SUM(lingua = 'en'), 0) AS inglese FROM mail WHERE stato = 'attivo'", c.ora - 7 * 864e5, c.ora - 14 * 864e5),
     q("SELECT COUNT(*) AS n FROM mail WHERE stato = 'attesa'"),
     q("SELECT COALESCE(da, '') AS k, COUNT(*) AS n FROM mail WHERE stato = 'attivo' GROUP BY k ORDER BY n DESC"),
-    q("SELECT giorno, n FROM invii WHERE n > 0 ORDER BY giorno DESC LIMIT 8")
+    q("SELECT giorno, n FROM invii WHERE n > 0 ORDER BY giorno DESC LIMIT 8"),
+    q("SELECT COUNT(*) AS attivi, COALESCE(SUM(creata > ?1), 0) AS nuovi FROM avvisi", c.ora - 7 * 864e5)
   ])).map((x) => x.results || []);
   return json({
-    ora: c.ora, oggi, giorni, settimana,
+    ora: c.ora, oggi, giorni, settimana, avvisi: m[4][0],
     mail: { accesa: !!c.env.RESEND_API_KEY, ...m[0][0], attesa: m[1][0].n, da: m[2], invii: m[3], alGiorno: DOMENICA_AL_GIORNO },
     segreti: { adminToken: !!c.env.ADMIN_TOKEN, statsSalt: !!c.env.STATS_SALT, githubAvvio: !!c.env.GITHUB_AVVIO },
     iscritti: { totale: (righe(0)[0] || {}).n || 0, elenco },
@@ -951,7 +953,54 @@ async function mailDellaDomenica(env, ms) {
   await env.DB.prepare("INSERT INTO invii (giorno, n, quando) VALUES (?1, ?2, ?3) ON CONFLICT (giorno) DO UPDATE SET n = n + ?2").bind(oggi, lotto.length, Date.now()).run();
 }
 
+// ---------- l'avviso del mattino (worker/avvisi.js) ----------
+// Parte dalle 7:40 alle 11 di Roma, appena c'è l'edizione di oggi. 40 per minuto: il piano gratuito di Cloudflare permette
+// 50 richieste verso fuori per ogni avvio del Worker
+const AVVISI_MINUTO = 40, AVVISI_MAX = 5000, AVVISO_DALLE = 7 * 60 + 40, AVVISO_ALLE = 11 * 60;
+const minutoRoma = (ms) => { const q = quandoRoma(ms); return q.h * 60 + q.m; };
+const guastoAvvisi = (db, perche) => annotaErrore(db, { tipo: "worker", messaggio: "Avviso del mattino: " + perche, file: "avvisi", riga: 0, pagina: "avvisi" }, Date.now());
+const avvisiChiave = async (c) => json({ k: (await chiavi(c.db)).pub });
+async function avvisiAttiva(c) {
+  const b = await c.corpo(2000), e = indirizzo(b.e);
+  if (!e) throw new Fallito(400, "avvisi");
+  await c.limite("avvisi", 6);
+  const quanti = await c.db.prepare("SELECT COUNT(*) AS n FROM avvisi").first();
+  if (quanti && quanti.n >= AVVISI_MAX) throw new Fallito(503, "avvisi-pieni");
+  // chi attiva prima dell'avviso di oggi lo riceve anche oggi
+  const oggi = giornoRoma(c.ora), ultimo = minutoRoma(c.ora) < AVVISO_DALLE ? spostaGiorno(oggi, -1) : oggi;
+  const nuovo = await c.db.prepare("INSERT OR IGNORE INTO avvisi (endpoint, creata, ultimo) VALUES (?1, ?2, ?3) RETURNING endpoint").bind(e, c.ora, ultimo).first();
+  // il primo arriva subito: chi legge vede com'è, e sa che funziona (non se la pagina rifà da sola un'iscrizione persa)
+  if (nuovo && !b.zitto) c.ctx.waitUntil(chiavi(c.db).then((k) => manda(k, e)).then((r) => (r.perche ? guastoAvvisi(c.db, r.perche) : null)).catch(() => {}));
+  return json({ ok: true });
+}
+async function avvisiVia(c) {
+  const e = indirizzo((await c.corpo(2000)).e);
+  if (e) await c.db.prepare("DELETE FROM avvisi WHERE endpoint = ?1").bind(e).run();
+  return json({ ok: true });
+}
+async function avvisoDelMattino(env, ms) {
+  if (!env.DB) return;
+  await prepara(env.DB);
+  const oggi = giornoRoma(ms);
+  if (!(await env.DB.prepare("SELECT 1 AS x FROM avvisi WHERE ultimo < ?1 LIMIT 1").bind(oggi).first())) return;
+  const r = await env.ASSETS.fetch(new Request(SITO + "/data/avviso.json"));
+  if (!r.ok || (await r.json()).giorno !== oggi) return;
+  // si segna chi lo riceve prima di mandare: se due minuti si sovrappongono, ognuno ne riceve uno solo
+  const lotto = (await env.DB.prepare("UPDATE avvisi SET ultimo = ?1 WHERE endpoint IN (SELECT endpoint FROM avvisi WHERE ultimo < ?1 ORDER BY creata LIMIT ?2) RETURNING endpoint").bind(oggi, AVVISI_MINUTO).all()).results || [];
+  if (!lotto.length) return;
+  const k = await chiavi(env.DB), esiti = await Promise.all(lotto.map((x) => manda(k, x.endpoint)));
+  const di = (e) => JSON.stringify(lotto.filter((_, i) => esiti[i].esito === e).map((x) => x.endpoint));
+  await env.DB.batch([
+    env.DB.prepare("DELETE FROM avvisi WHERE endpoint IN (SELECT value FROM json_each(?1))").bind(di("via")),
+    env.DB.prepare("UPDATE avvisi SET ultimo = ?2 WHERE endpoint IN (SELECT value FROM json_each(?1))").bind(di("riprova"), spostaGiorno(oggi, -1))
+  ]);
+  for (const perche of new Set(esiti.map((x) => x.perche).filter(Boolean))) await guastoAvvisi(env.DB, perche);
+}
+
 const ROTTE = {
+  "GET /api/avvisi": avvisiChiave,
+  "POST /api/avvisi": avvisiAttiva,
+  "POST /api/avvisi/via": avvisiVia,
   "GET /api/io": io,
   "POST /api/registra/opzioni": registraOpzioni,
   "POST /api/registra/verifica": registraVerifica,
@@ -1025,6 +1074,8 @@ export default {
     if ((d.getUTCHours() === 2 && d.getUTCMinutes() === 17) || event.cron === "pulizia") ctx.waitUntil(pulizia(env));
     // la mail della domenica parte la domenica; negli altri giorni solo per chi è rimasto fuori dal tetto
     const roma = quandoRoma(ms);
+    const m = roma.h * 60 + roma.m;
+    if (m >= AVVISO_DALLE && m < AVVISO_ALLE) ctx.waitUntil(avvisoDelMattino(env, ms).catch((e) => guastoAvvisi(env.DB, String((e && e.message) || e).slice(0, 200)).catch(() => {})));
     if (roma.h === 9 && [0, 15, 30].includes(roma.m)) ctx.waitUntil(mailDellaDomenica(env, ms).catch((e) => guastoMail(env.DB, "Mail della domenica", e).catch(() => {})));
   }
 };

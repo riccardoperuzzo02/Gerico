@@ -129,3 +129,16 @@ CREATE TABLE IF NOT EXISTS invii (
 -- invii: una riga per ogni giorno di invio, con quante mail sono partite
 ALTER TABLE mail ADD COLUMN ultima TEXT;
 ALTER TABLE mail ADD COLUMN da TEXT;
+
+-- migrazione 6: l'avviso del mattino (worker/avvisi.js). avvisi: solo l'indirizzo che il browser dà per mandargli una
+-- notifica, quando è stato attivato e il giorno dell'ultima edizione avvisata. chiavi: la chiave con cui il Worker firma
+-- gli avvisi, creata da lui la prima volta
+CREATE TABLE IF NOT EXISTS avvisi (
+  endpoint TEXT PRIMARY KEY,
+  creata INTEGER NOT NULL,
+  ultimo TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS chiavi (
+  nome TEXT PRIMARY KEY,
+  valore TEXT NOT NULL
+);

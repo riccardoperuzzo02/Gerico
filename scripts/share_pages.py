@@ -823,6 +823,19 @@ def scrivi_settimana(site, storie, in_en):
     scrivi_se_cambia(os.path.join(site, "data", "settimana.json"), json.dumps({"storie": lista}, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 
+def scrivi_avviso(site, prime, in_en):
+    """data/avviso.json: il testo dell'avviso del mattino (worker/avvisi.js decide quando parte, sw.js lo mostra). Le storie
+    dell'ultimo giorno, nell'ordine della prima pagina: la prima è il titolo, le due dopo il testo"""
+    giorno = max((giorno_di(s.get("updated")) for s in prime), default="")
+    tre = [s for s in prime if giorno_di(s.get("updated")) == giorno][:3]
+    if not giorno:
+        return
+    it = [" ".join(s["title"].split()) for s in tre]
+    en = [in_en[s["id"]]["t"] if s["id"] in in_en else t for s, t in zip(tre, it)]
+    scrivi_se_cambia(os.path.join(site, "data", "avviso.json"), json.dumps(
+        {"giorno": giorno} | {k: {"t": x[0], "b": " · ".join(x[1:])} for k, x in (("it", it), ("en", en))}, ensure_ascii=False, separators=(",", ":")) + "\n")
+
+
 def riga_lista(x, con_giorno=True):
     sez = SEZIONI.get(x.get("sec"), "Notizie")
     g = giorno_di(x.get("d"))
@@ -1269,6 +1282,7 @@ def main(site):
     titoli_en = {sid: x["t"] for sid, x in in_en.items()}
     con_en = set(titoli_en)
     scrivi_settimana(site, list(per_id.values()), in_en)
+    scrivi_avviso(site, prime, in_en)
     # i titoli e i sommari inglesi di tutte le storie tradotte: la ricerca di chi legge in inglese (G.load in common.js)
     scrivi_se_cambia(os.path.join(site, "data", "archivio-en.json"), json.dumps(dict(sorted(in_en.items())), ensure_ascii=False, separators=(",", ":")) + "\n")
 

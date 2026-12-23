@@ -25,7 +25,7 @@ G.page("admin", async function (P) {
   // da dove arrivano le visite: i nomi dei siti raggruppati dal Worker; gli altri siti col loro nome
   const FONTE = {
     diretto: L("Diretto o da un'app", "Direct or from an app"), condiviso: L("Link girato da un lettore", "Link shared by a reader"),
-    domenica: L("La mail della domenica", "The Sunday email"), posta: L("Un link ricevuto per mail", "A link received by email"), google: "Google", "google-news": "Google News", bing: "Bing", duckduckgo: "DuckDuckGo", yahoo: "Yahoo",
+    domenica: L("La mail della domenica", "The Sunday email"), avviso: L("L'avviso del mattino", "The morning alert"), posta: L("Un link ricevuto per mail", "A link received by email"), google: "Google", "google-news": "Google News", bing: "Bing", duckduckgo: "DuckDuckGo", yahoo: "Yahoo",
     ecosia: "Ecosia", qwant: "Qwant", instagram: "Instagram", facebook: "Facebook", whatsapp: "WhatsApp", x: "X", linkedin: "LinkedIn", telegram: "Telegram",
     reddit: "Reddit", threads: "Threads", chatgpt: "ChatGPT", perplexity: "Perplexity", claude: "Claude",
     gemini: "Gemini", copilot: "Copilot", brave: "Brave"
@@ -35,7 +35,7 @@ G.page("admin", async function (P) {
     [L("Motori di ricerca", "Search engines"), ["google", "google-news", "bing", "duckduckgo", "yahoo", "ecosia", "qwant", "brave"]],
     [L("Assistenti AI", "AI assistants"), ["chatgpt", "perplexity", "claude", "gemini", "copilot"]],
     [L("Social e link girati", "Social and shared links"), ["condiviso", "instagram", "facebook", "whatsapp", "x", "linkedin", "telegram", "reddit", "threads"]],
-    [L("La posta", "Email"), ["domenica", "posta"]],
+    [L("Posta e avvisi", "Email and alerts"), ["domenica", "avviso", "posta"]],
     [L("Diretto o da un'app", "Direct or from an app"), ["diretto"]]
   ];
   const perGruppo = (righe) => {
@@ -422,6 +422,7 @@ G.page("admin", async function (P) {
     let h = avvisi.map((a) => '<p class="ad-avviso">' + esc(a) + "</p>").join("");
     h += '<div class="ad-tiles">' +
       (d.mail ? tessera(L("Iscritti alla mail", "Email subscribers"), n(d.mail.attivi), d.mail.nuovi ? "+" + n(d.mail.nuovi) + L(" negli ultimi 7 giorni", " in the last 7 days") : L("nessuno nuovo negli ultimi 7 giorni", "none new in the last 7 days")) : "") +
+      (d.avvisi ? tessera(L("Avvisi del mattino", "Morning alerts"), n(d.avvisi.attivi), d.avvisi.nuovi ? "+" + n(d.avvisi.nuovi) + L(" negli ultimi 7 giorni", " in the last 7 days") : L("nessuno nuovo negli ultimi 7 giorni", "none new in the last 7 days")) : "") +
       tessera(L("Account", "Accounts"), n(d.iscritti.totale), nuovi ? "+" + n(nuovi) + L(" negli ultimi ", " in the last ") + d.giorni + L(" giorni", " days") : L("nessuno nuovo nel periodo", "none new in the period")) +
       tessera(L("Visitatori unici oggi", "Unique visitors today"), oggi.unici === null || oggi.unici === undefined ? "—" : n(oggi.unici),
         !d.segreti.statsSalt ? L("serve STATS_SALT", "needs STATS_SALT") : oggi.unici === null ? L("contati dal ", "counted from ") + giornoTxt(d.visiteDal, true) : L("persone diverse, più o meno, senza di te", "different people, roughly, without you")) +

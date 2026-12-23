@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "asOf": "2026-12-23T07:21:39+01:00",
+ "asOf": "2026-12-23T12:11:32+01:00",
  "items": [
   {
    "time": "08:00",
@@ -56,6 +56,16 @@
    "time": "14:30",
    "country": "Stati Uniti",
    "currency": "USD",
+   "event": "Ordini di beni durevoli, esclusi i trasporti",
+   "expected": "0,4%",
+   "previous": "0,5%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "14:30",
+   "country": "Stati Uniti",
+   "currency": "USD",
    "event": "Ordini di beni durevoli",
    "expected": "-0,7%",
    "previous": "0,2%",
@@ -101,12 +111,26 @@
    "previous": "-2,1 mln",
    "actual": "",
    "impact": "medio"
+  },
+  {
+   "time": "18:00",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Scorte settimanali di gas naturale",
+   "expected": "-100 mld",
+   "previous": "-55 mld",
+   "actual": "",
+   "impact": "basso"
   }
  ],
  "sources": [
   {
    "name": "Forex Factory, calendario della settimana",
    "url": "https://www.forexfactory.com/calendar"
+  },
+  {
+   "name": "Teleborsa, calendario economico",
+   "url": "https://www.teleborsa.it/Agenda/?mode=calendar"
   }
  ]
 }

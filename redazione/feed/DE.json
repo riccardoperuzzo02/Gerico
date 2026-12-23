@@ -1,13 +1,48 @@
 {
  "code": "DE",
- "asOf": "2026-12-23T13:17:39+00:00",
+ "asOf": "2026-12-23T15:17:39+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Ausschreitungen nach Gen-Z-Protest: Geschädigte Betriebe in Frankfurt am Main erhalten finanzielle Hilfe",
+   "desc": "Nach den Ausschreitungen am Rande der Proteste vom 31.Oktober erhalten geschädigte Geschäfte Unterstützung. Insgesamt sollen bis zu 600.000 Euro bereitgestellt werden.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/ausschreitungen-frankfurt-gen-z-proteste-hilfefonds-hessen-gxe",
+   "at": "2026-12-23T15:00:30+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "US-Einwanderungsbehörde: ICE-Beamter wird nach tödlichen Schüssen in Maine entlassen",
+   "desc": "Im Juli hatte der ICE-Beamte David B. einen Kolumbianer erschossen, der legal im Land war. Seine Entlassung aber erfolgt wegen der »unzulässigen Nutzung einer Datenbank«.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/ice-entlassung-beamter-maine-schuss-kolumbien-gxe",
+   "at": "2026-12-23T14:57:26+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Drohne in Finnland: Finnische Luftwaffe schießt mutmaßliche Drohne ab",
+   "desc": "Die finnische Luftwaffe fängt ein »sehr wahrscheinlich« unbemanntes Flugobjekt ab. Unklar ist, ob ein Zusammenhang zum russischen Angriffskrieg gegen die Ukraine besteht.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/drohne-finnland-luftwaffe-havukkamaki-pihtipudas-gxe",
+   "at": "2026-12-23T14:44:33+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Drohnenkrieg im Sudan: Menschenjagd aus der Luft",
+   "desc": "Der Fotograf Arthur Larie hat den Sudan bereist und gesehen: Nirgends im Land sind Menschen noch sicher. Schuld sind auch hier: Drohnen. Sie haben den Krieg verändert.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/drohnen-krieg-sudan-arthur-larie-fotografie",
+   "at": "2026-12-23T14:02:58+00:00"
+  },
   {
    "source": "Tagesschau",
    "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
    "desc": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
    "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
    "at": "2026-12-23T13:11:48+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Eingefrorene EU-Hilfen: EU zahlt neun Milliarden Euro an Ungarn aus",
+   "desc": "Nach dem Regierungswechsel in Ungarn hat die EU eingefrorene Mittel freigegeben. Diese waren wegen Verstößen gegen EU-Grundwerte unter Viktor Orbán zurückgehalten worden.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/eu-gelder-ungarn-peter-magyar-corona-wiederaufbaufonds-reformen-gxe",
+   "at": "2026-12-23T13:11:40+00:00"
   },
   {
    "source": "Tagesschau",
@@ -29,13 +64,6 @@
    "desc": "Ex-Boxweltmeister Wladimir Klitschko fragt sich heute, wo die Grenzen seiner Stärke liegen. Hier erzählt er von Weihnachten in Kyjiw und gibt den Deutschen einen Rat.",
    "url": "https://www.zeit.de/2026/56/wladimir-klitschko-ukraine-krieg-kyjiw-vitali-klitschko-russland",
    "at": "2026-12-23T12:45:01+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Eingefrorene EU-Hilfen: EU zahlt neun Milliarden Euro an Ungarn aus",
-   "desc": "Nach dem Regierungswechsel in Ungarn hat die EU eingefrorene Mittel freigegeben. Diese waren wegen Verstößen gegen EU-Grundwerte unter Viktor Orbán zurückgehalten worden.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/eu-gelder-ungarn-peter-magyar-corona-wiederaufbaufonds-reformen-gxe",
-   "at": "2026-12-23T12:42:57+00:00"
   },
   {
    "source": "Tagesschau",
@@ -143,25 +171,11 @@
    "at": "2026-12-23T06:32:27+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "USA und Israel: Trump und Eisenkot haben »keine Angriffspläne« für Iran",
-   "desc": "Der US-Präsident sprach mit Israels Ministerpräsident über den Iran. Militärisches Vorgehen sei derzeit unnötig, sagte Trump. Ein Kriegsende war jedoch kein Thema.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-gadi-eisenkot-treffen-iran-usa-israel",
-   "at": "2026-12-23T05:58:24+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "News: Anthropic, Feuerpause in der Ukraine, Jobverlust in der Autoindustrie",
    "desc": "Eine Studie enthüllt eklatante Sicherheitslücken bei Anthropic. In der Ukraine beginnt eine Feuerpause. In der Autoindustrie sind über 40.000 Jobs verloren gegangen. Das ist die Lage am Mittwochmorgen.",
    "url": "https://www.spiegel.de/politik/deutschland/news-sicherheitsluecken-bei-anthropic-feuerpause-in-der-ukraine-jobverlust-in-der-autoindustrie-a-9de79bf7-6c23-470f-9740-7858e37a386e",
    "at": "2026-12-23T05:02:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Siedlergewalt im Westjordanland: Wie ein Priester im Westjordanland trotz Angriffen Weihnachten feiert",
-   "desc": "Nach einem Brandanschlag von Siedlern ist eine Kirche schwer beschädigt. Wie wird dort trotzdem Weihnachten gefeiert? Und: Ist die Erkältungswelle schlimmer als sonst?",
-   "url": "https://www.zeit.de/politik/2026-12/siedlergewalt-westjordanland-kirche-christen-nachrichtenpodcast",
-   "at": "2026-12-23T05:00:21+00:00"
   },
   {
    "source": "Tagesschau",
@@ -171,25 +185,11 @@
    "at": "2026-12-23T04:30:46+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Serbien: Belgrads Bürgermeister nach Korruptionsvorwürfen festgenommen",
-   "desc": "Aleksandar Šapić soll den Behörden Vermögen verheimlicht haben. Erst vor zwei Tagen war Ex-Ministerpräsident Miloš Vučević unter Korruptionsverdacht festgenommen worden.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/aleksandar-sapic-buergermeister-belgrad-festnahme-vermoegensangabe",
-   "at": "2026-12-22T23:12:55+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "AfD in Sachsen-Anhalt: Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
    "desc": "Die AfD stellt Laurens Nothdurfts Zeit bei der rechtsextremen Jugendorganisation HDJ gern als »Jugendsünde« dar. Laut einem Zeitungsbericht war der Staatskanzleichef jedoch noch bis vor Kurzem Jugendschutzbeauftragter eines rechtsextremen Verlags.",
    "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce",
    "at": "2026-12-22T21:19:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Weißes Haus: Donald Trump will Gelände des Weißen Hauses erweitern",
-   "desc": "Laut dem US-Präsidenten ist sein Amtssitz zu klein. Er will den Komplex rund um das Weiße Haus deshalb erweitern – um ein Gebäude, das bislang das Rote Kreuz nutzt.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/rotkreuz-anwesen-washington-dc-donald-trump-weisses-haus-westfluegel",
-   "at": "2026-12-22T19:38:21+00:00"
   },
   {
    "source": "Tagesschau",
@@ -260,13 +260,6 @@
    "desc": "Wirtschaftsministerin Reiche setzt auf mehr Marktwirtschaft und weniger staatliche Förderung in der Energiepolitik. Ihr Kurs sorgte in diesem Jahr mehrmals für Spannungen - auch innerhalb der schwarz-roten Koalition. Von Jakob Mayr.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html",
    "at": "2026-12-22T15:34:34+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Südbaden – Breisgau-Hochschwarzwald: Tatverdächtige sollen Molotowcocktails vorbereitet haben",
-   "desc": "Bei den Ermittlungen wegen mutmaßlicher Anschlagspläne auf ein Drohnenunternehmen in Südbaden hätten die Behörden in Baden-Württemberg »auch ausländische Mächte fest im Blick«. Landesinnenminister Manuel Hagel dankt den Behörden.",
-   "url": "https://www.spiegel.de/politik/deutschland/suedbaden-breisgau-hochschwarzwald-tatverdaechtige-sollen-molotowcocktails-vorbereitet-haben-a-ee046e36-d494-4dc5-a29c-8f8aaf5f9494",
-   "at": "2026-12-22T15:00:00+00:00"
   }
  ]
 }

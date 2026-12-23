@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: i prezzi all'importazione della Germania (8:00) non sono ancora su Teleborsa. Aggiunti dal calendario beni durevoli senza trasporti e scorte di gas naturale Usa. Agenda a 12 voci."
   },
   "lastPublish": {
-    "at": "2026-12-23T12:49:48+01:00",
-    "esito": "Giro pubblica su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
+    "at": "2026-12-23T13:21:06+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 5 cose da sistemare."
   },
-  "lastRun": "2026-12-23T07:24:37+01:00",
+  "lastRun": "2026-12-23T13:21:00+01:00",
   "marketsRun": {
     "at": "2026-12-22T18:46:44+01:00",
     "esito": "Aggiornati Ftse Mib (+0,59%, 50.635), Dax (+0,59%), Cac 40 (+0,55%), Ftse 100 (+0,45%) e spread Btp-Bund (105), chiusura del 22 dicembre da ANSA. Aex, Smi, Btp, Bund, euro/dollaro, Brent e gas non trovati (gas lasciato a ieri). Agenda: compilati Pil Regno Unito, fiducia Conference Board e indice Richmond da Teleborsa."
@@ -31,12 +31,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 22,
-    "at": "2026-12-23T07:24:37+01:00",
-    "factsChecked": 5,
+    "articlesRead": 4,
+    "at": "2026-12-23T13:21:00+01:00",
+    "factsChecked": 3,
     "factsCorrected": 0,
-    "storiesArchived": 10,
-    "storiesNew": 6,
+    "storiesArchived": 1,
+    "storiesNew": 1,
     "storiesUpdated": 0
   },
   "riscrittura": {

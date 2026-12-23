@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-23-gb-hmrc-dati-8-5-milioni-senza-avviso",
+  "title": "Regno Unito: attacco al fisco, 8,5 milioni di dati senza avviso",
+  "figure": {"value": "8,5 milioni", "label": "le persone i cui dati sono stati rubati al fisco nel 2023"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.13},
+  "rank": 204,
+  "summary": "Il garante dei dati ha rimproverato il fisco, che non ha avvisato i contribuenti del furto del 2023. L'ente nega di aver nascosto il caso e dice che il rischio è basso.",
+  "article": "Il fisco britannico (Hmrc) non ha avvisato 8,5 milioni di persone che i loro dati di contatto erano stati rubati da un hacker nel 2023. Lo ha stabilito l'Information Commissioner's Office (Ico), l'autorità britannica per la protezione dei dati, che ha rimproverato formalmente l'ente. La notizia è stata resa pubblica il 18 dicembre.\n\nSecondo l'Ico, l'hacker ha sfruttato una falla di sicurezza ad alto rischio su un server, già segnalata a Hmrc nel marzo 2023, che l'ente aveva scelto di non correggere. L'autorità indica una violazione delle norme tra maggio 2018 e dicembre 2024. L'avviso formale è datato 16 ottobre.\n\nI record contenevano nomi, indirizzi e date dei contatti con il fisco; per una sola persona anche data di nascita, sesso, numeri di telefono e National Insurance number, il codice del sistema previdenziale. Gli attacchi si sono ripetuti nell'ottobre 2023 senza essere individuati da Hmrc. Il centro nazionale di cybersicurezza ha avvisato l'ente a gennaio 2024, e a febbraio Hmrc ha confermato il legame con dati personali.\n\nJohn-Paul Marks, segretario permanente di Hmrc, cioè il suo funzionario più alto in grado, ha detto: «Accettiamo le conclusioni dell'Ico». Hmrc afferma che non sono stati consultati conti personali o aziendali e che non ci sono prove di frodi o perdite. Dice di aver corretto il problema nel 2024 e che chiuderà i vecchi centri dati entro la fine del 2028. Ai clienti chiede di non contattare il fisco.\n\nHmrc ha respinto l'accusa di aver coperto il caso. Robert Jenrick, deputato di Reform UK, ha chiesto che spieghi pubblicamente «perché ha scelto di nasconderlo».",
+  "facts": [
+    {"text": "Un hacker ha rubato 8,5 milioni di record di contatto dei clienti del fisco nel 2023; l'ente non ha avvisato gli interessati.", "who": ["Information Commissioner's Office", "Hmrc"]},
+    {"text": "La falla di sicurezza era stata segnalata a Hmrc nel marzo 2023 e non è stata corretta.", "who": ["Information Commissioner's Office"]},
+    {"text": "I dati sono nomi, indirizzi e date dei contatti con il fisco; Hmrc dice che il rischio è basso e che non risultano frodi.", "who": ["Hmrc"]},
+    {"text": "Hmrc accetta le conclusioni dell'Ico e chiuderà i vecchi centri dati entro la fine del 2028.", "who": ["John-Paul Marks, segretario permanente di Hmrc"]},
+    {"text": "Hmrc nega di aver coperto il caso; Jenrick chiede una spiegazione pubblica.", "who": ["Hmrc", "Robert Jenrick, Reform UK"]}
+  ],
+  "view": "Hmrc dice ai clienti di non contattarla e non scriverà agli interessati, secondo la sua risposta al rapporto: per i contribuenti la notizia arriva dopo oltre due anni dai fatti e senza indicazioni su che cosa fare.",
+  "open": [
+    "Perché Hmrc ha deciso di non avvisare direttamente gli 8,5 milioni di persone?",
+    "Il garante può imporre altre misure oltre al rimprovero formale?",
+    "Chi ha sfruttato la falla e a quale scopo?"
+  ],
+  "sources": [
+    {"name": "City AM", "kind": "quotidiano online", "country": "Regno Unito", "area": "Regno Unito", "url": "https://cityam.com/hmrc-reprimanded-by-data-watchdog-over-cyberattack-affecting-8-5m-people", "angle": "Date, dati coinvolti, violazione indicata dall'Ico e dichiarazione di Marks."},
+    {"name": "GOV.UK", "kind": "istituzione", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident", "angle": "La risposta di Hmrc al rapporto: misure del 2024, chiusura dei centri dati entro il 2028, clienti da non contattare."},
+    {"name": "The Guardian", "kind": "quotidiano", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office", "angle": "Il garante rimprovera il fisco per non aver avvisato 8,5 milioni di contribuenti.", "at": "2026-12-22T08:35:26+00:00"},
+    {"name": "BBC", "kind": "emittente", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo", "angle": "Hmrc nega di aver coperto il caso e Jenrick chiede una spiegazione pubblica.", "at": "2026-12-22T10:12:07+00:00"}
+  ],
+  "firstSeen": "2026-12-23T09:49:30+01:00",
+  "updated": "2026-12-23T09:49:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-23T09:49:30+01:00", "text": "Prima notizia: il garante rimprovera il fisco per i dati di 8,5 milioni di persone non comunicati."}
+  ],
+  "tags": ["Regno Unito", "Cybersicurezza", "Conti pubblici"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

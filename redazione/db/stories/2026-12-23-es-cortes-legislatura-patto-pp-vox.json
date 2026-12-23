@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-23-es-cortes-legislatura-patto-pp-vox",
+  "title": "Spagna: legislatura al via con il patto Pp-Vox sulle Cortes",
+  "figure": {"value": "184", "label": "i deputati di Pp e Vox su 350"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.416, "lon": -3.703},
+  "rank": 501,
+  "summary": "Cayetana Álvarez de Toledo è la candidata del Pp alla presidenza del Congresso dei deputati. L'accordo sul programma di governo con Vox slitta a gennaio.",
+  "article": "La XVI legislatura spagnola si è aperta mercoledì 23 dicembre con la costituzione delle Cortes, il parlamento. Il Partito popolare (Pp) di Alberto Núñez Feijóo ha concordato con Vox la presidenza di entrambe le camere: Cayetana Álvarez de Toledo, del Pp, è la candidata alla guida del Congresso dei deputati, e Pedro Rollán, già presidente del Senato, resta alla guida della camera alta.\n\nL'accordo, annunciato lunedì 21 dicembre, è il primo tra le due destre dopo le elezioni del 29 novembre. Il Pp ha 132 deputati e Vox 52, in tutto 184 su 350, otto più della maggioranza assoluta. Vox non presiede nessuna camera ma torna a occupare posti negli uffici di presidenza di entrambe, e le destre avranno la maggioranza assoluta negli organi delle Cortes.\n\nIl programma di governo non è chiuso. Abascal, il leader di Vox, ha detto che «l'investitura è fatta», cioè che il suo partito voterà per Feijóo, ma ha avvertito che può arrivare al giro di consultazioni con il Re, previsto la prossima settimana, senza un accordo programmatico. Un'intesa entro quella data è «molto improbabile» e la decisione finale arriverà nella prima quindicina di gennaio. Sull'ingresso di Vox nel governo il partito dice che le probabilità sono «al 50%». Il Pp vorrebbe accelerare in vista del Consiglio europeo del 21 e 22 gennaio.\n\nLa scelta di Álvarez de Toledo divide. Feijóo ha detto: «Non concepisco un Congresso con gli auricolari», cioè con la traduzione simultanea delle lingue cooficiali. Per eliminarli servirebbe riformare il regolamento. Francina Armengol, che presiede la gestora del Psoe, la definisce «radicale» e dice che il partito difenderà l'uso delle lingue cooficiali.",
+  "facts": [
+    {"text": "Il Pp e Vox hanno concordato la presidenza di Congresso e Senato: Álvarez de Toledo al Congresso, Rollán al Senato.", "who": ["Pp", "Vox"]},
+    {"text": "Il Pp ha 132 deputati e Vox 52, in totale 184 su 350.", "who": ["Congresso dei deputati"]},
+    {"text": "Vox dice che entrare nel governo «sta al 50%» e che l'accordo sul programma arriverà nella prima quindicina di gennaio.", "who": ["Vox", "Abascal, leader di Vox"]},
+    {"text": "Feijóo dice di non concepire un Congresso con gli auricolari per la traduzione delle lingue cooficiali.", "who": ["Alberto Núñez Feijóo, leader del Pp"]},
+    {"text": "Il Psoe definisce Álvarez de Toledo «radicale» e annuncia battaglia sulle lingue cooficiali.", "who": ["Francina Armengol, presidente della gestora del Psoe"]}
+  ],
+  "view": "Il patto sulle presidenze è l'unica intesa già firmata tra Pp e Vox, e riguarda il controllo delle camere, non il governo. Il calendario di Feijóo, che vuole arrivare al Consiglio europeo di gennaio con un esecutivo, dipende ora dal tempo che Vox si prende.",
+  "open": [
+    "Vox entrerà nel governo di Feijóo?",
+    "In quale data si voterà l'investitura?",
+    "Il Pp riformerà il regolamento per eliminare gli auricolari?"
+  ],
+  "sources": [
+    {"name": "eldiario.es", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html", "angle": "Apertura delle Cortes, seggi, posizione di Vox sul governo, calendario e scontro sulle lingue cooficiali."},
+    {"name": "El País", "kind": "quotidiano", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html", "angle": "Abascal conferma l'appoggio all'investitura ma rinvia l'accordo programmatico; il Pp vuole accelerare per il Consiglio europeo.", "at": "2026-12-23T04:30:01+00:00"},
+    {"name": "20minutos", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/los-puntos-friccion-retrasan-acuerdo-programatico-entre-pp-vox-con-vista-puesta-ya-enero_7076859_0.html", "angle": "I punti di attrito rallentano l'accordo programmatico, con prospettiva a gennaio.", "at": "2026-12-23T04:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-23T09:49:30+01:00",
+  "updated": "2026-12-23T09:49:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-23T09:49:30+01:00", "text": "Prima notizia: si aprono le Cortes con il patto Pp-Vox sulle presidenze."}
+  ],
+  "tags": ["Spagna", "Parlamento", "Governo"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

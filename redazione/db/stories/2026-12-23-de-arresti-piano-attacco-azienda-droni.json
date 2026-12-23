@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-23-de-arresti-piano-attacco-azienda-droni",
+  "title": "Germania: due arresti per un piano d'attacco a una ditta di droni",
+  "figure": {"value": "2", "label": "i cittadini lettoni in custodia cautelare"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Ballrechten-Dottingen", "lat": 47.85, "lon": 7.73},
+  "rank": 401,
+  "summary": "Due cittadini lettoni sono in custodia cautelare nel Baden-Württemberg. Le autorità non escludono un'ispirazione straniera, ma non c'è alcuna prova.",
+  "article": "Due cittadini lettoni, di circa 25 e 35 anni, sono stati arrestati nel Baden-Württemberg con il sospetto di aver preparato un attacco incendiario contro un'azienda di Ballrechten-Dottingen, nel distretto di Breisgau-Hochschwarzwald, che produce componenti per droni.\n\nGli investigatori hanno trovato domenica 20 dicembre, in un deposito sotterraneo vicino all'azienda, materiale pirotecnico e diversi litri di liquido infiammabile per bottiglie molotov. I due, entrati da poco in Germania, sono in custodia cautelare e lunedì sono comparsi davanti a un giudice istruttore a Stoccarda. Sono sospettati con forza di aver preparato insieme un reato terroristico.\n\nManuel Hagel, il ministro dell'Interno del Land, ha detto che l'azienda produce turbine usate anche per droni ucraini. «Chi ha dato l'incarico lo chiariranno ora le indagini», ha detto, aggiungendo che le autorità tengono d'occhio «anche potenze straniere». Secondo indiscrezioni di stampa che le autorità non hanno confermato, ai due viene contestata un'attività di agenti a scopo di sabotaggio.\n\nAll'inizio di dicembre la Procura federale ha formulato accuse contro due presunti agenti accusati di aver spiato per un servizio segreto russo un fornitore di droni. Il governo federale giudica alto il rischio per le aziende della difesa. Non è dimostrato che i due arrestati agissero per un servizio segreto, né che dietro il piano ci sia la Russia.",
+  "facts": [
+    {"text": "Due cittadini lettoni di circa 25 e 35 anni sono in custodia cautelare con il sospetto di aver preparato un reato terroristico.", "who": ["Autorità del Baden-Württemberg"]},
+    {"text": "Gli investigatori hanno trovato materiale pirotecnico e liquido infiammabile per molotov in un deposito vicino all'azienda.", "who": ["Autorità del Baden-Württemberg"]},
+    {"text": "L'azienda produce turbine usate anche per droni ucraini; le autorità tengono d'occhio anche potenze straniere.", "who": ["Manuel Hagel, ministro dell'Interno del Baden-Württemberg"]},
+    {"text": "Ai due verrebbe contestata un'attività di agenti a scopo di sabotaggio: indiscrezione non confermata.", "who": ["Stampa tedesca, fonti non nominate"]},
+    {"text": "All'inizio di dicembre la Procura federale ha accusato due presunti agenti di aver spiato per un servizio russo un fornitore di droni.", "who": ["Procura federale tedesca"]}
+  ],
+  "view": "Il caso si aggiunge a quello della Procura federale di inizio dicembre, ma i due fascicoli non sono collegati da nessuna fonte letta. Finché non c'è un nome per il mandante, il parallelo resta un'ipotesi.",
+  "open": [
+    "Chi ha dato l'incarico ai due arrestati?",
+    "L'accusa di sabotaggio per conto di un servizio straniero sarà confermata?",
+    "I due casi di dicembre sono collegati?"
+  ],
+  "sources": [
+    {"name": "ZDFheute", "kind": "emittente", "country": "Germania", "area": "Germania", "url": "https://www.zdfheute.de/politik/deutschland/cat-anschlag-ballrechten-dottingen-100.html", "angle": "Ritrovamento, arresti, custodia cautelare e dichiarazioni del ministro Hagel.", "at": "2026-12-22T00:00:00+00:00"},
+    {"name": "Der Spiegel", "kind": "rivista", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-maenner-sollen-brandanschlag-auf-ruestungsfirma-geplant-haben-festnahmen-a-cca84088-21cf-44da-b4db-db32701014ce", "angle": "Secondo le sue informazioni ai due si contesta un'attività di agenti a scopo di sabotaggio.", "at": "2026-12-22T09:50:00+00:00"}
+  ],
+  "firstSeen": "2026-12-23T09:49:30+01:00",
+  "updated": "2026-12-23T09:49:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-23T09:49:30+01:00", "text": "Prima notizia: due arresti nel Baden-Württemberg per un piano d'attacco a un'azienda di droni."}
+  ],
+  "tags": ["Germania", "Sicurezza", "Giustizia"],
+  "themes": [],
+  "places": ["DE", "LV"],
+  "divergences": [],
+  "notCovered": []
+}

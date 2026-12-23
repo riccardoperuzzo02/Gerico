@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-23-us-cuba-guantanamo-esercitazioni",
+  "title": "Stati Uniti: esercitazioni a Guantánamo, tensione con Cuba",
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "photo": {"wiki": "it", "title": "Base navale della baia di Guantánamo", "alt": "Guantanamo Bay Naval Base"},
+  "city": {"name": "Guantánamo", "lat": 19.9, "lon": -75.15},
+  "rank": 101,
+  "summary": "Centinaia di militari americani, tra cui Marines e forze speciali, sono a Cuba o vicino all'isola. Secondo indiscrezioni non confermate il Pentagono valuta anche possibili attacchi.",
+  "article": "Le forze americane stanno svolgendo una serie di esercitazioni vicino alla base navale di Guantánamo, a Cuba, mentre cresce la tensione con L'Avana. Lo hanno confermato fonti militari americane, e il comando regionale ha annunciato le attività per martedì 22 dicembre.\n\nCentinaia di militari, tra cui Marines e forze per le operazioni speciali, sono già a Cuba o nelle vicinanze. Le esercitazioni comprendono abbordaggi di navi con sequestro, recupero di personale ed evacuazione di feriti. Una nave ospedale della Marina è diretta in America Latina e passerà vicino all'isola.\n\nSecondo indiscrezioni di stampa che il governo non ha confermato, il Pentagono sta anche intensificando i voli di sorveglianza e valuta possibili attacchi contro obiettivi come la flotta di droni cubana. Mike Waltz ha detto che un'eventuale azione potrebbe seguire la logica dell'operazione che a gennaio ha portato alla cattura di Nicolás Maduro, ma che la decisione spetta a Trump e che nessun intervento è imminente.\n\nIl segretario di Stato Marco Rubio definisce Cuba uno «Stato fallito» e dice che gli Stati Uniti accelereranno il cambiamento. Il presidente cubano Díaz-Canel ha avvertito che chi attaccherà l'isola troverà «l'inferno in terra». La presidente messicana Sheinbaum ha messo in guardia contro un'azione militare, e la Cina ha chiesto la fine di sanzioni e minacce.\n\nDal gennaio 2026 gli Stati Uniti impongono a Cuba un blocco di fatto del carburante, che ha aggravato una crisi economica e umanitaria. Trump ha minacciato più volte di «prendere» Cuba e venerdì ha detto di aspettarsi qualcosa di «molto drammatico e positivo» entro due anni. Il Pentagono aveva già esaminato opzioni militari durante l'estate.",
+  "facts": [
+    {"text": "Le forze americane svolgono esercitazioni vicino alla base di Guantánamo, con abbordaggi di navi, recupero di personale ed evacuazione di feriti.", "who": ["Fonti militari americane", "Comando regionale statunitense"]},
+    {"text": "Centinaia di militari, tra cui Marines e forze speciali, sono a Cuba o nelle vicinanze; una nave ospedale è diretta in America Latina.", "who": ["Fonti militari americane"]},
+    {"text": "Il Pentagono valuterebbe attacchi contro obiettivi come la flotta di droni cubana: indiscrezione non confermata.", "who": ["Stampa americana, fonti non nominate"]},
+    {"text": "Nessun intervento è imminente e la decisione spetta a Trump.", "who": ["Mike Waltz"]},
+    {"text": "Dal gennaio 2026 gli Stati Uniti applicano a Cuba un blocco di fatto del carburante.", "who": ["Fonti militari americane"]}
+  ],
+  "view": "Il confronto con gennaio aiuta a misurare la mossa: prima della cattura di Maduro fu inviato un gruppo di portaerei, adesso ci sono esercitazioni, forze già sul posto e una nave ospedale. Segnali di questo tipo non dicono da soli se seguirà un'azione.",
+  "open": [
+    "Il Pentagono ha davvero preparato attacchi contro la flotta di droni cubana?",
+    "Quanti militari sono presenti a Cuba e vicino all'isola?",
+    "Che cosa intende Trump con «qualcosa di molto drammatico» entro due anni?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/", "angle": "Esercitazioni a Guantánamo, forze presenti, dichiarazioni di Rubio, Waltz, Díaz-Canel e Sheinbaum.", "at": "2026-12-23T04:34:00+00:00"},
+    {"name": "New York Times", "kind": "quotidiano", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html", "angle": "Il Pentagono invia forze a Guantánamo, aumenta i voli di sorveglianza e valuta attacchi contro obiettivi come la flotta di droni.", "at": "2026-12-23T01:30:12+00:00"},
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Europa", "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-annoncent-mener-des-exercices-militaires-pres-de-cuba_8340509.html", "angle": "Il comando regionale americano annuncia le esercitazioni di martedì nei Caraibi vicino a Guantánamo.", "at": "2026-12-22T18:30:18+00:00"}
+  ],
+  "firstSeen": "2026-12-23T09:49:30+01:00",
+  "updated": "2026-12-23T09:49:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-23T09:49:30+01:00", "text": "Prima notizia: esercitazioni americane vicino a Guantánamo, tensione con Cuba."}
+  ],
+  "tags": ["Stati Uniti", "Difesa", "Cuba"],
+  "themes": [],
+  "places": ["US", "CU"],
+  "divergences": [],
+  "notCovered": []
+}

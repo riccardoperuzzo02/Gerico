@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-23-us-croce-rossa-sede-fondazione-trump",
+  "title": "Stati Uniti: sede della Croce Rossa venduta alla fondazione Trump",
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "photo": {"wiki": "en", "title": "American National Red Cross Headquarters"},
+  "city": {"name": "Washington", "lat": 38.893, "lon": -77.044},
+  "rank": 103,
+  "summary": "Il prezzo indicato è di 25 milioni di dollari. La Croce Rossa dice di non essere stata consultata e i Democratici, che a gennaio guidano il Congresso, cercano il modo di fermare la vendita.",
+  "article": "Il presidente Donald Trump ha annunciato martedì 22 dicembre un accordo per vendere alla fondazione della sua futura biblioteca presidenziale l'edificio che ospita la sede nazionale della Croce Rossa americana, a pochi isolati dalla Casa Bianca. Il prezzo indicato è di 25 milioni di dollari.\n\nTrump vuole inserire l'edificio nel complesso della Casa Bianca, ma ha detto che la Croce Rossa potrà restare, come richiede la legge. Il Congresso assegnò il complesso all'organizzazione più di cent'anni fa, e la proprietà resta del governo federale, che la gestisce attraverso la General Services Administration (Gsa), l'agenzia che amministra gli immobili dello Stato.\n\nLa Croce Rossa afferma di non essere stata contattata dalla Casa Bianca né dalla Gsa sul cambio di status della sede e di non conoscere un meccanismo di vendita compatibile con la legge federale. Secondo la ricostruzione della stampa americana, la fondazione aveva già presentato un'offerta nelle settimane scorse. La Casa Bianca non aveva risposto alle domande sul coinvolgimento di Trump.\n\nI Democratici, che tra pochi giorni prendono il controllo del Congresso, definiscono l'operazione illegale e dicono di cercare il modo di bloccarla. Anche organizzazioni di controllo hanno criticato il piano.",
+  "facts": [
+    {"text": "Trump ha annunciato l'accordo per vendere alla fondazione della sua biblioteca la sede della Croce Rossa a Washington per 25 milioni di dollari.", "who": ["Donald Trump"]},
+    {"text": "Trump dice che la Croce Rossa potrà restare nell'edificio, come richiede la legge.", "who": ["Donald Trump"]},
+    {"text": "La Croce Rossa dice di non essere stata contattata e di non conoscere un meccanismo di vendita conforme alla legge federale.", "who": ["Croce Rossa americana"]},
+    {"text": "Il complesso è di proprietà federale, assegnato dal Congresso alla Croce Rossa più di un secolo fa e gestito dalla Gsa.", "who": ["Gsa", "Congresso degli Stati Uniti"]},
+    {"text": "I Democratici definiscono la vendita illegale e cercano il modo di bloccarla.", "who": ["Democratici del Congresso"]}
+  ],
+  "view": "La norma sembra descrivere l'edificio come la «sede permanente» della Croce Rossa, secondo la lettura della stampa americana. Finché non si capisce come la Gsa possa vendere un immobile assegnato così, la questione del prezzo conta meno di quella del titolo di proprietà.",
+  "open": [
+    "Su quale base legale la Gsa può vendere un immobile assegnato dal Congresso alla Croce Rossa?",
+    "Quali condizioni prevede il contratto per la permanenza della Croce Rossa?",
+    "I Democratici riusciranno a bloccare la vendita una volta guidato il Congresso?"
+  ],
+  "sources": [
+    {"name": "NBC Washington", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nbcwashington.com/news/local/trump-library-foundation-red-cross-hq-white-house-post-reports/4190839/", "angle": "L'offerta della fondazione, la proprietà federale e le dichiarazioni della Croce Rossa."},
+    {"name": "NPR", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library", "angle": "Associazioni di controllo e Democratici criticano il piano, lo definiscono illegale e promettono di bloccarlo.", "at": "2026-12-22T15:48:40+00:00"},
+    {"name": "New York Times", "kind": "quotidiano", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html", "angle": "L'annuncio dell'accordo da 25 milioni di dollari e la permanenza della Croce Rossa prevista dalla legge.", "at": "2026-12-23T03:39:32+00:00"}
+  ],
+  "firstSeen": "2026-12-23T09:49:30+01:00",
+  "updated": "2026-12-23T09:49:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-23T09:49:30+01:00", "text": "Prima notizia: Trump annuncia la vendita della sede della Croce Rossa alla fondazione della sua biblioteca."}
+  ],
+  "tags": ["Stati Uniti", "Casa Bianca", "Giustizia"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

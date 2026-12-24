@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: su Teleborsa i dati Usa delle 14:30 (Pce, Pil, beni durevoli, redditi e spesa) e i prezzi all'importazione tedeschi non hanno ancora il dato uscito; nessuna fonte affidabile trovata altrove."
   },
   "lastPublish": {
-    "at": "2026-12-23T22:45:38+01:00",
-    "esito": "Giro pubblica su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (228 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
+    "at": "2026-12-24T07:24:23+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (249 parole); titoli.py: nessun titolo nel database; cancellate 2 storie archiviate da più di 7 giorni; controlla: 3 cose da sistemare."
   },
-  "lastRun": "2026-12-23T13:21:00+01:00",
+  "lastRun": "2026-12-24T07:24:00+01:00",
   "marketsRun": {
     "at": "2026-12-23T18:48:00+01:00",
     "esito": "Aggiornati Ftse Mib (+1,1%), Dax (+1,41%), Cac 40 (+1,07%), Ftse 100 (+0,97%), spread Btp-Bund (106), Btp (4,32%), euro/dollaro (-0,37%) e petrolio Wti, chiusura del 23 dicembre da Teleborsa e ANSA. Aex, Smi, Bund, Brent e gas non trovati. Agenda: nessun dato nuovo, i dati Usa su Teleborsa non hanno ancora il valore uscito."
@@ -23,7 +23,8 @@
     "Times of Israel",
     "Domani",
     "Arab News",
-    "La Nación (Ap)"
+    "La Nación (Ap)",
+    "CNBC"
   ],
   "paesiRun": {
     "at": "2026-12-23T09:53:00+01:00",
@@ -31,12 +32,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 4,
-    "at": "2026-12-23T13:21:00+01:00",
-    "factsChecked": 3,
+    "articlesRead": 22,
+    "at": "2026-12-24T07:24:00+01:00",
+    "factsChecked": 8,
     "factsCorrected": 0,
-    "storiesArchived": 1,
-    "storiesNew": 1,
+    "storiesArchived": 3,
+    "storiesNew": 4,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -44,5 +45,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 20
+  "storiesLive": 25
 }

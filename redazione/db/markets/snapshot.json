@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-23T18:47:00+01:00",
- "label": "Chiusura delle Borse europee",
- "summary": "Le Borse europee chiudono in rialzo l'ultima seduta prima di Natale: Milano +1,1%, Francoforte +1,41%, Parigi +1,07%, Londra +0,97%. Lo spread Btp-Bund sale a 106 punti base e il Btp decennale rende il 4,32%.",
+ "asOf": "2026-12-24T07:23:00+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
+ "summary": "Mercoledì Wall Street ha chiuso in rialzo con i chip (S&P 500 +0,8%, Nasdaq +1,1%, Nvidia +4,4%) dopo la proroga della tregua commerciale Usa-Cina. Le Borse europee avevano chiuso in rialzo, Milano +1,1%, con lo spread Btp-Bund a 106 punti base.",
  "classes": [
   {
    "key": "indici",
@@ -9,27 +9,19 @@
    "items": [
     {
      "name": "S&P 500",
-     "chg": -0.86,
-     "value": "7.286",
-     "note": "New York, dato in corso di seduta di martedì 22 dicembre, chiusura non verificata",
-     "why": "Vendite sui titoli dei semiconduttori dopo il voto della Camera Usa sui controlli all'export di chip.",
-     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
+     "chg": 0.8,
+     "value": "n.d.",
+     "note": "New York, chiusura di mercoledì 23 dicembre",
+     "why": "Trainano i chip e la proroga della tregua commerciale Usa-Cina.",
+     "story": "2026-12-24-us-cn-tregua-commerciale-proroga-luglio-2027"
     },
     {
-     "name": "Dow Jones",
-     "chg": -0.33,
+     "name": "Nasdaq Composite",
+     "chg": 1.1,
      "value": "n.d.",
-     "note": "New York, dato in corso di seduta di martedì 22 dicembre, chiusura non verificata",
-     "why": "",
-     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
-    },
-    {
-     "name": "Nasdaq 100",
-     "chg": -2.01,
-     "value": "n.d.",
-     "note": "New York, dato in corso di seduta di martedì 22 dicembre, chiusura non verificata",
-     "why": "Calo dei chip: Nvidia -4,96%, Marvell e Cadence tra i più colpiti.",
-     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
+     "note": "New York, chiusura di mercoledì 23 dicembre",
+     "why": "Nvidia +4,4%, Broadcom +2,8%, Amd +2,5%.",
+     "story": "2026-12-24-us-cn-tregua-commerciale-proroga-luglio-2027"
     },
     {
      "name": "Ftse Mib",
@@ -65,17 +57,17 @@
     },
     {
      "name": "Nikkei 225",
-     "chg": -1.09,
+     "chg": 0.53,
      "value": "n.d.",
-     "note": "Tokyo, dato in corso di seduta di mercoledì 23 dicembre alle 03:50, non è la chiusura",
+     "note": "Tokyo, dato in corso di seduta di giovedì 24 dicembre alle 03:50, non è la chiusura",
      "why": "",
      "story": ""
     },
     {
      "name": "Hang Seng",
-     "chg": 3.07,
+     "chg": 2.17,
      "value": "n.d.",
-     "note": "Hong Kong, dato in corso di seduta di mercoledì 23 dicembre alle 06:20, non è la chiusura",
+     "note": "Hong Kong, dato all'apertura pomeridiana di giovedì 24 dicembre alle 06:10, non è la chiusura",
      "why": "",
      "story": ""
     }
@@ -88,11 +80,19 @@
    "items": [
     {
      "name": "Nvidia",
-     "chg": -4.96,
+     "chg": 4.4,
      "value": "n.d.",
-     "note": "New York, dato in corso di seduta di martedì 22 dicembre",
-     "why": "Vendite sui chip dopo il voto della Camera Usa sui controlli all'export.",
+     "note": "New York, chiusura di mercoledì 23 dicembre",
+     "why": "Rimbalzo dei chip dopo il calo di martedì sul voto del Congresso Usa.",
      "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
+    },
+    {
+     "name": "Broadcom",
+     "chg": 2.8,
+     "value": "n.d.",
+     "note": "New York, chiusura di mercoledì 23 dicembre",
+     "why": "",
+     "story": ""
     },
     {
      "name": "Stellantis",
@@ -109,14 +109,6 @@
      "note": "Milano, dato delle 12:10 di mercoledì 23 dicembre",
      "why": "Rialzo generale delle banche.",
      "story": ""
-    },
-    {
-     "name": "Cadence Design Systems",
-     "chg": -11.65,
-     "value": "n.d.",
-     "note": "New York, dato in corso di seduta di martedì 22 dicembre",
-     "why": "",
-     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
     }
    ],
    "note": ""
@@ -162,15 +154,23 @@
    "label": "Materie prime",
    "items": [
     {
+     "name": "Petrolio Brent",
+     "chg": -0.57,
+     "value": "80,84 $",
+     "note": "Dato di giovedì 24 dicembre mattina",
+     "why": "Il petrolio era già sceso nella seduta precedente.",
+     "story": ""
+    },
+    {
      "name": "Petrolio Wti",
-     "chg": -3.51,
-     "value": "81,38 $",
-     "note": "Dato alla chiusura delle Borse europee di mercoledì 23 dicembre; Brent non verificato",
+     "chg": -0.57,
+     "value": "80,83 $",
+     "note": "Dato di giovedì 24 dicembre mattina",
      "why": "",
      "story": ""
     }
    ],
-   "note": ""
+   "note": "Nessun dato verificato su gas e oro in questo aggiornamento."
   },
   {
    "key": "cripto",
@@ -181,6 +181,10 @@
  ],
  "sources": [
   {
+   "name": "CNBC, Stock market today (23 dicembre)",
+   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+  },
+  {
    "name": "Teleborsa, Chiusura in denaro per Milano e il resto dell'Europa (23 dicembre)",
    "url": "https://teleborsa.ansa.it/notiziario/finanza/chiusura-in-denaro-per-milano-e-il-resto-delleuropa/"
   },
@@ -189,24 +193,8 @@
    "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-milano-chiude-in-rialzo-prima-del-natale-11_6e4a79eb-3d5f-40c2-b7da-187e5fee83b6.html"
   },
   {
-   "name": "ANSA, Borsa: Milano chiude in rialzo (+0,59%) (22 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-milano-chiude-in-rialzo-059_224e08ff-08b3-4e85-9959-567606a774ef.html"
-  },
-  {
-   "name": "ANSA, Borsa: l'Europa chiude in rialzo, Francoforte +0,59% (22 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/borsa-leuropa-chiude-in-rialzo-francoforte-059_8987a979-9eb7-4839-bf8a-3426b8ef0628.html"
-  },
-  {
-   "name": "ANSA, Lo spread Btp-Bund chiude in rialzo a 105 punti base (22 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/22/lo-spread-btp-bund-chiude-in-rialzo-a-105-punti-base_8f505b0c-fb13-4d04-a4ec-983432320475.html"
-  },
-  {
-   "name": "Teleborsa, Wall Street in rosso, crollano i chip (22 dicembre)",
-   "url": "https://www.teleborsa.it/News/2026/12/22/wall-street-in-rosso-crollano-i-chip-nuove-restrizioni-usa-frenano-il-rally-dell-ai-217.html"
-  },
-  {
-   "name": "Teleborsa, notizie sulle Borse asiatiche (23 dicembre)",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-23-dicembre-2026-1_2026-12-23_TLB-BIT.html"
+   "name": "Teleborsa, agenda e notizie del 24 dicembre",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-24-dicembre-2026-1_2026-12-24_TLB-BIT.html"
   }
  ]
 }

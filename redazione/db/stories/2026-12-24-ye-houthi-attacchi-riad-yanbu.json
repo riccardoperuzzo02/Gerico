@@ -1,0 +1,73 @@
+{
+ "title": "Houthi rivendicano tre attacchi a impianti energetici sauditi",
+ "section": "mondo",
+ "rank": 2,
+ "status": "live",
+ "summary": "Gli Houthi dicono di aver colpito una centrale elettrica e una raffineria a Riad e una raffineria a Yanbu. La coalizione guidata dall'Arabia Saudita dice di aver distrutto un missile diretto verso l'est del regno.",
+ "article": "Gli Houthi yemeniti hanno rivendicato nella notte tra il 23 e il 24 dicembre tre attacchi contro impianti energetici in Arabia Saudita. Il portavoce militare del gruppo, Yahya Saree, ha scritto su X che le forze armate hanno condotto «tre operazioni militari di alto profilo».\n\nSecondo il comunicato, gli obiettivi sono stati una centrale elettrica e una raffineria a Riad e una torre di distillazione nella raffineria di Yanbu, porto sul Mar Rosso nell'ovest del regno. Non ci sono conferme indipendenti né notizie di danni verificati.\n\nLa coalizione a guida saudita che combatte gli Houthi in Yemen dice di aver intercettato e distrutto un missile balistico diretto verso la parte orientale del paese, dove si trova gran parte dei giacimenti di petrolio. Nel comunicato la coalizione afferma che i frammenti caduti non hanno ferito nessuno. Le autorità saudite non hanno commentato le rivendicazioni.\n\nSi combatte anche in Yemen. Gli Houthi dicono di aver preso il controllo della zona di al-Arous, sul monte Sabr, che domina gran parte di Taiz; l'esercito yemenita sostiene di aver respinto gli attacchi a sud della città con l'aiuto di combattenti locali e dell'aviazione.\n\nI combattimenti lungo il confine tra Arabia Saudita e Houthi sono ripresi a luglio 2026, dopo anni di calma relativa seguita alla tregua mediata dall'Onu nel 2022. Da allora il gruppo, alleato dell'Iran, ha moltiplicato i lanci di missili e droni contro infrastrutture energetiche, aeroporti e siti commerciali sauditi, e l'Arabia Saudita ha compiuto raid aerei in Yemen. Le fonti dicono che i combattimenti non mostrano segni di calo.",
+ "facts": [
+  {
+   "text": "Gli Houthi rivendicano tre attacchi a una centrale e a una raffineria di Riad e a una raffineria di Yanbu.",
+   "who": ["Yahya Saree", "Houthi"]
+  },
+  {
+   "text": "La coalizione guidata dall'Arabia Saudita dice di aver distrutto un missile balistico diretto verso l'est del regno.",
+   "who": ["Coalizione guidata dall'Arabia Saudita"]
+  },
+  {
+   "text": "Secondo la coalizione i frammenti dell'intercettazione non hanno ferito nessuno.",
+   "who": ["Coalizione guidata dall'Arabia Saudita"]
+  },
+  {
+   "text": "I combattimenti tra Arabia Saudita e Houthi sono ripresi a luglio 2026 dopo la tregua del 2022.",
+   "who": ["Reuters"]
+  }
+ ],
+ "view": "Le rivendicazioni arrivano solo da una parte e nessuna fonte ha verificato i danni: finché Riad non conferma o smentisce, restano dichiarazioni di guerra. Gli obiettivi scelti, impianti di raffinazione e produzione elettrica, sono quelli che pesano di più sul sistema energetico e sui prezzi del petrolio.",
+ "open": [
+  "Gli impianti di Riad e di Yanbu sono stati davvero colpiti e con quali danni?",
+  "Come risponderà l'Arabia Saudita, dopo i raid già condotti in Yemen?",
+  "Chi controlla davvero l'area di al-Arous vicino a Taiz?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/24/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom",
+   "angle": "Rivendicazione e missile intercettato, contesto della ripresa dei combattimenti da luglio.",
+   "at": "2026-12-24T03:43:00+01:00"
+  },
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html",
+   "angle": "Parole del portavoce Saree e situazione sul fronte di Taiz.",
+   "at": "2026-12-24T03:45:00+01:00"
+  },
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+   "angle": "Riad dice di aver abbattuto un missile e diversi droni; il quadro della guerra con l'Iran.",
+   "date": "2026-12-24"
+  }
+ ],
+ "firstSeen": "2026-12-24T07:21:00+01:00",
+ "updated": "2026-12-24T07:21:00+01:00",
+ "change": "",
+ "tags": ["Houthi", "Arabia Saudita", "Medio Oriente", "Energia"],
+ "themes": ["iran-usa"],
+ "places": ["SA", "YE", "IR"],
+ "city": {"name": "Riad", "lat": 24.71, "lon": 46.68},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-24T07:21:00+01:00", "text": "Prima notizia: gli Houthi rivendicano tre attacchi a impianti energetici sauditi."}
+ ]
+}

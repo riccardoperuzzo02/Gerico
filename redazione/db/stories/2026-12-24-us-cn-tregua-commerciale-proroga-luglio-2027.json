@@ -1,0 +1,77 @@
+{
+ "title": "Usa e Cina prorogano la tregua commerciale al 10 luglio 2027",
+ "section": "economia",
+ "rank": 10,
+ "status": "live",
+ "summary": "Il segretario al Tesoro Scott Bessent ha annunciato la proroga di sei mesi della tregua, che scadeva il 10 gennaio. Resta aperto il dossier sui chip, dopo il voto del Congresso su nuovi limiti all'export.",
+ "article": "Stati Uniti e Cina hanno prorogato di sei mesi la tregua commerciale, fino al 10 luglio 2027. Lo ha annunciato mercoledì il segretario al Tesoro americano, Scott Bessent. L'accordo precedente scadeva il 10 gennaio 2027.\n\nSecondo Bessent la Cina sospenderà i controlli sull'export di terre rare, mentre gli Stati Uniti terranno ridotti i dazi sui prodotti cinesi. Restano in vigore anche le regole più morbide sull'export americano di chip e le concessioni sulle esportazioni agricole. Bessent dice che la proroga evita problemi non necessari all'economia e che il Tesoro lavorerà con la controparte cinese su una relazione commerciale che porti più produzione negli Stati Uniti, tutelando la sicurezza nazionale.\n\nLa tregua nasce dalla guerra commerciale lanciata da Donald Trump nel 2025, quando i dazi americani sui prodotti cinesi arrivarono al 145%. Le fonti lette non danno una dichiarazione del governo di Pechino.\n\nResta aperto il dossier sui semiconduttori. Questa settimana il Congresso ha approvato all'unanimità una legge che restringe ulteriormente l'export di chip avanzati verso la Cina. Trump ha espresso dubbi, dicendo che potrebbe «far scendere questi titoli molto sensibilmente», e la Cina ha minacciato contromisure che potrebbero mettere a rischio l'intesa.\n\nLa notizia ha sostenuto i listini americani: mercoledì lo S&P 500 ha guadagnato lo 0,8% e il Nasdaq Composite l'1,1%, con Nvidia in rialzo del 4,4%.",
+ "facts": [
+  {
+   "text": "La tregua commerciale Usa-Cina è prorogata di sei mesi, al 10 luglio 2027.",
+   "who": ["Scott Bessent"]
+  },
+  {
+   "text": "La tregua precedente scadeva il 10 gennaio 2027.",
+   "who": ["Il Post"]
+  },
+  {
+   "text": "La Cina sospende i controlli sull'export di terre rare e gli Usa mantengono ridotti i dazi.",
+   "who": ["Scott Bessent"]
+  },
+  {
+   "text": "Il Congresso ha approvato all'unanimità nuove restrizioni all'export di chip verso la Cina.",
+   "who": ["CNBC", "Il Post"]
+  },
+  {
+   "text": "Mercoledì S&P 500 +0,8% e Nasdaq Composite +1,1%.",
+   "who": ["CNBC"]
+  }
+ ],
+ "view": "Una proroga di sei mesi lascia in piedi l'assetto attuale ma sposta il confronto sui chip, dove il Congresso e la Casa Bianca non sono allineati. Le fonti lette non riportano una risposta cinese: finché non arriva, la solidità dell'intesa dipende da come Pechino leggerà la nuova legge.",
+ "open": [
+  "Pechino conferma i termini descritti da Bessent?",
+  "Trump firmerà la legge sull'export di chip approvata dal Congresso?",
+  "Quali contromisure ha in mente la Cina?"
+ ],
+ "sources": [
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/bessent-usa-e-cina-prorogano-la-tregua-commerciale-fino-al-10-luglio-2027_f0468d67-a3b1-439c-8cd7-dbb1bdceec52.html",
+   "angle": "L'annuncio di Bessent e le sue priorità dichiarate.",
+   "at": "2026-12-23T22:03:00+01:00"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/24/cina-stati-uniti-tregua-commerciale/",
+   "angle": "Scadenza precedente, contesto dei dazi al 145% e tensioni sui chip.",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "CNBC",
+   "kind": "emittente",
+   "country": "Stati Uniti",
+   "area": "Stati Uniti",
+   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "angle": "Termini dell'intesa su terre rare, dazi e chip; reazione di Wall Street.",
+   "date": "2026-12-23"
+  }
+ ],
+ "firstSeen": "2026-12-24T07:21:00+01:00",
+ "updated": "2026-12-24T07:21:00+01:00",
+ "change": "",
+ "tags": ["Dazi", "Cina", "Stati Uniti"],
+ "themes": ["borse-ia"],
+ "places": ["US", "CN"],
+ "figure": {"value": "6 mesi", "label": "la proroga della tregua commerciale Usa-Cina"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-24T07:21:00+01:00", "text": "Prima notizia: Usa e Cina prorogano la tregua commerciale fino al 10 luglio 2027."}
+ ]
+}

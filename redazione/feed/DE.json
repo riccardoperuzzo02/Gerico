@@ -1,7 +1,21 @@
 {
  "code": "DE",
- "asOf": "2026-12-24T11:17:40+00:00",
+ "asOf": "2026-12-24T13:17:40+00:00",
  "items": [
+  {
+   "source": "Der Spiegel",
+   "title": "AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder",
+   "desc": "Behörden in Sachsen-Anhalt müssen ihre Verfahren unterbrechen, AfD-Anhängern den Waffenschein zu entziehen. Angesichts einschlägiger Gerichtsurteile bringt der Ministererlass den Rechtsextremen wohl hauptsächlich Zeit.",
+   "url": "https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5",
+   "at": "2026-12-24T12:33:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "US-Jahresrückblick: Angriff auf Iran, ein »Blunami« und Dolly Parton – der Jahresrückblick",
+   "desc": "Donald Trump führt Krieg mit dem Iran und entführt Nicolás Maduro, die Demokraten schaffen ein Comeback, Jensen Huang und die Knicks: unser Rückblick im US-Podcast",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america",
+   "at": "2026-12-24T11:27:10+00:00"
+  },
   {
    "source": "Der Spiegel",
    "title": "Regierung schuldet Familien ab Neujahr acht Euro pro Kind und Monat, finden Grüne",
@@ -12,7 +26,7 @@
   {
    "source": "Die Zeit",
    "title": "Ukrainekrieg: EU-Regierungschefs fordern Ausdehnung der Waffenruhe",
-   "desc": "Die Feuerpause zwischen Russland und der Ukraine sollte nach Ansicht mehrerer EU-Staatschefs zwei Wochen andauern. Das forderte auch der ukrainische Präsident Selenkyj.",
+   "desc": "Die Feuerpause im Ukrainekrieg sollte nach Ansicht mehrerer EU-Staatschefs verlängert werden. Die Ukraine fordert das ebenfalls, Russland äußert sich zurückhaltend.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-feuerpause-weihnachten-neujahr-wolodymyr-selenskyj-gxe",
    "at": "2026-12-24T09:59:28+00:00"
   },
@@ -109,13 +123,6 @@
   },
   {
    "source": "Die Zeit",
-   "title": "US-Jahresrückblick: Angriff auf Iran, ein »Blunami« und Dolly Parton – der Jahresrückblick",
-   "desc": "Donald Trump führt Krieg mit dem Iran und entführt Nicolás Maduro, die Demokraten schaffen ein Comeback, Jensen Huang und die Knicks: unser Rückblick im US-Podcast",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america",
-   "at": "2026-12-24T05:05:06+00:00"
-  },
-  {
-   "source": "Die Zeit",
    "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
    "desc": "US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert",
@@ -190,41 +197,6 @@
    "desc": "In einer FDP-Mitgliederbefragung sprechen sich drei Viertel der Teilnehmenden für die Aufhebung der Brandmauer in Parlamenten aus. Parteichef Kubicki hatte für das Vorhaben geworben. Bindend ist die Befragung nicht.",
    "url": "https://www.spiegel.de/politik/deutschland/mehrheiten-mit-afd-stimmen-fdp-basis-stimmt-gegen-die-brandmauer-in-parlament-a-a99f1ec2-943c-4905-859f-07afac24c05a",
    "at": "2026-12-23T16:32:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
-   "desc": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
-   "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
-   "at": "2026-12-23T13:11:48+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Wetter an Weihnachten wird windig und grau",
-   "desc": "Die Wetteraussichten für die kommenden Weihnachtsfeiertage laden dazu ein, es sich zuhause gemütlich zu machen: Laut Deutschem Wetterdienst wird es wechselhaft und windig. Nur in den Höhenlagen kann es schneien.",
-   "url": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html",
-   "at": "2026-12-23T13:06:54+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
-   "desc": "Mit dem nassen Wetter und den kälteren Temperaturen nehmen in Deutschland auch die Infektionen mit Grippeviren und die Corona-Fälle zu. Laut Robert Koch-Institut ist die hohe Zahl an Ansteckungen für die Jahreszeit aber üblich.",
-   "url": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
-   "at": "2026-12-23T12:31:54+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Haustürkameras: Vom Ermittler zum Beschuldigten - wo ist Überwachung erlaubt?",
-   "desc": "Okay, das steht so nicht in der Bibel. Und vielleicht hätte ich mir keine Überwachungskamera kaufen sollen. Aber was soll man tun, wenn jemand die Schokolade für die Paketboten vor unserer Haustür klaut?",
-   "url": "https://www.spiegel.de/politik/deutschland/haustuerkameras-vom-ermittler-zum-beschuldigten-wo-ist-ueberwachung-erlaubt-a-49567d2c-b279-4b21-9080-95d6a7a64904",
-   "at": "2026-12-23T12:23:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Sondervermögen: Millionen Euro für Kitas – aber nur 372.000 Euro sind abgeflossen",
-   "desc": "Schulen und Kitas sollen massiv vom Sondervermögen profitieren. Doch die Antwort auf eine Kleine Anfrage der Linken zeigt: Die vorgesehenen Mittel für 2026 wurden bisher kaum angetastet.",
-   "url": "https://www.spiegel.de/politik/deutschland/sondervermoegen-millionen-euro-fuer-kitas-aber-nur-372-000-euro-sind-abgeflossen-a-79f3d400-bef4-4391-b567-bdc2ab5bc3ef",
-   "at": "2026-12-23T12:15:00+00:00"
   }
  ]
 }

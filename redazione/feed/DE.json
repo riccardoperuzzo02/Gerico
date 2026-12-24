@@ -1,13 +1,20 @@
 {
  "code": "DE",
- "asOf": "2026-12-24T15:17:41+00:00",
+ "asOf": "2026-12-24T17:17:43+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Belgien: Belgiens König mahnt rasches Ende der Regierungskrise an",
+   "desc": "Selten äußert sich der belgische König zur aktuellen Politik. Angesichts der Regierungskrise in seinem Land forderte er an Weihnachten die Parteien zu Lösungen auf.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/belgien-koenig-philippe-politische-krise-bart-de-wever-gxe",
+   "at": "2026-12-24T17:02:14+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "Krieg in der Ukraine: Russland und Ukraine melden gegenseitige Verstöße gegen die Waffenruhe",
    "desc": "Trotz der Waffenruhe für die Feiertage berichten die Ukraine und Russland von gegenseitigen Angriffen. Selenskyj bezeichnet die Lage an der Front dennoch als »ruhig«.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-russland-angriffe-feuerpause-gxe",
-   "at": "2026-12-24T15:08:01+00:00"
+   "at": "2026-12-24T15:41:13+00:00"
   },
   {
    "source": "Die Zeit",
@@ -143,13 +150,6 @@
    "at": "2026-12-24T05:05:04+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Brücken bauen: Over troubled water",
-   "desc": "Ja, es klingt naiv, wenn man in diesen aufgeheizten Zeiten nach etwas Verbindendem sucht. Wie soll das denn aussehen? Lehrreich ist auch ein Blick in die Psychotherapie.",
-   "url": "https://www.zeit.de/2026/56/bruecken-bauen-polarisierung-zusammenhalt-afd-cdu",
-   "at": "2026-12-24T04:30:21+00:00"
-  },
-  {
    "source": "Tagesschau",
    "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
    "desc": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu tun - \"ganz gleich, wer regiert\".",
@@ -169,34 +169,6 @@
    "desc": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
    "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
    "at": "2026-12-23T17:38:26+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "News des Tages: Clint Eastwood, Joachim Gauck, Friedrich Merz, Abfindungen in der Autobranche",
-   "desc": "Die Kinowelt trauert um Clint Eastwood. Altbundespräsident Gauck kritisiert Kanzler Merz. Und abgefundene Arbeitnehmer berichten über ihren Ausstieg aus der Autoindustrie. Das ist die Lage am Mittwochabend.",
-   "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-clint-eastwood-joachim-gauck-friedrich-merz-abfindungen-in-der-autobranche-a-4b1cf0e4-c70d-41fb-9011-275977c365bf",
-   "at": "2026-12-23T16:50:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
-   "desc": "Weihnachten ist das Fest der Familie - für viele, aber längst nicht alle. Einsamkeit rund um die Feiertage ist weit verbreitet. Bei älteren, aber immer häufiger auch jungen Menschen. Von Katharina Spreier.",
-   "url": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
-   "at": "2026-12-23T16:42:35+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung - Video auf TikTok",
-   "desc": "Auf TikTok spekulieren Ricarda Lang und Franziska Brantner von den Grünen über Weihnachtsgeschenke im Hause Merz. Es fällt das Wort »Therapie«. Jetzt hat sich die ehemalige Grünenchefin entschuldigt.",
-   "url": "https://www.spiegel.de/politik/deutschland/ricarda-lang-bittet-bei-friedrich-merz-um-entschuldigung-video-auf-tiktok-a-dd7366eb-f847-41eb-a522-7530aa41e3aa",
-   "at": "2026-12-23T16:39:00+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Mehrheiten mit AfD-Stimmen? FDP-Basis stimmt gegen die Brandmauer in Parlamenten",
-   "desc": "In einer FDP-Mitgliederbefragung sprechen sich drei Viertel der Teilnehmenden für die Aufhebung der Brandmauer in Parlamenten aus. Parteichef Kubicki hatte für das Vorhaben geworben. Bindend ist die Befragung nicht.",
-   "url": "https://www.spiegel.de/politik/deutschland/mehrheiten-mit-afd-stimmen-fdp-basis-stimmt-gegen-die-brandmauer-in-parlament-a-a99f1ec2-943c-4905-859f-07afac24c05a",
-   "at": "2026-12-23T16:32:00+00:00"
   }
  ]
 }

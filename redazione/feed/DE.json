@@ -1,10 +1,31 @@
 {
  "code": "DE",
- "asOf": "2026-12-24T19:17:53+00:00",
+ "asOf": "2026-12-24T21:17:49+00:00",
  "items": [
   {
    "source": "Die Zeit",
-   "title": "Drohnen an Militärstützpunkten: Großbritannien erweitert Drohnen-Flugverbot über Militäreinrichtungen",
+   "title": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj und Putin weitgehend",
+   "desc": "Der ukrainische Präsident Selenskyj beschreibt die Lage an der Front nach Inkrafttreten der Waffenruhe als ruhig. Russland meldete geringfügige Verstöße. Das Liveblog",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "at": "2026-12-24T20:36:53+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Türkei: Türkisches Gericht entlässt Journalistin und Aktivisten aus Haft",
+   "desc": "Im September ist die türkische Deutsche-Welle-Journalistin Tuğba Tekerek mit Aktivisten eines LGBTQ-Vereins verhaftet worden. Nach über 100 Tagen wurden sie entlassen.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/tugba-tekerek-kaos-gl-ankara-lgbt-verhaftung",
+   "at": "2026-12-24T20:20:04+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+   "desc": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+   "at": "2026-12-24T19:26:32+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Drohnen an Militärstützpunkten: Großbritannien erweitert Drohnenflugverbot über Militäreinrichtungen",
    "desc": "Die britische Regierung hat über weiteren Militärstandorten Drohnenflüge verboten, nachdem es zu Vorfällen kam. Im neuen Jahr sollen weitere Beschränkungen folgen.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/drohnen-militaerstuetzpunkte-grossbritannien-flugverbot-gxe",
    "at": "2026-12-24T19:13:07+00:00"
@@ -32,13 +53,6 @@
   },
   {
    "source": "Die Zeit",
-   "title": "Krieg gegen die Ukraine: Waffenruhe hält laut Selenskyj weitgehend",
-   "desc": "Der ukrainische Präsident Selenskyj beschreibt die Lage an der Front nach Inkrafttreten der Waffenruhe als weitgehend ruhig. Russland meldete Verstöße. Das Liveblog",
-   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-   "at": "2026-12-24T14:39:54+00:00"
-  },
-  {
-   "source": "Die Zeit",
    "title": "US-Kongress: Demokraten planen Untersuchung der Trump-Kryptogeschäfte",
    "desc": "Im US-Kongress wollen die Demokraten Geschäfte eines von der Trump-Familie kontrollierten Kryptounternehmens prüfen. Emiratische Investoren ziehen sich zurück.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-familiengeschaefte-world-liberty-financial-vae-gxe",
@@ -46,9 +60,9 @@
   },
   {
    "source": "Der Spiegel",
-   "title": "AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder",
+   "title": "AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder - Erlass an Behörden",
    "desc": "Behörden in Sachsen-Anhalt müssen ihre Verfahren unterbrechen, AfD-Anhängern den Waffenschein zu entziehen. Angesichts einschlägiger Gerichtsurteile bringt der Ministererlass den Rechtsextremen wohl hauptsächlich Zeit.",
-   "url": "https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5",
+   "url": "https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-erlass-an-behoerden-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5",
    "at": "2026-12-24T12:33:00+00:00"
   },
   {
@@ -60,7 +74,7 @@
   },
   {
    "source": "Der Spiegel",
-   "title": "Regierung schuldet Familien ab Neujahr acht Euro pro Kind und Monat, finden Grüne",
+   "title": "Kindergeld: Regierung schuldet Familien ab Neujahr acht Euro pro Kind und Monat, finden Grüne",
    "desc": "Das Kindergeld sollte zum 1. Januar auf 267 Euro steigen. So hatte es die schwarz-rote Koalition angekündigt, doch die Umsetzung über den Jahreswechsel verschleppt. Jetzt macht die Opposition Druck.",
    "url": "https://www.spiegel.de/politik/deutschland/regierung-schuldet-familien-ab-neujahr-acht-euro-pro-kind-und-monat-finden-gruene-a-714fa1f4-7841-419d-bb69-f08165b81b5d",
    "at": "2026-12-24T10:19:00+00:00"
@@ -71,13 +85,6 @@
    "desc": "Die Feuerpause im Ukrainekrieg sollte nach Ansicht mehrerer EU-Staatschefs verlängert werden. Die Ukraine fordert das ebenfalls, Russland äußert sich zurückhaltend.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/waffenruhe-ukraine-feuerpause-weihnachten-neujahr-wolodymyr-selenskyj-gxe",
    "at": "2026-12-24T09:59:28+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-   "desc": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
-   "at": "2026-12-24T09:39:57+00:00"
   },
   {
    "source": "Tagesschau",
@@ -130,9 +137,9 @@
   },
   {
    "source": "Der Spiegel",
-   "title": "Horst Seehofer ist enttäuscht von Friedrich Merz",
+   "title": "Horst Seehofer ist enttäuscht von Friedrich Merz: »Ja, das kann man sagen«",
    "desc": "»Wortbrüche«, »leere Ankündigungen«, »viel geredet, wenig getan«: Ex-CSU-Chef Seehofer hat in einem Podcast der Regierung ein verheerendes Zeugnis ausgestellt. Besonders deutlich wurde er bei einer Frage nach Friedrich Merz.",
-   "url": "https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-a-f8866134-5b9d-4fd3-97f4-862b39c40d43",
+   "url": "https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-ja-das-kann-man-sagen-a-f8866134-5b9d-4fd3-97f4-862b39c40d43",
    "at": "2026-12-24T06:47:00+00:00"
   },
   {
@@ -148,13 +155,6 @@
    "desc": "Vor Weihnachten veröffentlichte das Bundesamt für Migration und Flüchtlinge Tipps für politische Diskussionen. Nach teils deutlicher Kritik wurde der Beitrag gelöscht.",
    "url": "https://www.zeit.de/politik/deutschland/2026-12/bamf-instagram-spickzettel-weihnachtsgespraeche-asylant-gxe",
    "at": "2026-12-24T06:36:49+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Krieg in der Ukraine: SpaceX hebt Tempobegrenzung von Starlink in der Ukraine teilweise auf",
-   "desc": "SpaceX hat erstmals zugegeben, die Geschwindigkeit von Starlink in der Ukraine gedrosselt zu haben. Teilweise sei das nun aufgehoben, teilte das Unternehmen mit.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/spacex-starlink-drosselung-ukraine-drohnen-russland",
-   "at": "2026-12-24T05:15:31+00:00"
   },
   {
    "source": "Tagesschau",

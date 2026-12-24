@@ -1,41 +1,118 @@
 {
  "code": "US",
- "asOf": "2026-12-24T13:17:40+00:00",
+ "asOf": "2026-12-24T15:17:41+00:00",
  "items": [
   {
-   "source": "CNBC",
-   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "desc": "Bitmine is down about 51% this year, while ether is down 48%.",
-   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "at": "2026-12-24T13:16:17+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "desc": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-   "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "at": "2026-12-24T13:03:24+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Business is booming in the year-round Christmas town",
-   "desc": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-   "at": "2026-12-24T13:00:02+00:00"
+   "source": "New York Times",
+   "title": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
+   "desc": "A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.",
+   "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
+   "at": "2026-12-24T15:00:05+00:00"
   },
   {
    "source": "CBS News",
    "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
    "desc": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
    "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "at": "2026-12-24T12:46:00+00:00"
+   "at": "2026-12-24T14:46:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Business is booming in the year-round Christmas town",
+   "desc": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "at": "2026-12-24T14:45:10+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "desc": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "at": "2026-12-24T14:40:34+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Our top 10 things to watch in the stock market Thursday",
+   "desc": "Wall Street looks to keep its December rebound going.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "at": "2026-12-24T14:27:06+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "desc": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+   "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+   "at": "2026-12-24T14:18:35+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
+   "desc": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
+   "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+   "at": "2026-12-24T14:17:19+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Secret Santa joins the Kindness Mob to deliver $100 gifts to strangers",
+   "desc": "A Secret Santa in Kansas City wanted to help Kindness Mob founder Tyler Brickley assist those in need. Together, they gave around $10,000 to random strangers. Steve Hartman goes on the road for this story.",
+   "url": "https://www.cbsnews.com/video/secret-santa-joins-the-kindness-mob-to-deliver-100-gifts-to-strangers/",
+   "at": "2026-12-24T14:11:24+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Hazardous winter storm system disrupts holiday travel",
+   "desc": "A huge storm system is bringing snow, rain and flooding to parts of the U.S., disrupting holiday travel and plans for many. Lilia Luciano reports, and meteorologist Tony Sadiku has the forecast.",
+   "url": "https://www.cbsnews.com/video/hazardous-winter-storm-system-disrupts-holiday-travel/",
+   "at": "2026-12-24T14:02:23+00:00"
   },
   {
    "source": "CBS News",
    "title": "NORAD tracks Santa on his trip around the globe",
    "desc": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
    "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
-   "at": "2026-12-24T11:49:00+00:00"
+   "at": "2026-12-24T13:58:45+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Megaspeed to face criminal charges in Singapore",
+   "desc": "Singapore authorities are set to charge cloud computing company Megaspeed, a former Nvidia customer, with violating domestic anti-corruption law.",
+   "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
+   "at": "2026-12-24T13:55:01+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "desc": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "at": "2026-12-24T13:43:10+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
+   "desc": "Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.",
+   "url": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
+   "at": "2026-12-24T13:41:22+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
+   "desc": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
+   "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
+   "at": "2026-12-24T13:21:31+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Urgent Christmas Eve spacewalk begins space station repair",
+   "desc": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
+   "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+   "at": "2026-12-24T13:19:43+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+   "desc": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+   "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+   "at": "2026-12-24T13:15:01+00:00"
   },
   {
    "source": "CBS News",
@@ -60,13 +137,6 @@
   },
   {
    "source": "New York Times",
-   "title": "A Pilot’s Mystifying Path: From Promising Engineer to Fugitive in Russia",
-   "desc": "Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.",
-   "url": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
-   "at": "2026-12-24T10:03:13+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
    "desc": "Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up for debate.",
    "url": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
@@ -87,31 +157,10 @@
    "at": "2026-12-24T10:00:58+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
-   "desc": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
-   "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
-   "at": "2026-12-24T10:00:53+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "What's open and closed on Christmas Eve 2026?",
-   "desc": "Most grocery stores and retailers are open on Christmas Eve, although some businesses may have reduced hours. Here's what to know.",
-   "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
-   "at": "2026-12-24T10:00:09+00:00"
-  },
-  {
    "source": "NPR",
    "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
    "desc": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys . Originally broadcast in 2007.",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-   "at": "2026-12-24T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-   "desc": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-   "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
    "at": "2026-12-24T10:00:00+00:00"
   },
   {
@@ -130,24 +179,31 @@
   },
   {
    "source": "NPR",
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "desc": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+   "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "at": "2026-12-24T10:00:00+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "What's open and closed on Christmas Eve?",
+   "desc": "Most grocery stores and retailers are open on Christmas Eve, although some businesses may have reduced hours. Here's what to know.",
+   "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-eve-2026/",
+   "at": "2026-12-24T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
    "title": "Morning news brief",
    "desc": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
    "at": "2026-12-24T09:48:13+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Napa 84-Year-Old Could Lose His ‘Christmas Tree House’",
-   "desc": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.",
-   "url": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
-   "at": "2026-12-24T09:15:58+00:00"
-  },
-  {
    "source": "NPR",
-   "title": "Diesel falls below $5 a gallon for the first time in months",
-   "desc": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-   "at": "2026-12-24T08:43:50+00:00"
+   "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
+   "desc": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic.",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+   "at": "2026-12-24T09:47:37+00:00"
   },
   {
    "source": "CNBC",
@@ -155,13 +211,6 @@
    "desc": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
    "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
    "at": "2026-12-24T06:41:17+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "U.S. and China agree to extend their trade truce for 6 months",
-   "desc": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-   "at": "2026-12-24T06:33:05+00:00"
   },
   {
    "source": "CNBC",
@@ -252,7 +301,7 @@
    "title": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
    "desc": "He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.",
    "url": "https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html",
-   "at": "2026-12-24T00:12:48+00:00"
+   "at": "2026-12-24T00:12:49+00:00"
   },
   {
    "source": "New York Times",
@@ -281,13 +330,6 @@
    "desc": "Major League Baseball told Congress that it's been losing money since the onset of the pandemic and defended pushing for a salary cap in its labor fight with players.",
    "url": "https://www.cbsnews.com/news/mlb-lockout-owners-congress-letter-salary-caps/",
    "at": "2026-12-23T22:56:40+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Arkansas Lawyers Facing Suspension in Bar Exam Scandal Get 1-Month Reprieve",
-   "desc": "Lawyers unknowingly caught up in a bar exam rigging scandal were set to have their licenses suspended Jan. 15. The state’s Supreme Court moved the date to February as it investigates what happened.",
-   "url": "https://www.nytimes.com/2026/12/23/us/arkansas-bar-scandal-lawyer-licenses.html",
-   "at": "2026-12-23T22:22:33+00:00"
   },
   {
    "source": "CNBC",
@@ -351,13 +393,6 @@
    "desc": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
    "at": "2026-12-23T21:02:02+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-   "desc": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
-   "at": "2026-12-23T20:23:56+00:00"
   },
   {
    "source": "CBS News",
@@ -437,95 +472,11 @@
    "at": "2026-12-23T15:54:53+00:00"
   },
   {
-   "source": "CBS News",
-   "title": "AI brain devices could enable \"mental surveillance,\" experts warn",
-   "desc": "Could AI-driven devices one day monitor people's thoughts? Neuroscientist Narayan Sankaran discusses the enormous potential — and risks — of brain interface technology.",
-   "url": "https://www.cbsnews.com/news/ai-brain-computer-interfaces-mental-surveillance-risks/",
-   "at": "2026-12-23T15:34:48+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
    "desc": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
    "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
    "at": "2026-12-23T15:26:46+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "desc": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "at": "2026-12-23T15:16:06+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-   "desc": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.",
-   "url": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
-   "at": "2026-12-23T15:09:16+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Republicans are losing faith in the economy under Trump, surveys show",
-   "desc": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
-   "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-   "at": "2026-12-23T15:03:18+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Deadly storms rip through U.S., damaging homes and causing travel delays",
-   "desc": "Severe storms and heavy winds ripped through the U.S. overnight, including a deadly tornado in Texas that damaged homes and businesses. Ash-har Quraishi reports.",
-   "url": "https://www.cbsnews.com/video/deadly-storms-rip-through-us-damaging-homes-and-causing-travel-delays/",
-   "at": "2026-12-23T15:00:04+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "How 2028 hopefuls are laying the groundwork for White House bids",
-   "desc": "Potential presidential candidates are traveling to key states, hiring staff and building relationships ahead of the cycle.",
-   "url": "https://www.cbsnews.com/news/2028-presidential-hopefuls-lay-groundwork/",
-   "at": "2026-12-23T14:46:00+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "New twist in Alex Murdaugh case ahead of retrial",
-   "desc": "A new twist in the Alex Murdaugh murder case is unfolding ahead of its April retrial as a potential key witness is dead. Lilia Luciano spoke with attorney Eric Bland, who represented the victims of Murdaugh's financial crimes, about the case.",
-   "url": "https://www.cbsnews.com/video/new-twist-in-alex-murdaugh-case-ahead-of-retrial/",
-   "at": "2026-12-23T14:41:09+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Afghan refugee deported from U.S. to Africa says he feels unsafe and hopeless",
-   "desc": "Refugees deported to Africa from the U.S. told Camilo Montoya-Galvez that they feel unsafe and scared in the country they were sent to as part of the Trump administration's crackdown on illegal immigration.",
-   "url": "https://www.cbsnews.com/video/afghan-refugee-deported-from-us-to-africa-says-he-feels-unsafe-and-hopeless/",
-   "at": "2026-12-23T14:37:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
-   "desc": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon.",
-   "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
-   "at": "2026-12-23T14:34:02+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Police Use of Force on Students Surges in Houston School District",
-   "desc": "The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.",
-   "url": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
-   "at": "2026-12-23T14:22:06+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-   "desc": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-   "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-   "at": "2026-12-23T13:51:38+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Robert Eisenman, Who Helped Unlock the Dead Sea Scrolls, Dies at 89",
-   "desc": "He led the push to release unpublished texts, arguing it would allow biblical scholars to “get away from official interpretations.”",
-   "url": "https://www.nytimes.com/2026/12/23/us/robert-eisenman-dead.html",
-   "at": "2026-12-23T13:43:41+00:00"
   }
  ]
 }

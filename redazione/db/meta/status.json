@@ -4,8 +4,8 @@
     "esito": "Nessun risultato nuovo: su Teleborsa i dati Usa delle 14:30 (Pce, Pil, beni durevoli, redditi e spesa) e i prezzi all'importazione tedeschi non hanno ancora il dato uscito; nessuna fonte affidabile trovata altrove."
   },
   "lastPublish": {
-    "at": "2026-12-24T08:43:20+01:00",
-    "esito": "Giro pensiero su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (249 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-24T09:52:38+01:00",
+    "esito": "Giro paesi su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (249 parole); titoli.py: nessun titolo nel database; cancellate 4 storie archiviate da più di 7 giorni."
   },
   "lastRun": "2026-12-24T07:24:00+01:00",
   "marketsRun": {
@@ -27,8 +27,8 @@
     "CNBC"
   ],
   "paesiRun": {
-    "at": "2026-12-23T09:53:00+01:00",
-    "esito": "US 2 nuove (Cuba e Guantánamo, sede Croce Rossa)/0 aggiornate/1 archiviata; GB 1 nuova (dati Hmrc)/0/0; FR 1 nuova (sequestri di cocaina)/0/1 archiviata; DE 1 nuova (arresti nel Baden-Württemberg)/0/0; ES 1 nuova (Cortes e patto Pp-Vox)/0/0. Non si aprono: BBC, Guardian, Zeit, Sky, NYT, NPR, El País (GB e ES in parte dai feed). Cuba, Croce Rossa e GB con seconde fonti dai feed."
+    "at": "2026-12-24T09:52:06+01:00",
+    "esito": "US 2 nuove (legge agricola, rifugiati somali)/0 aggiornate/1 archiviata; GB 1 nuova (zone vietate ai droni)/0/2 archiviate; FR 1 nuova (presidenziali anticipate)/0/0; DE 1 nuova (controlli di frontiera)/0/1 archiviata; ES 1 nuova (Congresso, Mesa e consultazioni, prev la storia del 23/12)/0/2 archiviate. Non si aprono: BBC, Sky, NYT, Le Monde, 20minutos, Zeit, Tagesschau, El País, El Mundo (usati dai feed). Spagna e Germania con seconde fonti dai feed e dalla ricerca."
   },
   "quality": {
     "articlesDiscarded": 0,

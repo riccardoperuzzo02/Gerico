@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-24-fr-presidenziali-anticipate-11-25-aprile",
+  "title": "Francia: presidenziali anticipate, voto l'11 e il 25 aprile 2027",
+  "figure": {"value": "1 settimana", "label": "l'anticipo rispetto alle date previste"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.87, "lon": 2.32},
+  "rank": 302,
+  "summary": "L'Eliseo sposta di una settimana il voto per evitare il ballottaggio il giorno dopo il 1° maggio. La sinistra radicale protesta, la destra parla di ritardo.",
+  "article": "L'Eliseo ha annunciato mercoledì 23 dicembre che il primo turno delle elezioni presidenziali si terrà l'11 aprile 2027 e il ballottaggio il 25 aprile, una settimana prima delle date previste, il 18 aprile e il 2 maggio. La presidenza ha parlato di una nuova consultazione delle forze politiche.\n\nIl ballottaggio del 2 maggio sarebbe caduto il giorno dopo le manifestazioni del 1° maggio, tradizionalmente molto politiche. La campagna si sarebbe dovuta fermare nella notte tra il 30 aprile e il 1° maggio, quando i cortei sono in piazza. Le nuove date cadono nelle vacanze scolastiche delle tre zone, dal 3 aprile al 2 maggio. La Costituzione prevede che il primo turno si tenga tra 20 e 35 giorni prima della fine del mandato di Emmanuel Macron, iniziato il 14 maggio 2022.\n\nLe reazioni sono diverse. Bruno Retailleau, ex ministro dell'Interno e dirigente dei Républicains, ha scritto «meglio tardi che mai» e ha detto di aver avvertito il governo mesi fa. Yoann Gillet, deputato del Rassemblement national e vicedirettore della campagna di Marine Le Pen, parla di «ingenuità» e «dilettantismo». Il Partito socialista denuncia il «difetto cronico di anticipazione» del governo; Raphaël Glucksmann si è detto soddisfatto.\n\nLa France insoumise è contraria. Jean-Luc Mélenchon definisce la situazione «insopportabile» e chiede se le date siano definitive, mentre il deputato Hadrien Clouet dice che circa 15.000 giovani elettori non potranno votare. Il cambio accorcia di una settimana la raccolta delle firme dei candidati e i termini per iscriversi alle liste elettorali. L'Eliseo non ha indicato quale atto fisserà ufficialmente le date.",
+  "facts": [
+    {"text": "Primo turno l'11 aprile 2027 e ballottaggio il 25 aprile, invece del 18 aprile e del 2 maggio.", "who": ["Eliseo"]},
+    {"text": "Il ballottaggio del 2 maggio sarebbe caduto il giorno dopo le manifestazioni del 1° maggio.", "who": ["Eliseo"]},
+    {"text": "Il cambio accorcia di una settimana raccolta delle firme e iscrizioni alle liste.", "who": ["Partiti e candidati"]},
+    {"text": "Circa 15.000 giovani perderebbero la possibilità di votare.", "who": ["Hadrien Clouet, deputato LFI"]},
+    {"text": "Retailleau dice «meglio tardi che mai»; il Partito socialista parla di difetto di anticipazione.", "who": ["Bruno Retailleau, Les Républicains", "Partito socialista"]}
+  ],
+  "view": "Le nuove date mettono il primo turno in piena pausa scolastica di primavera, un dato che potrebbe pesare sull'affluenza. Chi protesta di più, la sinistra radicale, è anche chi chiedeva di non toccare il calendario.",
+  "open": [
+    "Con quale atto saranno fissate ufficialmente le nuove date?",
+    "Quanti elettori saranno toccati dalle iscrizioni anticipate?",
+    "Le date sono definitive, come chiede Mélenchon?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/elections/mieux-vaut-tard-que-jamais-il-y-a-un-defaut-d-anticipation-les-reactions-politiques-au-changement-des-dates-de-l-election-presidentielle_8341727.html", "angle": "Reazioni dei partiti, motivi del cambio e conseguenze sulle firme.", "at": "2026-12-23T18:21:18+00:00"},
+    {"name": "France 24", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril", "angle": "Date, vacanze scolastiche e vincolo costituzionale sul primo turno.", "at": "2026-12-23T15:07:33+00:00"},
+    {"name": "franceinfo (intervista a Clouet)", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/elections/des-gens-qui-pensaient-pouvoir-voter-ne-voteront-pas-deplore-le-depute-lfi-hadrien-clouet-apres-le-changement-des-dates-de-l-election-presidentielle_8342489.html", "angle": "Critica di LFI: circa 15.000 giovani elettori esclusi.", "at": "2026-12-24T06:56:50+00:00"}
+  ],
+  "firstSeen": "2026-12-24T09:49:35+01:00",
+  "updated": "2026-12-24T09:49:35+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-24T09:49:35+01:00", "text": "Prima notizia: l'Eliseo anticipa le presidenziali all'11 e al 25 aprile 2027."}
+  ],
+  "tags": ["Francia", "Elezioni", "Presidenza"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

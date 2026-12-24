@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-24-us-farm-bill-firmata-snap-rinviato",
+  "title": "Stati Uniti: Trump firma la legge agricola, tagli SNAP rinviati",
+  "figure": {"value": "1.400 mld $", "label": "il costo in dieci anni della legge agricola"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Palm Beach", "lat": 26.68, "lon": -80.04},
+  "rank": 102,
+  "summary": "È la prima legge agricola approvata dal Congresso dal 2018. Rinvia di due anni un taglio ai buoni alimentari SNAP, mentre un ordine esecutivo punta sulle frodi.",
+  "article": "Il presidente Donald Trump ha firmato mercoledì 23 dicembre a Mar-a-Lago, in Florida, la legge agricola, la prima approvata dal Congresso dal 2018. Il testo, di 1.370 pagine, fissa le politiche per l'agricoltura e per l'assistenza alimentare ed è passato alla Camera dei rappresentanti e al Senato con un ampio sostegno di entrambi i partiti.\n\nLa legge costa circa 1.400 miliardi di dollari in dieci anni, secondo il Congressional Research Service, l'ufficio studi del Congresso. La precedente era scaduta nel 2023 e il Congresso aveva prorogato i programmi con estensioni annuali. Il testo prevede sussidi e una rete di sicurezza contro le oscillazioni dei prezzi dei raccolti, sostegno ai prestiti agli agricoltori, la vendita tutto l'anno di benzina con più etanolo e l'indicazione del paese d'origine sulla carne bovina importata.\n\nIl capitolo più discusso riguarda lo SNAP, il programma di buoni alimentari per le famiglie a basso reddito. La legge rinvia di due anni un taglio previsto dalla legge fiscale e di spesa del 2025, che avrebbe obbligato alcuni stati a pagare una quota dei costi dei benefici insieme al governo federale. Alcuni repubblicani hanno criticato la norma. Chuck Schumer, il leader dei democratici al Senato, ha accusato l'amministrazione di aver tolto aiuti alimentari per finanziare sgravi fiscali e ha detto che il suo partito ha lottato perché bambini, anziani e famiglie non restassero senza cibo.\n\nNello stesso giorno Trump ha firmato un ordine esecutivo sulle frodi nei programmi alimentari. Obbliga gli stati a restituire i benefici erogati per errore dovuto a negligenza o frode e chiede al dipartimento dell'Agricoltura di ampliare i controlli negli stati con tassi di errore elevati. Allison Schuster, portavoce della Casa Bianca, l'ha presentato come un passo contro le frodi. Trump ha definito la legge «una vittoria bipartisan» e ha ringraziato repubblicani e democratici.",
+  "facts": [
+    {"text": "Trump ha firmato la legge agricola il 23 dicembre a Mar-a-Lago: è la prima dal 2018.", "who": ["Donald Trump, presidente"]},
+    {"text": "La legge costa circa 1.400 miliardi di dollari in dieci anni.", "who": ["Congressional Research Service"]},
+    {"text": "Un taglio allo SNAP previsto dalla legge del 2025 è rinviato di due anni.", "who": ["Testo della legge"]},
+    {"text": "Un ordine esecutivo obbliga gli stati a restituire i benefici erogati per errore o frode.", "who": ["Casa Bianca"]},
+    {"text": "Schumer accusa l'amministrazione di aver tolto aiuti alimentari per finanziare sgravi fiscali.", "who": ["Chuck Schumer, leader dei democratici al Senato"]}
+  ],
+  "view": "Il rinvio non cancella il taglio allo SNAP: lo sposta di due anni, e la legge del 2025 che lo prevede resta in vigore. È il punto su cui la legge ha potuto contare anche sui voti dei democratici.",
+  "open": [
+    "Che cosa accadrà al taglio dello SNAP quando scadranno i due anni di rinvio?",
+    "Quali stati saranno toccati dall'obbligo di restituire i benefici erogati per errore?",
+    "Quanti voti ha avuto la legge alla Camera e al Senato?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/", "angle": "Firma a Mar-a-Lago, 1.370 pagine, contenuti per agricoltori e SNAP.", "at": "2026-12-24T01:20:20+00:00"},
+    {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html", "angle": "Costo stimato, rinvio del taglio SNAP, ordine esecutivo e dichiarazioni di Schumer e della Casa Bianca.", "at": "2026-12-23T22:19:53+00:00"},
+    {"name": "New York Times", "kind": "quotidiano", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html", "angle": "Il rinvio dei tagli ai buoni alimentari come condizione per far passare la legge.", "at": "2026-12-24T00:10:13+00:00"}
+  ],
+  "firstSeen": "2026-12-24T09:49:35+01:00",
+  "updated": "2026-12-24T09:49:35+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-24T09:49:35+01:00", "text": "Prima notizia: Trump firma la legge agricola, tagli SNAP rinviati di due anni."}
+  ],
+  "tags": ["Stati Uniti", "Agricoltura", "Conti pubblici"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

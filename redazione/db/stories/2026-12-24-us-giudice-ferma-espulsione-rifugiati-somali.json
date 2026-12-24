@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-24-us-giudice-ferma-espulsione-rifugiati-somali",
+  "title": "Stati Uniti: un giudice ferma l'espulsione dei rifugiati somali",
+  "figure": {"value": "8 gennaio", "label": "la data fino a cui vale la sospensione"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Boston", "lat": 42.36, "lon": -71.06},
+  "rank": 104,
+  "summary": "Il provvedimento temporaneo blocca l'applicazione della nuova regola del dipartimento di Stato. Le persone coinvolte sono tra 4.400 e più di 5.000, secondo le versioni.",
+  "article": "Un giudice federale del Massachusetts, Myong Joun, ha sospeso mercoledì 23 dicembre la politica dell'amministrazione Trump che apre la strada all'espulsione di migliaia di rifugiati somali. Il provvedimento è temporaneo, vale fino all'8 gennaio e impedisce al dipartimento di Stato di applicare la nuova regola.\n\nLe persone coinvolte sono quelle ammesse negli Stati Uniti che non hanno ottenuto la residenza permanente. Il numero cambia secondo le versioni: il governo stima più di 5.000 cittadini somali, mentre il provvedimento del giudice protegge almeno 4.400 persone dall'allontanamento finché la corte non esamina il ricorso.\n\nIl segretario di Stato, Marco Rubio, ha stabilito che la presenza dei somali ammessi senza residenza permanente comporta «gravi conseguenze negative per la politica estera». Il governo sostiene che mettano a rischio la sicurezza pubblica e usino in modo sproporzionato l'assistenza sociale. La regola consente al dipartimento della Sicurezza interna di avviare operazioni contro chi «non si è integrato nella società americana». Secondo due funzionari, l'ICE, la polizia dell'immigrazione, ha preparato un piano per arrestarli in tutto il paese.\n\nIl ricorso è stato presentato martedì da organizzazioni che assistono i rifugiati, con avvocati della Democracy Forward Foundation e dell'International Refugee Assistance Project. Lo definiscono «sfacciato, crudele e palesemente illegittimo». Le parti hanno tempo fino all'8 gennaio per presentare i loro argomenti e, dice il giudice, «prevenire ogni danno irreparabile».",
+  "facts": [
+    {"text": "Il giudice Myong Joun ha sospeso fino all'8 gennaio la regola che apre alle espulsioni dei rifugiati somali.", "who": ["Myong Joun, giudice federale del Massachusetts"]},
+    {"text": "Il governo stima più di 5.000 cittadini somali coinvolti; il provvedimento protegge almeno 4.400 persone.", "who": ["Governo americano", "Tribunale federale"]},
+    {"text": "Rubio ha stabilito che la loro presenza ha gravi conseguenze per la politica estera.", "who": ["Marco Rubio, segretario di Stato"]},
+    {"text": "Un piano dell'ICE per arrestarli in tutto il paese sarebbe già pronto.", "who": ["Due funzionari, non nominati"]},
+    {"text": "Il ricorso è stato presentato da organizzazioni che assistono i rifugiati.", "who": ["Democracy Forward Foundation", "International Refugee Assistance Project"]}
+  ],
+  "view": "La sospensione dà solo tempo: copre le due settimane necessarie per le memorie delle parti, non dice chi ha ragione nel merito. Le due cifre in circolazione, 4.400 e oltre 5.000, descrivono probabilmente gruppi non identici.",
+  "open": [
+    "Perché le stime del governo e quelle del provvedimento sono diverse?",
+    "Che cosa deciderà il giudice dopo l'8 gennaio?",
+    "Il piano di arresti dell'ICE è stato sospeso insieme alla regola?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/", "angle": "Giudice, durata della sospensione, ricorrenti e posizione dell'amministrazione.", "at": "2026-12-23T19:52:00+00:00"},
+    {"name": "New York Times", "kind": "quotidiano", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html", "angle": "Il provvedimento impedisce l'allontanamento di almeno 4.400 persone fino all'esame del ricorso.", "at": "2026-12-24T00:05:57+00:00"},
+    {"name": "Le Monde", "kind": "quotidiano", "country": "Francia", "area": "Europa", "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html", "angle": "Scadenza dell'8 gennaio per gli argomenti delle parti e la partenza prevista entro metà febbraio.", "at": "2026-12-24T01:26:58+00:00"}
+  ],
+  "firstSeen": "2026-12-24T09:49:35+01:00",
+  "updated": "2026-12-24T09:49:35+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-24T09:49:35+01:00", "text": "Prima notizia: un giudice federale sospende fino all'8 gennaio l'espulsione dei rifugiati somali."}
+  ],
+  "tags": ["Stati Uniti", "Immigrazione", "Giustizia"],
+  "themes": [],
+  "places": ["US", "SO"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-24-es-alvarez-toledo-congreso-mesa-consultas-rey",
+  "title": "Spagna: Pp e Vox guidano il Congresso, consultazioni il 28",
+  "figure": {"value": "184", "label": "i deputati di Pp e Vox su 350"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.416, "lon": -3.703},
+  "rank": 501,
+  "summary": "Cayetana Álvarez de Toledo, del Pp, presiede il Congresso dei deputati con Vox alla vicepresidenza. Il Re apre le consultazioni lunedì 28, ma l'accordo Pp-Vox slitta dopo l'Epifania.",
+  "article": "La XVI legislatura spagnola si è aperta mercoledì 23 dicembre con la costituzione delle Cortes, il parlamento. Cayetana Álvarez de Toledo, del Partito popolare (Pp) di Alberto Núñez Feijóo, è stata eletta presidente del Congresso dei deputati con i voti di Pp e Vox. Pedro Rollán, già presidente del Senato, è stato rieletto alla guida della camera alta.\n\nIl Pp ha 132 deputati e Vox 52, in tutto 184 su 350, otto più della maggioranza assoluta. Nell'ufficio di presidenza del Congresso Pepa Millán, di Vox, è vicepresidente prima. Seguono Francina Armengol, ex presidente della camera, per il Partito socialista (Psoe), Rafael Simancas, anche lui socialista, e Jaime de Olano, del Pp. Con la nuova maggioranza, la Mesa, l'ufficio di presidenza, ha già destituito il letrado mayor, il capo dei servizi giuridici, e propone di dimezzare l'assegnazione mensile dei gruppi, da circa 30.000 a 15.000 euro. Vox dice di voler riformare il regolamento per eliminare gli auricolari della traduzione.\n\nLe lingue cooficiali sono il primo terreno di scontro. Álvarez de Toledo ha detto che «lo spagnolo non è un'imposizione». Armengol vede un errore nel «togliere diritti linguistici», mentre Gabriel Rufián, di Esquerra Republicana (Erc), dice che il suo partito disobbedirà se gli auricolari saranno tolti. Feijóo aveva detto di non concepire un Congresso con gli auricolari.\n\nIl programma di governo non è chiuso. Abascal, il leader di Vox, ha detto che «l'investitura è fatta», cioè che il suo partito voterà per Feijóo, ma che può arrivare alle consultazioni senza un accordo. Il Pp ammette di non sapere se Vox entrerà nel governo e porta l'intesa a dopo l'Epifania. Il Re apre le consultazioni lunedì 28 dicembre, senza Erc, Bildu, Junts, Bng e Adelante Andalucía, e riceve Feijóo martedì 29. Il Pp vorrebbe l'investitura l'11 e il 12 gennaio, in vista del Consiglio europeo del 21 e 22 gennaio.",
+  "facts": [
+    {"text": "Álvarez de Toledo è presidente del Congresso, Millán di Vox vicepresidente prima; Rollán resta presidente del Senato.", "who": ["Cortes generali"]},
+    {"text": "Il Pp ha 132 deputati e Vox 52, in totale 184 su 350.", "who": ["Congresso dei deputati"]},
+    {"text": "La Mesa ha destituito il letrado mayor e propone di dimezzare l'assegnazione ai gruppi da circa 30.000 a 15.000 euro al mese.", "who": ["Mesa del Congresso"]},
+    {"text": "Il Re apre le consultazioni lunedì 28 dicembre e riceve Feijóo martedì 29.", "who": ["Casa reale"]},
+    {"text": "Il Pp dice di non sapere se Vox entrerà nel governo e aspetta l'accordo dopo l'Epifania.", "who": ["Pp"]}
+  ],
+  "view": "L'intesa sulle presidenze è l'unica già firmata tra Pp e Vox e riguarda il controllo delle camere, non il governo. Le prime decisioni della Mesa, che toccano i fondi dei gruppi piccoli, mostrano come i due partiti usino già la maggioranza che hanno, prima di averne una per l'esecutivo.",
+  "open": [
+    "Vox entrerà nel governo di Feijóo?",
+    "In quale data si voterà l'investitura?",
+    "Il Pp riformerà il regolamento per eliminare gli auricolari?"
+  ],
+  "sources": [
+    {"name": "eldiario.es", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html", "angle": "Apertura delle Cortes, seggi, posizione di Vox sul governo, calendario e scontro sulle lingue cooficiali."},
+    {"name": "El País", "kind": "quotidiano", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html", "angle": "Il Pp vuole l'investitura l'11 e il 12 gennaio, nessun passo avanti prima dell'Epifania.", "at": "2026-12-23T12:34:03+00:00"},
+    {"name": "20minutos", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/nueva-mayoria-pp-vox-destituye-letrado-confianza-armengol-propone-reducir-dinero-los-partidos-congreso_7077285_0.html", "angle": "La Mesa destituisce il letrado mayor e propone di ridurre il denaro ai partiti; Vox annuncia la riforma del regolamento.", "at": "2026-12-23T15:55:29+00:00"},
+    {"name": "El Mundo", "kind": "quotidiano", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html", "angle": "La proposta dimezza da circa 30.000 a 15.000 euro al mese i fondi dei gruppi medi e piccoli.", "at": "2026-12-23T17:52:08+00:00"}
+  ],
+  "prev": "2026-12-23-es-cortes-legislatura-patto-pp-vox",
+  "firstSeen": "2026-12-24T09:49:35+01:00",
+  "updated": "2026-12-24T09:49:35+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-24T09:49:35+01:00", "text": "Prima notizia: Álvarez de Toledo eletta presidente del Congresso, la Mesa destituisce il letrado mayor, il Re apre le consultazioni il 28."}
+  ],
+  "tags": ["Spagna", "Parlamento", "Governo"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

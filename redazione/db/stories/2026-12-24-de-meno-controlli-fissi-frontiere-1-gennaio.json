@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-24-de-meno-controlli-fissi-frontiere-1-gennaio",
+  "title": "Germania: meno controlli fissi alle frontiere dal 1° gennaio",
+  "figure": {"value": "30 km", "label": "la fascia dei nuovi controlli mobili"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.4},
+  "rank": 402,
+  "summary": "Il ministero dell'Interno sostituisce parte dei posti di blocco con pattuglie mobili. Il commissario europeo Brunner parla di «buon segnale».",
+  "article": "Dal 1° gennaio la Germania farà meno controlli fissi alle frontiere e più controlli mobili nella fascia di circa 30 chilometri dal confine. Lo ha comunicato un portavoce del ministero federale dell'Interno, che motiva la scelta con il calo dei richiedenti asilo.\n\nLa misura riguarda i controlli che dal settembre 2024 coprono tutte le frontiere terrestri, dopo la decisione dell'allora ministra dell'Interno Nancy Faeser, e che sono stati prorogati più volte. Pendolari e viaggiatori dovrebbero aspettare meno. Restano impiegati circa 12.000 agenti della Polizia federale e i respingimenti continueranno.\n\nMagnus Brunner, il commissario europeo per la migrazione, ha definito il passo «un buon segnale» e ha ricordato che anche Slovenia e Paesi Bassi hanno modificato i loro controlli. Secondo la Commissione, gli ingressi irregolari in Europa sono sotto il livello del 2015. La stampa tedesca scrive che la Polonia ha accolto bene la decisione, mentre Varsavia ha da poco prorogato i suoi controlli.\n\nA novembre il tribunale amministrativo di Dresda ha dato ragione a due ricorrenti contro i controlli verso Repubblica Ceca e Polonia, e il ministero ha annunciato ricorso. I controlli sono notificati alla Commissione europea fino al 15 marzo 2027: entro quella data il governo federale deciderà come proseguire.",
+  "facts": [
+    {"text": "Dal 1° gennaio meno controlli fissi e più controlli mobili entro circa 30 chilometri dal confine.", "who": ["Ministero federale dell'Interno"]},
+    {"text": "Restano circa 12.000 agenti della Polizia federale e i respingimenti continuano.", "who": ["Ministero federale dell'Interno"]},
+    {"text": "Brunner definisce la scelta «un buon segnale».", "who": ["Magnus Brunner, commissario europeo alla migrazione"]},
+    {"text": "I controlli sono notificati alla Commissione europea fino al 15 marzo 2027.", "who": ["Ministero federale dell'Interno"]},
+    {"text": "A novembre il tribunale di Dresda ha dato ragione a due ricorrenti contro i controlli verso Cechia e Polonia.", "who": ["Tribunale amministrativo di Dresda"]}
+  ],
+  "view": "La riduzione dei posti fissi arriva dopo la sentenza di Dresda e prima della scadenza di marzo: il ministero può presentarla come un adeguamento ai numeri dell'asilo, ma anche come un modo per ridurre il rischio di nuove cause.",
+  "open": [
+    "Il governo prorogherà i controlli dopo il 15 marzo 2027?",
+    "Quali valichi perderanno il posto di controllo fisso?",
+    "Come si pronuncerà il tribunale d'appello sul ricorso del ministero?"
+  ],
+  "sources": [
+    {"name": "t-online", "kind": "quotidiano online", "country": "Germania", "area": "Germania", "url": "https://www.t-online.de/nachrichten/deutschland/id_101589628/ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen.html", "angle": "Comunicazione del ministero, agenti, sentenza di Dresda, Brunner e scadenza del 15 marzo.", "at": "2026-12-22T00:00:00+00:00"},
+    {"name": "Tagesschau", "kind": "emittente", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html", "angle": "Cambio di rotta accolto bene dalla Polonia, che ha prorogato i propri controlli.", "at": "2026-12-23T17:38:26+00:00"}
+  ],
+  "firstSeen": "2026-12-24T09:49:35+01:00",
+  "updated": "2026-12-24T09:49:35+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-24T09:49:35+01:00", "text": "Prima notizia: dal 1° gennaio meno controlli fissi alle frontiere tedesche."}
+  ],
+  "tags": ["Germania", "Immigrazione", "Sicurezza"],
+  "themes": [],
+  "places": ["DE", "PL"],
+  "divergences": [],
+  "notCovered": []
+}

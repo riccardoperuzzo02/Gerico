@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-24-gb-zone-vietate-droni-150-siti-militari",
+  "title": "Regno Unito: zone vietate ai droni su oltre 150 siti militari",
+  "figure": {"value": "155", "label": "i nuovi siti da coprire entro fine anno"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5, "lon": -0.12},
+  "rank": 201,
+  "summary": "Le restrizioni arrivano dopo una serie di episodi nelle basi militari. Includono tre basi della Royal Air Force usate dalle forze americane.",
+  "article": "Il governo britannico ha dichiarato zone di spazio aereo vietato ai droni più di 150 siti militari. Tra questi ci sono tre basi della Royal Air Force usate dalle forze americane, dove secondo quanto riferito il divieto è permanente.\n\nLe restrizioni seguono una serie di episodi avvenuti nelle basi negli ultimi mesi. Il ministero della Difesa aveva annunciato il 14 dicembre che le zone, introdotte in 44 siti a febbraio, sarebbero state estese ad altri 155 siti entro la fine dell'anno. Le due cifre, oltre 150 e 155, non coincidono esattamente e l'elenco completo dei siti non è stato visto.\n\nI nuovi poteri per individuare, scoraggiare e neutralizzare i droni ostili vengono dall'Armed Forces Act 2026, la legge sulle forze armate. Louise Sandher-Jones, ministra per le forze armate, ha detto che «mantenere sicura la Gran Bretagna significa restare un passo avanti a chi cerca di minacciare la nostra sicurezza».\n\nIl comunicato del ministero non indica le sanzioni per chi viola le zone.",
+  "facts": [
+    {"text": "Più di 150 siti militari britannici hanno ora zone di spazio aereo vietate ai droni.", "who": ["Governo britannico"]},
+    {"text": "A febbraio le restrizioni coprivano 44 siti; entro fine anno se ne aggiungono 155.", "who": ["Ministero della Difesa"]},
+    {"text": "Tra i siti ci sono tre basi della Royal Air Force usate dalle forze americane.", "who": ["Governo britannico"]},
+    {"text": "I poteri contro i droni ostili vengono dall'Armed Forces Act 2026.", "who": ["Ministero della Difesa"]}
+  ],
+  "view": "Il calendario del ministero, 44 siti a febbraio e 155 a dicembre, mostra che la copertura è stata costruita in due tappe e non come risposta a un solo episodio. Non si sa ancora come verrà fatto rispettare il divieto sui siti più grandi.",
+  "open": [
+    "Quali sono i siti compresi nell'elenco completo?",
+    "Quali sanzioni rischia chi vola dentro le zone?",
+    "Perché le cifre diffuse (oltre 150 e 155) non coincidono?"
+  ],
+  "sources": [
+    {"name": "Ministero della Difesa (gov.uk)", "kind": "istituzione", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones", "angle": "Comunicato del 14 dicembre: 44 siti a febbraio, 155 in più entro fine anno e nuovi poteri di legge.", "date": "2026-12-14"},
+    {"name": "BBC", "kind": "emittente", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o", "angle": "Restrizioni su oltre 150 siti dopo episodi nelle basi.", "at": "2026-12-24T00:00:08+00:00"},
+    {"name": "Sky News", "kind": "emittente", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.sky.com/story/anti-drone-zones-declared-for-more-than-150-uk-military-locations-13627064", "angle": "Tre basi della Raf usate dalle forze americane tra i siti con divieto permanente.", "at": "2026-12-24T00:01:00+00:00"}
+  ],
+  "firstSeen": "2026-12-24T09:49:35+01:00",
+  "updated": "2026-12-24T09:49:35+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-24T09:49:35+01:00", "text": "Prima notizia: dichiarate zone vietate ai droni su più di 150 siti militari."}
+  ],
+  "tags": ["Regno Unito", "Difesa", "Sicurezza"],
+  "themes": [],
+  "places": ["GB", "US"],
+  "divergences": [],
+  "notCovered": []
+}

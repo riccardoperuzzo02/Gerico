@@ -1,0 +1,63 @@
+{
+ "title": "Cuba, Trump non risponde se vuole rovesciare il governo",
+ "figure": {"value": "60+ anni", "label": "da quanto dura l'embargo Usa su Cuba"},
+ "section": "mondo",
+ "rank": 8,
+ "status": "live",
+ "summary": "Il presidente americano dice che il segretario di Stato Rubio parla con L'Avana e definisce l'isola molto indebolita. L'Avana afferma di aver rafforzato i piani di difesa.",
+ "article": "Il presidente americano Donald Trump ha detto il 24 dicembre, a Palm Beach in Florida, che il segretario di Stato Marco Rubio sta parlando con Cuba. Alla domanda se rovesciare il governo cubano sia un obiettivo ha risposto: «Vedremo cosa succede con Cuba».\n\nTrump ha definito l'isola in uno stato di grande debolezza e ha detto che gli Stati Uniti non vogliono che abbia armi o forze militari che possano rappresentare, anche solo in piccola parte, una minaccia. In un'intervista alla rete Nbc ha detto, a proposito di una possibile operazione militare: «Non lo sappiamo, ma nelle prossime due settimane lo capiremo». Secondo un'altra ricostruzione dello stesso colloquio con i giornalisti, ha rifiutato di indicare una scadenza per eventuali azioni.\n\nWashington non ha confermato piani militari. Alcuni media statunitensi, citando fonti anonime, riferiscono che si valutano attacchi o un'escalation per rovesciare il governo comunista; secondo fonti dell'intelligence citate dalla stampa americana i preparativi sarebbero già in corso. Il Comando Sud degli Stati Uniti ha annunciato esercitazioni marittime e anfibie nei Caraibi, vicino a Cuba e alla base di Guantánamo.\n\nL'Avana dice di aver aggiornato i piani di difesa e di aver intensificato i preparativi militari in vista di possibili attacchi. La diplomatica cubana a Washington, Lianys Torres Rivera, sostiene che Cuba non è una minaccia per gli Stati Uniti e che resta aperta al dialogo, nonostante le sanzioni e il blocco del carburante.\n\nL'Onu segnala un'emergenza carburante sull'isola, con pressione sul sistema sanitario e blackout in tutto il paese. Trump ha detto di aver tagliato le esportazioni di petrolio dal Venezuela verso Cuba. Gli Stati Uniti mantengono un embargo sull'isola da più di 60 anni; il 3 gennaio avevano arrestato in Venezuela il presidente Nicolás Maduro, e da allora la pressione su L'Avana è aumentata.",
+ "facts": [
+  {"text": "Trump dice che Rubio parla con Cuba e che l'isola è in uno stato di grande debolezza.", "who": ["Donald Trump", "Reuters", "Al Jazeera"]},
+  {"text": "Interrogato sul rovesciamento del governo cubano, Trump ha risposto «vedremo cosa succede».", "who": ["Donald Trump", "Reuters"]},
+  {"text": "Alla Nbc Trump ha detto che sulla possibile azione militare «nelle prossime due settimane lo capiremo».", "who": ["Donald Trump", "Il Post", "Al Jazeera"]},
+  {"text": "L'Avana dice di aver aggiornato i piani di difesa; una diplomatica cubana a Washington dice che Cuba è aperta al dialogo.", "who": ["Governo cubano", "Lianys Torres Rivera"]},
+  {"text": "Il Comando Sud degli Stati Uniti ha annunciato esercitazioni nei Caraibi vicino a Cuba e a Guantánamo.", "who": ["Comando Sud degli Stati Uniti", "Al Jazeera"]}
+ ],
+ "view": "Le fonti riportano due versioni delle parole di Trump sui tempi: una scadenza di due settimane in un'intervista, nessuna scadenza davanti ai giornalisti. Finché Washington non conferma un piano, le ricostruzioni sui preparativi restano indiscrezioni anonime.",
+ "open": [
+  "Gli Stati Uniti hanno un piano militare contro Cuba, o le esercitazioni sono solo un segnale?",
+  "Di che cosa parlano Rubio e L'Avana, e con quali interlocutori?",
+  "Trump ha fissato una scadenza di due settimane o nessuna?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+   "angle": "Intervista alla Nbc, esercitazioni del Comando Sud, la diplomatica cubana, emergenza carburante secondo l'Onu.",
+   "at": "2026-12-25T00:00:00+01:00"
+  },
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/25/trump-says-rubio-speaking-to-cuba-describes-country-as-in-a-very-weakened-state",
+   "angle": "Le parole di Trump a Palm Beach, nessuna scadenza, piani di difesa cubani, contesto dell'embargo.",
+   "at": "2026-12-25T01:05:00+01:00"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/24/trump-decisione-attacco-cuba/",
+   "angle": "Le due settimane per decidere, indiscrezioni sui preparativi, contesto 2026.",
+   "date": "2026-12-24"
+  }
+ ],
+ "firstSeen": "2026-12-25T07:23:00+01:00",
+ "updated": "2026-12-25T07:23:00+01:00",
+ "change": "",
+ "tags": ["Cuba", "Stati Uniti", "Caraibi"],
+ "themes": [],
+ "places": ["CU", "US"],
+ "city": {"name": "L'Avana", "lat": 23.13, "lon": -82.38},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-25T07:23:00+01:00", "text": "Prima notizia: Trump non esclude il rovesciamento del governo cubano, L'Avana rafforza la difesa."}
+ ]
+}

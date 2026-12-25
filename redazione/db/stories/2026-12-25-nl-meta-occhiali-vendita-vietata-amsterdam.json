@@ -1,0 +1,52 @@
+{
+ "title": "Amsterdam, vietata la vendita degli occhiali smart di Meta",
+ "figure": {"value": "10 mln €", "label": "la penale massima per Meta dal 18 gennaio"},
+ "section": "tecnologia",
+ "rank": 13,
+ "status": "live",
+ "summary": "Un tribunale di Amsterdam ha ordinato a Meta di sospendere subito la vendita nei Paesi Bassi degli occhiali con videocamera, per la tutela della privacy. Meta dice che farà ricorso.",
+ "article": "Il tribunale distrettuale di Amsterdam ha ordinato il 24 dicembre a Meta di sospendere con effetto immediato la vendita nei Paesi Bassi dei suoi occhiali con videocamera. L'ordinanza è provvisoria. Il tribunale ritiene che l'azienda non abbia preso misure abbastanza efficaci per proteggere la privacy delle persone.\n\nSecondo i giudici i dispositivi sono difficili da distinguere da occhiali normali e la luce che segnala la registrazione non basta a impedire che qualcuno venga ripreso senza saperlo. Il timore di essere filmati in ogni momento, scrivono, compromette la spontaneità, che è un elemento centrale della tutela della privacy. Meta non può inoltre usare i video di residenti nei Paesi Bassi per addestrare i propri modelli di intelligenza artificiale. Chi ha già comprato gli occhiali può continuare a usarli: il tribunale non si è espresso su questo.\n\nLa causa è stata avviata da tre organizzazioni: l'associazione dei consumatori Consumentenbond e i gruppi per i diritti digitali Offlimits e The Firewall. Consumentenbond ha fatto prove tecniche: secondo i suoi risultati il led è poco visibile all'aperto, soprattutto in pieno sole, e a volte non si accende, mentre i volti restano riconoscibili quando gli utenti fanno domande all'assistente di intelligenza artificiale, nonostante Meta dica che vengano sfocati.\n\nMeta dice che ricorrerà in appello e sostiene che la decisione si basi su una «valutazione errata» di come funzionano i prodotti e le tutele per la privacy. Secondo l'azienda gli occhiali offrono garanzie superiori a quelle degli smartphone e rispettano le leggi europee sulla protezione dei dati.\n\nDal 18 gennaio, se non rispetterà l'ordine, Meta dovrà pagare 100.000 euro al giorno, fino a un massimo di 10 milioni. Gli occhiali, prodotti con Ray-Ban dal 2021 e anche con Oakley, hanno venduto più di 7 milioni di paia l'anno scorso, secondo le stime riportate dalla stampa internazionale. A ottobre la Norvegia aveva proposto un divieto temporaneo non in tutto il paese, ma nei luoghi sensibili come scuole, strutture sanitarie e palestre con spogliatoi.",
+ "facts": [
+  {"text": "Il tribunale di Amsterdam ha ordinato a Meta di sospendere subito la vendita degli occhiali con videocamera nei Paesi Bassi.", "who": ["Tribunale distrettuale di Amsterdam", "Al Jazeera", "Il Post"]},
+  {"text": "Dal 18 gennaio la penale è di 100.000 euro al giorno, fino a 10 milioni di euro.", "who": ["Tribunale distrettuale di Amsterdam"]},
+  {"text": "Meta non può usare i video di residenti nei Paesi Bassi per addestrare modelli di intelligenza artificiale.", "who": ["Tribunale distrettuale di Amsterdam"]},
+  {"text": "Meta dice che ricorrerà in appello e che gli occhiali rispettano le leggi europee sui dati.", "who": ["Meta"]}
+ ],
+ "view": "Il divieto riguarda un solo paese e un'ordinanza provvisoria, ma lega due questioni che di solito si trattano a parte: la visibilità del segnale di registrazione e l'uso dei video per addestrare l'intelligenza artificiale. L'appello di Meta deciderà se vale solo per i Paesi Bassi.",
+ "open": [
+  "Il ricorso di Meta sospenderà l'ordinanza prima del 18 gennaio?",
+  "Altri paesi europei seguiranno con divieti simili o con limiti nei luoghi sensibili, come propone la Norvegia?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "angle": "Motivazione del tribunale, prove di Consumentenbond, risposta di Meta, penali.",
+   "date": "2026-12-24"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/24/paesi-bassi-divieto-vendita-occhiali-smart-meta/",
+   "angle": "Il divieto e i dettagli della decisione del tribunale di Amsterdam.",
+   "date": "2026-12-24"
+  }
+ ],
+ "firstSeen": "2026-12-25T07:23:00+01:00",
+ "updated": "2026-12-25T07:23:00+01:00",
+ "change": "",
+ "tags": ["Meta", "Privacy", "Intelligenza artificiale"],
+ "themes": [],
+ "places": ["NL"],
+ "city": {"name": "Amsterdam", "lat": 52.37, "lon": 4.9},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-25T07:23:00+01:00", "text": "Prima notizia: un tribunale di Amsterdam vieta la vendita degli occhiali smart di Meta."}
+ ]
+}

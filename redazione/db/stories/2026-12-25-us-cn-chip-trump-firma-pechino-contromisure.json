@@ -1,0 +1,53 @@
+{
+ "title": "Chip, Trump firmerà la legge sull'export e Pechino minaccia",
+ "figure": {"value": "331-0", "label": "il voto della Camera Usa sul pacchetto chip"},
+ "section": "tecnologia",
+ "rank": 7,
+ "status": "live",
+ "summary": "Il presidente americano ha detto che firmerà la legge che limita l'accesso della Cina ai chip avanzati per l'intelligenza artificiale. L'ambasciata cinese a Washington minaccia «contromisure risolute».",
+ "article": "Il presidente americano Donald Trump ha annunciato che firmerà la legge che rafforza i controlli sulle esportazioni di chip avanzati verso la Cina. Lo ha detto il 24 dicembre in un'intervista alla rete Nbc e poi a Mar-a-Lago, aggiungendo che avrebbe letto il testo in serata. Non è stata indicata una data per la firma.\n\nIl testo era stato approvato all'unanimità dalle due camere del Congresso; alla Camera dei rappresentanti il voto era stato 331 a 0. Dà al Congresso più peso nella revisione delle regole sull'export di chip avanzati, che oggi il dipartimento del Commercio può autorizzare o bloccare senza il suo parere. Obbliga i produttori a tracciare la posizione dei processori e a segnalare i sospetti invii a destinatari vietati, e chiede ad alleati come Paesi Bassi e Giappone di limitare la vendita e l'assistenza di macchinari per produrre chip destinati alla Cina.\n\nMartedì Trump aveva mostrato dubbi in un'intervista al Wall Street Journal, dicendo che la legge avrebbe danneggiato l'industria dei chip americana e i rapporti con Pechino. Sulle possibili ritorsioni ha detto che andrà tutto bene e che ha un buon rapporto con la Cina.\n\nL'ambasciata cinese a Washington ha chiesto agli Stati Uniti di fermare l'iter e ha minacciato «contromisure risolute». Un editoriale del quotidiano del Partito comunista cinese sostiene che le pressioni potrebbero frenare per un certo periodo il progresso tecnologico del paese, ma diventeranno un trampolino per l'innovazione cinese. Secondo indiscrezioni, Pechino starebbe valutando nuove restrizioni all'export di terre rare, anche un divieto totale, se la legge entrerà in vigore.\n\nLa legge arriva mentre Stati Uniti e Cina hanno prorogato di sei mesi, fino al 10 luglio 2027, la tregua commerciale che sarebbe scaduta il 10 gennaio. Un alto funzionario americano ha escluso che la legge abbia avuto un ruolo nella proroga, che non copre i controlli sulle esportazioni. Le norme potrebbero pesare sulle vendite di Amd, Broadcom e ASML e creare tensioni con Giappone e Paesi Bassi, le cui ambasciate non hanno risposto alle richieste di commento.",
+ "facts": [
+  {"text": "Trump ha detto il 24 dicembre che firmerà la legge sui controlli all'export di chip avanzati verso la Cina.", "who": ["Donald Trump"]},
+  {"text": "Il Congresso ha approvato il testo all'unanimità; alla Camera il voto è stato 331 a 0.", "who": ["Congresso degli Stati Uniti"]},
+  {"text": "L'ambasciata cinese a Washington minaccia «contromisure risolute» se l'iter non si ferma.", "who": ["Ambasciata cinese a Washington"]},
+  {"text": "La tregua commerciale Usa-Cina è prorogata al 10 luglio 2027 e la proroga non copre i controlli sull'export.", "who": ["Ministero del Commercio cinese", "Alto funzionario americano"]}
+ ],
+ "view": "La firma e la proroga della tregua commerciale arrivano nello stesso giorno ma restano separate: la tregua non copre i controlli sull'export, che sono il punto su cui Pechino minaccia di rispondere con le terre rare. Il collegamento tra i due dossier è la parte più fragile dell'intesa.",
+ "open": [
+  "Quando firmerà Trump e quando entreranno in vigore le norme?",
+  "Pechino metterà davvero restrizioni sull'export di terre rare?",
+  "Come reagiranno Paesi Bassi e Giappone alla richiesta di limitare i macchinari per chip?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-warns-of-countermeasures",
+   "angle": "L'annuncio di Trump, contenuto della legge, reazione di Pechino e possibili effetti sulle aziende.",
+   "at": "2026-12-25T05:22:00+01:00"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/24/cina-stati-uniti-tregua-commerciale/",
+   "angle": "La proroga della tregua al 10 luglio 2027 e il legame con la legge sui chip.",
+   "date": "2026-12-24"
+  }
+ ],
+ "firstSeen": "2026-12-25T07:23:00+01:00",
+ "updated": "2026-12-25T07:23:00+01:00",
+ "change": "",
+ "tags": ["Chip", "Stati Uniti", "Cina"],
+ "themes": ["borse-ia"],
+ "places": ["US", "CN"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-25T07:23:00+01:00", "text": "Prima notizia: Trump annuncia la firma della legge sull'export di chip, Pechino minaccia contromisure."}
+ ],
+ "prev": "2026-12-22-us-congresso-export-chip-331-0"
+}

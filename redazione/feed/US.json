@@ -1,20 +1,34 @@
 {
  "code": "US",
- "asOf": "2026-12-25T17:17:40+00:00",
+ "asOf": "2026-12-25T19:17:43+00:00",
  "items": [
+  {
+   "source": "NPR",
+   "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+   "desc": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+   "at": "2026-12-25T18:50:32+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+   "desc": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+   "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+   "at": "2026-12-25T18:05:03+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+   "desc": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+   "at": "2026-12-25T17:33:44+00:00"
+  },
   {
    "source": "CBS News",
    "title": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
    "desc": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
    "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
    "at": "2026-12-25T17:07:04+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
-   "desc": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-   "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-for-the-holidays.html",
-   "at": "2026-12-25T16:51:43+00:00"
   },
   {
    "source": "New York Times",
@@ -119,7 +133,7 @@
    "title": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
    "desc": "Residents in these states say taxes on groceries hurt. Now, eager for policy wins on affordability, both Republicans and Democrats are ready to get rid of them.",
    "url": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html",
-   "at": "2026-12-25T10:00:17+00:00"
+   "at": "2026-12-25T10:00:18+00:00"
   },
   {
    "source": "CBS News",
@@ -337,55 +351,6 @@
    "desc": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
    "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
    "at": "2026-12-24T21:29:35+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-   "desc": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-   "at": "2026-12-24T21:27:24+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-   "desc": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-   "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-   "at": "2026-12-24T19:39:49+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "The Supreme Court’s Mixed Record on Respecting Precedent",
-   "desc": "The current court overturns relatively few rulings. When it does, though, it veers right.",
-   "url": "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html",
-   "at": "2026-12-24T19:13:04+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "This week on \"Sunday Morning\" (Dec. 27)",
-   "desc": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-   "at": "2026-12-24T18:57:06+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
-   "desc": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
-   "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
-   "at": "2026-12-24T18:49:25+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Officer who used Taser on 70-year-old woman wasn't fully certified",
-   "desc": "An officer who used a Taser on a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency.",
-   "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/",
-   "at": "2026-12-24T18:32:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "$100 Million Lawsuit Filed Against Mother of Bend School Shooter",
-   "desc": "The suit is the first of what are likely to be several by surviving families, some of which are expected to target gun manufacturers and social media platforms.",
-   "url": "https://www.nytimes.com/2026/12/24/us/bend-school-shooting-100-million-lawsuit-mother.html",
-   "at": "2026-12-24T18:02:56+00:00"
   }
  ]
 }

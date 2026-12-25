@@ -4,10 +4,10 @@
     "esito": "Nessun risultato: Teleborsa mostra «--» per la disoccupazione del Giappone e non ha il CPI di Tokyo (aggiunto all'agenda senza dato). Natale, Borse chiuse."
   },
   "lastPublish": {
-    "at": "2026-12-25T12:11:47+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (251 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-25T13:20:26+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (251 parole); titoli.py: nessun titolo nel database."
   },
-  "lastRun": "2026-12-25T07:26:00+01:00",
+  "lastRun": "2026-12-25T13:19:55+01:00",
   "marketsRun": {
     "at": "2026-12-24T19:31:00+01:00",
     "esito": "Nessun aggiornamento: non ho trovato un articolo di chiusura datato 24 dicembre (vigilia di Natale, Borse chiuse o a orario ridotto). Restano le chiusure del 23 dicembre. Agenda non toccata."
@@ -32,13 +32,13 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 22,
-    "at": "2026-12-25T07:26:00+01:00",
-    "factsChecked": 5,
-    "factsCorrected": 1,
-    "storiesArchived": 5,
-    "storiesNew": 6,
-    "storiesUpdated": 0
+    "articlesRead": 4,
+    "at": "2026-12-25T13:19:55+01:00",
+    "factsChecked": 1,
+    "factsCorrected": 0,
+    "storiesArchived": 0,
+    "storiesNew": 0,
+    "storiesUpdated": 1
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",

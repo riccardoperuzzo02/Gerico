@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-25-fr-multe-pagamento-online-sospeso-sospetto-hack",
+  "title": "Francia: sospeso il pagamento online delle multe, sospetto hack",
+  "figure": {"value": "2,7 milioni", "label": "i riferimenti di multe nella base rivendicata dall'hacker"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.8566, "lon": 2.3522},
+  "rank": 303,
+  "summary": "Il ministero dell'Interno ha fermato il pagamento sul portale delle contravvenzioni dopo la rivendicazione di un hacker. Il ministero dice che non risultano dati personali coinvolti.",
+  "article": "Il ministero dell'Interno francese ha sospeso giovedì 24 dicembre il pagamento online delle multe sul sito amendes.gouv.fr, «a titolo conservativo», dopo la rivendicazione di un hacker che dice di aver sottratto dati dal portale dell'ANTAI, l'agenzia nazionale che gestisce il trattamento automatizzato delle infrazioni.\n\nL'hacker ha messo su un forum criminale una base con circa 2,7 milioni di riferimenti di multe distinti, secondo l'analisi di un sito specializzato in fughe di dati. Quella analisi indica numeri di multa, date delle infrazioni, importi, numeri parziali di carte bancarie e uno storico di oltre 21 anni. Il numero di persone coinvolte non è noto, perché la stessa persona può avere più multe.\n\nIl ministero ha avviato «indagini tecniche» e dice che gli elementi disponibili non dimostrano che i dati pubblicati vengano da un accesso non autorizzato al suo sistema. Secondo il ministero «nessun dato personale è coinvolto» e i dati online sono ospitati da un fornitore dell'ANTAI. Una denuncia sarà presentata. Secondo una ricostruzione, la procura di Parigi ha già aperto un'inchiesta.\n\nGiovedì sera il sito era irraggiungibile, con un messaggio di manutenzione. Il ministero invita a pagare le multe con assegno, con il server vocale interattivo, dai tabaccai o ai terminali della Française des Jeux, la società francese delle lotterie.",
+  "facts": [
+    {"text": "Il pagamento online delle multe è sospeso «a titolo conservativo» dal 24 dicembre.", "who": ["Ministero dell'Interno francese"]},
+    {"text": "Un hacker rivendica il furto di una base con circa 2,7 milioni di riferimenti di multe.", "who": ["Analisti di un sito di monitoraggio delle fughe di dati"]},
+    {"text": "Il ministero dice che non risultano dati personali coinvolti e che i dati sono ospitati da un fornitore dell'ANTAI.", "who": ["Ministero dell'Interno francese"]},
+    {"text": "Si può pagare con assegno, server vocale, dai tabaccai o ai terminali della Française des Jeux.", "who": ["Ministero dell'Interno francese"]}
+  ],
+  "view": "Il ministero esclude un accesso non autorizzato al proprio sistema ma ferma comunque il pagamento: le due posizioni stanno insieme solo se il problema è nel fornitore che ospita i dati, ed è lì che la verifica dovrà arrivare.",
+  "open": [
+    "I dati pubblicati vengono dal sistema dell'ANTAI o dal suo fornitore?",
+    "Quante persone sono coinvolte e quali dati contengono davvero i file?",
+    "Quando riaprirà il pagamento online?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html", "angle": "Comunicato del ministero, 2,7 milioni di riferimenti, dati possibili e alternative di pagamento.", "at": "2026-12-24T21:09:06+00:00"},
+    {"name": "ICI", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.ici.fr/infos/faits-divers-justice/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-l-acces-au-site-suspendu-5305568", "angle": "Posizione del ministero sui dati, sito irraggiungibile e inchiesta della procura di Parigi.", "at": "2026-12-24T00:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-25T09:51:38+01:00",
+  "updated": "2026-12-25T09:51:38+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-25T09:51:38+01:00", "text": "Prima notizia: sospeso il pagamento online delle multe dopo un sospetto attacco informatico."}
+  ],
+  "tags": ["Francia", "Cybersicurezza", "Pubblica amministrazione"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-25-de-sassonia-anhalt-stop-ritiro-porto-armi-afd",
+  "title": "Germania: stop ai ritiri dei porti d'armi ai membri dell'AfD",
+  "figure": {"value": "100", "label": "i procedimenti sospesi per il ritiro del porto d'armi"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Magdeburgo", "lat": 52.1205, "lon": 11.6276},
+  "rank": 403,
+  "summary": "Il ministro dell'Interno della Sassonia-Anhalt, dell'AfD, sospende circa 100 procedimenti in corso. Vuole una propria valutazione sul partito regionale entro l'inizio dell'anno.",
+  "article": "Matthias Büttner, il nuovo ministro dell'Interno della Sassonia-Anhalt, dell'AfD, ha disposto la sospensione provvisoria dei procedimenti per ritirare il porto d'armi ai membri del partito. Lo ha annunciato in conferenza stampa martedì 22 dicembre. Le autorità locali competenti devono rinviare circa 100 procedure in corso.\n\nBüttner è il diretto superiore dell'ufficio regionale per la tutela della Costituzione, il servizio di intelligence interna, che classifica l'AfD regionale come estremista in modo accertato. Il ministro vuole riesaminare quella classificazione: ha chiesto gli atti e punta a una propria valutazione entro l'inizio del prossimo anno. Il governo regionale è guidato da Ulrich Siegmund, il ministro presidente.\n\nLa legge sulle armi considera in genere inaffidabili i membri e i sostenitori di organizzazioni con fini anticostituzionali. A marzo 2025 il tribunale amministrativo di Magdeburgo ha stabilito in tre sentenze che l'AfD regionale ha un atteggiamento aggressivo verso i principi costituzionali. Il tribunale amministrativo superiore le ha confermate ad agosto 2026, e le sentenze sono definitive.\n\nMarkus Eisenbarth, esperto interpellato sul caso, dice che un cambio di prassi richiede una motivazione solida, con una modifica sostanziale dei fatti, e che le autorità per le armi hanno una responsabilità propria: se manca l'affidabilità, la revoca è obbligatoria. Anche una eventuale declassificazione del partito non cambierebbe in automatico la posizione dei singoli membri. Il ministero dell'Interno regionale dice che la sospensione è provvisoria e che le decisioni del tribunale superiore saranno prese in considerazione. Carmen Wegge, dell'Spd, ha detto che la giustizia è indipendente.",
+  "facts": [
+    {"text": "Il ministro ha sospeso circa 100 procedimenti per il ritiro del porto d'armi a membri dell'AfD.", "who": ["Ministero dell'Interno della Sassonia-Anhalt"]},
+    {"text": "Vuole una propria valutazione sull'AfD regionale entro l'inizio del prossimo anno.", "who": ["Matthias Büttner, ministro dell'Interno della Sassonia-Anhalt"]},
+    {"text": "Il tribunale amministrativo superiore ha confermato ad agosto 2026 le sentenze di Magdeburgo sull'AfD regionale.", "who": ["Tribunale amministrativo superiore della Sassonia-Anhalt"]},
+    {"text": "Se manca l'affidabilità, il ritiro del porto d'armi è obbligatorio.", "who": ["Markus Eisenbarth, esperto"]}
+  ],
+  "view": "Le sentenze già definitive non vengono toccate dall'ordine: cambia il tempo, non il diritto. E la valutazione che il ministro vuole rifare è quella di un ufficio che risponde a lui.",
+  "open": [
+    "Cosa deciderà Büttner sulla classificazione dell'AfD regionale?",
+    "Le autorità locali per le armi rispetteranno la sospensione?",
+    "Il governo federale o i tribunali interverranno?"
+  ],
+  "sources": [
+    {"name": "ZDFheute", "kind": "emittente", "country": "Germania", "area": "Germania", "url": "https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html", "angle": "Annuncio del 22 dicembre, circa 100 procedure, contesto giuridico e voce dell'esperto.", "at": "2026-12-23T00:00:00+00:00"},
+    {"name": "Der Spiegel", "kind": "rivista", "country": "Germania", "area": "Germania", "url": "https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-erlass-an-behoerden-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5", "angle": "Decreto del ministero alle autorità; secondo la rivista, data la giurisprudenza, guadagna soprattutto tempo.", "at": "2026-12-24T12:33:00+00:00"}
+  ],
+  "firstSeen": "2026-12-25T09:51:38+01:00",
+  "updated": "2026-12-25T09:51:38+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-25T09:51:38+01:00", "text": "Prima notizia: la Sassonia-Anhalt sospende i ritiri dei porti d'armi ai membri dell'AfD."}
+  ],
+  "tags": ["Germania", "AfD", "Sicurezza"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

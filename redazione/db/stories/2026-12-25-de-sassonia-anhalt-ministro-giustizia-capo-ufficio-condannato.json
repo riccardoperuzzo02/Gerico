@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-25-de-sassonia-anhalt-ministro-giustizia-capo-ufficio-condannato",
+  "title": "Germania: ministro AfD assume un condannato come capo ufficio",
+  "figure": {"value": "7 mesi", "label": "la pena con la condizionale, secondo le ricostruzioni"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Magdeburgo", "lat": 52.1205, "lon": 11.6276},
+  "rank": 404,
+  "summary": "In Sassonia-Anhalt il ministro della Giustizia Bennet Brämer avrebbe scelto per l'ufficio di gabinetto un ex dirigente giovanile dell'AfD con una condanna. L'associazione dei magistrati chiede attenzione del governo federale.",
+  "article": "Bennet Brämer, il ministro della Giustizia della Sassonia-Anhalt, dell'AfD, ha assunto come capo del proprio ufficio di gabinetto una persona con una condanna per violenza, secondo ricostruzioni giornalistiche del 23 dicembre. Il ministero ha confermato l'assunzione di un capo ufficio, con contratto da dipendente e non da funzionario, ma non ha commentato oltre e non ha fatto il nome.\n\nLa persona sarebbe Felix Cassel, ex presidente regionale della Junge Alternative, l'organizzazione giovanile dell'AfD, nel Nordrhein-Westfalen. Nel 2024 il tribunale regionale di Colonia lo avrebbe condannato a sette mesi con sospensione condizionale per lesioni personali pericolose, pericoloso intervento nel traffico stradale e fuga dal luogo dell'incidente. L'episodio risale al 2019, quando, a un semaforo, avrebbe investito un contromanifestante di sinistra. L'avvocato di Brämer ha detto che il ministro prende le distanze da ideologie estremiste e totalitarie.\n\nIl Richterbund, l'associazione federale dei magistrati, giudica la scelta un segnale d'allarme che, se necessario, richiede passi anche del governo federale. I partiti di opposizione nel parlamento regionale hanno criticato con durezza l'assunzione. Intanto i giudici della regione temono che gli incarichi nella giustizia possano dipendere sempre più dalla fedeltà all'AfD; il ministero esclude «pressioni politiche».\n\nIl governo guidato da Ulrich Siegmund, il ministro presidente, è in carica da circa due settimane. Cassel non ha risposto alle richieste di commento e la nomina non è stata confermata in modo ufficiale con il suo nome.",
+  "facts": [
+    {"text": "Il ministero ha confermato l'assunzione di un capo ufficio con contratto da dipendente.", "who": ["Ministero della Giustizia della Sassonia-Anhalt"]},
+    {"text": "Secondo le ricostruzioni, il capo ufficio è stato condannato nel 2024 a sette mesi con la condizionale.", "who": ["Ricostruzioni giornalistiche"]},
+    {"text": "Il Richterbund parla di segnale d'allarme che può richiedere passi del governo federale.", "who": ["Deutscher Richterbund"]},
+    {"text": "Il ministero esclude pressioni politiche sulla giustizia.", "who": ["Ministero della Giustizia della Sassonia-Anhalt"]}
+  ],
+  "view": "Il caso pesa più per il ruolo che per la persona: un capo di gabinetto decide chi arriva al ministro, e i giudici temono proprio che le nomine seguano criteri politici. La condanna è con la condizionale, quindi la questione giuridica è diversa da quella dell'opportunità.",
+  "open": [
+    "Il ministero confermerà il nome del nuovo capo ufficio?",
+    "Il governo federale interverrà, come chiede il Richterbund?",
+    "Che cosa faranno i partiti di opposizione nel parlamento regionale?"
+  ],
+  "sources": [
+    {"name": "t-online", "kind": "quotidiano online", "country": "Germania", "area": "Germania", "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101589744/sachsen-anhalt-afd-justizminister-braemer-heuert-wohl-gewalttaeter-an.html", "angle": "Assunzione, condanna del 2024, posizione del ministero.", "at": "2026-12-23T00:00:00+00:00"},
+    {"name": "Tagesschau", "kind": "emittente", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html", "angle": "Critica del Richterbund e possibili passi del governo federale.", "at": "2026-12-24T19:26:32+00:00"},
+    {"name": "Die Zeit", "kind": "quotidiano", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/justizministerium-sachsen-anhalt-afd-bennet-braemer-richterbund-felix-alexander-cassel-bestenauslese", "angle": "Timori dei giudici sulle nomine e smentita del ministero su pressioni politiche.", "at": "2026-12-25T00:29:18+00:00"}
+  ],
+  "firstSeen": "2026-12-25T09:51:38+01:00",
+  "updated": "2026-12-25T09:51:38+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-25T09:51:38+01:00", "text": "Prima notizia: il ministro della Giustizia della Sassonia-Anhalt assume un condannato come capo ufficio."}
+  ],
+  "tags": ["Germania", "AfD", "Giustizia"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-25-gb-imperial-brands-offerta-finale-30-miliardi",
+  "title": "Regno Unito: offerta finale da 30 miliardi per Imperial Brands",
+  "figure": {"value": "£40", "label": "l'offerta per azione di Altria e Japan Tobacco"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Bristol", "lat": 51.4545, "lon": -2.5879},
+  "rank": 202,
+  "summary": "Altria e Japan Tobacco offrono 40 sterline per azione per il gruppo del tabacco quotato a Londra, che ha già respinto quattro proposte. La scadenza per un'offerta vincolante era la vigilia di Natale.",
+  "article": "Altria, il gruppo statunitense del tabacco che produce le Marlboro, e Japan Tobacco hanno presentato un'offerta definita «finale» da 40 sterline in contanti per azione, circa 30 miliardi di sterline in tutto, per acquistare Imperial Brands, il gruppo di Bristol quotato alla Borsa di Londra. La proposta è del 23 dicembre.\n\nÈ il quinto approccio dei due gruppi: le quattro precedenti sono state respinte dal consiglio di Imperial, che lunedì 21 dicembre ha rifiutato anche la quarta, da circa 29 miliardi. L'ultima offerta aggiunge 1,50 sterline per azione alla precedente e 3,60 alla prima. Secondo i pretendenti, il premio arriva al 47,5%, pari a 9,7 miliardi di sterline, calcolato sul prezzo medio dei tre mesi fino al 25 novembre.\n\nNel progetto Japan Tobacco rileverebbe le attività statunitensi di Imperial, il suo mercato più grande, e Altria il resto del gruppo. Imperial, quotata a Londra dal 1996, ha circa 25.800 dipendenti e possiede marchi come Gauloises, Davidoff, JPS, Rizla e le sigarette elettroniche Blu.\n\nSecondo le regole britanniche sulle offerte pubbliche di acquisto, i pretendenti avevano tempo fino alle 17 del 24 dicembre per presentare un'offerta vincolante o ritirarsi, e hanno chiesto agli azionisti di fare pressione perché la scadenza sia prorogata. Sal Mancuso, l'amministratore delegato di Altria, ha detto di aver «ascoltato gli azionisti». Il consiglio di Imperial si era detto aperto a una vendita se il prezzo massimizza il valore per gli azionisti. Il 24 dicembre le prime cronache descrivevano Imperial come destinata a lasciare il listino londinese, ma negli articoli letti non c'è una risposta ufficiale del consiglio né un'offerta vincolante.",
+  "facts": [
+    {"text": "Altria e Japan Tobacco offrono 40 sterline per azione, circa 30 miliardi in totale, per Imperial Brands.", "who": ["Altria", "Japan Tobacco"]},
+    {"text": "È la quinta proposta: il consiglio di Imperial ha respinto le prime quattro.", "who": ["Consiglio di Imperial Brands"]},
+    {"text": "Japan Tobacco rileverebbe le attività statunitensi di Imperial, Altria il resto.", "who": ["Altria", "Japan Tobacco"]},
+    {"text": "La scadenza per un'offerta vincolante o il ritiro era alle 17 del 24 dicembre.", "who": ["Regole britanniche sulle offerte pubbliche di acquisto"]}
+  ],
+  "view": "Le offerte sono salite da 36,40 a 40 sterline in poco più di due settimane, ma finora il consiglio ha risposto sul prezzo, non sul principio di vendere. La suddivisione tra Stati Uniti e resto del gruppo mostra che i due pretendenti non cercano la stessa parte dell'azienda.",
+  "open": [
+    "Il consiglio di Imperial ha accettato l'offerta o ha ottenuto una proroga?",
+    "Altria e Japan Tobacco hanno presentato un'offerta vincolante entro la scadenza del 24 dicembre?",
+    "Cosa succederà ai circa 25.800 dipendenti?"
+  ],
+  "sources": [
+    {"name": "City AM", "kind": "quotidiano online", "country": "Regno Unito", "area": "Regno Unito", "url": "https://cityam.com/altria-and-japan-tobacco-table-final-30bn-offer-for-imperial", "angle": "Prezzo di 40 sterline, premio del 47,5%, divisione delle attività, scadenza e richiesta di proroga.", "at": "2026-12-23T00:00:00+00:00"},
+    {"name": "The Irish News", "kind": "quotidiano", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.irishnews.com/news/uk/tobacco-rivals-make-fifth-and-final-30bn-takeover-bid-for-imperial-brands-LR6JYKWAUFNKPBT4NCKF3RAIVA/", "angle": "Quinta proposta, quattro rifiuti, dipendenti e marchi, dichiarazione del capo di Altria.", "at": "2026-12-23T00:00:00+00:00"},
+    {"name": "BBC", "kind": "emittente", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o", "angle": "Il 24 dicembre descrive Imperial come destinata a lasciare la Borsa nell'operazione da 30 miliardi.", "at": "2026-12-24T15:28:06+00:00"}
+  ],
+  "firstSeen": "2026-12-25T09:51:38+01:00",
+  "updated": "2026-12-25T09:51:38+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-25T09:51:38+01:00", "text": "Prima notizia: offerta finale da 40 sterline per azione per Imperial Brands."}
+  ],
+  "tags": ["Regno Unito", "Imprese", "Mercati"],
+  "themes": [],
+  "places": ["GB", "US", "JP"],
+  "divergences": [],
+  "notCovered": []
+}

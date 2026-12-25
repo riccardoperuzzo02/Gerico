@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-25-us-laredo-crollo-magazzino-tre-morti",
+  "title": "Stati Uniti: tre operai morti nel crollo di un magazzino",
+  "figure": {"value": "3", "label": "gli operai morti nel crollo"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Laredo", "lat": 27.5306, "lon": -99.4803},
+  "rank": 105,
+  "summary": "Mercoledì 23 dicembre le pareti di un capannone in costruzione sono cadute vicino a Laredo, in Texas. Le cause non sono note e lo sceriffo della contea di Webb guida l'indagine.",
+  "article": "Tre operai sono morti e altri tre sono rimasti feriti mercoledì 23 dicembre, poco prima delle 11 del mattino ora locale, quando le pareti di un magazzino in costruzione sono crollate sulla U.S. Highway 83 North, appena fuori dai confini di Laredo, in Texas. Il fatto è avvenuto nella contea di Webb.\n\nLa squadra stava costruendo un magazzino in cemento quando i muri sono caduti, hanno detto le autorità. Dei tre feriti, uno è stato portato in elicottero a San Antonio e due in ambulanza negli ospedali della zona. Le loro condizioni non sono state rese note.\n\nMartin Cuellar, lo sceriffo della contea di Webb, ha espresso le condoglianze alle famiglie. Victor Trevino, il sindaco di Laredo, ha dichiarato lo stato di emergenza per mobilitare i soccorritori e ha chiesto ai cittadini di evitare la zona. I soccorsi della città sono intervenuti anche se il cantiere è fuori dai confini comunali.\n\nI nomi delle vittime non sono stati diffusi e le cause del crollo sono sconosciute. L'indagine è condotta dall'ufficio dello sceriffo; nei testi letti non risulta il coinvolgimento di enti federali. Il numero dei feriti non è uguale in tutte le prime ricostruzioni: alcune ne contano due.",
+  "facts": [
+    {"text": "Tre operai sono morti nel crollo delle pareti di un magazzino in costruzione vicino a Laredo, Texas.", "who": ["Autorità della contea di Webb"]},
+    {"text": "I feriti sono tre: uno trasportato in elicottero a San Antonio, due in ambulanza.", "who": ["Autorità della contea di Webb"]},
+    {"text": "Il sindaco di Laredo ha dichiarato l'emergenza per mobilitare i soccorsi.", "who": ["Victor Trevino, sindaco di Laredo"]},
+    {"text": "La causa è sconosciuta e l'indagine è dell'ufficio dello sceriffo.", "who": ["Martin Cuellar, sceriffo della contea di Webb"]}
+  ],
+  "view": "Il cantiere è su terreno privato fuori dai confini cittadini, quindi la competenza passa alla contea e non alla polizia di Laredo. Per sapere se si indagherà anche sulla sicurezza sul lavoro bisognerà aspettare che l'ufficio dello sceriffo dica chi altro è coinvolto.",
+  "open": [
+    "Qual è la causa del crollo?",
+    "Chi erano le vittime e per quale impresa lavoravano?",
+    "Quanti sono i feriti e in che condizioni?",
+    "Interverranno anche gli enti federali per la sicurezza sul lavoro?"
+  ],
+  "sources": [
+    {"name": "Fox 4 News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.fox4news.com/news/laredo-warehouse-collapse-highway-83", "angle": "Orario, luogo, soccorsi, sceriffo e sindaco, tre morti e tre feriti.", "at": "2026-12-23T00:00:00+00:00"},
+    {"name": "The New York Times", "kind": "quotidiano", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html", "angle": "Squadra al lavoro su un magazzino in cemento quando le pareti sono cadute; tre feriti portati in ospedale.", "at": "2026-12-24T21:59:43+00:00"}
+  ],
+  "firstSeen": "2026-12-25T09:51:38+01:00",
+  "updated": "2026-12-25T09:51:38+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-25T09:51:38+01:00", "text": "Prima notizia: tre operai morti nel crollo di un magazzino in costruzione vicino a Laredo."}
+  ],
+  "tags": ["Stati Uniti", "Lavoro", "Incidenti"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

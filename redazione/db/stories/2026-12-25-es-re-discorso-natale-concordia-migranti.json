@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-25-es-re-discorso-natale-concordia-migranti",
+  "title": "Spagna: il re chiede concordia e difende i diritti dei migranti",
+  "figure": {"value": "28-29 dic", "label": "i giorni delle consultazioni del re con i partiti"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.4168, "lon": -3.7038},
+  "rank": 502,
+  "summary": "Nel discorso di Natale Felipe VI chiede di superare le divisioni, mentre PP e Vox non hanno ancora un accordo di governo. Le consultazioni con i partiti iniziano il 28 dicembre.",
+  "article": "Felipe VI, il re di Spagna, ha chiesto «rispetto e concordia» e di superare le divisioni nel tradizionale discorso di Natale del 24 dicembre, tenuto in piedi nel Palazzo Reale di Madrid. Ha invitato a non lasciare ai giovani «un paese arrabbiato e diviso», senza nominare partiti.\n\nIl discorso arriva mentre il Partito popolare (PP) e Vox non hanno un accordo per il nuovo governo e il re si prepara alle consultazioni con i partiti, il 28 e 29 dicembre, prima di proporre un candidato all'investitura. Vox insiste su proposte come la «remigrazione».\n\nSull'immigrazione il re ha chiesto di affrontare il dibattito con profondità e serenità e ha difeso la dignità dei migranti e la protezione dei loro diritti fondamentali. Ha ricordato le tragedie ferroviarie di Adamuz e Urda, l'assalto di massa a Ceuta e gli incendi boschivi. Ha riconosciuto la crescita economica e dell'occupazione, ma ha parlato di una sensazione di deterioramento dello Stato sociale, di perdita di potere d'acquisto e di crisi della casa.\n\nLa presidente del Congresso, Cayetana Álvarez de Toledo, e vari presidenti regionali del PP hanno apprezzato le parole del re. ERC, Frente Amplio e BNG hanno espresso il loro rifiuto. Una fonte del PP ha detto che il partito sosterrà il re «qualunque cosa dica». La Casa Reale non ha voluto dire se il testo sia stato condiviso con il governo o con altri partiti.",
+  "facts": [
+    {"text": "Il re ha chiesto «rispetto e concordia» e di superare le divisioni, senza nominare partiti.", "who": ["Felipe VI, re di Spagna"]},
+    {"text": "Ha difeso la dignità dei migranti e la protezione dei loro diritti fondamentali.", "who": ["Felipe VI, re di Spagna"]},
+    {"text": "Le consultazioni con i partiti per l'investitura sono il 28 e 29 dicembre.", "who": ["Casa Reale"]},
+    {"text": "ERC, Frente Amplio e BNG hanno espresso rifiuto; PP e la presidente del Congresso hanno apprezzato.", "who": ["ERC", "BNG", "PP"]}
+  ],
+  "view": "Il re ha parlato di divisioni e migrazione a pochi giorni dalle consultazioni, quando nessun candidato ha voti garantiti perché PP e Vox non hanno ancora un accordo. Il suo ruolo resta formale, ma il discorso entra nel dibattito che i due partiti devono chiudere.",
+  "open": [
+    "Il testo del discorso è stato condiviso con il governo o con i partiti?",
+    "Chi proporrà il re come candidato dopo le consultazioni?",
+    "Come risponderà Vox sul tema dell'immigrazione?"
+  ],
+  "sources": [
+    {"name": "elDiario.es", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html", "angle": "Contenuto del discorso, immigrazione, economia, reazioni dei partiti.", "at": "2026-12-24T00:00:00+00:00"},
+    {"name": "20minutos", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/rey-llama-los-espanoles-cuidar-convivencia-ir-todos-una-para-no-dejar-los-jovenes-un-pais-enfadado-dividido_7077582_0.html", "angle": "Appello alla convivenza, ricordo di Adamuz, Urda e Ceuta, casa e servizi pubblici.", "at": "2026-12-24T20:11:22+00:00"},
+    {"name": "El Mundo", "kind": "quotidiano", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html", "angle": "Apprezzamento della presidente del Congresso e di presidenti regionali del PP, rifiuto di ERC, Frente Amplio e BNG.", "at": "2026-12-25T06:45:33+00:00"}
+  ],
+  "firstSeen": "2026-12-25T09:51:38+01:00",
+  "updated": "2026-12-25T09:51:38+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-25T09:51:38+01:00", "text": "Prima notizia: il discorso di Natale del re chiede concordia e difende i diritti dei migranti."}
+  ],
+  "tags": ["Spagna", "Monarchia", "Immigrazione"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

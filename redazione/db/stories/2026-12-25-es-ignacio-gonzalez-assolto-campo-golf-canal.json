@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-25-es-ignacio-gonzalez-assolto-campo-golf-canal",
+  "title": "Spagna: assolto Ignacio González nel caso del campo da golf",
+  "figure": {"value": "5", "label": "gli imputati assolti dall'Audiencia Nacional"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.4168, "lon": -3.7038},
+  "rank": 503,
+  "summary": "L'Audiencia Nacional ha assolto l'ex presidente della Comunità di Madrid e altri quattro imputati. Per il tribunale le prove generano «dubbi e non certezze».",
+  "article": "L'Audiencia Nacional, il tribunale penale centrale spagnolo, ha assolto mercoledì 23 dicembre Ignacio González, ex presidente della Comunità di Madrid, e altri quattro imputati nel filone sul campo da golf del Canal de Isabel II, l'ente pubblico regionale. Gli altri assolti sono Ildefonso de Miguel, ex direttore gerente del Canal, un altro imputato e due parenti di González legati all'impresa Tecnoconcret: il fratello Pablo Manuel González e il cognato Juan José Caballero Escudier.\n\nLa sentenza, di 140 pagine, è della sezione seconda della sala penale ed è il pezzo separato numero 2 del caso Lezo. La Procura anticorruzione aveva chiesto cinque anni di carcere per due reati di corruzione per ciascun imputato. La Comunità di Madrid, costituita per conto del Canal, aveva chiesto 16 anni per González per frode alle pubbliche amministrazioni, malversazione e corruzione.\n\nSecondo il tribunale non è provato che González conoscesse gli interessi economici di fratello e cognato in Tecnoconcret né che ci siano state tangenti o pressioni. Le prove, si legge nella sentenza, «generano dubbi e non certezze». Il tribunale ha criticato anche la Procura anticorruzione per non aver orientato l'indagine a dimostrare che i due principali imputati avessero ricevuto denaro. In aula González aveva detto di non aver mai saputo cosa fosse Tecnoconcret.\n\nIl processo riguardava due contratti del 2006: la modifica di un progetto di opere che permise di costruire gli impianti da golf e la successiva gestione, con una base d'asta di 1,5 milioni di euro. González ha presieduto il Canal dal 2003 al 2012, mentre era vicepresidente della Comunità; nel 2012 è diventato presidente regionale. Non è chiaro quale ricorso sia possibile contro la sentenza.",
+  "facts": [
+    {"text": "Cinque imputati assolti, tra cui l'ex presidente della Comunità di Madrid Ignacio González.", "who": ["Audiencia Nacional"]},
+    {"text": "La Procura anticorruzione aveva chiesto cinque anni per due reati di corruzione.", "who": ["Procura anticorruzione"]},
+    {"text": "La Comunità di Madrid aveva chiesto 16 anni per González.", "who": ["Comunità di Madrid"]},
+    {"text": "Non è provato che González sapesse degli interessi dei familiari né che ci siano state tangenti.", "who": ["Audiencia Nacional"]}
+  ],
+  "view": "L'assoluzione chiude solo una parte del caso Lezo, e il tribunale la basa sul dubbio probatorio, non sull'assenza di irregolarità nei contratti. La critica alla Procura anticorruzione sul modo di condurre l'indagine pesa sugli altri filoni ancora aperti.",
+  "open": [
+    "L'accusa o la Comunità di Madrid presenteranno ricorso?",
+    "Quali altri pezzi del caso Lezo restano da giudicare?"
+  ],
+  "sources": [
+    {"name": "elDiario.es", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html", "angle": "Assolti, richieste di pena, motivazione e contesto dei contratti.", "at": "2026-12-23T00:00:00+00:00"},
+    {"name": "El Español", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://elespanol.com/espana/tribunales/20261223/absuelto-ignacio-gonzalez-pieza-lezo-adjudicaciones-campo-golf-canal-isabel-ii/1003744505242_0.html", "angle": "Conferma degli assolti, oggetto dei due contratti del 2006 e delitti esclusi dal tribunale.", "at": "2026-12-23T00:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-25T09:51:38+01:00",
+  "updated": "2026-12-25T09:51:38+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-25T09:51:38+01:00", "text": "Prima notizia: assolto Ignacio González nel caso del campo da golf del Canal de Isabel II."}
+  ],
+  "tags": ["Spagna", "Giustizia", "Corruzione"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-26-gb-cancro-attese-obiettivo-62-giorni-mancato",
+  "title": "Regno Unito: cure del cancro in ritardo, obiettivo mancato",
+  "figure": {"value": "70,8%", "label": "i pazienti curati entro 62 giorni, contro l'85% richiesto"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5074, "lon": -0.1278},
+  "rank": 201,
+  "summary": "In Inghilterra a ottobre solo il 70,8% dei pazienti ha iniziato la cura entro 62 giorni, contro un obiettivo dell'85%. Un'inchiesta giornalistica parla di oltre 100.000 pazienti in ritardo in un anno.",
+  "article": "In Inghilterra il servizio sanitario nazionale continua a non rispettare l'obiettivo sui tempi di attesa per le cure oncologiche. Nei dati di ottobre 2026 solo il 70,8% dei pazienti ha iniziato il primo trattamento entro 62 giorni da una segnalazione urgente, contro un obiettivo dell'85% che non viene raggiunto dal dicembre 2015.\n\nAnche l'obiettivo intermedio del 75%, introdotto a marzo 2026, è stato mancato. L'8,7% dei pazienti, circa 1.500 persone, ha aspettato più di 104 giorni. Gli altri due standard sono in ritardo: il 78,2% ha avuto una diagnosi o l'esclusione del cancro entro 28 giorni, contro l'80% previsto, e il 92,6% ha iniziato la cura entro 31 giorni dalla decisione, contro il 96%.\n\nUn'inchiesta giornalistica pubblicata il 25 dicembre sostiene che il 91% dei trust ospedalieri inglesi non raggiunga l'obiettivo e che oltre 100.000 pazienti abbiano ricevuto cure in ritardo nell'ultimo anno. Il dato non è confermato da altre fonti tra quelle lette e il numero di pazienti non compare nelle statistiche ufficiali consultate.\n\nSecondo un'organizzazione britannica di ricerca sul cancro, i ritardi hanno probabilmente un effetto negativo sugli esiti, anche se le ricerche sono limitate. Uno studio citato dall'ente stima che quattro settimane di ritardo per un intervento chirurgico aumentino il rischio di morte del 6-8%.\n\nIl Piano nazionale contro il cancro per l'Inghilterra, pubblicato a febbraio 2026, prevede di rispettare tutti gli obiettivi entro il 2029. Secondo la stessa analisi, le misure previste non bastano da sole e serviranno più investimenti nella capacità del sistema.",
+  "facts": [
+    {"text": "A ottobre 2026 il 70,8% dei pazienti ha iniziato la cura entro 62 giorni; l'obiettivo è l'85%.", "who": ["NHS England"]},
+    {"text": "L'8,7% dei pazienti, circa 1.500 persone, ha atteso oltre 104 giorni.", "who": ["NHS England", "Cancer Research UK"]},
+    {"text": "L'obiettivo intermedio del 75% fissato a marzo 2026 non è stato raggiunto.", "who": ["Cancer Research UK"]},
+    {"text": "Un'inchiesta giornalistica stima che oltre 100.000 pazienti siano stati curati in ritardo in un anno (dato non confermato).", "who": ["Inchiesta giornalistica britannica"]},
+    {"text": "Il Piano nazionale contro il cancro punta a rispettare tutti gli obiettivi entro il 2029.", "who": ["Piano nazionale contro il cancro per l'Inghilterra"]}
+  ],
+  "view": "Le due serie di numeri non misurano la stessa cosa: i dati ufficiali sono una percentuale mensile, mentre i 100.000 dell'inchiesta sono un totale annuo calcolato con un metodo che le statistiche ufficiali non pubblicano. Prima di confrontarli bisogna sapere come sono stati contati.",
+  "open": [
+    "Come è stato calcolato il totale di oltre 100.000 pazienti in ritardo?",
+    "Quale risposta ha dato il governo ai dati di ottobre?",
+    "Quanti trust raggiungono davvero l'obiettivo dell'85%?"
+  ],
+  "sources": [
+    {"name": "NHS England", "kind": "istituzione", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Cancer-Waiting-Times-Statistical-Release-October-2026-Provider-based-Provisional.pdf", "angle": "Dati ufficiali provvisori di ottobre 2026 sui tempi di attesa per il cancro.", "at": "2026-12-11T00:00:00+00:00"},
+    {"name": "Cancer Research UK", "kind": "istituzione", "country": "Regno Unito", "area": "Regno Unito", "url": "https://news.cancerresearchuk.org/2026/12/21/cancer-waiting-times-latest-updates-and-analysis/", "angle": "Analisi dei dati di ottobre, obiettivo intermedio mancato, effetti dei ritardi e Piano nazionale.", "at": "2026-12-21T00:00:00+00:00"},
+    {"name": "The Guardian", "kind": "quotidiano", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target", "angle": "Inchiesta su 91% dei trust sotto l'obiettivo e oltre 100.000 pazienti in ritardo (dalla sintesi del feed).", "at": "2026-12-25T18:06:22+00:00"}
+  ],
+  "firstSeen": "2026-12-26T09:49:28+01:00",
+  "updated": "2026-12-26T09:49:28+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-26T09:49:28+01:00", "text": "Prima notizia: in Inghilterra mancato l'obiettivo dei 62 giorni per le cure del cancro."}
+  ],
+  "tags": ["Regno Unito", "Sanità", "Servizio sanitario"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-26-de-krankengeld-casse-telefonate-2027",
+  "title": "Germania: dal 2027 le casse possono chiamare chi è in malattia",
+  "figure": {"value": "1° gennaio", "label": "la data da cui le casse possono chiamare senza consenso"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.405},
+  "rank": 401,
+  "summary": "Dal 1° gennaio le casse malattia potranno contattare per telefono chi riceve l'indennità di malattia senza il suo consenso. I medici di famiglia chiedono di vietarlo.",
+  "article": "Dal 1° gennaio 2027 le casse malattia pubbliche tedesche potranno chiamare i propri assicurati che ricevono il Krankengeld, l'indennità per malattia di lunga durata, anche senza il loro consenso. Finora serviva un'autorizzazione scritta o elettronica. Chi non vuole essere contattato dovrà opporsi in modo attivo.\n\nLa norma fa parte della legge per stabilizzare i contributi dell'assicurazione sanitaria pubblica, un provvedimento di risparmio che vale dal 2027. Le casse possono già oggi consigliare chi riceve l'indennità e indicare la riabilitazione, il reinserimento al lavoro o la procedura per la pensione, e possono coinvolgere il servizio medico. La Bundesregierung, il governo federale, motiva il cambiamento con meno burocrazia.\n\nMarkus Blumenthal-Beier, dell'associazione dei medici di famiglia, dice che i pazienti vengono già chiamati e talvolta messi sotto pressione, e si aspetta che dal 2027 accada più spesso. Chiede al legislatore di vietare il contatto telefonico, mentre le richieste scritte sarebbero accettabili. «Non sono fannulloni», dice, citando ernie del disco, depressioni e tumori tra le malattie.\n\nMichaela Engelmeier, dell'associazione sociale Sozialverband Deutschland, chiede alle casse di non esercitare pressione. Le accusa di porre gli assicurati «sotto sospetto generale» e di interrogarli per telefono in modo «inopportuno». Alcuni studi medici avvertono in anticipo i pazienti di certe casse.\n\nI testi letti non riportano una risposta delle casse né del governo alle critiche.",
+  "facts": [
+    {"text": "Dal 1° gennaio 2027 le casse potranno contattare per telefono chi riceve il Krankengeld senza il suo consenso.", "who": ["Legge per la stabilizzazione dei contributi dell'assicurazione sanitaria"]},
+    {"text": "Gli assicurati dovranno opporsi attivamente se non vogliono essere contattati.", "who": ["Legge per la stabilizzazione dei contributi dell'assicurazione sanitaria"]},
+    {"text": "I medici di famiglia chiedono di vietare il contatto telefonico, accettando solo richieste scritte.", "who": ["Markus Blumenthal-Beier, associazione dei medici di famiglia"]},
+    {"text": "L'associazione sociale chiede alle casse di non fare pressione sugli assicurati.", "who": ["Michaela Engelmeier, Sozialverband Deutschland"]}
+  ],
+  "view": "Il passaggio da consenso a opposizione sposta l'onere su chi sta male: spetta all'assicurato sapere di poter dire di no, prima ancora della prima telefonata. È il punto concreto della norma, più dei toni della polemica.",
+  "open": [
+    "Le casse hanno risposto alle critiche dei medici di famiglia?",
+    "Il governo intende modificare la norma prima del 1° gennaio?",
+    "Quanti assicurati sono interessati dalle chiamate?"
+  ],
+  "sources": [
+    {"name": "ZDFheute", "kind": "emittente", "country": "Germania", "area": "Germania", "url": "https://www.zdfheute.de/politik/deutschland/hausaerzte-krankengeld-versicherte-druck-krankenkassen-100.html", "angle": "Critiche dei medici di famiglia e dell'associazione sociale, regole attuali e nuove dal 2027.", "at": "2026-12-24T00:00:00+00:00"},
+    {"name": "t-online", "kind": "quotidiano online", "country": "Germania", "area": "Germania", "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101591460/neues-gesetz-ab-2027-hausaerzte-warnen-vor-anrufen-der-krankenkassen.html", "angle": "Obbligo di opposizione attiva e motivazione del governo.", "at": "2026-12-24T00:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-26T09:49:28+01:00",
+  "updated": "2026-12-26T09:49:28+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-26T09:49:28+01:00", "text": "Prima notizia: dal 2027 le casse malattia potranno chiamare chi riceve l'indennità senza consenso."}
+  ],
+  "tags": ["Germania", "Sanità", "Lavoro"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

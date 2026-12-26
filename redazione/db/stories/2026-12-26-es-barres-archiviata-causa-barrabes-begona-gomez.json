@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-26-es-barres-archiviata-causa-barrabes-begona-gomez",
+  "title": "Spagna: archiviata l'accusa contro l'imprenditore Barrabés",
+  "figure": {"value": "5 novembre", "label": "la data dell'atto di archiviazione, reso noto il 25 dicembre"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.4168, "lon": -3.7038},
+  "rank": 501,
+  "summary": "Il giudice che ha preso il posto di Peinado nel caso Begoña Gómez non ravvisa reati nei contratti pubblici dell'imprenditore. Resta aperta l'indagine della Procura europea.",
+  "article": "Il giudice Carlos Valle Muñoz, che istruisce il caso Begoña Gómez, ha archiviato la causa contro l'imprenditore Juan Carlos Barrabés. Secondo il magistrato «non esistono motivi» per proseguire un procedimento penale sui contratti pubblici ottenuti dalle società di Barrabés. La decisione è stata resa nota venerdì 25 dicembre, ma l'atto è datato 5 novembre 2026.\n\nValle ha preso il posto di Juan Carlos Peinado, andato in pensione, che aveva aperto l'indagine. Barrabés era indagato per presunti traffico di influenze e corruzione negli affari. Si verificava se le lettere di raccomandazione firmate da Gómez, la moglie del presidente del governo uscente, avessero aiutato la società Innova Next a ottenere appalti, tra cui quelli di Red.es.\n\nDopo aver ricevuto un rapporto dell'Unità centrale operativa della Guardia civil, il giudice ha scritto che non ci sono indizi di reato. Eventuali irregolarità amministrative, aggiunge, non rientrano nella competenza penale.\n\nL'Audiencia Provincial di Madrid, il tribunale provinciale, aveva già separato la posizione di Barrabés dal procedimento contro Gómez, perché la legalità degli appalti fosse esaminata in un'altra causa. Barrabés resta oggetto di un'indagine della Procura europea sull'eventuale uso improprio di fondi comunitari negli appalti.\n\nI testi letti non dicono quale sia lo stato del procedimento contro Gómez né se la decisione sia appellabile, e non indicano altri atti previsti.",
+  "facts": [
+    {"text": "Il giudice Carlos Valle Muñoz ha archiviato la causa contro Juan Carlos Barrabés: «non esistono motivi» per un processo penale.", "who": ["Carlos Valle Muñoz, giudice istruttore"]},
+    {"text": "L'atto è datato 5 novembre 2026 ed è stato reso noto il 25 dicembre.", "who": ["Fonti giudiziarie"]},
+    {"text": "Barrabés era indagato per presunti traffico di influenze e corruzione negli affari.", "who": ["Tribunale"]},
+    {"text": "Resta aperta un'indagine della Procura europea sull'uso di fondi comunitari negli appalti.", "who": ["Procura europea"]}
+  ],
+  "view": "L'archiviazione riguarda solo la parte penale dei contratti di Barrabés, non quella di Gómez. Il giudice distingue tra irregolarità amministrative e reati: è la stessa linea che separa un appalto discutibile da un appalto illecito.",
+  "open": [
+    "La decisione può essere impugnata?",
+    "Come procede il procedimento contro Begoña Gómez?",
+    "Quando concluderà la Procura europea la sua indagine?"
+  ],
+  "sources": [
+    {"name": "elDiario.es", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html", "angle": "Motivazioni del giudice, rapporto della Guardia civil, indagine europea ancora aperta.", "at": "2026-12-25T00:00:00+00:00"},
+    {"name": "20minutos", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez_7077735_0.html", "angle": "Conferma delle fonti giuridiche e separazione della posizione di Barrabés decisa dall'Audiencia Provincial.", "at": "2026-12-25T13:41:08+00:00"}
+  ],
+  "firstSeen": "2026-12-26T09:49:28+01:00",
+  "updated": "2026-12-26T09:49:28+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-26T09:49:28+01:00", "text": "Prima notizia: archiviata la causa contro l'imprenditore Barrabés nel caso Begoña Gómez."}
+  ],
+  "tags": ["Spagna", "Giustizia", "Corruzione"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

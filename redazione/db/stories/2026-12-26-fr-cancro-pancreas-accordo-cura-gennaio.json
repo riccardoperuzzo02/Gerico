@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-26-fr-cancro-pancreas-accordo-cura-gennaio",
+  "title": "Francia: accordo sulla cura per il cancro al pancreas",
+  "figure": {"value": "inizio gennaio", "label": "quando la cura sarà disponibile, con il via libera dell'autorità sanitaria"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.8566, "lon": 2.3522},
+  "rank": 301,
+  "summary": "Dopo l'appello di una paziente in tv, il governo ha trovato un'intesa con il laboratorio per un accesso anticipato. La cura sarebbe disponibile a inizio gennaio, se l'autorità sanitaria darà il via libera.",
+  "article": "Il presidente Emmanuel Macron ha annunciato giovedì 24 dicembre che il governo ha raggiunto un accordo con un laboratorio farmaceutico per rendere disponibile in Francia una nuova cura contro il cancro al pancreas. Il farmaco si chiama Rasonque, nome commerciale del daraxonrasib, ed è destinato ai casi avanzati.\n\nLa decisione arriva dopo l'appello di Valérie Paecht, una paziente con un cancro al pancreas metastatico, lanciato lunedì al telegiornale delle 20 per avere accesso al trattamento. Paecht ha anche presentato un ricorso alla Corte di giustizia della Repubblica contro la ministra della Salute e il primo ministro. Dopo l'annuncio ha detto di aver ricevuto «il più bel regalo di Natale».\n\nVenerdì 25 dicembre la ministra della Salute, Stéphanie Rist, ha spiegato che il farmaco sarà disponibile «all'inizio di gennaio» se la Haute Autorité de Santé, l'autorità sanitaria che valuta i farmaci, darà il suo via libera al rimborso. Rist ha detto che il laboratorio in un primo momento ha rifiutato di chiedere l'accesso anticipato, preferendo la procedura ordinaria. Secondo la ministra, i servizi del governo hanno cominciato a lavorare a settembre, prima dell'autorizzazione europea alla vendita.\n\nSull'accelerazione degli ultimi giorni Rist ha detto che è «forse legata» alla mobilitazione dei pazienti. Ha aggiunto che i laboratori stranieri adottano strategie diverse da paese a paese. Secondo i dati citati dalla stampa francese, il farmaco può raddoppiare il tempo di sopravvivenza dei malati con la forma avanzata, ed è già disponibile in altri paesi europei.\n\nNon sono noti il nome del laboratorio, il prezzo e le condizioni dell'accordo. La data di inizio dipende dal parere della Haute Autorité de Santé, che non ha ancora indicato quando si pronuncerà.",
+  "facts": [
+    {"text": "Macron ha annunciato un accordo con il laboratorio per la cura del cancro al pancreas.", "who": ["Emmanuel Macron, presidente della Repubblica"]},
+    {"text": "La cura sarà disponibile all'inizio di gennaio se la Haute Autorité de Santé darà il via libera al rimborso.", "who": ["Stéphanie Rist, ministra della Salute"]},
+    {"text": "Il laboratorio in un primo momento ha rifiutato di chiedere l'accesso anticipato.", "who": ["Stéphanie Rist, ministra della Salute"]},
+    {"text": "L'appello di una paziente al telegiornale delle 20 ha preceduto l'accordo.", "who": ["Valérie Paecht, paziente"]}
+  ],
+  "view": "L'annuncio fissa una data di gennaio, ma la condizione resta fuori dalle mani del governo: il parere dell'autorità sanitaria. Fino a quel voto, la promessa riguarda l'intenzione politica e non ancora le prescrizioni negli ospedali.",
+  "open": [
+    "Quando si pronuncerà la Haute Autorité de Santé?",
+    "Quale prezzo e quali condizioni prevede l'accordo con il laboratorio?",
+    "Quanti pazienti potranno ricevere la cura in gennaio?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html", "angle": "Dichiarazioni della ministra Rist, condizione del via libera e rifiuto iniziale del laboratorio.", "at": "2026-12-25T17:59:52+00:00"},
+    {"name": "France 24", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier", "angle": "Annuncio di Macron e storia dell'appello di Valérie Paecht.", "at": "2026-12-25T10:32:13+00:00"}
+  ],
+  "firstSeen": "2026-12-26T09:49:28+01:00",
+  "updated": "2026-12-26T09:49:28+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-26T09:49:28+01:00", "text": "Prima notizia: accordo con il laboratorio per la cura del cancro al pancreas, accesso da gennaio."}
+  ],
+  "tags": ["Francia", "Sanità", "Farmaci"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,7 +1,35 @@
 {
  "code": "DE",
- "asOf": "2026-12-26T07:17:40+00:00",
+ "asOf": "2026-12-26T09:17:39+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Krieg gegen die Ukraine: Russland attackiert ukrainische Energie-Infrastruktur",
+   "desc": "Unmittelbar nach Ende einer zweitägigen Waffenruhe greift Russland erneut die Ukraine an. In Kyjiw wurde ein Heizkraftwerk zum Ziel russischer Raketen. Das Liveblog",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "at": "2026-12-26T09:14:07+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Nordkorea: Kim Jong-un präsentiert Tochter bei Eröffnung von Skigebiet",
+   "desc": "Geheimdienste gehen davon aus, dass Nordkoreas Machthaber seine Tochter Ju Ae als Nachfolgerin aufbaut. Ein neues Skigebiet eröffneten beide gemeinsam.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/kim-jong-un-tochter-ju-ae-nordkorea-nachfolge-gxe",
+   "at": "2026-12-26T08:22:23+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Boko Haram: Islamisten töten 56 Soldaten im Tschad",
+   "desc": "Bei einem Angriff der islamistischen Miliz Boko Haram wurden im Tschad Hunderte Soldaten getötet oder verletzt. Zuletzt verstärkte die Miliz ihre Angriffe in der Region.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/boko-haram-angriff-militaer-tschadsee-tschad-niger-iswap-gxe",
+   "at": "2026-12-26T08:12:15+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "USA und Kuba: Landungsschiff der US-Marine vor Kuba gesichtet",
+   "desc": "Inmitten der Spannungen zwischen den USA und Kuba haben Touristen ein US-Kriegsschiff vor der kubanischen Küste gesichtet. Zu den Gründen schweigt das US-Militär.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe",
+   "at": "2026-12-26T07:40:32+00:00"
+  },
   {
    "source": "Der Spiegel",
    "title": "Andrij Melnyk nennt AfD »fünfte Kolonne« Putins in Deutschland",
@@ -22,13 +50,6 @@
    "desc": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
    "at": "2026-12-26T06:21:22+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Krieg gegen die Ukraine: Ukraine meldet Angriff auf Kyjiw nach Ende der Waffenruhe",
-   "desc": "Aus der ukrainischen Hauptstadt werden nach Ende der Waffenruhe Explosionen gemeldet. UN-Botschafter Andrij Melnyk zufolge unterstützt die AfD Putins Ziele. Das Liveblog",
-   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-   "at": "2026-12-26T05:07:12+00:00"
   },
   {
    "source": "Die Zeit",
@@ -101,27 +122,6 @@
    "at": "2026-12-25T18:42:47+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Massenpanik in Nigeria: 19 Tote nach Panik bei Spendenaktion in Nigeria",
-   "desc": "In Nigeria sind bei der Verteilung von Lebensmitteln mindestens 19 Menschen gestorben. Ursache war nach Angaben der Polizei eine Massenpanik.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/nigeria-massenpanik-calabar-cross-river-gedraenge-reisverteilung-gxe",
-   "at": "2026-12-25T17:47:17+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Bangladesch: Ex-Regierungschefin von Bangladesch kündigt zeitnahe Rückkehr an",
-   "desc": "Scheich Hasina wurde 2024 ins Exil nach Indien gezwungen. Nun will die ehemalige Ministerpräsidentin am Montag zurück nach Bangladesch, wo ihr die Todesstrafe droht.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/bangladesch-sheikh-hasina-rueckkehr-exil-todesurteil",
-   "at": "2026-12-25T17:40:28+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Kriminalität: Grüne und Linke kritisieren öffentliche Fahndung bei Bagatelldelikten",
-   "desc": "Abgeordnete der Opposition fordern die Abschaffung der Praxis, Fotos von Kleinkriminellen zu veröffentlichen. Diese könnten zu einem »lebenslangen Pranger« werden.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/oeffentlichkeitsfahndung-kleinkriminelle-ueberwachungskameras",
-   "at": "2026-12-25T17:26:05+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Gerhard Schröder: Ex-Bundeskanzler ruft in Weihnachtsansprache zu Frieden auf – aber erwähnt Wladimir Putin mit keiner Silbe",
    "desc": "Vor einem geschmückten Tannenbaum wirbt Altkanzler Gerhard Schröder in seiner Weihnachtsansprache für Diplomatie im Ukrainekrieg. Die Reaktionen auf die Rede fallen höchst unterschiedlich aus.",
@@ -155,13 +155,6 @@
    "desc": "In Berlin wollen sich Linke, Grüne und SPD über den Haushalt einigen, bevor sie eine Regierung bilden. Die mögliche neue Bürgermeisterin gibt sich trotz des Milliardendefizits der Stadt optimistisch.",
    "url": "https://www.spiegel.de/politik/deutschland/berlin-spitzenlinke-elif-eralp-will-jeden-hebel-umlegen-um-die-soziale-infrastruktur-zu-erhalten-a-3c4b61b5-a1cf-4425-be94-74fdb4a812d0",
    "at": "2026-12-25T10:49:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-   "desc": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-   "at": "2026-12-25T08:23:47+00:00"
   }
  ]
 }

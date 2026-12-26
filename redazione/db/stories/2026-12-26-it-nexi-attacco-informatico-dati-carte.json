@@ -1,0 +1,62 @@
+{
+ "title": "Nexi, rubati dati di carte per 42mila transazioni",
+ "figure": {"value": "42mila", "label": "le transazioni con dati di carta sottratti"},
+ "section": "tecnologia",
+ "rank": 6,
+ "status": "live",
+ "summary": "La società di pagamenti dice che un accesso non autorizzato, scoperto il 10 dicembre, ha esposto dati di carte e in pochi casi i codici CVV. Sostiene che l'autenticazione forte impedisce di completare i pagamenti.",
+ "article": "Nexi, la società italiana dei pagamenti digitali, dice di aver subito un attacco informatico scoperto il 10 dicembre: un accesso non autorizzato a uno dei suoi sistemi ha permesso di sottrarre dati di transazioni e di carte di pagamento. L'azienda lo ha comunicato nei giorni di Natale.\n\nSecondo la nota di Nexi i dati riguardano circa 42mila transazioni, pari allo 0,0001% dei circa 42 miliardi di operazioni che l'azienda gestisce ogni anno. In un numero limitato di casi sono stati sottratti anche i codici di sicurezza CVV, in un numero ancora più ristretto alcuni recapiti dei clienti. Nexi non ha indicato quante carte o quanti titolari siano coinvolti.\n\nL'azienda sostiene che questi dati, da soli, non bastano a completare i pagamenti protetti dall'autenticazione forte, quella che richiede una conferma del titolare con una notifica sullo smartphone o con il riconoscimento biometrico. Dice di aver rafforzato il monitoraggio e i controlli antifrode sulle operazioni che potrebbero essere interessate e di aver informato i clienti coinvolti.\n\nSono stati avvisati anche il Garante per la protezione dei dati personali, le autorità competenti e i circuiti di pagamento, che con le banche emittenti delle carte valuteranno altre misure di protezione. Ai clienti Nexi raccomanda di controllare i movimenti delle carte e di diffidare di telefonate, sms ed email sospette.\n\nA inizio novembre la Polizia postale aveva segnalato una truffa con sms falsi che si presentavano come messaggi di Nexi per bloccare un pagamento inesistente.",
+ "facts": [
+  {"text": "Nexi ha scoperto il 10 dicembre un accesso non autorizzato a uno dei suoi sistemi, con furto di dati di transazioni e carte.", "who": ["Nexi"]},
+  {"text": "I dati riguardano circa 42mila transazioni, lo 0,0001% di quelle gestite in un anno.", "who": ["Nexi"]},
+  {"text": "In un numero limitato di casi sono stati sottratti anche i codici CVV e alcuni recapiti.", "who": ["Nexi"]},
+  {"text": "Nexi dice che i dati non bastano a completare i pagamenti con autenticazione forte.", "who": ["Nexi"]},
+  {"text": "Il Garante per la protezione dei dati personali e i circuiti di pagamento sono stati informati.", "who": ["Nexi"]}
+ ],
+ "view": "Il numero dato da Nexi, 42mila transazioni, misura le operazioni e non i clienti: una stessa carta può comparire più volte, e la società non dice quante carte siano. Anche la tesi che i dati «non bastano» riguarda i pagamenti con autenticazione forte, non quelli senza.",
+ "open": [
+  "Quante carte e quanti titolari sono coinvolti?",
+  "Chi ha compiuto l'attacco e come è entrato nel sistema?",
+  "C'è un legame con le truffe via sms segnalate a novembre dalla Polizia postale?"
+ ],
+ "sources": [
+  {
+   "name": "Open",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.open.online/2026/12/25/attacco-hacker-nexi-rubati-dati-cosa-succede/",
+   "angle": "I numeri della nota di Nexi, 42mila transazioni e CVV, e i soggetti informati.",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/25/nexi-attacco-informatico/",
+   "angle": "La data dell'attacco e le garanzie date dall'azienda sull'autenticazione.",
+   "date": "2026-12-25"
+  },
+  {
+   "name": "Punto Informatico",
+   "kind": "rivista",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.punto-informatico.it/attacco-nexi-rubati-dati-carte-cvv/",
+   "angle": "Primo resoconto del 24 dicembre, Garante informato e la truffa degli sms di novembre.",
+   "date": "2026-12-24"
+  }
+ ],
+ "firstSeen": "2026-12-26T07:22:30+01:00",
+ "updated": "2026-12-26T07:22:30+01:00",
+ "change": "",
+ "tags": ["Cybersicurezza", "Pagamenti", "Nexi"],
+ "themes": [],
+ "places": ["IT"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-26T07:22:30+01:00", "text": "Prima notizia: Nexi dice che un attacco informatico ha esposto dati di carte per 42mila transazioni."}
+ ]
+}

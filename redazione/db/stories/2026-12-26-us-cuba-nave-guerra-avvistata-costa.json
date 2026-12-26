@@ -1,0 +1,55 @@
+{
+ "title": "Cuba, una nave da guerra Usa avvistata davanti alla costa",
+ "figure": {"value": "12 km", "label": "la distanza della nave dalla costa cubana"},
+ "section": "mondo",
+ "rank": 8,
+ "status": "live",
+ "summary": "Il video di una nave da crociera mostra la USS Hershel «Woody» Williams a circa 12 chilometri dall'isola. Trump dice che deciderà nelle prossime due settimane se servono operazioni militari.",
+ "article": "Una nave da guerra americana, la USS Hershel «Woody» Williams, è stata avvistata il 24 dicembre a circa 12 chilometri dalla costa di Cuba, vicino a Playa Covarrubias. Il video è stato girato dai passeggeri della nave da crociera MS Volendam e verificato con immagini d'archivio e con i dati di tracciamento, che mostrano la nave militare passare accanto alla crociera.\n\nÈ una base navale di spedizione, una piattaforma galleggiante usata per elicotteri, operazioni speciali, contromisure contro le mine e comando e controllo; dal video si vedono elicotteri a bordo. Negli ultimi giorni le forze armate americane hanno fatto esercitazioni navali e anfibie nei Caraibi, anche vicino alla base di Guantánamo. Il Comando Sud non ha risposto alle domande sullo scopo della nave.\n\nIl presidente Donald Trump dice che deciderà «nelle prossime due settimane» se saranno necessarie operazioni militari contro Cuba e sostiene che l'isola non può avere armi offensive: «Non sappiamo se stanno costruendo armi o altro, ma lo scopriremo». L'amministrazione ha più volte lasciato intendere una possibile invasione, senza presentare un piano pubblico per governare l'isola in caso di successo. L'Avana ha promesso di resistere a ogni tentativo di rovesciare il sistema socialista; l'ambasciata cubana negli Stati Uniti non ha risposto alle domande.\n\nWashington ha interrotto da alcuni mesi le forniture di carburante a Cuba, con blackout a rotazione in tutto il paese e un forte calo del turismo. Giovedì Trinidad e Tobago ha annunciato il ritiro del proprio personale diplomatico dall'isola per il timore di un attacco americano.",
+ "facts": [
+  {"text": "La USS Hershel «Woody» Williams è stata avvistata il 24 dicembre a circa 12 km dalla costa cubana da passeggeri di una nave da crociera.", "who": ["Passeggeri della MS Volendam", "Scott Sanfilippo"]},
+  {"text": "Trump dice che deciderà nelle prossime due settimane se servono operazioni militari contro Cuba.", "who": ["Donald Trump"]},
+  {"text": "Il Comando Sud non ha risposto sullo scopo della nave; negli ultimi giorni ci sono state esercitazioni nei Caraibi.", "who": ["Comando Sud degli Stati Uniti"]},
+  {"text": "L'Avana dice di essere pronta a resistere a ogni tentativo di rovesciare il sistema socialista.", "who": ["Governo cubano"]},
+  {"text": "Trinidad e Tobago ritira il personale diplomatico da Cuba per timore di un attacco.", "who": ["Governo di Trinidad e Tobago"]}
+ ],
+ "view": "La nave è un mezzo da sbarco e supporto, non da attacco: il suo avvistamento dice che le esercitazioni sono vicine alla costa, non che un'operazione sia decisa. A dirlo finora è solo Trump, e le due settimane che indica sono le stesse che già circolavano ieri.",
+ "open": [
+  "Qual è lo scopo della presenza della USS Hershel «Woody» Williams? Il Comando Sud non risponde.",
+  "Gli Stati Uniti hanno un piano militare contro Cuba o le manovre sono solo un segnale?",
+  "Quali altri paesi ritireranno i diplomatici dall'isola?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+   "angle": "Verifica del video, posizione della nave, testimonianza di un passeggero, silenzio del Comando Sud.",
+   "at": "2026-12-26T02:14:00+01:00"
+  },
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+   "angle": "Funzioni della nave, parole di Trump sulle armi, ritiro dei diplomatici di Trinidad e Tobago.",
+   "date": "2026-12-26"
+  }
+ ],
+ "firstSeen": "2026-12-26T07:22:30+01:00",
+ "updated": "2026-12-26T07:22:30+01:00",
+ "change": "",
+ "tags": ["Cuba", "Stati Uniti", "Caraibi"],
+ "themes": [],
+ "places": ["CU", "US"],
+ "city": {"name": "L'Avana", "lat": 23.13, "lon": -82.38},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-26T07:22:30+01:00", "text": "Prima notizia: una nave da guerra americana è stata avvistata davanti alla costa cubana."}
+ ],
+ "prev": "2026-12-25-us-cuba-trump-cambio-regime-avana-difesa"
+}

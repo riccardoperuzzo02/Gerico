@@ -4,10 +4,10 @@
     "esito": "Nessun risultato: Teleborsa (calendario e notizie) non ha il dato sull'inflazione core di Tokyo e mostra «--» per la disoccupazione del Giappone. Natale, Borse chiuse."
   },
   "lastPublish": {
-    "at": "2026-12-25T19:32:06+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (251 parole); titoli.py: nessun titolo nel database."
+    "at": "2026-12-26T07:24:49+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (238 parole); titoli.py: nessun titolo nel database; cancellate 4 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-25T13:19:55+01:00",
+  "lastRun": "2026-12-26T07:24:30+01:00",
   "marketsRun": {
     "at": "2026-12-25T19:31:00+01:00",
     "esito": "Nessun aggiornamento: oggi è Natale e le Borse europee sono chiuse, non c'è nessuna chiusura di oggi. Restano le chiusure del 23 dicembre. Agenda non toccata."
@@ -23,8 +23,7 @@
     "Times of Israel",
     "Domani",
     "Arab News",
-    "La Nación (Ap)",
-    "CNBC"
+    "Punto Informatico"
   ],
   "paesiRun": {
     "at": "2026-12-25T09:53:17+01:00",
@@ -32,18 +31,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 4,
-    "at": "2026-12-25T13:19:55+01:00",
-    "factsChecked": 1,
-    "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 0,
-    "storiesUpdated": 1
+    "articlesRead": 18,
+    "at": "2026-12-26T07:24:30+01:00",
+    "factsChecked": 6,
+    "factsCorrected": 1,
+    "storiesArchived": 6,
+    "storiesNew": 5,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 26
+  "storiesLive": 27
 }

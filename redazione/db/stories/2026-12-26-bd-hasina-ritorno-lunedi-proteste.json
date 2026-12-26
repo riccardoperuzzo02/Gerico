@@ -1,0 +1,53 @@
+{
+ "title": "Bangladesh, Hasina annuncia il ritorno lunedì: proteste e blocchi",
+ "figure": {"value": "15.000", "label": "i manifestanti a Faridpur secondo la polizia"},
+ "section": "mondo",
+ "rank": 15,
+ "status": "live",
+ "summary": "L'ex premier Sheikh Hasina, condannata a morte in contumacia, dice che lunedì 28 dicembre rientrerà dall'India. Il governo di Dhaka lo respinge, e i suoi sostenitori bloccano le strade.",
+ "article": "L'ex premier del Bangladesh Sheikh Hasina, 79 anni, ha ribadito che lunedì 28 dicembre tornerà in patria dall'esilio in India, passando dal valico di Benapole, nonostante la condanna a morte in contumacia. Il governo bangladese lo definisce teatro politico e dice che il rientro non avverrà.\n\nLa Lega Awami, il partito di Hasina, oggi messo al bando, ha proclamato un «lockdown» di 48 ore, sabato e domenica, con comizi, marce con le torce e cortei di benvenuto. A Faridpur, roccaforte del partito, la polizia dice che circa 15.000 persone si sono radunate e che alcune hanno lanciato bombe molotov, dato fuoco a pneumatici e danneggiato caselli e altri edifici. Sostenitori hanno bloccato le autostrade con sacchi di sabbia e alberi abbattuti, isolando dalla capitale le regioni del sud.\n\nHasina, nel suo comunicato, dice: «Un mandato di morte non mi spaventa». Saidur Rahman, il portavoce dell'Alta commissione del Bangladesh a Nuova Delhi, afferma che un rientro deve seguire le procedure legali e diplomatiche e non può aggirare i procedimenti giudiziari e i mandati d'arresto. Prevede che il 28 dicembre passerà senza che Hasina o altri dirigenti della Lega attraversino il confine.\n\nDhaka sostiene che Hasina possa tornare solo se l'India la estrada per affrontare le accuse. Nuova Delhi ha detto questa settimana che la questione riguarda i propri cittadini e il proprio governo. Il Partito nazionalista del Bangladesh e il National Citizen Party, sostenuto dagli studenti, si sono mobilitati al valico per contrastare i sostenitori di Hasina, e le autorità hanno rafforzato la sicurezza dopo recenti scontri mortali.\n\nHasina fu destituita nell'agosto 2024 da una rivolta guidata dagli studenti, nella quale secondo l'Onu sono morte fino a 1.400 persone. Un tribunale bangladese l'ha condannata a morte per crimini contro l'umanità legati alla repressione delle proteste, e lei nega le accuse. Secondo la polizia e le organizzazioni per i diritti umani, dal novembre scorso almeno 26 persone sono morte negli scontri tra fazioni rivali.",
+ "facts": [
+  {"text": "Hasina dice che tornerà in Bangladesh lunedì 28 dicembre dal valico di Benapole, nonostante la condanna a morte in contumacia.", "who": ["Sheikh Hasina", "Lega Awami"]},
+  {"text": "Il governo del Bangladesh respinge il piano e dice che il rientro è possibile solo con procedure legali o con l'estradizione.", "who": ["Saidur Rahman", "Governo del Bangladesh"]},
+  {"text": "A Faridpur circa 15.000 sostenitori si sono radunati, con lanci di molotov e danni; le autostrade sono bloccate.", "who": ["Polizia del Bangladesh"]},
+  {"text": "Dal novembre scorso almeno 26 morti negli scontri tra fazioni rivali.", "who": ["Polizia del Bangladesh", "Organizzazioni per i diritti umani"]}
+ ],
+ "view": "Il rientro dipende da due decisioni che Hasina non controlla: quella dell'India, che ospita l'ex premier e per ora non ha detto di volerla far passare, e quella delle guardie di frontiera bangladesi. Il «lockdown» di due giorni serve alla Lega Awami a mostrare di avere ancora piazze, anche se il partito è messo al bando.",
+ "open": [
+  "L'India permetterà a Hasina di arrivare al confine di Benapole lunedì?",
+  "Cosa farà il governo di Dhaka se Hasina si presenterà al valico?",
+  "Quanti sono i feriti e gli arrestati dei disordini di sabato?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+   "angle": "Proteste e blocchi a Faridpur, il «lockdown» della Lega Awami, la posizione di Dhaka sull'estradizione e di Nuova Delhi.",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it",
+   "angle": "Il comunicato di Hasina e la risposta del portavoce dell'Alta commissione a Nuova Delhi.",
+   "date": "2026-12-26"
+  }
+ ],
+ "firstSeen": "2026-12-26T13:20:30+01:00",
+ "updated": "2026-12-26T13:20:30+01:00",
+ "change": "",
+ "tags": ["Bangladesh", "India", "Hasina"],
+ "themes": [],
+ "places": ["BD", "IN"],
+ "city": {"name": "Benapole", "lat": 23.04, "lon": 88.89},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-26T13:20:30+01:00", "text": "Prima notizia: Hasina ribadisce il ritorno del 28 dicembre, il governo lo respinge, proteste e blocchi stradali."}
+ ]
+}

@@ -1,11 +1,53 @@
 {
  "code": "DE",
- "asOf": "2026-12-26T21:17:55+00:00",
+ "asOf": "2026-12-27T05:17:40+00:00",
  "items": [
   {
    "source": "Die Zeit",
-   "title": "Tel Aviv: Erneute Auseinandersetzungen bei Protesten gegen israelische Regierung",
-   "desc": "Ein großes Polizeiaufgebot begleitet neue Proteste gegen die Regierung unter Ministerpräsident Gadi Eisenkot in Tel Aviv. Wieder kommt es zu Ausschreitungen.",
+   "title": "Serbien: Serbien wählt neuen Staatspräsidenten",
+   "desc": "Nach der Parlamentswahl könnte mit der Präsidentenwahl der Machtwechsel in Serbien gefestigt werden. Der Kandidat der Studentenbewegung gilt as klarer Favorit.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/praesidentschaftswahl-serbien-radomir-saicic-studentenbewegung-aleksandar-vucic",
+   "at": "2026-12-27T04:55:54+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Schöffenwahl: Stefanie Hubig kündigt Unterstützung für Länder bei Schöffenwahl an",
+   "desc": "Das Bundesjustizministerium will die Auswahl ehrenamtlicher Richter stärker begleiten. Neue gesetzliche Regeln unter anderem gegen extremistische Schöffen sind geplant.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/schoeffenwahl-stefanie-hubig-spd-ehrenamtliche-richter",
+   "at": "2026-12-27T04:14:39+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "SPD: Tim Klüssendorf fordert außenpolitischen Kurswechsel in der SPD",
+   "desc": "Der SPD‑Generalsekretär stellt Änderungen bei der Außenpolitik seiner Partei in Aussicht. Man wolle wieder mehr »über Friedensperspektiven und Diplomatie« diskutieren.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-aussenpolitik-sicherheitspolitik-rit-muetzenich-ralf-stegner-ukraine-leitantrag",
+   "at": "2026-12-27T01:16:07+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Kuba: US-Militär verlegt mehrere Tankflugzeuge nach Florida",
+   "desc": "Die USA haben mehrere Maschinen an den südlichen Zipfel des Landes verlegt. Mit der Stationierung in der Nähe Kubas steigen Sorgen vor einem Militäreinsatz auf der Insel.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe",
+   "at": "2026-12-27T01:10:21+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "OSZE: OSZE einigt sich auf Vorsitzstaaten für die nächsten vier Jahre",
+   "desc": "Der OSZE ist in letzter Minute ein diplomatischer Durchbruch gelungen. Norwegen, Aserbaidschan, Österreich und Armenien übernehmen den Vorsitz in den nächsten Jahren.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/osze-vorsitz-norwegen-aserbaidschan-oesterreich-armenien",
+   "at": "2026-12-26T23:05:48+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Libanon: Israel fliegt erstmals seit Monaten wieder Angriff nahe Beirut",
+   "desc": "Das israelische Militär gibt an, den Generalstabschef der Hisbollah im Großraum Beirut angegriffen zu haben. Über mögliche Verletzte gab es zunächst keine Angaben.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
+   "at": "2026-12-26T21:59:47+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Tel Aviv: Zusammenstöße bei erneuten Protesten gegen israelische Regierung",
+   "desc": "Bei neuerlichen Protesten gegen die Regierung von Gadi Eisenkot wurden mehrere Polizisten verletzt. Ex-Premier Benjamin Netanjahu hatte zu den Demos aufgerufen.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-tel-aviv-gadi-eisenkot-benjamin-netanjahu",
    "at": "2026-12-26T20:35:56+00:00"
   },
@@ -22,6 +64,13 @@
    "desc": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
    "at": "2026-12-26T16:33:47+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Flughafen München: Bundesinnenministerium bestätigt Abschiebung nach Syrien",
+   "desc": "Zwei Personen am Münchner Flughafen sind nach Syrien ausgewiesen worden, bestätigt das Bundesinnenministerium. Dabei dürfte es sich um eine Frau und ihre Tochter handeln.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/rueckschiebung-syrien-flughafen-muenchen-mutter-kind-pro-asyl",
+   "at": "2026-12-26T16:12:36+00:00"
   },
   {
    "source": "Die Zeit",
@@ -78,55 +127,6 @@
    "desc": "Anhänger von Benjamin Netanjahu wollen erneut gegen die neue Regierung protestieren. Vor einer Woche hatte es am Rande von Protesten schwere Ausschreitungen gegeben.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/proteste-israel-tel-aviv-gadi-eisenkot-benjamin-netanjahu-gxe",
    "at": "2026-12-26T12:52:45+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Sheikh Hasina: Bangladeschs Ex-Regierungschefin plant Heimkehr trotz Todesurteils",
-   "desc": "Sheikh Hasina wurde in ihrer Heimat zum Tode verurteilt. Dennoch will Bangladeschs ehemalige Regierungschefin in wenigen Tagen aus dem indischen Exil zurückkehren.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/sheikh-hasina-bangladesch-indien-todesurteil-rueckkehr-grenze-gxe",
-   "at": "2026-12-26T12:40:47+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Irankrieg: Irakische Miliz reklamiert Angriff auf US-Basis in Kuwait für sich",
-   "desc": "Eine mit dem Iran verbündete Miliz im Irak hat nach eigenen Angaben einen US-Stützpunkt in Kuwait angegriffen. Zudem droht sie mit weiteren Attacken in Bagdad.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/kataib-hisbollah-drohnenangriff-kuwait-irak-usa-gxe",
-   "at": "2026-12-26T12:16:46+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "USA und Kuba: Landungsschiff der US-Marine vor Kuba gesichtet",
-   "desc": "Inmitten der Spannungen zwischen den USA und Kuba haben Touristen ein US-Kriegsschiff vor der kubanischen Küste gesichtet. Zu den Gründen schweigt das US-Militär.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe",
-   "at": "2026-12-26T12:03:26+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "USA und Kuba: Landungsschiff der US-Marine vor Kuba gesichtet",
-   "desc": "Inmitten der Spannungen zwischen den USA und Kuba haben Touristen ein US-Kriegsschiff vor der kubanischen Küste gesichtet. Zu den Gründen schweigt das US-Militär.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe",
-   "at": "2026-12-26T12:03:26+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Argentinien: Javier Mileis (un)heilige Allianz",
-   "desc": "Rechte Politiker nutzen die Angst vor sinkenden Geburtenraten, um Frauenrechte anzugreifen. In Argentinien verbündet sich Präsident Javier Milei dafür mit Evangelikalen.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/argentinien-praesidentenwahl-javier-milei-koalition",
-   "at": "2026-12-26T11:54:06+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Argentinien: Javier Mileis (un)heilige Allianz",
-   "desc": "Rechte Politiker nutzen die Angst vor sinkenden Geburtenraten, um Frauenrechte anzugreifen. In Argentinien verbündet sich Präsident Javier Milei dafür mit Evangelikalen.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/argentinien-praesidentenwahl-javier-milei-koalition",
-   "at": "2026-12-26T11:54:06+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Bürgerliches Lager: Was ist heute bürgerlich?",
-   "desc": "Es sind schlechte Zeiten für das liberal-konservative Lager. Was die rechte Mitte ausmacht – und wie sie sich in Zeiten des neuen Nationalpopulismus behaupten kann.",
-   "url": "https://www.zeit.de/2026/56/buergerliches-lager-afd-fdp-union-neue-rechte",
-   "at": "2026-12-26T11:53:04+00:00"
   },
   {
    "source": "Der Spiegel",

@@ -1,20 +1,48 @@
 {
  "code": "DE",
- "asOf": "2026-12-27T13:17:42+00:00",
+ "asOf": "2026-12-27T15:17:40+00:00",
  "items": [
   {
-   "source": "Der Spiegel",
-   "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-   "desc": "Die Grünen wollen die Prüfung eines AfD-Verbots zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
-   "url": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556",
-   "at": "2026-12-27T12:56:00+00:00"
+   "source": "Die Zeit",
+   "title": "Libanon: Generalstabschef der Hisbollah bei israelischem Angriff getötet",
+   "desc": "Israels Militär hat bei einem Luftangriff nahe Beirut einen ranghohen Hisbollah-Kommandeur getötet. Libanesische Medien melden weitere israelische Angriffe.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
+   "at": "2026-12-27T14:53:53+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Ukrainekrieg: Ukraine setzt erstmals eigene ballistische Rakete in Russland ein",
+   "desc": "Zum ersten Mal hat die Ukraine offenbar eine ballistische Rakete aus eigener Produktion auf ein Ziel in Russland gelenkt. Eine Rüstungsfabrik soll getroffen worden sein.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/fp-7-rakete-ukraine-ballistische-waffe-fire-point-brjansk-gxe",
+   "at": "2026-12-27T14:49:09+00:00"
   },
   {
    "source": "Tagesschau",
    "title": "Noch schnell tanken vor dem Jahreswechsel?",
    "desc": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
    "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
-   "at": "2026-12-27T12:51:28+00:00"
+   "at": "2026-12-27T14:45:22+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Möglicher US-Angriff auf Kuba: US-Abgeordnete kritisieren Pläne für möglichen Angriff auf Kuba",
+   "desc": "Das US-Militär nährt mit mehreren Aktionen Spekulationen über eine mögliche Intervention in Kuba. Im Kongress gibt es deutliche Kritik – auch von Republikanern.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/us-praeventivschlag-kuba-bill-cassidy-jerry-moran-gxe",
+   "at": "2026-12-27T14:00:47+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Israel: Was hat Israel gegen diesen Kinderarzt?",
+   "desc": "Seit zwei Jahren hält Israel den palästinensischen Arzt Hussam Abu Safiya als »feindlichen Kämpfer« fest – ohne Anklage, ohne öffentliche Beweise.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/israel-palaestinensischer-arzt-husam-abu-safiyeh-festnahme",
+   "at": "2026-12-27T13:35:18+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+   "desc": "Die Grünen wollen die Prüfung eines AfD-Verbotsantrags zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
+   "url": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556",
+   "at": "2026-12-27T12:56:00+00:00"
   },
   {
    "source": "Die Zeit",
@@ -50,13 +78,6 @@
    "desc": "Russland hat ein Frachtschiff sowie mehrere ukrainische Energieanlagen angegriffen. Wolodymyr Selenskyj rechnet vor Neujahr mit weiteren heftigen Angriffen. Das Liveblog",
    "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
    "at": "2026-12-27T10:25:42+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Libanon: Generalstabschef der Hisbollah bei israelischem Angriff getötet",
-   "desc": "Israels Militär hat bei einem Luftangriff nahe Beirut einen ranghohen Hisbollah-Kommandeur getötet. Libanesische Medien melden weitere israelische Angriffe.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/libanon-hisbollah-generalstabschef-israel-armee-luftangriff-beirut",
-   "at": "2026-12-27T09:40:18+00:00"
   },
   {
    "source": "Die Zeit",
@@ -116,38 +137,17 @@
   },
   {
    "source": "Die Zeit",
+   "title": "AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+   "desc": "Der Bundesrat fordert eine Bund-Länder-Gruppe zur AfD, die Bundesregierung sträubt sich. Die Grünen planen nun einen Gruppenantrag zur fraktionsübergreifenden Abstimmung.",
+   "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-fraktionsuebergreifendes-gruppenverfahren-bundestag-bundesrat-parteienfinanzierung-gxe",
+   "at": "2026-12-27T06:25:41+00:00"
+  },
+  {
+   "source": "Die Zeit",
    "title": "Stromausfall in Berlin: Kai Wegner sieht kritische Infrastruktur besser geschützt",
    "desc": "Vor einem Jahr waren Teile Berlins nach einem Brandanschlag tagelang ohne Strom. Jetzt sei die kritische Infrastruktur sicherer, sagt Berlins Regierender Bürgermeister.",
    "url": "https://www.zeit.de/politik/deutschland/2026-12/stromausfall-berlin-kritische-infrastruktur-kai-wegner",
    "at": "2026-12-27T05:15:04+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Schöffenwahl: Stefanie Hubig kündigt Unterstützung für Länder bei Schöffenwahl an",
-   "desc": "Das Bundesjustizministerium will die Auswahl ehrenamtlicher Richter stärker begleiten. Neue gesetzliche Regeln unter anderem gegen extremistische Schöffen sind geplant.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/schoeffenwahl-stefanie-hubig-spd-ehrenamtliche-richter",
-   "at": "2026-12-27T04:14:39+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "SPD: Tim Klüssendorf fordert außenpolitischen Kurswechsel in der SPD",
-   "desc": "Der SPD‑Generalsekretär stellt Änderungen bei der Außenpolitik seiner Partei in Aussicht. Man wolle wieder mehr »über Friedensperspektiven und Diplomatie« diskutieren.",
-   "url": "https://www.zeit.de/politik/deutschland/2026-12/spd-aussenpolitik-sicherheitspolitik-rit-muetzenich-ralf-stegner-ukraine-leitantrag",
-   "at": "2026-12-27T01:16:07+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Kuba: US-Militär verlegt mehrere Tankflugzeuge nach Florida",
-   "desc": "Die USA haben mehrere Maschinen an den südlichen Zipfel des Landes verlegt. Mit der Stationierung in der Nähe Kubas steigen Sorgen vor einem Militäreinsatz auf der Insel.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/us-tankflugzeuge-florida-kuba-luftwaffe",
-   "at": "2026-12-27T01:10:21+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "OSZE: OSZE einigt sich auf Vorsitzstaaten für die nächsten vier Jahre",
-   "desc": "Der OSZE ist in letzter Minute ein diplomatischer Durchbruch gelungen. Norwegen, Aserbaidschan, Österreich und Armenien übernehmen den Vorsitz in den nächsten Jahren.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/osze-vorsitz-norwegen-aserbaidschan-oesterreich-armenien",
-   "at": "2026-12-26T23:05:48+00:00"
   },
   {
    "source": "Tagesschau",
@@ -162,13 +162,6 @@
    "desc": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
    "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
    "at": "2026-12-26T15:45:43+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Hendrik Wüst: Wer dem Schattenkanzler aus NRW den Weg nach oben ebnet",
-   "desc": "Hendrik Wüst gibt den unaufgeregten Landesvater. Das funktioniert, weil ihm ein Team alter Vertrauter Hindernisse aus dem Weg räumt – und ihn für höhere Aufgaben in Stellung bringt.",
-   "url": "https://www.spiegel.de/politik/deutschland/hendrik-wuest-wer-dem-schattenkanzler-aus-nrw-den-weg-nach-oben-ebnet-a-48e3625e-55bf-44de-aeb7-15fd07971598",
-   "at": "2026-12-26T13:21:00+00:00"
   }
  ]
 }

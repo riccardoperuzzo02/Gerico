@@ -1,0 +1,53 @@
+{
+ "title": "Tel Aviv, scontri tra sostenitori di Netanyahu e polizia",
+ "section": "mondo",
+ "rank": 4,
+ "status": "live",
+ "summary": "Sabato sera migliaia di persone hanno protestato a Tel Aviv contro il governo Eisenkot: secondo la polizia 31 agenti feriti e 29 arresti. Il premier promette di reprimere la violenza.",
+ "article": "Sabato sera migliaia di persone hanno manifestato a Tel Aviv contro il governo del primo ministro Gadi Eisenkot e il corteo è degenerato in scontri con la polizia. Secondo la polizia israeliana 31 agenti sono rimasti feriti e 29 persone sono state arrestate.\n\nÈ la seconda settimana consecutiva di violenze. Sabato scorso, a un raduno di più di 8.000 persone, la polizia aveva contato 43 agenti feriti e 45 arresti. Le proteste di destra continuano, quasi senza interruzione, dall'insediamento del governo Eisenkot, il 10 dicembre, quando la Knesset, il parlamento israeliano, gli ha dato la fiducia con 58 voti contro 50.\n\nLa polizia ha schierato più di 2.000 agenti. Dice che i manifestanti hanno superato i cordoni di sicurezza, bloccato una delle strade principali della città e acceso fuochi e petardi. Il primo bilancio parlava di almeno 13 agenti feriti, salito poi a 31. Tra i manifestanti c'erano Smotrich e Ben-Gvir, indicati dai media israeliani come oratori principali.\n\nBenjamin Netanyahu, ora capo dell'opposizione, ha convocato il raduno e vi è intervenuto in video. Ha detto che le proteste continueranno finché il governo non cadrà, e che l'esecutivo è controllato dai partiti arabi. Ai sostenitori ha anche detto: «Non alzate la mano contro nessuno». I leader arabi rispondono che le sue parole contro i partiti arabi sono infondate e alimentano il razzismo; Netanyahu dice di opporsi a quei partiti solo per la loro ideologia. I manifestanti contestano che il governo si regga sull'appoggio dei deputati arabi, che hanno contribuito a far cadere Netanyahu il 10 dicembre.\n\nEisenkot ha definito l'intimidazione una «minaccia diretta e immediata alla stabilità della società» e la violenza razzista, e ha promesso di reprimerla, garantendo il diritto di manifestare. Ha detto che restituirà a Netanyahu i briefing regolari sulla sicurezza, dovuti al capo dell'opposizione. L'ufficio del ministro della Sicurezza pubblica, Yair Golan, dice che la sua protezione è al livello massimo dopo minacce di morte; tra i manifestanti c'era un cartello che lo chiamava «nemico interno». La polizia ha arrestato almeno due persone per minacce a eletti, tra cui un deputato.\n\nDomenica Eisenkot ha convocato una riunione speciale del Consiglio di sicurezza nazionale sulla violenza e l'istigazione, e incontra Golan in una riunione d'emergenza. I cittadini arabi di Israele, circa un quinto della popolazione, riferiscono minacce nelle ultime settimane.",
+ "facts": [
+  {"text": "Sabato a Tel Aviv scontri tra manifestanti e polizia durante un raduno contro il governo Eisenkot: 31 agenti feriti e 29 arresti.", "who": ["Polizia israeliana"]},
+  {"text": "Sabato scorso il raduno aveva contato 43 agenti feriti e 45 arresti.", "who": ["Polizia israeliana"]},
+  {"text": "Netanyahu ha parlato in video e ha detto che le proteste continueranno finché il governo non cadrà, invitando a non usare violenza.", "who": ["Benjamin Netanyahu"]},
+  {"text": "Eisenkot promette di reprimere la violenza, definita razzista, e di ripristinare i briefing per Netanyahu.", "who": ["Gadi Eisenkot"]},
+  {"text": "Domenica riunione speciale del Consiglio di sicurezza nazionale su violenza e istigazione.", "who": ["Gadi Eisenkot", "Yair Golan"]}
+ ],
+ "view": "Il bilancio dei feriti è salito durante la notte, da 13 a 31, e conviene leggere le cifre della polizia come conteggi provvisori. Lo stesso vale per il numero dei manifestanti, che nessuna fonte dà per sabato. Il governo Eisenkot ha una maggioranza di soli 58 voti, e la piazza punta proprio sull'appoggio dei deputati arabi: è un'osservazione di GERICO sul punto debole che le proteste cercano di colpire.",
+ "open": [
+  "Quante persone hanno partecipato al raduno di sabato? Nessuna fonte letta dà una stima.",
+  "Che misure decideranno Eisenkot e il Consiglio di sicurezza nazionale contro la violenza e l'istigazione?",
+  "Le proteste proseguiranno ogni sabato, come dice Netanyahu?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+   "angle": "Bilancio della polizia (31 agenti feriti, 29 arresti), confronto con la settimana scorsa, riunione di domenica.",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/pro-netanyahu-protesters-clash-with-israeli-police-set-fires",
+   "angle": "Parole di Netanyahu ed Eisenkot, reazione dei leader arabi, primo bilancio di 13 agenti feriti.",
+   "at": "2026-12-26T23:03:00+01:00"
+  }
+ ],
+ "firstSeen": "2026-12-27T07:23:14+01:00",
+ "updated": "2026-12-27T07:23:14+01:00",
+ "change": "",
+ "tags": ["Israele", "Netanyahu", "Medio Oriente"],
+ "themes": [],
+ "places": ["IL"],
+ "city": {"name": "Tel Aviv", "lat": 32.08, "lon": 34.78},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-27T07:23:14+01:00", "text": "Prima notizia: scontri a Tel Aviv tra sostenitori di Netanyahu e polizia, 31 agenti feriti e 29 arresti."}
+ ]
+}

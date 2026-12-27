@@ -1,0 +1,53 @@
+{
+ "title": "Mirafiori, Stellantis non rinnova 330 contratti di interinali",
+ "figure": {"value": "330", "label": "gli interinali di Mirafiori senza rinnovo"},
+ "section": "economia",
+ "rank": 13,
+ "status": "live",
+ "summary": "I contratti di 330 giovani interinali dello stabilimento torinese scadono il 31 dicembre e non saranno rinnovati. Il ministro Urso ha chiesto a Stellantis di ricollocarli.",
+ "article": "Stellantis non rinnoverà i contratti di 330 lavoratori interinali dello stabilimento di Mirafiori, a Torino, in scadenza il 31 dicembre. L'azienda dice di dover rimodulare la produzione sulla domanda del mercato, che in Europa resta sotto i livelli precedenti alla pandemia.\n\nDa gennaio lo stabilimento torna a un solo turno. Per altri 25 interinali del reparto cambi i turni settimanali scendono da 18 a 15. Molti dei lavoratori coinvolti, giovani, erano stati assunti per le nuove 500 ibrida ed elettrica e già in cassa integrazione, che Stellantis ha attribuito alla scarsità di componenti elettrici.\n\nIl 24 dicembre il ministro delle Imprese e del Made in Italy, Adolfo Urso, ha incontrato Emanuele Cappellano, responsabile europeo di Stellantis, e ha chiesto una soluzione per i precari. Secondo il ministero, l'azienda ha confermato la centralità dell'Italia nei suoi piani e si è impegnata a ricollocare i lavoratori il prima possibile, insieme alle istituzioni e alle agenzie per il lavoro.\n\nI sindacati, tra cui la Fiom, hanno distribuito panettoni e pandori ai lavoratori davanti ai cancelli. La Regione Piemonte ha annunciato uno sportello dedicato nei centri per l'impiego.\n\nÈ previsto un nuovo incontro con i vertici di Stellantis. Il 22 gennaio il tavolo sull'automotive dovrebbe dare a lavoratori e filiera un quadro aggiornato, con un nuovo «Piano Italia». Il ministero chiede anche un accordo europeo sulle nuove regole entro gennaio, con il riconoscimento della neutralità tecnologica e una definizione di «Made in Europe».",
+ "facts": [
+  {"text": "Stellantis non rinnova i contratti di 330 interinali di Mirafiori in scadenza il 31 dicembre.", "who": ["Stellantis"]},
+  {"text": "Da gennaio lo stabilimento torna a un solo turno; per altri 25 interinali del reparto cambi i turni settimanali scendono da 18 a 15.", "who": ["Stellantis"]},
+  {"text": "Il 24 dicembre Urso ha incontrato Cappellano; Stellantis si impegna a ricollocare i lavoratori.", "who": ["Ministero delle Imprese e del Made in Italy"]},
+  {"text": "Il tavolo sull'automotive è fissato per il 22 gennaio, con un Piano Italia aggiornato.", "who": ["Ministero delle Imprese e del Made in Italy"]},
+  {"text": "La Regione Piemonte ha annunciato uno sportello dedicato nei centri per l'impiego.", "who": ["Regione Piemonte"]}
+ ],
+ "view": "Il ministero parla di ricollocamento ma le fonti non dicono dove né in quanto tempo: è l'unico impegno senza data. Il 22 gennaio è la prima occasione per verificarlo. È un'osservazione di GERICO.",
+ "open": [
+  "Dove e quando saranno ricollocati i 330 interinali? Nessuna data nelle fonti lette.",
+  "Cosa conterrà il Piano Italia aggiornato annunciato per il tavolo del 22 gennaio?"
+ ],
+ "sources": [
+  {
+   "name": "Open",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.open.online/2026/12/23/stellantis-mirafiori-330-interinali-storia-operaio/",
+   "angle": "Numeri dei contratti non rinnovati, motivazione dell'azienda, sindacati e Regione.",
+   "date": "2026-12-23"
+  },
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/24/urso-incontra-cappellano-impegno-per-ricollocare-i-precari-di-mirafiori_bb020fd4-4124-4c58-8fe3-d26eecada496.html",
+   "angle": "Incontro tra Urso e Cappellano, impegno di Stellantis, tavolo del 22 gennaio.",
+   "date": "2026-12-24"
+  }
+ ],
+ "firstSeen": "2026-12-27T07:23:14+01:00",
+ "updated": "2026-12-27T07:23:14+01:00",
+ "change": "",
+ "tags": ["Stellantis", "Lavoro", "Auto"],
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "Torino", "lat": 45.07, "lon": 7.69},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-27T07:23:14+01:00", "text": "Prima notizia: Stellantis non rinnova 330 contratti interinali a Mirafiori."}
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-27-fr-suez-attacco-informatico-siti-acqua",
+  "title": "Francia: attacco informatico a Suez, siti dell'acqua offline",
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "photo": {"wiki": "fr", "title": "Tour CB21", "alt": ""},
+  "city": {"name": "Courbevoie", "lat": 48.8918, "lon": 2.2380},
+  "rank": 302,
+  "summary": "Almeno 27 siti dei servizi idrici legati a Suez sono irraggiungibili dal 24 dicembre. L'azienda dice che la distribuzione dell'acqua non è toccata e non precisa se siano stati sottratti dati.",
+  "article": "Suez, il gestore francese dei servizi idrici, ha detto di essere stato bersaglio di un attacco informatico che ha reso irraggiungibili almeno 27 siti di servizi dell'acqua. Il portale nazionale «Tout sur mon eau» è chiuso dal 24 dicembre «per misura di sicurezza».\n\nSuez serve circa 10 milioni di utenti in Francia, quasi 4 milioni dei quali abbonati. I clienti colpiti non possono consultare né pagare le fatture online, non possono trasmettere la lettura del contatore e non accedono all'area personale. Il numero esatto di clienti coinvolti non è noto. Secondo FrenchBreaches, un sito specializzato in fughe di dati, tra le località interessate ci sono Tolosa, Orléans, Dunkerque, Calais, Valenciennes, Avignone e Brive.\n\nIl servizio comunicazione di Suez dice che l'attacco «è circoscritto al sito internet e all'applicazione» del portale e che le infrastrutture idriche «non sono toccate». Non ha precisato se siano stati sottratti dati personali. Lo stesso sito specializzato dice che non risulta nessuna interruzione della distribuzione dell'acqua potabile. Il sito di Eaux de Normandie risulta in errore, ma nessuno ha confermato un legame con l'attacco.\n\nLa vicenda arriva pochi giorni dopo la sospensione del pagamento online delle multe, per un sospetto attacco al sistema dell'agenzia che le gestisce. Le due vicende non risultano collegate nelle fonti lette.",
+  "facts": [
+    {"text": "Almeno 27 siti di servizi idrici legati a Suez sono indisponibili dopo un attacco informatico.", "who": ["Suez", "FrenchBreaches"]},
+    {"text": "Il portale «Tout sur mon eau» è chiuso dal 24 dicembre per misura di sicurezza.", "who": ["Suez"]},
+    {"text": "Secondo Suez l'attacco è circoscritto al sito e all'applicazione, e le infrastrutture idriche non sono toccate.", "who": ["Servizio comunicazione di Suez"]},
+    {"text": "Suez serve circa 10 milioni di utenti in Francia, quasi 4 milioni di abbonati.", "who": ["Suez"]}
+  ],
+  "view": "L'attacco riguarda i servizi per i clienti, non gli impianti: oggi il danno è soprattutto un portale chiuso nel periodo delle feste. La questione che pesa di più è se dentro i sistemi ci fossero dati dei circa 4 milioni di abbonati.",
+  "open": [
+    "Chi è l'autore dell'attacco?",
+    "Sono stati sottratti dati personali dei clienti?",
+    "Quando riapriranno i siti?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suez-vise-par-une-cyberattaque-plusieurs-sites-du-gestionnaire-d-eau-indisponibles-en-france_8345384.html", "angle": "Siti indisponibili, località coinvolte e posizione di Suez.", "at": "2026-12-26T17:35:35+00:00"},
+    {"name": "Le Monde Informatique", "kind": "rivista", "country": "Francia", "area": "Francia", "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies", "angle": "Abbonati senza accesso a fatture e consumi dal 24 dicembre, serie di attacchi durante le feste.", "at": "2026-12-26T12:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-27T09:51:00+01:00",
+  "updated": "2026-12-27T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-27T09:51:00+01:00", "text": "Prima notizia: attacco informatico a Suez, decine di siti dell'acqua offline."}
+  ],
+  "tags": ["Francia", "Cybersicurezza", "Acqua"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

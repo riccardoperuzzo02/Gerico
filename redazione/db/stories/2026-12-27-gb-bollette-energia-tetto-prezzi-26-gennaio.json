@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-27-gb-bollette-energia-tetto-prezzi-26-gennaio",
+  "title": "Regno Unito: da gennaio le bollette dell'energia salgono del 26%",
+  "figure": {"value": "+26%", "label": "l'aumento del tetto ai prezzi dell'energia dal 1° gennaio"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5074, "lon": -0.1278},
+  "rank": 202,
+  "summary": "Dal 1° gennaio il tetto ai prezzi fissato da Ofgem porta la bolletta tipica a 2.166 sterline l'anno, 443 in più. Chi ha un contratto fisso è protetto dagli aumenti più pesanti.",
+  "article": "Dal 1° gennaio le famiglie britanniche con la tariffa variabile standard pagheranno il 26% in più per gas ed elettricità. Il tetto ai prezzi stabilito da Ofgem, il regolatore dell'energia, porta la bolletta annua tipica con addebito diretto da 1.723 a 2.166 sterline, se l'aumento restasse invariato per dodici mesi.\n\nSecondo il sito di confronto tariffe Uswitch, l'aumento costa 443 sterline l'anno a una famiglia tipica. Il tetto trimestrale è il più alto dal secondo trimestre del 2023. Il rincaro riguarda solo chi è sulla tariffa predefinita del fornitore: chi ha già un contratto a prezzo fisso è protetto dagli aumenti più pesanti.\n\nMolly Hudson, portavoce per l'energia di Uswitch, dice che milioni di famiglie devono agire in fretta. Secondo Hudson i fornitori prevedono un calo delle tariffe standard di appena l'1% in primavera. Le offerte fisse più economiche risultano circa il 17% sotto il tetto, cioè 367 sterline l'anno in meno per una casa tipica, e tutte tranne due battono il tetto. A gennaio, ricorda Hudson, le famiglie consumano un quinto del gas annuo in un solo mese.\n\nEmily Seymour, direttrice energia dell'associazione dei consumatori Which?, consiglia di passare a un'offerta fissa se costa meno del nuovo tetto, confrontando sia il costo unitario sia la quota fissa giornaliera. Chi ha già un contratto fisso deve controllare se è prevista una penale per il recesso anticipato, che potrebbe annullare il risparmio.\n\nL'aumento era stato previsto a novembre dagli analisti di Cornwall Insight, che indicavano anche l'estensione fino a luglio 2027 dell'esenzione dell'Iva sull'elettricità, già compresa nel calcolo.",
+  "facts": [
+    {"text": "Dal 1° gennaio il tetto ai prezzi dell'energia sale del 26%, da 1.723 a 2.166 sterline l'anno per la bolletta tipica.", "who": ["Ofgem, il regolatore dell'energia"]},
+    {"text": "L'aumento costa 443 sterline l'anno a una famiglia tipica, il livello più alto dal 2023.", "who": ["Uswitch"]},
+    {"text": "Le offerte fisse più economiche sono circa il 17% sotto il tetto, 367 sterline l'anno in meno.", "who": ["Molly Hudson, portavoce per l'energia di Uswitch"]},
+    {"text": "I fornitori prevedono un calo delle tariffe standard di appena l'1% in primavera.", "who": ["Molly Hudson, portavoce per l'energia di Uswitch"]}
+  ],
+  "view": "Il tetto limita il prezzo per unità di energia, non la spesa totale: a gennaio, mese di maggiore consumo di gas, la bolletta reale peserà più della media annua di 2.166 sterline.",
+  "open": [
+    "Quante famiglie sono ancora sulla tariffa standard?",
+    "Il governo prevede altri aiuti oltre all'esenzione dell'Iva sull'elettricità?"
+  ],
+  "sources": [
+    {"name": "LBC", "kind": "emittente", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.lbc.co.uk/article/energy-bills-prices-electricity-5Hjdpw7_2/", "angle": "Cifre del tetto, consigli di Uswitch e Which? sul passaggio al contratto fisso.", "at": "2026-12-26T12:00:00+00:00"},
+    {"name": "ITV News", "kind": "emittente", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.itv.com/news/2026-11-18/winter-energy-bill-misery-on-way-as-price-cap-set-to-jump-by-26-in-january", "angle": "La previsione di novembre sull'aumento del 26% a gennaio.", "at": "2026-11-18T12:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-27T09:51:00+01:00",
+  "updated": "2026-12-27T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-27T09:51:00+01:00", "text": "Prima notizia: dal 1° gennaio il tetto ai prezzi dell'energia sale del 26%."}
+  ],
+  "tags": ["Regno Unito", "Energia", "Costo della vita"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

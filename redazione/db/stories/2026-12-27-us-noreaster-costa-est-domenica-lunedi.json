@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-27-us-noreaster-costa-est-domenica-lunedi",
+  "title": "Stati Uniti: nor'easter sulla costa Est tra domenica e lunedì",
+  "figure": {"value": "30-60 cm", "label": "la neve in più attesa in quota sulla costa del Pacifico"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "New York", "lat": 40.7128, "lon": -74.006},
+  "rank": 102,
+  "summary": "Un sistema in rapido rafforzamento è atteso sul corridoio della I-95 da domenica sera. Il terreno è già saturo dopo le tempeste di Natale, e sul Pacifico arriva un'altra perturbazione.",
+  "article": "Un nor'easter, la tempesta che risale la costa atlantica, potrebbe colpire la costa orientale degli Stati Uniti da domenica 27 dicembre in serata fino a lunedì mattina. Secondo le previsioni dei meteorologi, il sistema nasce nelle Caroline e poi investe il corridoio della I-95, da Washington a Baltimora, Filadelfia, New York e Boston.\n\nLe previsioni parlano di un rafforzamento esplosivo tra domenica notte e lunedì mattina sulle acque più calde dell'Atlantico. Sono attese piogge forti e venti intensi lungo la costa, con probabili disagi ai trasporti proprio mentre milioni di persone rientrano a casa dopo Natale. Il terreno è già saturo per le piogge dei giorni scorsi, e questo fa temere nuovi allagamenti.\n\nLa neve è possibile nelle zone più alte degli Appalachi centrali, nella Pennsylvania interna e nel nord dello stato di New York. I meteorologi dicono che la traiettoria esatta non è ancora certa e deciderà quanta pioggia, neve e vento arriveranno nell'entroterra.\n\nSulla costa del Pacifico la situazione è diversa ma altrettanto movimentata. Un fiume atmosferico porta piogge intense nel nord della California e nella baia di San Francisco, con possibili allagamenti locali. In quota, su Cascate, Sierra Nevada e nord dell'Intermountain West, sono previsti da 30 a 60 centimetri di neve in più, con difficoltà sui valichi. Lunedì una nuova perturbazione si avvicina al nord della California dopo una breve pausa domenica.\n\nLe previsioni indicano che un El Niño forte mantiene attiva la traiettoria delle tempeste fino all'inizio del nuovo anno.",
+  "facts": [
+    {"text": "Un possibile nor'easter è atteso da domenica sera a lunedì mattina sul corridoio della I-95, da Washington a Boston.", "who": ["Meteorologi americani"]},
+    {"text": "Previsto un rafforzamento rapido del sistema tra domenica notte e lunedì mattina, con piogge forti e venti intensi sulla costa.", "who": ["Meteorologi americani"]},
+    {"text": "Neve possibile sugli Appalachi centrali, nella Pennsylvania interna e nel nord dello stato di New York.", "who": ["Meteorologi americani"]},
+    {"text": "Sul Pacifico da 30 a 60 centimetri di neve in più in quota su Cascate e Sierra Nevada.", "who": ["Meteorologi americani"]}
+  ],
+  "view": "La tempesta di Natale ha già reso instabile il suolo del Nordest: per questo una pioggia forte pesa più di quanto dicano i millimetri previsti. Le cifre sui blackout e sui voli di ieri valgono come punto di partenza, non come misura di quello che arriva ora.",
+  "open": [
+    "Quale sarà la traiettoria esatta della tempesta?",
+    "Quanta neve cadrà nell'entroterra?",
+    "Ci saranno cancellazioni di voli e interruzioni di corrente?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/", "angle": "Tempi, zone e rischi del possibile nor'easter e delle tempeste sul Pacifico.", "at": "2026-12-26T19:32:34+00:00"},
+    {"name": "NPR", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm", "angle": "La tempesta arriva quasi tre giorni dopo le perturbazioni di Natale e può rallentare i viaggi di rientro.", "at": "2026-12-26T23:30:51+00:00"}
+  ],
+  "prev": "2026-12-26-us-tempesta-blackout-alluvioni-nordest",
+  "firstSeen": "2026-12-27T09:51:00+01:00",
+  "updated": "2026-12-27T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-27T09:51:00+01:00", "text": "Prima notizia: un possibile nor'easter minaccia la costa orientale da domenica sera."}
+  ],
+  "tags": ["Stati Uniti", "Meteo", "Emergenze"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

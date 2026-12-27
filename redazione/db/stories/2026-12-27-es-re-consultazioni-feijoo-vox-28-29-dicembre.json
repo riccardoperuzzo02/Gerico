@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-27-es-re-consultazioni-feijoo-vox-28-29-dicembre",
+  "title": "Spagna: il re consulta i partiti il 28 e 29 dicembre",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "photo": {"wiki": "es", "title": "Palacio de la Zarzuela", "alt": ""},
+  "city": {"name": "Madrid", "lat": 40.4168, "lon": -3.7038},
+  "rank": 502,
+  "summary": "Re Felipe VI riceve i gruppi lunedì e martedì, prima di proporre Alberto Núñez Feijóo per l'investitura. Pp e Vox non hanno ancora un accordo su programma e governo.",
+  "article": "Il re Felipe VI incontrerà lunedì 28 e martedì 29 dicembre i rappresentanti dei partiti presenti in parlamento, prima di proporre il candidato all'investitura. Il candidato previsto è Alberto Núñez Feijóo, il leader del Partito popolare (Pp), la forza più votata. È l'undicesima volta che il re svolge questo passaggio previsto dall'articolo 99 della Costituzione, secondo la ricostruzione dei giornali spagnoli.\n\nLe date sono state fissate dopo la costituzione del Congresso dei deputati. La presidente della camera, Cayetana Álvarez de Toledo, ha incontrato il re, e la Zarzuela, la residenza reale, ha diffuso il calendario in un comunicato. Lunedì sono in agenda tra gli altri Cristina Ibarrola per Upn, Maribel Vaquero per il Pnv, Águeda Micó per Compromís e Ada Colau per il Frente Amplio. Martedì il re riceve Francina Armengol, presidente della gestione provvisoria del Psoe, poi Santiago Abascal per Vox e per ultimo Feijóo.\n\nErc, Junts, EH Bildu e Bng hanno rifiutato l'incontro, e lo stesso ha fatto Adelante Andalucía.\n\nVox ha annunciato che sosterrà l'investitura. Restano da definire un programma comune e la questione se Vox entrerà nel governo. Abascal ha ammesso che è molto improbabile chiudere l'intesa la settimana prossima, e Vox dice che indicare una data è impossibile. Il Pp vorrebbe arrivare al Consiglio europeo di gennaio con il nuovo presidente del governo e cerca un impegno su cinque bilanci.\n\nIl Psoe ha rinviato a dopo l'investitura di Feijóo la discussione sul proprio calendario interno.",
+  "facts": [
+    {"text": "Il re riceve i gruppi lunedì 28 e martedì 29 dicembre, con Feijóo ultimo.", "who": ["Zarzuela"]},
+    {"text": "Vox ha annunciato che sosterrà l'investitura di Feijóo.", "who": ["Vox"]},
+    {"text": "Restano da definire programma comune e ingresso di Vox nel governo.", "who": ["Pp", "Vox"]},
+    {"text": "Erc, Junts, EH Bildu, Bng e Adelante Andalucía non andranno all'incontro con il re.", "who": ["Zarzuela"]}
+  ],
+  "view": "Il voto di Vox c'è già: la trattativa riguarda il prezzo, cioè i ministeri e la durata del programma, e questo spiega perché il Pp ha fretta e Vox no. La data dell'investitura dipende da chi cede prima su quel punto.",
+  "open": [
+    "Quando si terrà il voto di investitura al Congresso?",
+    "Vox entrerà nel governo?",
+    "Su quali bilanci il Pp e Vox troveranno un accordo?"
+  ],
+  "sources": [
+    {"name": "elDiario.es", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html", "angle": "Calendario delle udienze, assenze e stato del negoziato tra Pp e Vox.", "at": "2026-12-26T12:00:00+00:00"},
+    {"name": "El País", "kind": "quotidiano", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html", "angle": "Il Pp vuole arrivare al Consiglio europeo di gennaio con il nuovo presidente; Vox non fissa una data.", "at": "2026-12-27T04:30:01+00:00"}
+  ],
+  "firstSeen": "2026-12-27T09:51:00+01:00",
+  "updated": "2026-12-27T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-27T09:51:00+01:00", "text": "Prima notizia: consultazioni del re il 28 e 29 dicembre, senza accordo tra Pp e Vox."}
+  ],
+  "tags": ["Spagna", "Governo", "Parlamento"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

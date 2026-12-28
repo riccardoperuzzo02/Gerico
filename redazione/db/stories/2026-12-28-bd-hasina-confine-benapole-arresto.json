@@ -1,0 +1,55 @@
+{
+ "title": "Bangladesh, Hasina al confine con l'India: arresto se rientra",
+ "figure": {"value": "1.500", "label": "gli uomini schierati a Benapole sul lato bangladese"},
+ "section": "mondo",
+ "rank": 4,
+ "status": "live",
+ "summary": "L'ex premier, condannata a morte in contumacia, è arrivata al valico di Benapole. Il governo di Dhaka chiede l'estradizione e dice che la arresterà; negli scontri a Gopalganj c'è almeno un morto.",
+ "article": "L'ex premier del Bangladesh Sheikh Hasina, 79 anni e condannata a morte in contumacia, è apparsa lunedì 28 dicembre sul lato indiano del valico di Petrapole-Benapole, da dove dice di voler tornare in patria. È la sua prima apparizione pubblica dal 2024.\n\nIl governo del primo ministro Tarique Rahman ha chiesto all'India l'estradizione formale e dice che Hasina sarà arrestata appena rientra. Un funzionario bangladese ha detto che sarebbe fermata subito e che le autorità procederebbero per eseguire la condanna. Rahman ha convocato una riunione d'urgenza con gli altri partiti a Dhaka.\n\nHasina ha detto: «Voglio tornare a casa», e ha chiesto che tutte le organizzazioni internazionali la aiutino a rientrare. Centinaia di sostenitori della Lega Awami, il suo partito messo al bando, l'hanno raggiunta al confine scandendo il suo nome. Funzionari indiani della sicurezza l'hanno affiancata; le fonti non riportano una posizione ufficiale del governo di Nuova Delhi.\n\nSul lato bangladese sono stati schierati più di 1.500 uomini e l'esercito è lungo il confine, dove sono stati visti carri armati. Un testimone ha visto esplodere tre ordigni rudimentali, lanciati da sostenitori del governo che protestavano contro il suo ritorno. A Gopalganj, roccaforte di Hasina, negli scontri c'è almeno un morto e più di 20 feriti. Il direttore di un ospedale dice che 20-25 persone con ferite d'arma da fuoco sono state ricoverate e una è arrivata morta. Negli scontri tra i sostenitori di Hasina e le forze di sicurezza sono morte quasi dodici persone dall'inizio del mese.\n\nHasina fu destituita nell'agosto 2024 da una rivolta guidata dagli studenti dopo 15 anni di governo, e secondo l'Onu nella repressione delle proteste sono morte fino a 1.400 persone. Un tribunale del Bangladesh l'ha condannata a morte per crimini contro l'umanità, e lei nega le accuse. Sabato e domenica la Lega Awami aveva proclamato un «lockdown» di 48 ore, con blocchi stradali e scontri; a Faridpur, secondo la polizia, si erano radunate circa 15.000 persone.",
+ "facts": [
+  {"text": "Hasina è apparsa sul lato indiano del valico di Petrapole-Benapole e dice di voler tornare in Bangladesh.", "who": ["Sheikh Hasina"]},
+  {"text": "Il governo del Bangladesh chiede l'estradizione e dice che la arresterà se rientra.", "who": ["Governo del Bangladesh", "Funzionario bangladese"]},
+  {"text": "Più di 1.500 uomini sono schierati a Benapole e l'esercito presidia il confine.", "who": ["Autorità del Bangladesh"]},
+  {"text": "A Gopalganj almeno un morto e più di 20 feriti negli scontri.", "who": ["Direttore di un ospedale locale"]},
+  {"text": "L'India non ha una posizione ufficiale riportata sul rientro.", "who": ["Governo indiano"]}
+ ],
+ "view": "L'apparizione al confine sposta la questione dall'annuncio alla richiesta formale: Hasina dice di voler rientrare, ma sulla via dell'estradizione la decisione spetta a Nuova Delhi, che non ha parlato. È un'interpretazione di GERICO.",
+ "open": [
+  "Il governo indiano farà passare Hasina o risponderà alla richiesta di estradizione?",
+  "Cosa deciderà la riunione convocata da Rahman con gli altri partiti?",
+  "Quanti sono i morti e i feriti degli scontri di lunedì? I bilanci cambiano tra le fonti."
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/hundreds-rally-near-india-border-for-hasina-s-planned-return-to-bangladesh",
+   "angle": "Le parole di Hasina, la richiesta di estradizione, il dispiegamento di truppe e il bilancio degli scontri.",
+   "at": "2026-12-28T06:20:00+01:00"
+  },
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
+   "angle": "Il valico di Benapole, l'avvertimento delle autorità e il rafforzamento della sicurezza.",
+   "date": "2026-12-28"
+  }
+ ],
+ "firstSeen": "2026-12-28T07:23:51+01:00",
+ "updated": "2026-12-28T07:23:51+01:00",
+ "change": "",
+ "tags": ["Bangladesh", "India", "Hasina"],
+ "themes": [],
+ "places": ["BD", "IN"],
+ "city": {"name": "Benapole", "lat": 23.04, "lon": 88.89},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-28T07:23:51+01:00", "text": "Prima notizia: Hasina arriva al confine indiano di Benapole, Dhaka chiede l'estradizione e dice che la arresterà."}
+ ],
+ "prev": "2026-12-26-bd-hasina-ritorno-lunedi-proteste"
+}

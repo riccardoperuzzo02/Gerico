@@ -1,17 +1,62 @@
 {
- "date": "2026-12-27",
- "asOf": "2026-12-27T07:25:31+01:00",
+ "date": "2026-12-28",
+ "asOf": "2026-12-28T07:29:17+01:00",
  "items": [
   {
-   "time": "",
-   "country": "Mondo",
-   "currency": "EUR",
-   "event": "Domenica: Borse chiuse e nessun dato in calendario",
+   "time": "00:50",
+   "country": "Giappone",
+   "currency": "JPY",
+   "event": "Produzione industriale di novembre, preliminare",
+   "expected": "1,3%",
+   "previous": "-1,6%",
+   "actual": "",
+   "impact": "medio"
+  },
+  {
+   "time": "00:50",
+   "country": "Giappone",
+   "currency": "JPY",
+   "event": "Vendite al dettaglio di novembre, su base annua",
+   "expected": "2,7%",
+   "previous": "3,6%",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "09:00",
+   "country": "Regno Unito",
+   "currency": "GBP",
+   "event": "Festività bancaria nel Regno Unito",
    "expected": "",
    "previous": "",
    "actual": "",
    "impact": "basso"
+  },
+  {
+   "time": "14:30",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Bilancia commerciale dei beni",
+   "expected": "-145,7 mld",
+   "previous": "-149,5 mld",
+   "actual": "",
+   "impact": "basso"
+  },
+  {
+   "time": "14:30",
+   "country": "Stati Uniti",
+   "currency": "USD",
+   "event": "Scorte all'ingrosso, preliminare",
+   "expected": "0,5%",
+   "previous": "0,9%",
+   "actual": "",
+   "impact": "basso"
   }
  ],
- "sources": []
+ "sources": [
+  {
+   "name": "Teleborsa, agenda del 28 dicembre",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-28-dicembre-2026-1_2026-12-28_TLB-BIT.html"
+  }
+ ]
 }

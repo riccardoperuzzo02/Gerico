@@ -1,0 +1,54 @@
+{
+ "title": "Chip, Trump non firma la legge sull'export ma non la blocca",
+ "figure": {"value": "1,2 mln $", "label": "la multa massima per alcune violazioni dell'export di chip"},
+ "section": "tecnologia",
+ "rank": 5,
+ "status": "live",
+ "summary": "Il presidente americano lascia diventare legge, senza la sua firma, il testo che limita le vendite di chip avanzati alla Cina. Tre giorni prima aveva detto che l'avrebbe firmato; Pechino minaccia ritorsioni.",
+ "article": "Il presidente americano Donald Trump ha detto domenica 27 dicembre che non firmerà la legge che limita l'accesso della Cina ai chip avanzati per l'intelligenza artificiale, ma che non la bloccherà: diventerà legge senza la sua firma.\n\nTre giorni prima aveva detto che l'avrebbe firmata. Il testo, l'Export Controls Modernization Act, è stato approvato dal Senato il 20 dicembre per consenso unanime e dalla Camera dei rappresentanti il giorno dopo con 331 voti a zero. Senza firma né veto entro dieci giorni, domeniche escluse, una legge entra in vigore da sola finché il Congresso può ricevere un veto; dovrebbe succedere all'inizio di gennaio.\n\nIn un messaggio sui social Trump ha scritto: «Permetterò a questa legge sbagliata di andare avanti, ma non la firmerò». La definisce inutile e dice che danneggerebbe i rapporti con la Cina e renderebbe Pechino meno dipendente dalla tecnologia americana. Dice anche che la Cina stava preparando un grande acquisto di prodotti agricoli, soia compresa, e che la legge lo ha fermato. Secondo notizie di stampa, in privato avrebbe avvertito parlamentari repubblicani che la legge renderebbe «inevitabile» un'invasione cinese di Taiwan. Nello stesso messaggio ha definito Taiwan parte della Cina, in contrasto con la linea americana di lunga data. Il ministero degli Esteri di Taiwan ha risposto che le due sponde non sono subordinate una all'altra e che la Cina non ha mai governato l'isola.\n\nLa legge prevede che certi prodotti abbiano un «meccanismo di sicurezza dei chip» per verificare se sono stati dirottati verso destinazioni a rischio. Alza le multe per alcune violazioni da 300.000 a 1,2 milioni di dollari, chiede all'amministrazione rapporti e verifiche sulle licenze e stringe le restrizioni sui macchinari per produrre chip che gli alleati vendono alla Cina. L'attuazione spetta al dipartimento del Commercio.\n\nIl Congresso si è mosso dopo le notizie secondo cui la società Megaspeed, con sede a Singapore, avrebbe dirottato chip Nvidia verso la Cina senza autorizzazione americana. Il segretario al Commercio Howard Lutnick, interrogato dai senatori su perché Megaspeed non fosse stata inserita prima nella lista nera, ha detto che l'indagine del dipartimento non è stata rallentata.\n\nPechino ha chiesto di non attuare la legge. Il portavoce del ministero degli Esteri cinese, Guo Jiakun, ha invitato Washington a smettere di «politicizzare e usare come arma» il commercio e la tecnologia e ha avvertito di ritorsioni. Secondo indiscrezioni, la Cina valuta nuove restrizioni all'export di terre rare, forse un divieto totale, se la legge entrerà in vigore. Il 24 dicembre Stati Uniti e Cina avevano prorogato fino al 10 luglio 2027 la tregua commerciale, che non copre i controlli sulle esportazioni.",
+ "facts": [
+  {"text": "Trump ha detto il 27 dicembre che non firmerà la legge sui chip ma non la bloccherà.", "who": ["Donald Trump"]},
+  {"text": "Il Senato ha approvato il testo il 20 dicembre per consenso unanime e la Camera il giorno dopo con 331 voti a zero.", "who": ["Congresso degli Stati Uniti"]},
+  {"text": "La legge alza le multe per alcune violazioni da 300.000 a 1,2 milioni di dollari.", "who": ["Testo di legge"]},
+  {"text": "Pechino chiede di non attuare la legge e avverte di ritorsioni; valuta restrizioni sulle terre rare secondo indiscrezioni.", "who": ["Guo Jiakun", "Ministero degli Esteri cinese"]},
+  {"text": "Il ministero degli Esteri di Taiwan respinge la definizione di Taiwan come parte della Cina usata da Trump.", "who": ["Ministero degli Esteri di Taiwan"]}
+ ],
+ "view": "La legge entra in vigore senza che il presidente se ne assuma la firma: Trump ne prende le distanze mentre Pechino riceve il segnale opposto a quello dato il 24 dicembre. Il voto 331 a 0 mostra che il Congresso aveva i numeri per superare un veto. È un'interpretazione di GERICO.",
+ "open": [
+  "Quando entrerà in vigore la legge, con quale data precisa?",
+  "Pechino metterà davvero restrizioni sull'export di terre rare?",
+  "Come applicherà le norme il dipartimento del Commercio, che le deve attuare?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+   "angle": "Le ragioni di Trump, il meccanismo per cui la legge entra in vigore, le reazioni di Pechino e Taiwan.",
+   "at": "2026-12-28T06:15:00+01:00"
+  },
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+   "angle": "Contenuto della legge, multe, il caso Megaspeed e le parole del portavoce cinese.",
+   "date": "2026-12-28"
+  }
+ ],
+ "firstSeen": "2026-12-28T07:23:51+01:00",
+ "updated": "2026-12-28T07:23:51+01:00",
+ "change": "",
+ "tags": ["Chip", "Stati Uniti", "Cina"],
+ "themes": ["borse-ia"],
+ "places": ["US", "CN", "TW"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-28T07:23:51+01:00", "text": "Prima notizia: Trump non firma la legge sull'export di chip ma la lascia diventare legge."}
+ ],
+ "prev": "2026-12-25-us-cn-chip-trump-firma-pechino-contromisure"
+}

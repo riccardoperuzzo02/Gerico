@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-24T07:23:00+01:00",
+ "asOf": "2026-12-28T07:29:17+01:00",
  "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Mercoledì Wall Street ha chiuso in rialzo con i chip (S&P 500 +0,8%, Nasdaq +1,1%, Nvidia +4,4%) dopo la proroga della tregua commerciale Usa-Cina. Le Borse europee avevano chiuso in rialzo, Milano +1,1%, con lo spread Btp-Bund a 106 punti base.",
+ "summary": "Nessuna chiusura nuova: le Borse europee e Wall Street erano chiuse il 25 dicembre e lunedì il Regno Unito è in festa. Restano le chiusure del 23 dicembre (Milano +1,1%, S&P 500 +0,8%); Tokyo ha aperto in calo dello 0,41%.",
  "classes": [
   {
    "key": "indici",
@@ -13,7 +13,14 @@
      "value": "n.d.",
      "note": "New York, chiusura di mercoledì 23 dicembre",
      "why": "Trainano i chip e la proroga della tregua commerciale Usa-Cina.",
-     "story": "2026-12-24-us-cn-tregua-commerciale-proroga-luglio-2027"
+     "story": ""
+    },
+    {
+     "name": "S&P 500 (24 dicembre)",
+     "value": "7.417 punti",
+     "note": "Dato intraday delle 16:00 di giovedì 24 dicembre, seduta accorciata: non è la chiusura",
+     "why": "Dati sui consumi, inflazione in rallentamento e proroga della tregua Usa-Cina.",
+     "story": ""
     },
     {
      "name": "Nasdaq Composite",
@@ -21,13 +28,13 @@
      "value": "n.d.",
      "note": "New York, chiusura di mercoledì 23 dicembre",
      "why": "Nvidia +4,4%, Broadcom +2,8%, Amd +2,5%.",
-     "story": "2026-12-24-us-cn-tregua-commerciale-proroga-luglio-2027"
+     "story": ""
     },
     {
      "name": "Ftse Mib",
      "chg": 1.1,
-     "value": "n.d.",
-     "note": "Milano, chiusura di mercoledì 23 dicembre",
+     "value": "51.174",
+     "note": "Milano, chiusura di mercoledì 23 dicembre, ultima seduta prima di Natale",
      "why": "Salgono le banche e Stellantis; il petrolio in calo pesa sui titoli energetici.",
      "story": ""
     },
@@ -56,18 +63,10 @@
      "story": ""
     },
     {
-     "name": "Nikkei 225",
-     "chg": 0.53,
+     "name": "Borsa di Tokyo",
+     "chg": -0.41,
      "value": "n.d.",
-     "note": "Tokyo, dato in corso di seduta di giovedì 24 dicembre alle 03:50, non è la chiusura",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Hang Seng",
-     "chg": 2.17,
-     "value": "n.d.",
-     "note": "Hong Kong, dato all'apertura pomeridiana di giovedì 24 dicembre alle 06:10, non è la chiusura",
+     "note": "Apertura di lunedì 28 dicembre, non è la chiusura",
      "why": "",
      "story": ""
     }
@@ -84,7 +83,7 @@
      "value": "n.d.",
      "note": "New York, chiusura di mercoledì 23 dicembre",
      "why": "Rimbalzo dei chip dopo il calo di martedì sul voto del Congresso Usa.",
-     "story": "2026-12-23-us-wall-street-chip-nvidia-calo"
+     "story": "2026-12-28-us-cn-trump-non-firma-legge-chip"
     },
     {
      "name": "Broadcom",
@@ -181,20 +180,20 @@
  ],
  "sources": [
   {
-   "name": "CNBC, Stock market today (23 dicembre)",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+   "name": "Teleborsa, Wall Street positiva in una seduta più breve (24 dicembre)",
+   "url": "https://www.teleborsa.it/News/2026/12/24/wall-street-positiva-in-una-seduta-piu-breve-87.html"
   },
   {
    "name": "Teleborsa, Chiusura in denaro per Milano e il resto dell'Europa (23 dicembre)",
    "url": "https://teleborsa.ansa.it/notiziario/finanza/chiusura-in-denaro-per-milano-e-il-resto-delleuropa/"
   },
   {
-   "name": "ANSA, Borsa: Milano chiude in rialzo prima del Natale, +1,1% (23 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-milano-chiude-in-rialzo-prima-del-natale-11_6e4a79eb-3d5f-40c2-b7da-187e5fee83b6.html"
+   "name": "ANSA, Borsa: Tokyo, apertura in calo (28 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-tokyo-apertura-in-calo-041_7a85dead-a7b2-4cf9-82e4-aede317ecfdc.html"
   },
   {
-   "name": "Teleborsa, agenda e notizie del 24 dicembre",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-24-dicembre-2026-1_2026-12-24_TLB-BIT.html"
+   "name": "Teleborsa, agenda e notizie del 28 dicembre",
+   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-28-dicembre-2026-1_2026-12-28_TLB-BIT.html"
   }
  ]
 }

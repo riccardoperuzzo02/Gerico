@@ -1,0 +1,55 @@
+{
+ "title": "Beirut sud, tre esplosioni: Israele nega un raid",
+ "figure": {"value": "3", "label": "le esplosioni a Dahiyeh nel giro di un minuto"},
+ "section": "mondo",
+ "rank": 2,
+ "status": "live",
+ "summary": "Tre esplosioni hanno distrutto edifici a Dahiyeh, alla periferia sud di Beirut, poco dopo l'una di notte. L'esercito israeliano nega un attacco, un deputato di Hezbollah parla di un incendio in una fabbrica di scarpe.",
+ "article": "Tre esplosioni hanno distrutto edifici nel quartiere di Madi, a Dahiyeh, la periferia sud di Beirut, poco dopo l'una di notte di lunedì 28 dicembre. L'esercito israeliano dice di non aver condotto attacchi nella regione di Beirut, e Hezbollah attribuisce le esplosioni a un incendio.\n\nIsraele non colpiva Beirut né i suoi quartieri meridionali da mesi, e per questo i timori di un'escalation sono cresciuti subito. Le esplosioni sono arrivate due giorni dopo l'uccisione del capo militare di Hezbollah in un raid a sud della capitale.\n\nLa prima esplosione è stata segnalata alle 1:21 locali, le altre due circa un minuto dopo. Fonti locali dicono che è stato colpito un seminterrato di fronte al complesso al-Khadim; auto distrutte e palazzi residenziali danneggiati. Due fonti di sicurezza libanesi hanno detto che attacchi israeliani sospetti hanno provocato un grande incendio. Il deputato di Hezbollah Ibrahim al-Moussawi dice che non ci sono morti né feriti, mentre un inviato sul posto parla di diverse persone curate per inalazione di fumo e le ambulanze hanno portato persone in ospedale.\n\nLa versione di Hezbollah è un'altra. La tv del movimento riferisce che un incendio ha provocato esplosioni vicino a una fabbrica di scarpe dove era depositato materiale altamente infiammabile, senza indicare da cosa sia partito. Moussawi dice che l'episodio non è stato causato da attacchi israeliani ma da un «attrito» che ha fatto scoppiare le esplosioni.\n\nUna fonte di sicurezza libanese dice che un primo sopralluogo esclude un omicidio mirato, e altri funzionari dicono che sul posto non ci sono tracce di esplosivi, razzi o missili. La causa non è stata accertata.\n\nSabato un raid israeliano subito a sud di Beirut ha ucciso il capo militare di Hezbollah, che Israele indica come Bilal Abu Issa e Hezbollah chiama Mohammed Ali Sharaf. Domenica attacchi israeliani hanno colpito la Bekaa, nell'est del Libano: Israele dice di aver preso di mira «strutture di Hezbollah», le fonti di sicurezza libanesi dicono che sono state colpite case di civili. Un cessate il fuoco è stato concordato a giugno, ma Israele continua a colpire nel sud del paese.",
+ "facts": [
+  {"text": "Tre esplosioni hanno distrutto edifici nel quartiere di Madi, a Dahiyeh, poco dopo l'una di notte del 28 dicembre.", "who": ["Fonti di sicurezza libanesi", "Fonti locali"]},
+  {"text": "L'esercito israeliano dice di non aver condotto attacchi nella regione di Beirut durante la notte.", "who": ["Esercito israeliano"]},
+  {"text": "Un deputato di Hezbollah attribuisce le esplosioni a un incendio vicino a una fabbrica di scarpe, non a un raid.", "who": ["Ibrahim al-Moussawi", "Hezbollah"]},
+  {"text": "Secondo funzionari libanesi non ci sono tracce di esplosivi, razzi o missili e un primo sopralluogo esclude un omicidio mirato.", "who": ["Funzionari della sicurezza libanesi"]},
+  {"text": "Sabato un raid israeliano a sud di Beirut ha ucciso il capo militare di Hezbollah.", "who": ["Esercito israeliano", "Hezbollah"]}
+ ],
+ "view": "Su un punto Israele e Hezbollah concordano: nessun raid aereo. La versione dell'attacco resta affidata a due fonti di sicurezza anonime, mentre altri funzionari libanesi non trovano tracce di missili. È un'interpretazione di GERICO sulle versioni disponibili.",
+ "open": [
+  "Cosa ha provocato le tre esplosioni? Le autorità libanesi non hanno ancora indicato una causa.",
+  "Quante persone sono state curate o ricoverate? I bilanci delle fonti non coincidono.",
+  "Hezbollah risponderà all'uccisione del suo capo militare?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
+   "angle": "Orari delle esplosioni, il quartiere, le parole di Moussawi e il sopralluogo dei funzionari libanesi.",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/three-israeli-strikes-target-beirut-s-southern-suburbs-two-lebanese-security-sources-say",
+   "angle": "Le due fonti libanesi che sospettano attacchi israeliani, la smentita dell'esercito e la versione di Hezbollah.",
+   "at": "2026-12-28T03:13:00+01:00"
+  }
+ ],
+ "firstSeen": "2026-12-28T07:23:51+01:00",
+ "updated": "2026-12-28T07:23:51+01:00",
+ "change": "",
+ "tags": ["Libano", "Hezbollah", "Israele"],
+ "themes": ["iran-usa"],
+ "places": ["LB", "IL"],
+ "city": {"name": "Beirut", "lat": 33.89, "lon": 35.5},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-28T07:23:51+01:00", "text": "Prima notizia: tre esplosioni a Dahiyeh, Israele nega un attacco, Hezbollah parla di un incendio."}
+ ],
+ "prev": "2026-12-27-lb-hezbollah-capo-militare-ucciso-raid-beirut"
+}

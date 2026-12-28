@@ -1,12 +1,28 @@
 {
- "asOf": "2026-12-28T07:29:17+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Nessuna chiusura nuova: le Borse europee e Wall Street erano chiuse il 25 dicembre e lunedì il Regno Unito è in festa. Restano le chiusure del 23 dicembre (Milano +1,1%, S&P 500 +0,8%); Tokyo ha aperto in calo dello 0,41%.",
+ "asOf": "2026-12-28T13:21:00+01:00",
+ "label": "Dati di metà giornata",
+ "summary": "Borse europee a ranghi ridotti, con Londra chiusa: a metà seduta Milano sale dello 0,3%. L'attacco Usa a Cuba spinge dollaro e gas, fa scivolare l'oro e pesa sui chip.",
  "classes": [
   {
    "key": "indici",
    "label": "Indici",
    "items": [
+    {
+     "name": "Ftse Mib (metà seduta)",
+     "chg": 0.3,
+     "value": "n.d.",
+     "note": "Milano, dato delle 12:28 di lunedì 28 dicembre, non è la chiusura",
+     "why": "Volumi ridotti con Londra chiusa; salgono banche ed energia.",
+     "story": "2026-12-28-us-cuba-attacco-avana-f35-droni"
+    },
+    {
+     "name": "Madrid (metà seduta)",
+     "chg": -0.2,
+     "value": "n.d.",
+     "note": "Dato delle 12:28 di lunedì 28 dicembre, non è la chiusura",
+     "why": "",
+     "story": ""
+    },
     {
      "name": "S&P 500",
      "chg": 0.8,
@@ -118,15 +134,15 @@
    "items": [
     {
      "name": "Spread Btp-Bund",
-     "value": "106 punti",
-     "note": "Chiusura di mercoledì 23 dicembre, in rialzo",
+     "value": "106,3 punti",
+     "note": "Dato delle 12:28 di lunedì 28 dicembre, in rialzo",
      "why": "",
      "story": ""
     },
     {
      "name": "Btp a 10 anni",
-     "value": "4,32%",
-     "note": "Rendimento alla chiusura di mercoledì 23 dicembre",
+     "value": "4,34%",
+     "note": "Rendimento delle 12:28 di lunedì 28 dicembre; Bund 3,27%, Oat 4,72%",
      "why": "",
      "story": ""
     }
@@ -139,11 +155,11 @@
    "items": [
     {
      "name": "Euro/dollaro",
-     "chg": -0.37,
+     "chg": -0.2,
      "value": "n.d.",
-     "note": "Dato alla chiusura delle Borse europee di mercoledì 23 dicembre",
-     "why": "",
-     "story": ""
+     "note": "Dato delle 12:28 di lunedì 28 dicembre",
+     "why": "Il dollaro guadagna dopo l'attacco Usa a Cuba.",
+     "story": "2026-12-28-us-cuba-attacco-avana-f35-droni"
     }
    ],
    "note": ""
@@ -153,23 +169,23 @@
    "label": "Materie prime",
    "items": [
     {
-     "name": "Petrolio Brent",
-     "chg": -0.57,
-     "value": "80,84 $",
-     "note": "Dato di giovedì 24 dicembre mattina",
-     "why": "Il petrolio era già sceso nella seduta precedente.",
-     "story": ""
+     "name": "Petrolio Wti",
+     "chg": 0.33,
+     "value": "81,20 $",
+     "note": "Dato delle 12:28 di lunedì 28 dicembre",
+     "why": "Sale dopo l'attacco Usa a Cuba.",
+     "story": "2026-12-28-us-cuba-attacco-avana-f35-droni"
     },
     {
-     "name": "Petrolio Wti",
-     "chg": -0.57,
-     "value": "80,83 $",
-     "note": "Dato di giovedì 24 dicembre mattina",
-     "why": "",
-     "story": ""
+     "name": "Gas Ttf",
+     "chg": 2.37,
+     "value": "65,35 €/MWh",
+     "note": "Dato delle 12:28 di lunedì 28 dicembre",
+     "why": "Rialzo dopo l'attacco Usa a Cuba.",
+     "story": "2026-12-28-us-cuba-attacco-avana-f35-droni"
     }
    ],
-   "note": "Nessun dato verificato su gas e oro in questo aggiornamento."
+   "note": "Oro in calo secondo i cronisti di mercato, senza prezzo verificato."
   },
   {
    "key": "cripto",

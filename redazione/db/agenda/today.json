@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "asOf": "2026-12-28T07:29:17+01:00",
+ "asOf": "2026-12-28T12:12:00+01:00",
  "items": [
   {
    "time": "00:50",
@@ -8,8 +8,8 @@
    "currency": "JPY",
    "event": "Produzione industriale di novembre, preliminare",
    "expected": "1,3%",
-   "previous": "-1,6%",
-   "actual": "",
+   "previous": "-1,4%",
+   "actual": "0,2%",
    "impact": "medio"
   },
   {
@@ -18,8 +18,8 @@
    "currency": "JPY",
    "event": "Vendite al dettaglio di novembre, su base annua",
    "expected": "2,7%",
-   "previous": "3,6%",
-   "actual": "",
+   "previous": "3,7%",
+   "actual": "2,2%",
    "impact": "basso"
   },
   {
@@ -57,6 +57,10 @@
   {
    "name": "Teleborsa, agenda del 28 dicembre",
    "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-28-dicembre-2026-1_2026-12-28_TLB-BIT.html"
+  },
+  {
+   "name": "Teleborsa, calendario economico",
+   "url": "https://www.teleborsa.it/Agenda/?mode=calendar"
   }
  ]
 }

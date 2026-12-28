@@ -1,17 +1,94 @@
 {
  "code": "FR",
- "asOf": "2026-12-28T07:17:49+00:00",
+ "asOf": "2026-12-28T09:17:41+00:00",
  "items": [
   {
    "source": "franceinfo",
-   "title": "\"Je n'arrive pas à croire qu’on recule à ce point\" : aux Etats-Unis, la défiance vaccinale favorise le retour de la rougeole",
-   "desc": "Alors que le vaccin contre la rougeole avait permis d'éradiquer la maladie aux États-Unis, le climat antivax alimenté par Donald Trump entraîne une recrudescence de ce virus mortel et très contagieux.",
-   "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-je-n-arrive-pas-a-croire-qu-on-recule-a-ce-point-aux-etats-unis-la-defiance-vaccinale-favorise-le-retour-de-la-rougeole_8318085.html",
-   "at": "2026-12-28T07:11:46+00:00"
+   "title": "\"C'est le piéton qui est victime\" : à Lyon, ces places de stationnement, trop proches des passages piétons, vont bientôt devenir illégales",
+   "desc": "Depuis 2019, toutes les communes sont obligées de supprimer les places de stationnement situées à moins de 5 mètres des passages piétons, pour des raisons de sécurité. En sept ans, à Lyon, seulement 60% de ces emplacements ont été réaménagés.",
+   "url": "https://www.franceinfo.fr/societe/securite-routiere/c-est-le-pieton-qui-est-victime-a-lyon-ces-places-de-stationnement-trop-proches-des-passages-pietons-vont-bientot-devenir-illegales_8346149.html",
+   "at": "2026-12-28T08:35:13+00:00"
   },
   {
    "source": "franceinfo",
-   "title": "L'opération de vidange d'un canal en Meurthe-et-Moselle se poursuit pour retrouver Joy Valentin, une adolescente disparue",
+   "title": "Une cellule de régularisation ouverte sur le site des impôts dès le 1er janvier pour les repentis fiscaux",
+   "desc": "Cette cellule s'adresse à ceux qui de bonne foi ou non se sont trompés dans leurs déclarations d'impôts et voudraient la corriger. Les pénalités à acquitter seront un peu adoucies pour inciter les contribuables fraudeurs à se présenter.",
+   "url": "https://www.franceinfo.fr/economie/impots/une-cellule-de-regularisation-ouverte-sur-le-site-des-impots-des-le-1er-janvier-pour-les-repentis-fiscaux_8346797.html",
+   "at": "2026-12-28T08:23:15+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "En frappant le Hezbollah, Israël s’invite au cœur de la crise politique libanaise",
+   "desc": "La frappe lancée par l’Etat hébreu, samedi 26 décembre, qui a tué Mohammed Ali Charaf, le chef militaire du Hezbollah, non loin de Beyrouth, survient alors que le parti-milice chiite fait monter la pression sur le gouvernement libanais et intensifie son mouvement de contestation.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/en-frappant-le-hezbollah-israel-s-invite-au-c-ur-de-la-crise-libanaise_6826041_3210.html",
+   "at": "2026-12-28T08:23:09+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Un immeuble s'effondre en Allemagne, onze personnes portées disparues",
+   "desc": "Au total, 15 personnes habitent ce bâtiment de Leverkusen, mais trois d'entre elles étaient absentes, d'après les médias allemands.",
+   "url": "https://www.franceinfo.fr/monde/europe/allemagne/un-immeuble-s-effondre-en-allemagne-onze-personnes-portees-disparues_8346791.html",
+   "at": "2026-12-28T08:08:55+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "\"On déverse sur le 15 l'ensemble des failles de la santé\", déplore Vincent Bounes, directeur du Samu de Haute-Garonne",
+   "desc": "\"À l'instar de tous les médecins d'ailleurs, on n'est pas assez nombreux et donc on est obligé de faire glisser, fermer des lignes\", déplore Vincent Bounes, lundi sur franceinfo. La situation est tendue dans les services d'urgence de nombreux hôpitaux, notamment pendant les fêtes.",
+   "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/on-deverse-sur-le-15-l-ensemble-des-failles-de-la-sante-deplore-vincent-bounes-directeur-du-samu-de-haute-garonne_8346779.html",
+   "at": "2026-12-28T08:03:21+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Le FMI solde son programme de prêts à l’Egypte et salue des progrès « satisfaisants » mais « inégaux »",
+   "desc": "L’institution financière a débloqué un dernier prêt de 2,3 milliards de dollars dans le cadre d’un programme entamé en 2022. Si la croissance est solide, les vulnérabilités structurelles de l’économie égyptienne demeurent.",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html",
+   "at": "2026-12-28T08:00:04+00:00"
+  },
+  {
+   "source": "France 24",
+   "title": "\"Marcher, c'est faire nation\" : la marche de 800 km contre le racisme est arrivée à Trappes",
+   "desc": "Les participants à la \"marche pour le vivre-ensemble\" sont arrivés, dimanche, à Trappes, après plus de 800 kilomètres parcourus depuis Marseille. Organisée après le meurtre raciste de Pengo Bossio Wangi, fin octobre, cette initiative s'inspirait de la \"Marche pour l'égalité et contre le racisme\" de 1983, qui avait rassemblé jusqu'à 100 000 personnes à Paris.",
+   "url": "https://www.france24.com/fr/france/20261228-marcher-c-est-faire-nation-la-marche-de-800-km-contre-le-racisme-est-arriv%C3%A9e-%C3%A0-trappes",
+   "at": "2026-12-28T07:59:36+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "En Ukraine, trois morts dans une frappe russe à Zaporijjia",
+   "desc": "La frappe a détruit une maison et en a endommagé plusieurs autres, déclenchant un incendie qui a pu être éteint.",
+   "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html",
+   "at": "2026-12-28T07:54:54+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Les Etats-Unis ont lancé \"une frappe de précision\" contre Cuba, annonce Donald Trump",
+   "desc": "En cas de réplique cubaine, \"une attaque beaucoup plus puissante et grave leur sera imposée\", ajoute le président américain, qui précise que la frappe a \"détruit l'installation militaire et le chantier naval dans le port de La Havane\".",
+   "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html",
+   "at": "2026-12-28T07:41:36+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Bangladesh : Sheikh Hasina, ancienne première ministre exilée en Inde, dit s’être vu interdire l’entrée dans son pays",
+   "desc": "L’ancienne dirigeante de 79 ans, condamnée à mort par contumace pour crimes contre l’humanité dans son pays, affirme depuis plusieurs mois vouloir rentrer au Bangladesh. Elle est apparue publiquement à un poste-frontière pour la première fois depuis son exil, en 2024.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/bangladesh-sheikh-hasina-ancienne-premiere-ministre-exilee-en-inde-declare-vouloir-rentrer-dans-son-pays-pour-retablir-la-democratie_6826039_3210.html",
+   "at": "2026-12-28T07:39:37+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Les opposants à l'autoroute A154, en Eure-et-Loir, promettent d'intensifier leurs actions après la signature du contrat avec Vinci",
+   "desc": "Un contrat de concession a confié à Vinci la future liaison autoroutière A154-A120 contournant l'Île-de-France par l'Eure-et-Loir. Les opposants dénoncent la perte de 600 hectares de terres agricoles.",
+   "url": "https://www.franceinfo.fr/economie/transports/les-opposants-a-l-autoroute-a154-en-eure-et-loir-promettent-d-intensifier-leurs-actions-apres-la-signature-du-contrat-avec-vinci_8346740.html",
+   "at": "2026-12-28T07:34:37+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "EN DIRECT, Cuba : les Etats-Unis ont bombardé le port de La Havane ; le programme de drones de l’île représente « une menace pour la sécurité nationale », affirme Marco Rubio",
+   "desc": "L’armée américaine a « détruit » une installation militaire et un chantier naval, selon le président américain, lequel menace Cuba d’une « attaque beaucoup plus puissante » en cas de riposte.",
+   "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-donald-trump-annonce-que-les-etats-unis-ont-mene-une-frappe-de-precision-dans-le-port-de-la-havane_6826037_3210.html",
+   "at": "2026-12-28T07:29:03+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "La vidange d'un canal en Meurthe-et-Moselle se poursuit pour retrouver Joy Valentin, une adolescente disparue",
    "desc": "L'opération, qui pourrait durer plusieurs jours, a été commencée dimanche afin de vider une portion du canal de la Marne au Rhin située entre deux écluses, distantes d'environ quatre kilomètres.",
    "url": "https://www.franceinfo.fr/faits-divers/l-operation-de-vidange-d-un-canal-en-meurthe-et-moselle-se-poursuit-pour-retrouver-joy-valentin-une-adolescente-disparue_8346713.html",
    "at": "2026-12-28T07:10:48+00:00"
@@ -73,6 +150,13 @@
    "at": "2026-12-28T05:52:44+00:00"
   },
   {
+   "source": "Le Monde",
+   "title": "EN DIRECT, guerre en Ukraine : trois personnes tuées dans une frappe russe à Zaporijia au cours de la nuit",
+   "desc": "Après avoir identifié une première victime du bombardement, survenu dans la nuit de dimanche à lundi, les secours ont découvert deux autres corps « gisant sous des décombres », selon Mykhaïlo Semikine, chef par intérim de l’administration militaire régionale.",
+   "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-trois-personnes-tuees-dans-une-frappe-russe-a-zaporijia-au-cours-de-la-nuit_6825724_3210.html",
+   "at": "2026-12-28T05:44:38+00:00"
+  },
+  {
    "source": "franceinfo",
    "title": "Le candidat du mouvement étudiant, Radomir Saicic, remporte la présidentielle en Serbie",
    "desc": "Novice en politique, ce professeur de chimie de 65 ans représentait une liste de la société civile, devenue majoritaire au Parlement en novembre.",
@@ -115,6 +199,27 @@
    "at": "2026-12-28T05:00:20+00:00"
   },
   {
+   "source": "Le Monde",
+   "title": "Stéphane Varupenne, comédien caméléon de la Comédie-Française : « Il y a toujours chez moi le syndrome de l’imposteur »",
+   "desc": "A l’affiche de « Ruy Blas », pièce de Victor Hugo dont il incarne le rôle-titre avec une force saisissante, l’acteur de 44 ans est un pilier essentiel de la troupe.",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/28/stephane-varupenne-comedien-cameleon-de-la-comedie-francaise-il-y-a-toujours-chez-moi-le-syndrome-de-l-imposteur_6826028_3246.html",
+   "at": "2026-12-28T05:00:20+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
+   "desc": "Options internationales et offres groupées, les banques de réseau multiplient les possibilités pour réduire les frais sur les paiements et retraits en devises, un terrain largement dominé par les banques en ligne.",
+   "url": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html",
+   "at": "2026-12-28T05:00:16+00:00"
+  },
+  {
+   "source": "franceinfo",
+   "title": "Jean-Luc Mélenchon dénonce la préparation d'une \"invasion violente et destructrice\" de Cuba par les Etats-Unis",
+   "desc": "Le Parti communiste de son côté demande au gouvernement français de faire pression \"pour la paix et le respect du droit international\"",
+   "url": "https://www.franceinfo.fr/elections/jean-luc-melenchon-denonce-la-preparation-d-une-invasion-violente-et-destructrice-de-cuba-par-les-etats-unis_8346146.html",
+   "at": "2026-12-28T04:57:34+00:00"
+  },
+  {
    "source": "franceinfo",
    "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
    "desc": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en pleine nuit\".",
@@ -140,7 +245,14 @@
    "title": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
    "desc": "« La peur du déclassement français » (1/10). De la désindustrialisation au recul des performances en matière d’éducation, en passant par la dette record et l’instabilité gouvernementale, de nombreux indicateurs alimentent un profond pessimisme quant à la situation française. Un contexte qui influence la campagne pour l’élection présidentielle de 2027.",
    "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html",
-   "at": "2026-12-28T04:29:39+00:00"
+   "at": "2026-12-28T04:29:37+00:00"
+  },
+  {
+   "source": "Le Monde",
+   "title": "Controverse autour de l’héritage des Qing, dernière dynastie chinoise",
+   "desc": "Des nationalistes chinois s’en sont pris sur Internet à l’histoire des Qing, d’origine mandchoue. Cette critique vient troubler la vision de grande nation multiethnique défendue par le pouvoir chinois actuel, qui a suspendu la sortie d’un film patriotique sur la conquête de Taïwan.",
+   "url": "https://www.lemonde.fr/international/article/2026/12/28/controverse-autour-de-l-heritage-des-qing-derniere-dynastie-chinoise_6825990_3210.html",
+   "at": "2026-12-28T04:00:03+00:00"
   },
   {
    "source": "Le Monde",
@@ -148,13 +260,6 @@
    "desc": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
    "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
    "at": "2026-12-28T01:08:10+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Cuba : des élus américains s’opposent à une offensive militaire ; Donald Trump entretient le doute quant à une possible opération",
-   "desc": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la commission des affaires étrangères du Sénat. Les Etats-Unis ont repositionné une vingtaine d’avions ravitailleurs en Floride, l’Etat le plus proche de l’île.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
-   "at": "2026-12-27T23:15:02+00:00"
   },
   {
    "source": "franceinfo",
@@ -165,24 +270,10 @@
   },
   {
    "source": "Le Monde",
-   "title": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président au terme d’un scrutin sans suspense",
-   "desc": "Novice en politique, le professeur de chimie a remporté 84,75 % des voix, selon les résultats quasi définitifs publiés par la Commission électorale. La participation a été faible, s’établissant à environ 33 %.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
-   "at": "2026-12-27T21:19:00+00:00"
-  },
-  {
-   "source": "Le Monde",
    "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
    "desc": "Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des enquêteurs.",
    "url": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html",
    "at": "2026-12-27T20:14:23+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son chef militaire ; des routes de nouveau bloquées",
-   "desc": "Des partisans du mouvement pro-iranien ont de nouveau bloqué dimanche, dans la soirée, d’importantes routes de la capitale après les funérailles de Bilal Abou Issa, tué samedi dans une frappe israélienne.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/27/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_6825907_3210.html",
-   "at": "2026-12-27T20:06:00+00:00"
   },
   {
    "source": "Le Monde",
@@ -213,67 +304,11 @@
    "at": "2026-12-27T18:20:42+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social",
-   "desc": "« Macron, histoire d’une révolution manquée » (6/6). Parvenu au pouvoir en 2017 en promettant de mettre fin à « l’assignation à résidence », le chef de l’Etat, qui a souvent opposé la « réussite » et la « rente », s’est retrouvé à gérer les urgences sociales et n’a pas enrayé le creusement des inégalités.",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html",
-   "at": "2026-12-27T18:00:05+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
-   "desc": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
-   "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
-   "at": "2026-12-27T17:15:04+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
-   "desc": "La cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.",
-   "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
-   "at": "2026-12-27T17:10:16+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Ce qu’il faut retenir de l’actualité du week-end des 26 et 27 décembre",
-   "desc": "Vous n’avez pas suivi l’actualité ces derniers jours ? Voici ce qu’il s’est passé pendant ces dernières quarante-huit heures.",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-26-et-27-decembre_6825897_4355770.html",
-   "at": "2026-12-27T17:00:17+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "« Au téléphone, l’assistante sociale me demande : “Etes-vous toujours prêt à devenir papa ?” » : le jour où Jean-Michel a pleuré de joie",
-   "desc": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Jean-Michel, 52 ans, infirmier à Saint-Clément-des-Levées (Maine-et-Loire), évoque l’adoption tant attendue de son premier enfant, en 2006.",
-   "url": "https://www.lemonde.fr/intimites/article/2026/12/27/au-telephone-l-assistante-sociale-me-demande-etes-vous-toujours-pret-a-devenir-papa-le-jour-ou-jean-michel-a-pleure-de-joie_6825896_6190330.html",
-   "at": "2026-12-27T17:00:01+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Valérie Lemercier prépare une nouvelle série pour Netflix",
-   "desc": "Scénariste de ce nouveau projet, l'artiste a indiqué dimanche qu'elle en incarnerait également l'un des deux rôles principaux.",
-   "url": "https://www.franceinfo.fr/culture/series/valerie-lemercier-prepare-une-nouvelle-serie-pour-netflix_8346143.html",
-   "at": "2026-12-27T16:56:17+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "A Lisieux, un homme en garde à vue pour avoir fait des saluts nazis et proféré des menaces d’attentat",
-   "desc": "L'homme, âgé de 54 ans et connu des services de police, était dans un train au moment des faits.",
-   "url": "https://www.franceinfo.fr/faits-divers/un-homme-en-garde-a-vue-a-lisieux-pour-avoir-fait-des-saluts-nazis-et-profere-des-menaces-d-attentat_8346116.html",
-   "at": "2026-12-27T16:19:09+00:00"
-  },
-  {
    "source": "franceinfo",
    "title": "Canal vidé, téléphone retrouvé, thèse de l'accident privilégiée... Ce que l'on sait de la disparition de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
    "desc": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin. L'enquête privilégie la piste accidentelle.",
    "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html",
    "at": "2026-12-27T16:05:27+00:00"
-  },
-  {
-   "source": "Le Monde",
-   "title": "Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie : « D’ici à dix jours, les blocs opératoires vont devoir être fermés, faute d’anesthésiants »",
-   "desc": "La troisième ville du pays demeure isolée après une offensive qui a donné aux houthistes le contrôle de la majeure partie du gouvernorat, jusqu’au détroit de Bab Al-Mandab. La dernière route qui permettait d’acheminer la nourriture, le carburant et les médicaments est fermée.",
-   "url": "https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html",
-   "at": "2026-12-27T16:00:07+00:00"
   },
   {
    "source": "France 24",
@@ -318,32 +353,11 @@
    "at": "2026-12-27T11:03:50+00:00"
   },
   {
-   "source": "Le Monde",
-   "title": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
-   "desc": "Des données disponibles publiquement sur l’application sportive ont permis de constater, lors d’absences du président russe en août 2025, que l’un de ses gardes du corps courait près de luxueuses villas, au nord de Saint-Pétersbourg. Accréditant les enquêtes qui en prêtent la propriété à Vladimir Poutine.",
-   "url": "https://www.lemonde.fr/videos/video/2026/12/27/stravaleaks-comment-le-monde-a-enquete-sur-les-deplacements-indiscrets-d-agents-de-securite-de-vladimir-poutine_6825868_1669088.html",
-   "at": "2026-12-27T11:00:08+00:00"
-  },
-  {
-   "source": "franceinfo",
-   "title": "Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille",
-   "desc": "Les circonstances du drame sont encore à éclaircir. Une enquête a été ouverte et les investigations sont confiées à la brigade de recherches de la gendarmerie d’Abbeville, rapporte ICI Picardie.",
-   "url": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html",
-   "at": "2026-12-27T10:42:00+00:00"
-  },
-  {
    "source": "France 24",
    "title": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
    "desc": "Teddy Riner a tenu samedi son premier meeting de campagne devant plus de 400 personnes, aux Abymes, en Guadeloupe, son île natale. Le candidat à la présidentielle, à la peine dans les sondages, a dénoncé les critiques à son égard et défendu ses propos sur un monde \"méchant\", sans avancer beaucoup d'éléments de son programme.",
    "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
    "at": "2026-12-27T10:30:57+00:00"
-  },
-  {
-   "source": "France 24",
-   "title": "Dix bonnes nouvelles qui nous ont apporté de la joie en 2026",
-   "desc": "Au milieu de l'actualité souvent maussade, quelques nouvelles nous ont donné le sourire en 2026. Avancées médicales, espèces qui se portent mieux, le ciel qui offre de beaux spectacles… France 24 vous livre sa sélection, pour finir l'année sur une note positive !",
-   "url": "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
-   "at": "2026-12-27T08:37:50+00:00"
   }
  ]
 }

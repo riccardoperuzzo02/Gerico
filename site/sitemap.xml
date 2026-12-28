@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-<url><loc>https://gericonews.com/</loc><lastmod>2026-12-28T06:30:45+00:00</lastmod></url>
+<url><loc>https://gericonews.com/</loc><lastmod>2026-12-28T08:50:18+00:00</lastmod></url>
 <url><loc>https://gericonews.com/terminal</loc></url>
 <url><loc>https://gericonews.com/come-funziona</loc></url>
 <url><loc>https://gericonews.com/glossario</loc></url>
 <url><loc>https://gericonews.com/collabora</loc></url>
-<url><loc>https://gericonews.com/archivio</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
-<url><loc>https://gericonews.com/archivio-2026-12</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
+<url><loc>https://gericonews.com/archivio</loc><lastmod>2026-12-28T09:49:58+01:00</lastmod></url>
+<url><loc>https://gericonews.com/archivio-2026-12</loc><lastmod>2026-12-28T09:49:58+01:00</lastmod></url>
 <url><loc>https://gericonews.com/archivio-2026-11</loc><lastmod>2026-11-30T13:21:10+01:00</lastmod></url>
 <url><loc>https://gericonews.com/archivio-2026-10</loc><lastmod>2026-11-19T07:25:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/borse-ia</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/iran-usa</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/israele-governo</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/ucraina</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
+<url><loc>https://gericonews.com/tema/regno-unito</loc><lastmod>2026-12-28T09:49:58+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/chip</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/stati-uniti</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/cina</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
@@ -22,7 +23,6 @@
 <url><loc>https://gericonews.com/tema/libano</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/tassi</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/india</loc><lastmod>2026-12-28T07:23:51+01:00</lastmod></url>
-<url><loc>https://gericonews.com/tema/regno-unito</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/energia</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/francia</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/tema/cybersicurezza</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod></url>
@@ -98,6 +98,10 @@
 <url><loc>https://gericonews.com/pensiero/2026-12-26</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://gericonews.com/pensiero/2026-12-27</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://gericonews.com/pensiero/2026-12-28</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-21-de-afd-eichwede-gruppo-senza-afd</loc><lastmod>2026-12-21T09:50:05+01:00</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-21-us-senato-fine-sessione-ndaa-fisa</loc><lastmod>2026-12-21T09:49:09+01:00</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-21-fr-attentato-sventato-nihilismo-violento</loc><lastmod>2026-12-21T09:49:09+01:00</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-21-es-indulto-garcia-ortiz-consiglio-ministri</loc><lastmod>2026-12-21T09:49:09+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-21-it-italian-sea-group-sanlorenzo-sri-tribunale</loc><lastmod>2026-12-21T07:27:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-21-us-wall-street-chiusura-18-dicembre</loc><lastmod>2026-12-21T07:23:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-21-us-senato-export-chip-nvidia</loc><lastmod>2026-12-21T07:23:00+01:00</lastmod></url>
@@ -715,20 +719,21 @@
 <url><loc>https://gericonews.com/s/2026-12-27-it-mirafiori-330-interinali-urso-stellantis</loc><lastmod>2026-12-27T07:23:14+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T07:23:14+01:00</news:publication_date><news:title>Mirafiori, Stellantis non rinnova 330 contratti di interinali</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-25-it-femminicidio-brugnato-citta-sant-angelo</loc><lastmod>2026-12-25T07:23:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-27-it-gioia-tauro-comune-sciolto-mafia</loc><lastmod>2026-12-27T07:23:14+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T07:23:14+01:00</news:publication_date><news:title>Gioia Tauro, sciolto il comune per infiltrazioni mafiose</news:title></news:news></url>
-<url><loc>https://gericonews.com/s/2026-12-26-us-tempesta-blackout-alluvioni-nordest</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>Stati Uniti: la tempesta lascia 80.000 senza luce e allagamenti</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-27-us-noreaster-costa-est-domenica-lunedi</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T09:51:00+01:00</news:publication_date><news:title>Stati Uniti: nor&#x27;easter sulla costa Est tra domenica e lunedì</news:title></news:news></url>
-<url><loc>https://gericonews.com/s/2026-12-26-gb-cancro-attese-obiettivo-62-giorni-mancato</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>Regno Unito: cure del cancro in ritardo, obiettivo mancato</news:title></news:news></url>
+<url><loc>https://gericonews.com/s/2026-12-28-gb-tabacco-nati-2009-divieto-1-gennaio</loc><lastmod>2026-12-28T09:49:58+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-28T09:49:58+01:00</news:publication_date><news:title>Regno Unito: da gennaio tabacco vietato ai nati dal 2009</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-27-gb-bollette-energia-tetto-prezzi-26-gennaio</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T09:51:00+01:00</news:publication_date><news:title>Regno Unito: da gennaio le bollette dell&#x27;energia salgono del 26%</news:title></news:news></url>
-<url><loc>https://gericonews.com/s/2026-12-26-fr-cancro-pancreas-accordo-cura-gennaio</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>Francia: accordo sulla cura per il cancro al pancreas</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-27-fr-suez-attacco-informatico-siti-acqua</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T09:51:00+01:00</news:publication_date><news:title>Francia: attacco informatico a Suez, siti dell&#x27;acqua offline</news:title></news:news></url>
-<url><loc>https://gericonews.com/s/2026-12-26-de-krankengeld-casse-telefonate-2027</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>Germania: dal 2027 le casse possono chiamare chi è in malattia</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-27-de-merz-no-gruppo-lavoro-divieto-afd</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T09:51:00+01:00</news:publication_date><news:title>Germania: Merz esclude il gruppo di lavoro sul divieto dell&#x27;AfD</news:title></news:news></url>
-<url><loc>https://gericonews.com/s/2026-12-26-es-barres-archiviata-causa-barrabes-begona-gomez</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>Spagna: archiviata l&#x27;accusa contro l&#x27;imprenditore Barrabés</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-27-es-re-consultazioni-feijoo-vox-28-29-dicembre</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T09:51:00+01:00</news:publication_date><news:title>Spagna: il re consulta i partiti il 28 e 29 dicembre</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-27-lb-hezbollah-capo-militare-ucciso-raid-beirut</loc><lastmod>2026-12-27T07:23:14+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T07:23:14+01:00</news:publication_date><news:title>Hezbollah conferma la morte del suo capo militare dopo un raid</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-27-rs-serbia-voto-presidente-esplosione-fabbrica</loc><lastmod>2026-12-27T07:23:14+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-27T07:23:14+01:00</news:publication_date><news:title>Serbia, si vota per il presidente dopo l&#x27;esplosione in fabbrica</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-26-bd-hasina-ritorno-lunedi-proteste</loc><lastmod>2026-12-26T13:20:30+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>it</news:language></news:publication><news:publication_date>2026-12-26T13:20:30+01:00</news:publication_date><news:title>Bangladesh, Hasina annuncia il ritorno lunedì: proteste e blocchi</news:title></news:news></url>
 <url><loc>https://gericonews.com/s/2026-12-26-ua-kiev-missili-dopo-fine-tregua-acqua</loc><lastmod>2026-12-26T13:19:37+01:00</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-26-de-krankengeld-casse-telefonate-2027</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-26-es-barres-archiviata-causa-barrabes-begona-gomez</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-26-fr-cancro-pancreas-accordo-cura-gennaio</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-26-gb-cancro-attese-obiettivo-62-giorni-mancato</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
+<url><loc>https://gericonews.com/s/2026-12-26-us-tempesta-blackout-alluvioni-nordest</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-25-ua-tregua-natale-violazioni-monitoraggio-usa</loc><lastmod>2026-12-25T13:19:52+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-25-de-sassonia-anhalt-ministro-giustizia-capo-ufficio-condannato</loc><lastmod>2026-12-25T09:51:38+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-25-de-sassonia-anhalt-stop-ritiro-porto-armi-afd</loc><lastmod>2026-12-25T09:51:38+01:00</lastmod></url>
@@ -779,10 +784,6 @@
 <url><loc>https://gericonews.com/s/2026-12-21-lb-porto-beirut-arresti-ex-capo-esercito</loc><lastmod>2026-12-21T13:22:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-21-ps-gaza-raid-centro-unrwa-morti</loc><lastmod>2026-12-21T13:22:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/s/2026-12-21-ua-ponte-crimea-traffico-fermo</loc><lastmod>2026-12-21T13:22:00+01:00</lastmod></url>
-<url><loc>https://gericonews.com/s/2026-12-21-de-afd-eichwede-gruppo-senza-afd</loc><lastmod>2026-12-21T09:50:05+01:00</lastmod></url>
-<url><loc>https://gericonews.com/s/2026-12-21-es-indulto-garcia-ortiz-consiglio-ministri</loc><lastmod>2026-12-21T09:49:09+01:00</lastmod></url>
-<url><loc>https://gericonews.com/s/2026-12-21-fr-attentato-sventato-nihilismo-violento</loc><lastmod>2026-12-21T09:49:09+01:00</lastmod></url>
-<url><loc>https://gericonews.com/s/2026-12-21-us-senato-fine-sessione-ndaa-fisa</loc><lastmod>2026-12-21T09:49:09+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-02-ir-usa-blocco-trump-nessun-accordo</loc><lastmod>2026-12-02T13:22:37+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-02-ps-cisgiordania-avamposti-demoliti</loc><lastmod>2026-12-02T13:22:37+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-02-ua-kharkiv-stazione-autobus</loc><lastmod>2026-12-02T13:22:37+01:00</lastmod></url>
@@ -1171,16 +1172,16 @@
 <url><loc>https://gericonews.com/en/s/2026-12-25-us-cuba-trump-cambio-regime-avana-difesa</loc><lastmod>2026-12-25T07:23:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-25-us-laredo-crollo-magazzino-tre-morti</loc><lastmod>2026-12-25T09:51:38+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-26-bd-hasina-ritorno-lunedi-proteste</loc><lastmod>2026-12-26T13:20:30+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-26T13:20:30+01:00</news:publication_date><news:title>Bangladesh, Hasina announces return on Monday: protests and blockades</news:title></news:news></url>
-<url><loc>https://gericonews.com/en/s/2026-12-26-de-krankengeld-casse-telefonate-2027</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>Germany: from 2027 health funds can call those on sick leave</news:title></news:news></url>
-<url><loc>https://gericonews.com/en/s/2026-12-26-es-barres-archiviata-causa-barrabes-begona-gomez</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>Spain: charge against businessman Barrabés dropped</news:title></news:news></url>
+<url><loc>https://gericonews.com/en/s/2026-12-26-de-krankengeld-casse-telefonate-2027</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
+<url><loc>https://gericonews.com/en/s/2026-12-26-es-barres-archiviata-causa-barrabes-begona-gomez</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-26-fi-missile-crociera-russo-abbattuto-stubb</loc><lastmod>2026-12-26T07:22:30+01:00</lastmod></url>
-<url><loc>https://gericonews.com/en/s/2026-12-26-fr-cancro-pancreas-accordo-cura-gennaio</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>France: agreement on treatment for pancreatic cancer</news:title></news:news></url>
-<url><loc>https://gericonews.com/en/s/2026-12-26-gb-cancro-attese-obiettivo-62-giorni-mancato</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>United Kingdom: delayed cancer care, target missed</news:title></news:news></url>
+<url><loc>https://gericonews.com/en/s/2026-12-26-fr-cancro-pancreas-accordo-cura-gennaio</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
+<url><loc>https://gericonews.com/en/s/2026-12-26-gb-cancro-attese-obiettivo-62-giorni-mancato</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-26-it-manovra-stipendio-conto-cointestato-revisione</loc><lastmod>2026-12-26T07:24:00+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-26-it-nexi-attacco-informatico-dati-carte</loc><lastmod>2026-12-26T07:22:30+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-26-ua-kiev-missili-dopo-fine-tregua-acqua</loc><lastmod>2026-12-26T13:19:37+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-26-us-cuba-nave-guerra-avvistata-costa</loc><lastmod>2026-12-26T07:22:30+01:00</lastmod></url>
-<url><loc>https://gericonews.com/en/s/2026-12-26-us-tempesta-blackout-alluvioni-nordest</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-26T09:49:28+01:00</news:publication_date><news:title>United States: storm leaves 80,000 without power and flooding</news:title></news:news></url>
+<url><loc>https://gericonews.com/en/s/2026-12-26-us-tempesta-blackout-alluvioni-nordest</loc><lastmod>2026-12-26T09:49:28+01:00</lastmod></url>
 <url><loc>https://gericonews.com/en/s/2026-12-27-de-merz-no-gruppo-lavoro-divieto-afd</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-27T09:51:00+01:00</news:publication_date><news:title>Germany: Merz rules out working group on AfD ban</news:title></news:news></url>
 <url><loc>https://gericonews.com/en/s/2026-12-27-es-re-consultazioni-feijoo-vox-28-29-dicembre</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-27T09:51:00+01:00</news:publication_date><news:title>Spain: the King consults the parties on 28 and 29 December</news:title></news:news></url>
 <url><loc>https://gericonews.com/en/s/2026-12-27-fr-suez-attacco-informatico-siti-acqua</loc><lastmod>2026-12-27T09:51:00+01:00</lastmod><news:news><news:publication><news:name>GERICO</news:name><news:language>en</news:language></news:publication><news:publication_date>2026-12-27T09:51:00+01:00</news:publication_date><news:title>France: cyberattack on Suez, water websites offline</news:title></news:news></url>

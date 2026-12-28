@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-28-gb-tabacco-nati-2009-divieto-1-gennaio",
+  "title": "Regno Unito: da gennaio tabacco vietato ai nati dal 2009",
+  "figure": {"value": "1° gennaio 2027", "label": "da quando i negozi non possono vendere tabacco ai nati dal 2009"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5074, "lon": -0.1278},
+  "rank": 201,
+  "summary": "Dal 1° gennaio i negozi britannici non potranno vendere sigarette e altro tabacco a chi è nato dal 2009 in poi, nemmeno da maggiorenne. Non si applica a vape e prodotti con nicotina.",
+  "article": "Dal 1° gennaio 2027 in tutto il Regno Unito è reato vendere tabacco a chiunque sia nato dal 1° gennaio 2009 in poi. Il divieto vale anche dopo i 18 anni ed è previsto dal Tobacco and Vapes Act, la legge sul tabacco e sulle sigarette elettroniche che ha avuto il via libera reale il 29 aprile 2026.\n\nLa misura riguarda un'intera generazione: chi è nato prima del 2009 potrà continuare a comprare, mentre gli altri non potranno mai farlo legalmente. Il servizio sanitario britannico elenca sigarette, tabacco da rollare, sigari, tabacco da pipa, shisha, snus, tabacco riscaldato e cartine. Per un maggiorenne è reato anche comprare questi prodotti per conto di una persona nata dal 2009.\n\nI controlli spettano agli ispettori dei Trading Standards, gli uffici dei consigli locali che vigilano sul commercio. Possono dare multe immediate o avviare un'azione penale contro i negozianti. Il negozio può chiedere un documento a chi compra. Le fonti ufficiali consultate non indicano l'importo delle multe.\n\nLe sigarette elettroniche restano fuori dal divieto di vendita generazionale. Dal 29 ottobre 2026 è già vietato venderle ai minori di 18 anni e distribuirle gratis. Dal 1° giugno 2027 scatterà il divieto di pubblicità e sponsorizzazione di vape e prodotti con nicotina.\n\nSecondo il governo il fumo causa circa 80.000 morti l'anno nel Regno Unito, dove i fumatori sono 5,3 milioni. Michelle Mitchell, direttrice di Cancer Research UK, dice che la legge porterà meno diagnosi di cancro. In Francia l'associazione Contre-Feu chiede alle autorità di adottare la stessa regola.",
+  "facts": [
+    {"text": "Dal 1° gennaio 2027 è vietato vendere tabacco a chi è nato dal 1° gennaio 2009 in poi, anche da maggiorenne.", "who": ["Governo britannico", "servizio sanitario britannico"]},
+    {"text": "È reato anche per un maggiorenne comprare tabacco per conto di una persona nata dal 2009.", "who": ["Servizio sanitario britannico"]},
+    {"text": "I Trading Standards dei consigli locali possono dare multe immediate o avviare azioni penali contro i negozianti.", "who": ["Servizio sanitario britannico"]},
+    {"text": "Vape e prodotti con nicotina non rientrano nel divieto; la pubblicità di vape e nicotina sarà vietata dal 1° giugno 2027.", "who": ["Servizio sanitario britannico"]},
+    {"text": "Il fumo causa circa 80.000 morti l'anno nel Regno Unito, che conta 5,3 milioni di fumatori.", "who": ["Dipartimento della Salute britannico"]}
+  ],
+  "view": "Il divieto cresce con il tempo: nel 2027 colpisce chi ha 18 anni, poi una fascia sempre più ampia. Per questo gli effetti sui fumatori si vedranno solo tra anni, mentre il lavoro dei Trading Standards comincia subito.",
+  "open": [
+    "Quanto valgono le multe per i negozianti che vendono ai nati dal 2009?",
+    "Quando il governo estenderà le aree senza fumo, oggetto di una consultazione aperta a febbraio?"
+  ],
+  "sources": [
+    {"name": "Governo britannico (DHSC)", "kind": "istituzione", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law", "angle": "Comunicato sulla legge: divieto per i nati dal 2009, numeri sul fumo, dichiarazioni.", "at": "2026-04-29T12:00:00+01:00"},
+    {"name": "NHS", "kind": "istituzione", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.nhs.uk/better-health/quit-smoking/tobacco-vapes-act/", "angle": "Cosa cambia dal 1° gennaio 2027: prodotti, controlli, calendario delle altre misure."},
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/sante/drogue-addictions/lutte-contre-le-tabagisme/la-france-doit-prendre-exemple-sur-le-royaume-uni-pour-creer-une-generation-sans-tabac-plaide-l-association-contre-feu_8346707.html", "angle": "Conferma la data del 1° gennaio e racconta la richiesta dell'associazione francese Contre-Feu.", "at": "2026-12-28T07:08:16+00:00"}
+  ],
+  "firstSeen": "2026-12-28T09:49:58+01:00",
+  "updated": "2026-12-28T09:49:58+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-28T09:49:58+01:00", "text": "Prima notizia: dal 1° gennaio vietato vendere tabacco ai nati dal 2009."}
+  ],
+  "tags": ["Regno Unito", "Sanità", "Tabacco"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

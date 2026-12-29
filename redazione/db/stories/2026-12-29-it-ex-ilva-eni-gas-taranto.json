@@ -1,0 +1,52 @@
+{
+ "title": "Ex Ilva di Taranto, Eni fornirà il gas al posto di Snam",
+ "figure": {"value": "fine gennaio", "label": "la scadenza del contratto secondo Eni"},
+ "section": "economia",
+ "rank": 11,
+ "status": "live",
+ "summary": "Acciaierie d'Italia ha firmato con Eni un contratto di fornitura annuale. Eni dice che scade a fine gennaio e si rinnova mese per mese.",
+ "article": "Acciaierie d'Italia, la società che gestisce l'ex Ilva di Taranto, ha firmato un contratto con Eni per la fornitura del gas. Il gas serve a tenere in funzione i forni della sola parte dello stabilimento ancora attiva, dopo la chiusura dell'area a caldo, dove le materie prime diventavano acciaio.\n\nSulla durata ci sono due versioni. Secondo le prime notizie del 27 dicembre, il contratto dura un anno e la società paga Eni ogni mese. Eni ha confermato l'accordo ma ha detto che scade a fine gennaio e può essere rinnovato mese per mese. Non sono noti i volumi né il prezzo.\n\nIl contratto è stato chiuso poco prima di Natale ed è necessario perché è venuto meno il fornitore precedente. All'inizio di dicembre il Consiglio di Stato ha respinto il ricorso di Acciaierie d'Italia contro le delibere dell'Arera, l'autorità dell'energia, che aveva consentito a Snam Rete Gas di chiudere il servizio di fornitura di emergenza garantito allo stabilimento dal 2022. Senza un nuovo fornitore, i forni di riscaldamento del treno nastri 2 sarebbero rimasti senza gas.\n\nLe posizioni dei sindacati e del governo non compaiono nelle fonti lette.",
+ "facts": [
+  {"text": "Acciaierie d'Italia ha firmato un contratto di fornitura del gas con Eni per l'ex Ilva di Taranto.", "who": ["Eni", "Acciaierie d'Italia"]},
+  {"text": "Eni dice che il contratto scade a fine gennaio ed è rinnovabile mese per mese; le prime notizie parlavano di un anno.", "who": ["Eni"]},
+  {"text": "All'inizio di dicembre il Consiglio di Stato ha respinto il ricorso contro le delibere Arera che consentivano a Snam di chiudere il servizio di emergenza.", "who": ["Consiglio di Stato", "Arera"]}
+ ],
+ "view": "La durata è la parte debole dell'accordo: un contratto rinnovabile mese per mese lascia lo stabilimento dipendente da una decisione mensile di Eni. Il passaggio da Snam a Eni risolve solo la fornitura di gas, non la questione della proprietà e della ripartenza dell'area a caldo.",
+ "open": [
+  "Il contratto dura un anno, come scrivevano le prime notizie, o scade a fine gennaio, come dice Eni?",
+  "Quanto gas è previsto e a che prezzo?",
+  "Che cosa pensano sindacati e governo dell'accordo?"
+ ],
+ "sources": [
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/28/ex-ilva-contrattoi-gas-eni-acciaierie-italia/",
+   "angle": "La versione di Eni sulla scadenza, la sentenza del Consiglio di Stato e il ruolo dell'Arera.",
+   "date": "2026-12-28"
+  },
+  {
+   "name": "Il Sole 24 Ore (Radiocor)",
+   "kind": "quotidiano",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://en.ilsole24ore.com/radiocor/nRC_27.12.2026_14.24_26610266",
+   "angle": "Il contratto annuale, i pagamenti mensili e i forni del treno nastri 2.",
+   "at": "2026-12-27T14:24:00+01:00"
+  }
+ ],
+ "firstSeen": "2026-12-29T07:23:00+01:00",
+ "updated": "2026-12-29T07:23:00+01:00",
+ "change": "",
+ "tags": ["Ex Ilva", "Energia", "Acciaio"],
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "Taranto", "lat": 40.47, "lon": 17.24},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-29T07:23:00+01:00", "text": "Prima notizia: Eni fornirà il gas all'ex Ilva al posto di Snam."}
+ ]
+}

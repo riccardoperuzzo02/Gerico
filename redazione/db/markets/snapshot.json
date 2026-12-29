@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-28T18:46:42+01:00",
- "label": "Chiusura delle Borse europee",
- "summary": "Le Borse europee chiudono in rialzo a ranghi ridotti, con Londra ferma per festività: Milano +0,4% a 51.396 punti, Francoforte +0,57%, Parigi +0,23%. L'attacco Usa a Cuba non pesa sui listini; lo spread Btp-Bund chiude stabile a 105,8 punti.",
+ "asOf": "2026-12-29T07:28:00+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
+ "summary": "Le Borse europee hanno chiuso ieri in rialzo a ranghi ridotti, con Londra ferma per festività: Milano +0,4% a 51.396 punti. A Wall Street la seduta era debole sui titoli tecnologici, senza una chiusura verificata. Stamattina Tokyo, Hong Kong e Shanghai salgono; il gas europeo sopra i 66 euro al megawattora.",
  "classes": [
   {
    "key": "indici",
@@ -13,7 +13,7 @@
      "value": "51.396",
      "note": "Milano, chiusura di lunedì 28 dicembre",
      "why": "Volumi ridotti con Londra chiusa; in testa Leonardo (+1,71%), male Campari (-1,77%) e Stellantis (-0,99%).",
-     "story": "2026-12-28-us-cuba-attacco-avana-f35-droni"
+     "story": ""
     },
     {
      "name": "Dax",
@@ -21,7 +21,7 @@
      "value": "26.454",
      "note": "Francoforte, chiusura di lunedì 28 dicembre",
      "why": "L'attacco Usa a Cuba non pesa sulle Borse europee.",
-     "story": ""
+     "story": "2026-12-29-cu-usa-rottura-relazioni-onu-rubio"
     },
     {
      "name": "Cac 40",
@@ -32,49 +32,50 @@
      "story": ""
     },
     {
-     "name": "Madrid (metà seduta)",
-     "chg": -0.2,
+     "name": "Amsterdam",
+     "chg": 0.6,
      "value": "n.d.",
-     "note": "Dato delle 12:28 di lunedì 28 dicembre, non è la chiusura",
+     "note": "Chiusura di lunedì 28 dicembre",
      "why": "",
      "story": ""
     },
     {
-     "name": "S&P 500",
-     "chg": 0.8,
-     "value": "n.d.",
-     "note": "New York, chiusura di mercoledì 23 dicembre",
-     "why": "Trainano i chip e la proroga della tregua commerciale Usa-Cina.",
-     "story": ""
-    },
-    {
-     "name": "S&P 500 (24 dicembre)",
-     "value": "7.417 punti",
-     "note": "Dato intraday delle 16:00 di giovedì 24 dicembre, seduta accorciata: non è la chiusura",
-     "why": "Dati sui consumi, inflazione in rallentamento e proroga della tregua Usa-Cina.",
-     "story": ""
+     "name": "Dow Jones",
+     "chg": -0.12,
+     "value": "50.481",
+     "note": "New York, dato di lunedì 28 dicembre delle 18:10 su una pagina Teleborsa: non è confermato come chiusura",
+     "why": "Cautela sui titoli tecnologici per le tensioni sui chip tra Usa e Cina.",
+     "story": "2026-12-28-us-cn-trump-non-firma-legge-chip"
     },
     {
      "name": "Nasdaq Composite",
-     "chg": 1.1,
+     "chg": -0.72,
+     "value": "27.802",
+     "note": "New York, dato di lunedì 28 dicembre delle 18:10 su una pagina Teleborsa: non è confermato come chiusura",
+     "why": "Vendite più marcate sui titoli tecnologici.",
+     "story": "2026-12-28-us-cn-trump-non-firma-legge-chip"
+    },
+    {
+     "name": "Borsa di Tokyo",
+     "chg": 1.03,
      "value": "n.d.",
-     "note": "New York, chiusura di mercoledì 23 dicembre",
-     "why": "Nvidia +4,4%, Broadcom +2,8%, Amd +2,5%.",
+     "note": "Dato delle 03:50 di martedì 29 dicembre, seduta in corso; apertura a +0,77%",
+     "why": "Recupero del settore tecnologico e yen debole.",
      "story": ""
     },
     {
-     "name": "Ftse 100",
-     "chg": 0.97,
+     "name": "Borsa di Hong Kong",
+     "chg": 0.84,
      "value": "n.d.",
-     "note": "Londra, chiusura di mercoledì 23 dicembre; oggi Borsa chiusa per festività",
+     "note": "Dato delle 06:20 di martedì 29 dicembre, seduta in corso",
      "why": "",
      "story": ""
     },
     {
-     "name": "Borsa di Tokyo",
-     "chg": -0.41,
+     "name": "Borsa di Shanghai",
+     "chg": 0.2,
      "value": "n.d.",
-     "note": "Apertura di lunedì 28 dicembre, non è la chiusura",
+     "note": "Dato delle 04:48 di martedì 29 dicembre, seduta in corso",
      "why": "",
      "story": ""
     }
@@ -86,35 +87,27 @@
    "label": "Azioni",
    "items": [
     {
-     "name": "Nvidia",
-     "chg": 4.4,
+     "name": "Leonardo",
+     "chg": 1.71,
      "value": "n.d.",
-     "note": "New York, chiusura di mercoledì 23 dicembre",
-     "why": "Rimbalzo dei chip dopo il calo di martedì sul voto del Congresso Usa.",
-     "story": "2026-12-28-us-cn-trump-non-firma-legge-chip"
+     "note": "Milano, chiusura di lunedì 28 dicembre",
+     "why": "In testa al Ftse Mib.",
+     "story": ""
     },
     {
-     "name": "Broadcom",
-     "chg": 2.8,
+     "name": "Campari",
+     "chg": -1.77,
      "value": "n.d.",
-     "note": "New York, chiusura di mercoledì 23 dicembre",
+     "note": "Milano, chiusura di lunedì 28 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Stellantis",
-     "chg": 3.94,
+     "chg": -0.99,
      "value": "n.d.",
-     "note": "Milano, dato delle 12:10 di mercoledì 23 dicembre",
-     "why": "Rimbalzo tecnico dopo il forte calo del mese precedente, secondo le sale operative.",
-     "story": ""
-    },
-    {
-     "name": "UniCredit",
-     "chg": 1.88,
-     "value": "n.d.",
-     "note": "Milano, dato delle 12:10 di mercoledì 23 dicembre",
-     "why": "Rialzo generale delle banche.",
+     "note": "Milano, chiusura di lunedì 28 dicembre",
+     "why": "",
      "story": ""
     }
    ],
@@ -139,7 +132,7 @@
      "story": ""
     }
    ],
-   "note": "Nessun dato verificato su rendimenti di Bund, Oat e Treasury in questo aggiornamento."
+   "note": "Nessun dato verificato sul Treasury a 10 anni in questo aggiornamento."
   },
   {
    "key": "valute",
@@ -151,7 +144,7 @@
      "value": "n.d.",
      "note": "Dato delle 12:28 di lunedì 28 dicembre",
      "why": "Il dollaro guadagna dopo l'attacco Usa a Cuba.",
-     "story": "2026-12-28-us-cuba-attacco-avana-f35-droni"
+     "story": "2026-12-29-cu-usa-rottura-relazioni-onu-rubio"
     }
    ],
    "note": ""
@@ -164,20 +157,20 @@
      "name": "Petrolio Wti",
      "chg": 0.33,
      "value": "81,20 $",
-     "note": "Dato delle 12:28 di lunedì 28 dicembre",
+     "note": "Dato delle 12:28 di lunedì 28 dicembre; nel pomeriggio faticava a restare sopra gli 80 dollari",
      "why": "Sale dopo l'attacco Usa a Cuba.",
-     "story": "2026-12-28-us-cuba-attacco-avana-f35-droni"
+     "story": "2026-12-29-cu-usa-rottura-relazioni-onu-rubio"
     },
     {
      "name": "Gas Ttf",
-     "chg": 2.37,
-     "value": "65,35 €/MWh",
-     "note": "Dato delle 12:28 di lunedì 28 dicembre",
-     "why": "Rialzo dopo l'attacco Usa a Cuba.",
-     "story": "2026-12-28-us-cuba-attacco-avana-f35-droni"
+     "chg": 4,
+     "value": "66 €/MWh",
+     "note": "Amsterdam, lunedì 28 dicembre, rialzo di oltre il 4% e prezzo sopra i 66 euro",
+     "why": "Timori per le petroliere di gas naturale liquefatto americano nello Stretto della Florida, vicino a Cuba, secondo gli analisti.",
+     "story": "2026-12-29-cu-usa-rottura-relazioni-onu-rubio"
     }
    ],
-   "note": "Oro in calo secondo i cronisti di mercato, senza prezzo verificato."
+   "note": "Nessun prezzo verificato per Brent e oro."
   },
   {
    "key": "cripto",
@@ -188,18 +181,6 @@
  ],
  "sources": [
   {
-   "name": "Teleborsa, Wall Street positiva in una seduta più breve (24 dicembre)",
-   "url": "https://www.teleborsa.it/News/2026/12/24/wall-street-positiva-in-una-seduta-piu-breve-87.html"
-  },
-  {
-   "name": "Teleborsa, Chiusura in denaro per Milano e il resto dell'Europa (23 dicembre)",
-   "url": "https://teleborsa.ansa.it/notiziario/finanza/chiusura-in-denaro-per-milano-e-il-resto-delleuropa/"
-  },
-  {
-   "name": "ANSA, Borsa: Tokyo, apertura in calo (28 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-tokyo-apertura-in-calo-041_7a85dead-a7b2-4cf9-82e4-aede317ecfdc.html"
-  },
-  {
    "name": "ANSA, Borsa: Cuba non pesa sull'Europa, i listini chiudono in positivo (28 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-cuba-non-pesa-sulleuropa-i-listini-chiudono-in-positivo_595825f8-6098-4f02-8ac5-9acb5f5e98a0.html"
   },
@@ -208,12 +189,20 @@
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-chiude-a-040-con-leonardo-in-testa_84ff878a-1004-4493-be7c-759dfb1dfbdb.html"
   },
   {
+   "name": "ANSA, L'attacco a Cuba non spaventa i mercati, sale il gas (28 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-usa-a-cuba-spinge-il-greggio-e-soprattutto-il-gas_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html"
+  },
+  {
    "name": "ANSA, Lo spread tra Btp e Bund chiude stabile a 105,8 punti base (28 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_efac50a6-0fe8-478a-801a-885819d58750.html"
   },
   {
-   "name": "Teleborsa, agenda e notizie del 28 dicembre",
-   "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/agenda-del-28-dicembre-2026-1_2026-12-28_TLB-BIT.html"
+   "name": "Teleborsa, Wall Street sottotono tra chip e timori geopolitici (28 dicembre)",
+   "url": "https://www.teleborsa.it/News/2026/12/28/wall-street-sottotono-tra-chip-e-timori-geopolitici-105.html"
+  },
+  {
+   "name": "ANSA, Borsa: Tokyo, apertura in rialzo (29 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_74ebd2d0-bf63-457b-b638-f0c49bf8b424.html"
   }
  ]
 }

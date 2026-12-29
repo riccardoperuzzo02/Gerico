@@ -1,25 +1,11 @@
 {
- "asOf": "2026-12-28T18:46:42+01:00",
- "label": "Chiusura delle Borse europee",
+ "asOf": "2026-12-29T07:28:00+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
  "indices": [
-  {
-   "code": "ITA",
-   "name": "Ftse Mib",
-   "chg": 0.4,
-   "time": "chiusura"
-  },
-  {
-   "code": "DEU",
-   "name": "Dax",
-   "chg": 0.57,
-   "time": "chiusura"
-  },
-  {
-   "code": "FRA",
-   "name": "Cac 40",
-   "chg": 0.23,
-   "time": "chiusura"
-  }
+  {"code": "ITA", "name": "Ftse Mib", "chg": 0.4, "time": "chiusura"},
+  {"code": "DEU", "name": "Dax", "chg": 0.57, "time": "chiusura"},
+  {"code": "FRA", "name": "Cac 40", "chg": 0.23, "time": "chiusura"},
+  {"code": "NLD", "name": "AEX", "chg": 0.6, "time": "chiusura"}
  ],
  "sources": [
   {
@@ -27,8 +13,8 @@
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-cuba-non-pesa-sulleuropa-i-listini-chiudono-in-positivo_595825f8-6098-4f02-8ac5-9acb5f5e98a0.html"
   },
   {
-   "name": "ANSA, Borsa: Milano chiude a +0,40% con Leonardo in testa (28 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-milano-chiude-a-040-con-leonardo-in-testa_84ff878a-1004-4493-be7c-759dfb1dfbdb.html"
+   "name": "ANSA, L'attacco a Cuba non spaventa i mercati, sale il gas (28 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/lattacco-usa-a-cuba-spinge-il-greggio-e-soprattutto-il-gas_73b0bfa8-aeaf-47b4-b0ba-db847fb41c92.html"
   }
  ]
 }

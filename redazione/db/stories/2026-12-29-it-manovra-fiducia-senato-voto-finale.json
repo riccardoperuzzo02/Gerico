@@ -1,0 +1,54 @@
+{
+ "title": "Manovra, fiducia al Senato: il voto finale il 29 dicembre",
+ "figure": {"value": "26 mld", "label": "il valore della legge di bilancio per il 2027"},
+ "section": "italia",
+ "rank": 3,
+ "status": "live",
+ "summary": "Il governo ha posto la fiducia sulla legge di bilancio, che il Senato approva oggi senza modifiche. La Camera l'aveva approvata con 210 sì.",
+ "article": "Il Senato vota oggi la legge di bilancio per il 2027, dopo che lunedì sera il governo ha posto la questione di fiducia. Le dichiarazioni di voto cominciano alle 11, trasmesse in diretta televisiva; la prima chiama dei senatori per la fiducia è attesa verso le 12:30, poi segue il voto finale. Il testo non cambia rispetto a quello della Camera.\n\nÈ l'ultimo passaggio parlamentare. La Camera ha approvato la manovra il 22 dicembre con 210 sì e 139 no, dopo 416 modifiche. Se il Senato cambiasse una sola riga, la Camera dovrebbe riunirsi di nuovo intorno al 31 dicembre per evitare l'esercizio provvisorio. Mercoledì 30 dicembre è tenuto di riserva.\n\nLa manovra vale circa 26 miliardi di euro. Per il solo 2027 la seconda aliquota Irpef, al 33%, sale da 50.000 a 55.000 euro di reddito imponibile, e chi supera i 55.000 euro ha una riduzione di imposta di 500 euro l'anno: ne beneficiano circa 3,25 milioni di contribuenti. Chi ha il primo contratto stabile nel privato nel 2026 o nel 2027, prima dei 30 anni, paga le imposte sul 70% del reddito da lavoro fino a 40.000 euro, solo per il 2027.\n\nSul fronte previdenziale la quota 64 richiede 64 anni di età e 39 anni di contributi per gli uomini (38 per le donne) entro la fine del 2026, con domanda entro aprile; costa 2,3 miliardi in tre anni e comporta il calcolo contributivo pieno. Ai pensionati con più di 75 anni e pensione fino a 28.000 euro spetta un bonus una tantum di 300 euro. Dei 600 milioni in più promessi alla sanità, 510 arrivano nel 2027 e nel 2028 e 260 dal 2029.\n\nLe banche hanno evitato l'aumento di tre punti dell'Ires: devono rinviare la deduzione di una parte dei costi amministrativi e degli ammortamenti oltre 730.000 euro, e la recuperano in sette anni. Le concessioni idroelettriche dovranno vendere dal 15% al 25% dell'energia a prezzi regolati; secondo quanto risulta, sei regioni del Nord e le province di Trento e Bolzano preparano un ricorso alla Corte costituzionale.\n\nSulle misure a termine le posizioni sono diverse. L'Ufficio parlamentare di bilancio ha contato 8,8 miliardi di misure temporanee già nella bozza originale. La segretaria del Pd, Elly Schlein, accusa il governo di aver messo circa 10 miliardi di misure una tantum in un anno elettorale. Il ministro dell'Economia, Giancarlo Giorgetti, dice che limitare la durata degli sgravi aiuta a far quadrare i conti.",
+ "facts": [
+  {"text": "Il governo ha posto la fiducia sulla legge di bilancio in Senato lunedì 28 dicembre; il voto finale è oggi dopo la prima chiama delle 12:30.", "who": ["Governo", "Senato"]},
+  {"text": "La Camera ha approvato la manovra il 22 dicembre con 210 sì e 139 no.", "who": ["Camera dei deputati"]},
+  {"text": "La manovra vale circa 26 miliardi di euro; per il 2027 la seconda aliquota Irpef sale a 55.000 euro di reddito.", "who": ["Governo"]},
+  {"text": "L'Ufficio parlamentare di bilancio ha contato 8,8 miliardi di misure temporanee già nel testo originale.", "who": ["Ufficio parlamentare di bilancio"]},
+  {"text": "Schlein accusa il governo di aver inserito circa 10 miliardi di misure una tantum; Giorgetti difende la durata limitata degli sgravi.", "who": ["Elly Schlein", "Giancarlo Giorgetti"]}
+ ],
+ "view": "Con la fiducia posta anche al Senato il Parlamento non ha avuto margini di modifica nella seconda lettura: il testo discusso in Aula è quello già chiuso alla Camera. Il tema delle misure a termine rimanda la scelta su cosa prorogare al governo che sarà in carica dopo le elezioni.",
+ "open": [
+  "Quanti sì avrà la fiducia al Senato, e con quale margine passerà il voto finale?",
+  "Le regioni del Nord presenteranno il ricorso alla Corte costituzionale sull'idroelettrico?",
+  "Chi finanzierà nel 2028 gli sgravi che scadono con il 2027?"
+ ],
+ "sources": [
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_0c92149a-ea86-49b2-a76f-99fdaefda610.html",
+   "angle": "La fiducia posta dal governo e il calendario del voto di oggi.",
+   "at": "2026-12-28T21:44:00+01:00"
+  },
+  {
+   "name": "Quotidiano Nazionale",
+   "kind": "quotidiano",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.quotidiano.net/economia/manovra-cosa-cambia-pensioni-irpef-giovani-ires-condoni-idroelettrico-44a69c98",
+   "angle": "Le misure principali con le cifre, i voti della Camera, le posizioni di Schlein e Giorgetti.",
+   "date": "2026-12-25"
+  }
+ ],
+ "firstSeen": "2026-12-29T07:23:00+01:00",
+ "updated": "2026-12-29T07:23:00+01:00",
+ "change": "",
+ "tags": ["Manovra", "Conti pubblici", "Senato"],
+ "themes": [],
+ "places": ["IT"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-29T07:23:00+01:00", "text": "Prima notizia: il governo pone la fiducia sulla manovra al Senato, voto finale oggi."}
+ ],
+ "prev": "2026-12-23-it-manovra-approvata-camera-210-si-senato"
+}

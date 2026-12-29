@@ -54,6 +54,18 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   elDiario.es e Infobae España. Leggi `paesiRun.esito` in `redazione/db/meta/status.json`: se una non si apre per tre giorni
   di fila, proponi a Riccardo di toglierla da `redazione/paesi.md` e cercarne un'altra.
 
+## 29 dicembre 2026 (controllo chiesto da Riccardo)
+
+**Ricerca.** Le apparizioni sono ancora quasi a zero dal 18 dicembre. Nessuna azione manuale; le pagine indicizzate sono stabili, crescono
+quelle «rilevate ma non indicizzate»: Google conosce le storie nuove e non le legge. Robots, canonici e sitemap a posto.
+
+**Cambiato.** I link a `/storia?id=` e `/?segui=` nelle pagine statiche hanno `rel="nofollow"`: erano due indirizzi in più per ogni storia.
+
+**Scartato.** Togliere da Google le storie delle edizioni dei paesi per mostrargli meno pagine: prima del calo quasi tutti i clic
+arrivavano proprio da quelle, perché in italiano e in inglese ne scrivono in pochi. Non riproporlo senza numeri nuovi che dicano il contrario.
+
+**Da misurare.** Se le «rilevate ma non indicizzate» scendono (le vede solo Riccardo in Search Console) e se le apparizioni risalgono.
+
 ## 23 dicembre 2026
 
 **Salute.** Dal 16 dicembre nessuna run fallita (una sola Traduzione annullata). Edizioni complete ogni giorno: 4 nei feriali, 3 nel

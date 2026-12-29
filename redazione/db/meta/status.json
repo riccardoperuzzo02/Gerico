@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: l'unico evento già passato è il voto del Senato sulla manovra (11:00), che non ha un dato numerico. Gli eventi di Forex Factory di oggi c'erano già tutti; i dati Usa sono dalle 15:00."
   },
   "lastPublish": {
-    "at": "2026-12-29T12:11:11+01:00",
-    "esito": "Giro agenda su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (248 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
+    "at": "2026-12-29T13:20:35+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (248 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
   },
-  "lastRun": "2026-12-29T07:29:00+01:00",
+  "lastRun": "2026-12-29T13:21:00+01:00",
   "marketsRun": {
     "at": "2026-12-28T18:46:42+01:00",
     "esito": "Aggiornate le chiusure di Ftse Mib (+0,4%), Dax (+0,57%), Cac 40 (+0,23%) e lo spread a 105,8; Londra chiusa per festività. Agenda: bilancia commerciale e scorte all'ingrosso Usa non ancora su Teleborsa, actual vuoti."
@@ -34,13 +34,13 @@
   },
   "quality": {
     "articlesDiscarded": 3,
-    "articlesRead": 38,
-    "at": "2026-12-29T07:29:00+01:00",
-    "factsChecked": 8,
-    "factsCorrected": 1,
-    "storiesArchived": 6,
-    "storiesNew": 7,
-    "storiesUpdated": 0
+    "articlesRead": 6,
+    "at": "2026-12-29T13:21:00+01:00",
+    "factsChecked": 2,
+    "factsCorrected": 0,
+    "storiesArchived": 0,
+    "storiesNew": 0,
+    "storiesUpdated": 2
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",

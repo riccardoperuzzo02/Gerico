@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-29-de-spd-kanzlerwahl-voto-segreto",
+  "title": "Germania: la Spd vuole abolire il voto segreto sul cancelliere",
+  "figure": {"value": "310", "label": "i voti di Merz al primo scrutinio del 2025, sei meno dei 316 necessari"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Berlino", "lat": 52.52, "lon": 13.405},
+  "rank": 401,
+  "summary": "Il gruppo Spd al Bundestag, il parlamento federale, vuole un voto aperto o per appello nominale per eleggere il cancelliere. Prepara una proposta, senza data.",
+  "article": "Il gruppo parlamentare della Spd vuole abolire il voto segreto per l'elezione del cancelliere tedesco al Bundestag, il parlamento federale. Lo ha detto Dirk Wiese, il segretario parlamentare del gruppo: in futuro l'elezione dovrebbe essere «aperta o nominale». Secondo Wiese i cittadini hanno il diritto di sapere come vota il loro deputato su una decisione di personale così importante.\n\nIl precedente è del maggio 2025. Friedrich Merz, il cancelliere, fu eletto solo al secondo scrutinio: al primo ottenne 310 voti su 621 espressi, sei in meno dei 316 necessari. La coalizione tra Cdu/Csu e Spd ha 328 seggi, quindi alcuni deputati della maggioranza non lo votarono, senza che si sapesse chi.\n\nLa Spd prepara una proposta formale, ma non ha indicato quando la presenterà. Secondo una delle fonti lette, la Legge fondamentale non impone il voto segreto: basterebbe modificare il regolamento interno del Bundestag. Non è chiaro quale maggioranza serva né se la Cdu/Csu, partner di governo, sia d'accordo.\n\nLa proposta arriva mentre la Spd si prepara a un cambio al vertice del partito: Matthias Miersch, il capogruppo, ha detto di voler restare alla guida del gruppo parlamentare per un secondo mandato.",
+  "facts": [
+    {"text": "La Spd vuole sostituire il voto segreto con un voto aperto o nominale nell'elezione del cancelliere.", "who": ["Dirk Wiese, Spd"]},
+    {"text": "Nel maggio 2025 Merz fu eletto solo al secondo scrutinio; al primo ebbe 310 voti, sei meno dei 316 necessari.", "who": ["Bundestag"]},
+    {"text": "La coalizione di governo ha 328 seggi.", "who": ["Bundestag"]},
+    {"text": "Per cambiare la regola basterebbe modificare il regolamento interno del Bundestag, non la Costituzione.", "who": ["Fonte non confermata da altre testate"]}
+  ],
+  "view": "Chi ha votato contro Merz nel 2025 non si è mai saputo, e con un voto nominale non ci sarebbe più il margine per sorprese del genere. Per la Spd la regola serve anche a chiedere trasparenza alla Cdu, e il partito di Merz dovrà dire se la sostiene.",
+  "open": [
+    "Quando la Spd presenterà la proposta?",
+    "La Cdu/Csu la sosterrà?",
+    "Quale maggioranza serve per cambiare il regolamento?"
+  ],
+  "sources": [
+    {"name": "t-online", "kind": "quotidiano online", "country": "Germania", "area": "Germania", "url": "https://www.t-online.de/nachrichten/deutschland/id_101595506/spd-fraktionsmanager-will-geheime-kanzlerwahl-abschaffen.html", "angle": "Le parole di Wiese, i numeri del voto del 2025 e la possibilità di cambiare solo il regolamento.", "at": "2026-12-29T06:00:00+00:00"},
+    {"name": "Tagesschau", "kind": "emittente", "country": "Germania", "area": "Germania", "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html", "angle": "La Spd prepara una proposta per cambiare le regole; il richiamo all'elezione di Merz.", "at": "2026-12-29T05:40:30+00:00"},
+    {"name": "Die Zeit", "kind": "quotidiano", "country": "Germania", "area": "Germania", "url": "https://www.zeit.de/politik/deutschland/2026-12/kanzlerwahl-bundestag-abstimmung-geheim-dirk-wiese-spd", "angle": "La direzione del gruppo Spd propone il voto nominale; Wiese: i cittadini devono sapere chi votano i deputati.", "at": "2026-12-28T23:55:05+00:00"}
+  ],
+  "firstSeen": "2026-12-29T09:50:04+01:00",
+  "updated": "2026-12-29T09:50:04+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-29T09:50:04+01:00", "text": "Prima notizia: la Spd propone di abolire il voto segreto sul cancelliere."}
+  ],
+  "tags": ["Germania", "Bundestag", "Spd"],
+  "themes": [],
+  "places": ["DE"],
+  "divergences": [],
+  "notCovered": []
+}

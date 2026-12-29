@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-29-us-tempesta-costa-est-morti-blackout",
+  "title": "Stati Uniti: tempesta sulla costa Est, almeno tre morti",
+  "figure": {"value": "1.100", "label": "i voli cancellati negli Stati Uniti per il maltempo"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "New York", "lat": 40.7128, "lon": -74.006},
+  "rank": 101,
+  "summary": "Alberi caduti hanno ucciso almeno tre persone tra New York e la Virginia. Centinaia di migliaia di utenze sono senza corrente e il maltempo continua martedì.",
+  "article": "Una forte tempesta ha colpito la costa orientale degli Stati Uniti tra lunedì 28 e martedì 29 dicembre e ha causato almeno tre morti. Una persona è morta a nord di New York quando un albero è caduto su un'auto, e il passeggero è in condizioni critiche. Altre due sono morte nella Virginia rurale, anche in questo caso per la caduta di un albero.\n\nIl vento ha abbattuto alberi e linee elettriche in più stati, dal New Jersey alla Pennsylvania, dalla Virginia al Massachusetts. Lunedì sera, secondo i dati sulle interruzioni di corrente, erano senza elettricità più di 240.000 utenze in Virginia, circa 84.000 in West Virginia e più di 150.000 in Massachusetts, con decine di migliaia ciascuno a New York, in New Jersey e in Pennsylvania. Nel Paese sono stati cancellati più di 1.100 voli, sia sulla costa Est sia su quella Ovest.\n\nI meteorologi prevedono da 5 a 10 centimetri di pioggia dal Mid-Atlantic fino al Maine, con il rischio di allagamenti lungo il corridoio della I-95, tra Washington e Boston. Sulle montagne Catskills e Adirondacks, nello stato di New York, la neve può superare i 30 centimetri.\n\nUna nuova perturbazione è attesa martedì nel nord della California. Sulle zone alte di Cascate e Sierra Nevada i meteorologi indicano da 30 a 60 centimetri di neve e piogge che dovrebbero proseguire fino al fine settimana.\n\nLa tempesta arriva su un terreno già saturo dopo le piogge di Natale. Il corridoio della I-95 è quello dove milioni di persone rientrano a casa dopo le feste.",
+  "facts": [
+    {"text": "Almeno tre persone sono morte per la caduta di alberi: una nello stato di New York e due nella Virginia rurale.", "who": ["Autorità locali citate dalle fonti"]},
+    {"text": "Lunedì sera erano senza corrente più di 240.000 utenze in Virginia e più di 150.000 in Massachusetts.", "who": ["Dati sulle interruzioni di corrente"]},
+    {"text": "Più di 1.100 voli cancellati negli Stati Uniti per il maltempo sulle due coste.", "who": ["Dati sui voli citati dalle fonti"]},
+    {"text": "Previste piogge da 5 a 10 centimetri dal Mid-Atlantic al Maine e neve oltre i 30 centimetri sulle montagne dello stato di New York.", "who": ["Meteorologi americani"]}
+  ],
+  "view": "Il bilancio dei morti arriva quasi tutto da alberi caduti su terreno zuppo, non dalla neve: dopo giorni di pioggia le radici tengono meno, e per questo anche un vento non estremo fa danni. La conta dei blackout dei prossimi giorni dirà quanto è fragile la rete elettrica in quelle zone.",
+  "open": [
+    "Quanti utenti resteranno senza corrente nei prossimi giorni?",
+    "Il passeggero ferito a nord di New York sopravvivrà?",
+    "Quanta pioggia cadrà davvero lungo la I-95?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/", "angle": "Morti, blackout per stato, previsioni di pioggia e neve sulle due coste.", "at": "2026-12-29T03:09:54+00:00"},
+    {"name": "NPR", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast", "angle": "Conferma almeno tre morti e alberi e linee elettriche abbattuti; la prossima tempesta martedì in California.", "at": "2026-12-29T06:16:19+00:00"}
+  ],
+  "prev": "2026-12-27-us-noreaster-costa-est-domenica-lunedi",
+  "firstSeen": "2026-12-29T09:50:04+01:00",
+  "updated": "2026-12-29T09:50:04+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-29T09:50:04+01:00", "text": "Prima notizia: la tempesta sulla costa Est ha causato almeno tre morti e blackout."}
+  ],
+  "tags": ["Stati Uniti", "Meteo", "Emergenze"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

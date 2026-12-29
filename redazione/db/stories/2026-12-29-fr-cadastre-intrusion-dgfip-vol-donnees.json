@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-29-fr-cadastre-intrusion-dgfip-vol-donnees",
+  "title": "Francia: intrusione nel sito del catasto, accesso bloccato",
+  "figure": {"value": "5 giorni", "label": "da quando il sito del catasto è chiuso, dal 24 dicembre"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.8566, "lon": 2.3522},
+  "rank": 301,
+  "summary": "Il fisco francese ha chiuso dal 24 dicembre il sito delle mappe catastali dopo un'intrusione. Il ministero dell'Economia parla di furto di dati, di cui non si sa ancora l'ampiezza.",
+  "article": "Il sito cadastre.gouv.fr, dove si consultano le mappe del catasto, è chiuso dal 24 dicembre dopo un'intrusione informatica. Lo ha detto lunedì 28 dicembre la Direzione generale delle finanze pubbliche (Dgfip), il fisco francese, che parla di un'intrusione «avviata da un attore malevolo» nella notte tra il 23 e il 24 dicembre.\n\nIl ministero dell'Economia, che ha sede a Bercy, definisce l'episodio un nuovo furto di dati. L'ampiezza delle informazioni sottratte e il numero di persone coinvolte sono ancora in corso di analisi. La Dgfip precisa che gli spazi personali e professionali del sito impots.gouv.fr non sono coinvolti, né i loro contenuti.\n\nI servizi informatici hanno individuato l'intrusione e hanno bloccato l'accesso al portale nel primo pomeriggio del 24 dicembre. La Dgfip dice di essere in contatto con l'Anssi, l'agenzia nazionale per la sicurezza dei sistemi informatici, e con le altre autorità competenti. Presenterà denuncia «molto presto» e informerà gli utenti come prevede la legge.\n\nLo stesso giorno il ministero dell'Interno ha sospeso in via precauzionale il pagamento online delle multe, per un sospetto attacco al sistema dell'agenzia che le gestisce. Il ministero dice che non sono coinvolti dati personali. Per il pagamento restano disponibili l'assegno per posta, il server vocale, le tabaccherie e i terminali della Française des Jeux. La Dgfip annuncia un «periodo di tolleranza» perché chi deve pagare non sia penalizzato, ma non ne indica la durata.\n\nLe fonti non dicono se i due episodi siano collegati.",
+  "facts": [
+    {"text": "Il sito del catasto è chiuso dal 24 dicembre dopo un'intrusione avvenuta nella notte tra il 23 e il 24.", "who": ["Dgfip, il fisco francese"]},
+    {"text": "Il ministero dell'Economia parla di un nuovo furto di dati; l'ampiezza è ancora in analisi.", "who": ["Ministero dell'Economia"]},
+    {"text": "I servizi personali e professionali di impots.gouv.fr non sono coinvolti.", "who": ["Dgfip"]},
+    {"text": "Il pagamento online delle multe è sospeso dal 24 dicembre per un sospetto attacco; il ministero dice che non ci sono dati personali coinvolti.", "who": ["Ministero dell'Interno"]}
+  ],
+  "view": "Le informazioni del catasto in sé sono consultabili da chiunque: la gravità dipende da cosa c'era dietro gli accessi al servizio, e il fisco non lo ha ancora detto. Il ministero parla di «nuovo» furto di dati, cioè lo inserisce in una serie, ma nelle fonti lette gli altri episodi non sono descritti.",
+  "open": [
+    "Quali dati sono stati sottratti e quante persone riguardano?",
+    "Chi è l'autore dell'intrusione?",
+    "Quando riaprirà il sito?",
+    "C'è un legame con la sospensione del pagamento online delle multe?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-des-donnees-cadastrales-victime-d-une-cyberattaque_8347592.html", "angle": "Comunicato della Dgfip: intrusione, blocco, contatti con l'Anssi, denuncia. Un altro articolo della stessa testata riporta la sospensione del pagamento delle multe.", "at": "2026-12-28T19:37:27+00:00"},
+    {"name": "Le Monde", "kind": "quotidiano", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html", "angle": "Il ministero parla di un nuovo furto di dati; ampiezza ancora in analisi.", "at": "2026-12-28T20:04:39+00:00"}
+  ],
+  "firstSeen": "2026-12-29T09:50:04+01:00",
+  "updated": "2026-12-29T09:50:04+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-29T09:50:04+01:00", "text": "Prima notizia: intrusione nel sito del catasto, accesso chiuso dal 24 dicembre."}
+  ],
+  "tags": ["Francia", "Cybersicurezza", "Fisco"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

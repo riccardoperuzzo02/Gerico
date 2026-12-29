@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-29-es-re-feijoo-candidato-investidura-vox",
+  "title": "Spagna: il re chiude le consultazioni, Feijóo verso l'investitura",
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "photo": {"wiki": "es", "title": "Palacio de las Cortes", "alt": ""},
+  "city": {"name": "Madrid", "lat": 40.4168, "lon": -3.7038},
+  "rank": 501,
+  "summary": "Dopo l'ultimo giro di incontri il re comunica martedì il candidato alla presidenza del governo, che sarà Alberto Núñez Feijóo. La data del voto non c'è e con Vox manca ancora l'accordo.",
+  "article": "Il re Felipe VI chiude martedì 29 dicembre le consultazioni con i partiti e nel pomeriggio comunica a Cayetana Álvarez de Toledo, la presidente del Congresso dei deputati, il nome del candidato alla presidenza del governo. Il nome previsto è quello di Alberto Núñez Feijóo, il leader del Partito popolare (Pp). Gli ultimi incontri sono con Francina Armengol per il Psoe, con Santiago Abascal per Vox e infine con Feijóo.\n\nLa data dell'investitura non è fissata: spetta ad Álvarez de Toledo convocare la seduta, e non è obbligata a farlo subito. Il Pp ha 133 deputati e Vox 52: insieme superano la maggioranza assoluta e Feijóo potrebbe essere eletto al primo voto. Un accordo di governo però non c'è. Feijóo ha avvertito che l'intesa non arriverà prima dei Re Magi, il 6 gennaio. Il Pp chiede che Vox entri nel consiglio dei ministri, mentre Abascal ha detto che Vox sosterrà Feijóo ma non può spiegare il tipo di governo, perché la trattativa è aperta.\n\nLunedì, nella prima giornata, ha annunciato il sostegno solo Upn, il partito regionale navarro. Pnv, Compromís e Frente Amplio hanno detto che voteranno contro. Coalición Canaria condiziona il voto alla politica migratoria. Erc, Junts, EH Bildu e Bng hanno rifiutato l'incontro con il re, come Adelante Andalucía.\n\nTutti i partiti minori criticano il piano di Pp e Vox, che controllano la Mesa del Congreso, l'ufficio di presidenza, di tagliare i fondi ai gruppi parlamentari. La quota fissa mensile passerebbe da 30.000 a 15.000 euro. Per Compromís i gruppi con meno di dieci deputati perderebbero il 40% dei fondi. La Mesa dovrebbe discuterne il 7 gennaio.",
+  "facts": [
+    {"text": "Il re comunica martedì pomeriggio il candidato alla presidenza del governo, che sarà Feijóo.", "who": ["Felipe VI", "Zarzuela"]},
+    {"text": "Pp e Vox hanno insieme 185 deputati, 133 più 52, e non hanno un accordo di governo.", "who": ["Congresso dei deputati"]},
+    {"text": "Feijóo dice che l'accordo con Vox non arriverà prima dell'Epifania.", "who": ["Alberto Núñez Feijóo"]},
+    {"text": "Il piano per dimezzare la quota fissa dei gruppi, da 30.000 a 15.000 euro, va alla Mesa il 7 gennaio.", "who": ["Pp", "Vox"]}
+  ],
+  "view": "Il Pp ha già i voti e non ha l'accordo: per questo la data dell'investitura è nelle mani di Álvarez de Toledo e non è un fatto istituzionale. Il taglio ai fondi dei gruppi serve a Pp e Vox a mostrare unità sulle regole del Congresso mentre trattano sul governo.",
+  "open": [
+    "Quando si terrà il voto di investitura?",
+    "Vox entrerà nel consiglio dei ministri?",
+    "La Mesa approverà il taglio ai fondi il 7 gennaio?"
+  ],
+  "sources": [
+    {"name": "elDiario.es", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.eldiario.es/politica/rey-cierra-ronda-consultas-feijoo-abascal-armengol-incognita-fecha-investidura_1_13762825.html", "angle": "Ultima giornata delle consultazioni, numeri dei deputati e posizioni dei partiti.", "at": "2026-12-29T06:00:00+00:00"},
+    {"name": "El País", "kind": "quotidiano", "country": "Spagna", "area": "Spagna", "url": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html", "angle": "Il previsto incarico a Feijóo e la data che Álvarez de Toledo può fissare con calma.", "at": "2026-12-29T04:30:01+00:00"},
+    {"name": "20minutos", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/las-fuerzas-minoritarias-dan-espalda-feijoo-su-investidura-mientras-cc-condiciona-su-voto-politica-migratoria_7078384_0.html", "angle": "Prima giornata: solo Upn sostiene Feijóo, Coalición Canaria condiziona il voto, critiche al taglio ai gruppi.", "at": "2026-12-28T17:42:41+00:00"}
+  ],
+  "prev": "2026-12-27-es-re-consultazioni-feijoo-vox-28-29-dicembre",
+  "firstSeen": "2026-12-29T09:50:04+01:00",
+  "updated": "2026-12-29T09:50:04+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-29T09:50:04+01:00", "text": "Prima notizia: il re chiude le consultazioni, Feijóo è il candidato previsto."}
+  ],
+  "tags": ["Spagna", "Governo", "Parlamento"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

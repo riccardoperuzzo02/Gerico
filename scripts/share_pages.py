@@ -136,7 +136,7 @@ PAGINA = """<!doctype html>
 {open}
 {parere}
 {temi}
-<p class="s-apri"><a class="conto-b primario" href="/storia?id={id}{apri_q}">{apri}</a><span>{apri_s}</span></p>
+<p class="s-apri"><a class="conto-b primario" rel="nofollow" href="/storia?id={id}{apri_q}">{apri}</a><span>{apri_s}</span></p>
 </article>
 {mail}
 {vicine}
@@ -774,7 +774,7 @@ def temi_pagine(indice):
 def segui(valore, nome):
     """«Segui» sulle pagine senza script: porta alla prima pagina, che segue il tema e propone l'account (una volta sola).
     Un tema caldo si segue con il suo id, un tema delle storie con il suo nome, come nella prima pagina"""
-    return f'<a class="segui-s" href="/?segui={quote(valore, safe="")}">Segui «{E(nome)}»</a>'
+    return f'<a class="segui-s" rel="nofollow" href="/?segui={quote(valore, safe="")}">Segui «{E(nome)}»</a>'
 
 
 def temi_storia(s, temi):
@@ -999,6 +999,8 @@ TESTI = {
 # nelle pagine scritte prima del 9 dicembre: i link che passano da un rimando di Cloudflare (/privacy.html → /privacy) e il
 # nome GERICO che il traduttore del browser cambiava in «Jericho»
 LINK_VECCHI = (('href="/come-funziona.html"', 'href="/come-funziona"'), ('href="/privacy.html"', 'href="/privacy"'), ('href="/storia.html?id=', 'href="/storia?id='),
+               # copie della storia e della prima pagina: i motori di ricerca non le devono seguire
+               ('primario" href="/storia?id=', 'primario" rel="nofollow" href="/storia?id='), ('segui-s" href=', 'segui-s" rel="nofollow" href='),
                ('<a class="brand" href=', '<a class="brand" translate="no" href='),
                ("<span>con la mappa, i temi", "<span>con i temi"), ("<span>with the map, the topics", "<span>with the topics"))
 

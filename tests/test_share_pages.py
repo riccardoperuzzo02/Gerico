@@ -268,6 +268,22 @@ def test_pagine_vecchie_prendono_i_link_nuovi(sito):
     assert 'href="/come-funziona"' in html and 'href="/privacy"' in html
 
 
+def test_i_motori_di_ricerca_non_seguono_le_copie_delle_storie(sito):
+    """/storia?id= (noindex) e /?segui= (la prima pagina) sono due indirizzi in più per ogni storia: a Google fanno perdere
+    tempo, e a dicembre 2026 lasciava 174 pagine in coda senza leggerle"""
+    vecchia = sito / "s" / "2026-11-01-vecchia.html"
+    vecchia.write_text('<html><head></head><body><p class="s-apri"><a class="conto-b primario" href="/storia.html?id=2026-11-01-vecchia">Apri</a></p>'
+                       '<a class="segui-s" href="/?segui=ucraina">Segui</a></body></html>', encoding="utf-8")
+    for _ in range(2):
+        share_pages.main(str(sito))
+    visti = 0
+    for f in sito.rglob("*.html"):
+        for a in re.findall(r'<a [^>]*href="/(?:storia\?id=|\?segui=)[^>]*>', leggi(f)):
+            visti += 1
+            assert a.count('rel="nofollow"') == 1, (f.name, a)
+    assert visti >= 5
+
+
 def test_pensiero_titolo_descrizione_e_link(tmp_path):
     import pensiero
     db, site = tmp_path / "db", tmp_path / "site"
@@ -387,9 +403,9 @@ def test_storie_e_temi_hanno_segui_che_porta_alla_prima_pagina(sito):
     # con il suo nome, come fa la prima pagina
     share_pages.main(str(sito))
     storia_ = leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
-    assert '<a class="segui-s" href="/?segui=ucraina">Segui «Ucraina»</a>' in storia_
+    assert '<a class="segui-s" rel="nofollow" href="/?segui=ucraina">Segui «Ucraina»</a>' in storia_
     tema = leggi(sito / "tema" / "ucraina.html")
-    assert '<a class="segui-s" href="/?segui=ucraina">Segui «Ucraina»</a>' in tema
+    assert '<a class="segui-s" rel="nofollow" href="/?segui=ucraina">Segui «Ucraina»</a>' in tema
 
 
 def test_le_pagine_vecchie_delle_storie_ricevono_segui():

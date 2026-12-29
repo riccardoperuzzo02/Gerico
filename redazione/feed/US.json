@@ -1,7 +1,98 @@
 {
  "code": "US",
- "asOf": "2026-12-29T19:17:42+00:00",
+ "asOf": "2026-12-29T21:17:38+00:00",
  "items": [
+  {
+   "source": "New York Times",
+   "title": "How the Rush to War in Iran Led to Deadly Consequences",
+   "desc": "U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.",
+   "url": "https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html",
+   "at": "2026-12-29T21:10:15+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "desc": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "at": "2026-12-29T21:08:46+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Why Trump Ordered Strikes on Cuba",
+   "desc": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.",
+   "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+   "at": "2026-12-29T21:08:17+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "‘Trump’s Not Dumb’ vs. ‘Small-Minded Leader’: Americans on the Cuba Strike",
+   "desc": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
+   "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+   "at": "2026-12-29T20:57:14+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Spacewalk to replace faulty pump on ISS successful",
+   "desc": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+   "at": "2026-12-29T20:40:14+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
+   "desc": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.",
+   "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
+   "at": "2026-12-29T20:28:26+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+   "desc": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
+   "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+   "at": "2026-12-29T20:23:58+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Olivia Kim Quinn Died in San Francisco From a Single Bullet in Her Chest",
+   "desc": "Olivia Kim Quinn was killed by an off-duty federal officer on Dec. 11 after an encounter at a four-way intersection led her to tail him through the city’s streets.",
+   "url": "https://www.nytimes.com/2026/12/29/us/san-francisco-road-rage-shooting-autopsy.html",
+   "at": "2026-12-29T20:18:18+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "J&J moves forward with $5.5 billion talc settlement",
+   "desc": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior settlement over claims that its talc products can cause cancer.",
+   "url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
+   "at": "2026-12-29T20:16:12+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+   "desc": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+   "at": "2026-12-29T20:01:21+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Inside a new defense startup as U.S. engages in its own arms race",
+   "desc": "At Mach Industries, employees are working nights and weekends to develop weapons that could fundamentally change how the U.S. wages war.",
+   "url": "https://www.cbsnews.com/news/new-defense-startup-us-weapons-stockpile-questions/",
+   "at": "2026-12-29T19:41:23+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "How high could the Federal Reserve push interest rates in 2027?",
+   "desc": "Some economists question whether higher interest rates can actually tame inflation, while others warn of harm to the job market.",
+   "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
+   "at": "2026-12-29T19:29:14+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+   "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+   "at": "2026-12-29T19:27:36+00:00"
+  },
   {
    "source": "CBS News",
    "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
@@ -15,13 +106,6 @@
    "desc": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
    "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
    "at": "2026-12-29T19:01:43+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "desc": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "at": "2026-12-29T18:51:49+00:00"
   },
   {
    "source": "CBS News",
@@ -59,20 +143,6 @@
    "at": "2026-12-29T17:36:55+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Why Trump Ordered Strikes on Cuba",
-   "desc": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.",
-   "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
-   "at": "2026-12-29T17:26:38+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
-   "desc": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
-   "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
-   "at": "2026-12-29T17:19:06+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
    "desc": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
@@ -94,18 +164,11 @@
    "at": "2026-12-29T16:40:19+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-   "desc": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-   "at": "2026-12-29T16:16:00+00:00"
-  },
-  {
    "source": "CBS News",
-   "title": "Hacker stole code from two of Google's Gemini AI models",
+   "title": "Hacker stole code from 2 of Google's Gemini AI models",
    "desc": "A hacker used a Google employee's credentials to breach a company platform used to test its latest AI tools, according to parent company Alphabet.",
    "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
-   "at": "2026-12-29T16:15:51+00:00"
+   "at": "2026-12-29T16:15:00+00:00"
   },
   {
    "source": "CBS News",
@@ -214,8 +277,8 @@
   },
   {
    "source": "NPR",
-   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-   "desc": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+   "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+   "desc": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
    "at": "2026-12-29T11:20:54+00:00"
   },
@@ -242,13 +305,6 @@
   },
   {
    "source": "New York Times",
-   "title": "How the Rush to War in Iran Led to Deadly Consequences",
-   "desc": "U.S. secrecy in the rush to war in Iran short-circuited normal preparations for a longer and wider conflict, endangering troops. Nicholas Kulish, our reporter covering warfare, explains.",
-   "url": "https://www.nytimes.com/video/us/100000011352938/how-the-rush-to-war-in-iran-led-to-deadly-consequences.html",
-   "at": "2026-12-29T10:01:30+00:00"
-  },
-  {
-   "source": "New York Times",
    "title": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
    "desc": "From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.",
    "url": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
@@ -256,16 +312,16 @@
   },
   {
    "source": "NPR",
-   "title": "In Memoriam 2026: The Musicians We Lost",
-   "desc": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
-   "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+   "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+   "desc": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
    "at": "2026-12-29T10:00:00+00:00"
   },
   {
    "source": "NPR",
-   "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-   "desc": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+   "title": "In Memoriam 2026: The Musicians We Lost",
+   "desc": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
+   "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
    "at": "2026-12-29T10:00:00+00:00"
   },
   {
@@ -281,20 +337,6 @@
    "desc": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
    "at": "2026-12-29T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "What the first Muslim U.S. senator will mean to these American Muslims",
-   "desc": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-   "at": "2026-12-29T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Morning news brief",
-   "desc": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-   "at": "2026-12-29T09:44:54+00:00"
   },
   {
    "source": "CNBC",
@@ -456,27 +498,6 @@
    "desc": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
    "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
    "at": "2026-12-28T22:02:35+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "The housing market is still struggling, but prices keep rising. Here's why",
-   "desc": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-   "at": "2026-12-28T19:56:55+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "U.S. Tried to Limit Civilian Risk in Cuba Attack, Pentagon Leader Says",
-   "desc": "Smaller bombs were used in the overnight attack, which was launched from outside Cuban airspace, the Joint Chiefs chairman said.",
-   "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-attack-civilian-casualties.html",
-   "at": "2026-12-28T19:39:54+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Bill Gates Has Donated at Least $10 Billion to a New Nonprofit",
-   "desc": "The Microsoft founder has quietly built an organization that gives him capacity to execute his policy objectives around the globe.",
-   "url": "https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html",
-   "at": "2026-12-28T19:38:44+00:00"
   }
  ]
 }

@@ -38,5 +38,5 @@ def test_nei_numeri_gia_usciti_non_restano_parole_italiane():
     visti |= {s["figure"]["value"] for s in ed["stories"] + ed["archive"] if s.get("figure")}
     parole = {w for v in visti for w in re.findall(r"[a-zà-ú]{2,}", cifra_inglese(v).lower())}
     inglesi = set("years year months month weeks week days day hours hour dead injured ships seats votes points branches entities outposts missiles reactors appeals times yes no and to "
-                  "out of over million billion bn km jan feb mar apr may jun jul aug sep oct nov dec january february march april june july august september october november december".split())
+                  "out of over million billion bn km cm min jan feb mar apr may jun jul aug sep oct nov dec january february march april june july august september october november december".split())
     assert parole <= inglesi, parole - inglesi

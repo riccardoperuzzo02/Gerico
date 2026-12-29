@@ -413,7 +413,7 @@ def test_le_pagine_vecchie_delle_storie_ricevono_segui():
                '<nav class="s-temi" aria-label="Temi della storia"><span>Tutte le storie su</span><a href="/tema/iran">Iran</a></nav></body></html>')
     x = {"id": "2026-11-02-iran-x", "t": "Una storia", "th": [], "tags": ["Iran"], "d": "2026-11-02T07:00:00+01:00"}
     nuova = share_pages.aggiorna_vecchia(vecchia, x, {"iran": ("Iran", [x])}, BASE)
-    assert '<a class="segui-s" href="/?segui=Iran">Segui «Iran»</a></nav>' in nuova
+    assert '<a class="segui-s" rel="nofollow" href="/?segui=Iran">Segui «Iran»</a></nav>' in nuova
     # una seconda volta non ne aggiunge un altro
     assert share_pages.aggiorna_vecchia(nuova, x, {"iran": ("Iran", [x])}, BASE).count('class="segui-s"') == 1
 

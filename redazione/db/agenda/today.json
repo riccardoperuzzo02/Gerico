@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "asOf": "2026-12-29T15:41:00+01:00",
+ "asOf": "2026-12-29T18:46:45+01:00",
  "items": [
   {
    "time": "11:00",
@@ -19,7 +19,7 @@
    "event": "Prezzi delle case Fhfa, su base mensile",
    "expected": "0,1%",
    "previous": "0,0%",
-   "actual": "",
+   "actual": "-0,6%",
    "impact": "basso"
   },
   {
@@ -29,7 +29,7 @@
    "event": "Prezzi delle case S&P/Case-Shiller 20 città, su base annua",
    "expected": "2,4%",
    "previous": "2,6%",
-   "actual": "",
+   "actual": "2,4%",
    "impact": "basso"
   },
   {

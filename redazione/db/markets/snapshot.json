@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-29T07:28:00+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Le Borse europee hanno chiuso ieri in rialzo a ranghi ridotti, con Londra ferma per festività: Milano +0,4% a 51.396 punti. A Wall Street la seduta era debole sui titoli tecnologici, senza una chiusura verificata. Stamattina Tokyo, Hong Kong e Shanghai salgono; il gas europeo sopra i 66 euro al megawattora.",
+ "asOf": "2026-12-29T18:46:45+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Le Borse europee hanno chiuso oggi con cautela: Milano +0,36% a 51.582 punti, Francoforte +0,2%, Amsterdam +0,1%, Parigi, Londra e Madrid attorno alla parità. Lo spread Btp-Bund chiude a 107 punti base e il gas europeo scende del 4%, a 64 euro al megawattora.",
  "classes": [
   {
    "key": "indici",
@@ -9,18 +9,18 @@
    "items": [
     {
      "name": "Ftse Mib",
-     "chg": 0.4,
-     "value": "51.396",
-     "note": "Milano, chiusura di lunedì 28 dicembre",
-     "why": "Volumi ridotti con Londra chiusa; in testa Leonardo (+1,71%), male Campari (-1,77%) e Stellantis (-0,99%).",
+     "chg": 0.36,
+     "value": "51.582",
+     "note": "Milano, chiusura di martedì 29 dicembre",
+     "why": "Seduta leggermente positiva, in un'Europa cauta.",
      "story": ""
     },
     {
      "name": "Dax",
-     "chg": 0.57,
-     "value": "26.454",
-     "note": "Francoforte, chiusura di lunedì 28 dicembre",
-     "why": "L'attacco Usa a Cuba non pesa sulle Borse europee.",
+     "chg": 0.2,
+     "value": "n.d.",
+     "note": "Francoforte, chiusura di martedì 29 dicembre",
+     "why": "L'Europa chiude cauta, con Parigi, Londra e Madrid attorno alla parità.",
      "story": "2026-12-29-cu-usa-rottura-relazioni-onu-rubio"
     },
     {
@@ -33,9 +33,9 @@
     },
     {
      "name": "Amsterdam",
-     "chg": 0.6,
+     "chg": 0.1,
      "value": "n.d.",
-     "note": "Chiusura di lunedì 28 dicembre",
+     "note": "Chiusura di martedì 29 dicembre",
      "why": "",
      "story": ""
     },
@@ -119,8 +119,8 @@
    "items": [
     {
      "name": "Spread Btp-Bund",
-     "value": "105,8 punti",
-     "note": "Chiusura di lunedì 28 dicembre, sostanzialmente stabile",
+     "value": "107 punti",
+     "note": "Chiusura di martedì 29 dicembre, in lieve crescita",
      "why": "",
      "story": ""
     },
@@ -163,11 +163,11 @@
     },
     {
      "name": "Gas Ttf",
-     "chg": 4,
-     "value": "66 €/MWh",
-     "note": "Amsterdam, lunedì 28 dicembre, rialzo di oltre il 4% e prezzo sopra i 66 euro",
-     "why": "Timori per le petroliere di gas naturale liquefatto americano nello Stretto della Florida, vicino a Cuba, secondo gli analisti.",
-     "story": "2026-12-29-cu-usa-rottura-relazioni-onu-rubio"
+     "chg": -4,
+     "value": "64 €/MWh",
+     "note": "Amsterdam, chiusura di martedì 29 dicembre, calo del 4% circa",
+     "why": "Rientra dopo il rialzo di lunedì legato ai timori su Cuba.",
+     "story": ""
     }
    ],
    "note": "Nessun prezzo verificato per Brent e oro."
@@ -180,6 +180,18 @@
   }
  ],
  "sources": [
+  {
+   "name": "ANSA, Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36% (29 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_f3826523-4cd9-4a0e-980f-d3b4763df486.html"
+  },
+  {
+   "name": "ANSA, Borsa: l'Europa conclude cauta, Francoforte +0,2% (29 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-conclude-cauta-francoforte-02_4414cc31-2dc4-4e48-bd50-a16003ee6901.html"
+  },
+  {
+   "name": "ANSA, Lo spread tra Btp e Bund chiude a 107 punti base (29 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/lo-spread-tra-btp-e-bund-chiude-in-marginale-crescita-a-107-punti-base_a10a470c-18d9-4c1d-8e4e-2eea6d892174.html"
+  },
   {
    "name": "ANSA, Borsa: Cuba non pesa sull'Europa, i listini chiudono in positivo (28 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/borsa-cuba-non-pesa-sulleuropa-i-listini-chiudono-in-positivo_595825f8-6098-4f02-8ac5-9acb5f5e98a0.html"

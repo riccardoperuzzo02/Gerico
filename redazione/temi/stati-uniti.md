@@ -1,4 +1,6 @@
-aggiornato: 2026-12-22
+aggiornato: 2026-12-30
+
+Il 28 dicembre gli Stati Uniti hanno bombardato [un sito militare e un cantiere navale all'Avana](2026-12-28-us-cuba-attacco-avana-f35-droni). Donald Trump dice che lì c'erano droni e missili pericolosi per il suo paese; Cuba lo nega e ha [rotto le relazioni diplomatiche](2026-12-29-cu-usa-rottura-relazioni-onu-rubio). Trump parla di [colloqui ogni giorno](2026-12-30-cu-usa-trump-rubio-colloqui-altro-raid) e si dice pronto a un altro attacco, mentre il governo cubano non conferma nessun negoziato.
 
 A novembre i Democratici hanno vinto le elezioni di metà mandato. Il nuovo Congresso si insedia a gennaio, e alla Camera avranno [260 seggi contro 175](2026-12-13-us-louisiana-ballottaggi-fine-midterm).
 

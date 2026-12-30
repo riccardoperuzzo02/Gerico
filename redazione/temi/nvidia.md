@@ -1,7 +1,7 @@
-aggiornato: 2026-12-23
+aggiornato: 2026-12-30
 
 Il Congresso americano indaga su come i chip di Nvidia per l'intelligenza artificiale siano arrivati in Cina nonostante i divieti. Jensen Huang, tornato alla guida dell'azienda a novembre, è stato sentito [dal Senato](2026-12-03-us-nvidia-huang-audizione-senato) e [dalla Camera](2026-12-11-us-nvidia-huang-audizione-chip-contrabbando), dove si è impegnato a cambiare il modo di vendere i chip. Il Dipartimento della Giustizia ha incriminato [tre persone](2026-12-09-us-nvidia-megaspeed-accuse-chip-cina), accusate di aver dirottato server verso la Cina attraverso una società di Singapore.
 
-Il 21 dicembre la Camera ha approvato [con 331 voti a zero](2026-12-22-us-congresso-export-chip-331-0) le leggi che obbligano a rendere tracciabili alcuni chip. Per entrare in vigore serve la firma di Donald Trump.
+Il Congresso ha approvato all'unanimità una legge che obbliga a rendere tracciabili alcuni chip e stringe i controlli sull'export. Trump la definisce inutile, ma non la blocca: diventerà legge [senza la sua firma](2026-12-28-us-cn-trump-non-firma-legge-chip), secondo le previsioni all'inizio di gennaio. La Cina ha avvertito che ci saranno ritorsioni.
 
-A metà dicembre il titolo ha chiuso [ai minimi da maggio 2025](2026-12-15-us-nvidia-minimi-oracle-ia), poi il 17 ha guadagnato [circa il 9%](2026-12-18-us-wall-street-rally-nvidia-nasdaq). Il 22, dopo il voto della Camera, durante la seduta perdeva [quasi il 5%](2026-12-23-us-wall-street-chip-nvidia-calo).
+A metà dicembre il titolo ha chiuso [ai minimi da maggio 2025](2026-12-15-us-nvidia-minimi-oracle-ia), poi il 17 ha guadagnato [circa il 9%](2026-12-18-us-wall-street-rally-nvidia-nasdaq). Il 22, dopo il voto della Camera, durante la seduta perdeva [quasi il 5%](2026-12-23-us-wall-street-chip-nvidia-calo). Il 23, con la proroga della tregua commerciale tra Stati Uniti e Cina, è salito [del 4,4%](2026-12-24-us-cn-tregua-commerciale-proroga-luglio-2027).

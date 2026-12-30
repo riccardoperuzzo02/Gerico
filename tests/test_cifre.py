@@ -21,7 +21,7 @@ from traduci import cifra_inglese  # noqa: E402
     ("14 milioni", "14 million"), ("4,2 mln", "4.2 million"), ("50 miliardi", "50 billion"), ("130mila", "130,000"), ("500 mila", "500,000"),
     ("13 anni", "13 years"), ("1 mese", "1 month"), ("oltre 12 ore", "over 12 hours"), ("Più di 1.000", "Over 1,000"), ("146 sì", "146 yes"), ("54 voti", "54 votes"),
     ("23 dic", "23 Dec"), ("8 dicembre", "8 December"), ("17-18 dic", "17-18 Dec"), ("17 e 18", "17 and 18"), ("260 a 175", "260 to 175"), ("11 su 21", "11 out of 21"),
-    ("0,25 punti", "0.25 points"), ("7.000 t", "7,000 t"), ("22°", "22°"), ("6 morti", "6 dead"), ("3 navi", "3 ships"),
+    ("0,25 punti", "0.25 points"), ("7.000 t", "7,000 t"), ("22°", "22°"), ("6 morti", "6 dead"), ("3 navi", "3 ships"), ("7 porti", "7 ports"),
     # la virgola davanti a «mila»: usciva «23.8,000»
     ("23,8 mila", "23,800"), ("2,5 mila", "2,500"), ("1,25 mila", "1,250"), ("30 mila euro", "€30,000"),
     ("100 milioni di euro", "€100m"), ("1,5 miliardi di dollari", "$1.5bn"), ("12 mld di $", "$12bn"), ("15 mln di sterline", "£15m"),
@@ -37,6 +37,6 @@ def test_nei_numeri_gia_usciti_non_restano_parole_italiane():
     ed = json.loads((RADICE / "site" / "data" / "edition.json").read_text(encoding="utf-8"))
     visti |= {s["figure"]["value"] for s in ed["stories"] + ed["archive"] if s.get("figure")}
     parole = {w for v in visti for w in re.findall(r"[a-zà-ú]{2,}", cifra_inglese(v).lower())}
-    inglesi = set("years year months month weeks week days day hours hour dead injured ships seats votes points branches entities outposts missiles reactors appeals times yes no and to "
+    inglesi = set("years year months month weeks week days day hours hour dead injured ships ports seats votes points branches entities outposts missiles reactors appeals times yes no and to "
                   "out of over million billion bn km cm min jan feb mar apr may jun jul aug sep oct nov dec january february march april june july august september october november december".split())
     assert parole <= inglesi, parole - inglesi

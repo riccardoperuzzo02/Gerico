@@ -93,7 +93,7 @@ MONTHS = "January February March April May June July August September October No
 PAROLE_CIFRE = {
     "anno": "year", "anni": "years", "mese": "month", "mesi": "months", "settimana": "week", "settimane": "weeks", "giorno": "day", "giorni": "days", "ora": "hour",
     "ore": "hours", "minuto": "minute", "minuti": "minutes", "morto": "dead", "morta": "dead", "morti": "dead", "ferito": "injured", "feriti": "injured", "dispersi": "missing",
-    "arresti": "arrests", "persone": "people", "paesi": "countries", "nave": "ship", "navi": "ships", "droni": "drones", "missili": "missiles", "voto": "vote", "voti": "votes",
+    "arresti": "arrests", "persone": "people", "paesi": "countries", "nave": "ship", "navi": "ships", "porto": "port", "porti": "ports", "droni": "drones", "missili": "missiles", "voto": "vote", "voti": "votes",
     "seggio": "seat", "seggi": "seats", "punto": "point", "punti": "points", "filiali": "branches", "entità": "entities", "avamposti": "outposts", "reattori": "reactors",
     "ricorsi": "appeals", "volte": "times", "gradi": "degrees", "sì": "yes", "e": "and", "a": "to", "su": "out of", "oltre": "over", "circa": "about", "pb": "bp",
     "milioni": "million", "mln": "million", "miliardi": "billion", "mld": "billion", "un": "one", "uno": "one", "una": "one", "almeno": "at least", "quasi": "almost",

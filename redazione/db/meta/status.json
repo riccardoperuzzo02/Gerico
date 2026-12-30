@@ -4,10 +4,10 @@
     "esito": "Nessun risultato nuovo: Teleborsa mostra ancora «--» per i prezzi delle case Usa Fhfa e Case-Shiller (15:00), anche nel calendario news. Gli eventi di Forex Factory di oggi c'erano già tutti."
   },
   "lastPublish": {
-    "at": "2026-12-29T18:46:56+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (248 parole); titoli.py: nessun titolo nel database; controlla: 1 cose da sistemare."
+    "at": "2026-12-30T07:26:50+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (261 parole); titoli.py: nessun titolo nel database; cancellate 6 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-29T13:21:00+01:00",
+  "lastRun": "2026-12-30T07:26:00+01:00",
   "marketsRun": {
     "at": "2026-12-29T18:46:45+01:00",
     "esito": "Aggiornate le chiusure di Ftse Mib (+0,36% a 51.582), Dax (+0,2%), Aex (+0,1%), Cac 40 e Ftse 100 attorno alla parità (senza numeri), spread a 107 e gas TTF a 64. Agenda: riempiti Fhfa (-0,6%) e Case-Shiller (2,4%)."
@@ -34,18 +34,18 @@
   },
   "quality": {
     "articlesDiscarded": 3,
-    "articlesRead": 6,
-    "at": "2026-12-29T13:21:00+01:00",
-    "factsChecked": 2,
+    "articlesRead": 30,
+    "at": "2026-12-30T07:26:00+01:00",
+    "factsChecked": 6,
     "factsCorrected": 0,
-    "storiesArchived": 0,
-    "storiesNew": 0,
-    "storiesUpdated": 2
+    "storiesArchived": 10,
+    "storiesNew": 5,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 25
+  "storiesLive": 20
 }

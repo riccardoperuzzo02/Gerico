@@ -1,0 +1,64 @@
+{
+ "title": "Taiwan respinge Trump, Pechino accusa Taipei sulla legge chip",
+ "figure": {"value": "+35%", "label": "la crescita dell'export di Taiwan nel 2025"},
+ "section": "tecnologia",
+ "rank": 4,
+ "status": "live",
+ "summary": "Il governo di Taipei dice che le frasi di Trump sui chip «fatti in Cina» sono sbagliate e danneggiano la filiera. Pechino accusa il partito al governo a Taiwan di tradire l'industria dell'isola sulla legge americana per l'export di chip.",
+ "article": "Taiwan ha respinto le frasi con cui il presidente americano Donald Trump ha suggerito che l'isola faccia parte della Cina, mentre Pechino ha accusato il governo di Taipei di tradire i propri interessi sulla legge americana che limita l'export di chip. Le dichiarazioni sono di martedì 29 e mercoledì 30 dicembre.\n\nTrump ha detto il 18 dicembre ai giornalisti che i chip sono prodotti in Cina, «a Taiwan, per la precisione». Domenica 28 dicembre ha scritto sui social che quasi tutti i chip sono fatti «in Cina (Taiwan!)». La portavoce del ministero degli Esteri di Taipei, Hsiao Kuang-wei, ha definito le frasi «sbagliate» e ha detto che Taiwan può mantenere con gli Stati Uniti un rapporto «simbiotico». Il ministro degli Esteri Lin Chia-lung ha detto che le ambizioni americane sull'intelligenza artificiale dipendono da Taiwan. Il presidente Lai Ching-te, ricevendo la deputata americana Young Kim, ha detto che «Taiwan è Taiwan».\n\nLa legge, l'Export Controls Modernization Act, è stata approvata dal Congresso a fine dicembre. Trump ha detto che non la firmerà ma non la bloccherà, e che diventerà legge senza la sua firma. Secondo notizie di stampa, in privato aveva avvertito che renderebbe «inevitabile» un'invasione cinese di Taiwan. Pechino si oppone alla legge e minaccia contromisure.\n\nMercoledì Zhu Fenglian, portavoce dell'ufficio cinese per gli Affari di Taiwan, ha detto che le autorità del Partito democratico progressista, al governo a Taipei, hanno insistito sulla necessità di rispettare la misura americana invece di opporvisi. Secondo Zhu è l'effetto della loro «ricerca sfrenata dell'indipendenza», che porta a tradire l'industria di Taiwan. Zhu dice che la legge inciderà «inevitabilmente» sulla filiera dei semiconduttori dell'isola.\n\nLe versioni su un colloquio tra Trump e il presidente cinese Xi Jinping, a cena dopo il G20 in Florida, non coincidono. Il ministero degli Esteri cinese dice che Trump ha detto a Xi che gli Stati Uniti non sostengono le posizioni e le azioni del leader di Taiwan; il dipartimento di Stato americano definisce il racconto inesatto e dice che la politica Usa non è cambiata.\n\nGli Stati Uniti non hanno relazioni diplomatiche formali con Taiwan, ma ne sono il principale fornitore di armi, e riconoscono senza sottoscriverla la posizione di Pechino secondo cui l'isola è cinese. Taiwan, che ha circa 23 milioni di abitanti e ospita il maggiore produttore mondiale di chip su commissione, ha aumentato l'export di quasi il 35% nel 2025, e le spedizioni verso gli Usa sono cresciute del 78%, trainate dall'intelligenza artificiale.",
+ "facts": [
+  {"text": "Trump ha scritto il 28 dicembre che quasi tutti i chip sono fatti «in Cina (Taiwan!)».", "who": ["Donald Trump"]},
+  {"text": "Taipei definisce sbagliate le frasi di Trump e dice che Taiwan «è Taiwan».", "who": ["Hsiao Kuang-wei", "Lai Ching-te"]},
+  {"text": "Pechino accusa il partito al governo a Taiwan di tradire l'industria locale rispettando la legge americana sui chip.", "who": ["Zhu Fenglian"]},
+  {"text": "Cina e Stati Uniti danno versioni opposte di un colloquio tra Trump e Xi dopo il G20.", "who": ["Ministero degli Esteri cinese", "Dipartimento di Stato americano"]},
+  {"text": "Le esportazioni di Taiwan sono cresciute di quasi il 35% nel 2025, quelle verso gli Usa del 78%.", "who": ["Dati sull'export di Taiwan"]}
+ ],
+ "view": "Il caso mostra una distanza tra le parole di Trump e la linea scritta del dipartimento di Stato, che dice di non aver cambiato politica. Sul piano pratico la filiera dei chip dipende da un'isola che Washington difende per legge e che il presidente, in questi giorni, chiama Cina. È un'interpretazione di GERICO.",
+ "open": [
+  "Che cosa si sono detti davvero Trump e Xi alla cena dopo il G20?",
+  "Quando entra in vigore la legge sui chip, e come la applicherà il dipartimento del Commercio?",
+  "Pechino adotterà contromisure, per esempio sulle terre rare?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
+   "angle": "L'accusa del portavoce di Pechino al partito di governo di Taiwan e le contromisure minacciate.",
+   "at": "2026-12-30T05:29:00+01:00"
+  },
+  {
+   "name": "Euronews",
+   "kind": "emittente",
+   "country": "Francia",
+   "area": "Europa",
+   "url": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
+   "angle": "La risposta di Taipei, le versioni opposte di Cina e Stati Uniti sulla cena Trump-Xi, i dati sull'export.",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/29/trump-cambio-posizione-taiwan-cina/",
+   "angle": "Le frasi di Trump del 18 e del 28 dicembre e la linea americana di ambiguità strategica.",
+   "date": "2026-12-29"
+  }
+ ],
+ "firstSeen": "2026-12-30T07:22:14+01:00",
+ "updated": "2026-12-30T07:22:14+01:00",
+ "change": "",
+ "tags": ["Taiwan", "Chip", "Cina", "Stati Uniti"],
+ "themes": ["borse-ia"],
+ "places": ["TW", "CN", "US"],
+ "city": {"name": "Taipei", "lat": 25.03, "lon": 121.57},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-30T07:22:14+01:00", "text": "Prima notizia: Taipei respinge le frasi di Trump sui chip, Pechino accusa il governo di Taiwan."}
+ ],
+ "prev": "2026-12-28-us-cn-trump-non-firma-legge-chip"
+}

@@ -1,0 +1,55 @@
+{
+ "title": "Houthi dicono di aver colpito impianti energetici sauditi",
+ "figure": {"value": "7 porti", "label": "i porti sauditi di cui gli Houthi chiedono l'evacuazione"},
+ "section": "mondo",
+ "rank": 3,
+ "status": "live",
+ "summary": "I ribelli yemeniti rivendicano quattro operazioni contro depositi, una stazione di pompaggio dell'Aramco e un aeroporto, e chiedono di evacuare sette porti sauditi sul Mar Rosso. Riad non ha confermato.",
+ "article": "I ribelli Houthi dello Yemen dicono di aver attaccato martedì sera impianti energetici in Arabia Saudita e chiedono l'evacuazione dei porti sauditi sul Mar Rosso. L'Arabia Saudita non ha confermato le rivendicazioni, che le fonti lette non possono verificare in modo indipendente.\n\nIl portavoce militare degli Houthi, Yahya Saree, parla di quattro operazioni nell'ovest e nel sud-ovest del paese. I bersagli indicati sono due depositi di energia a Najran e a Jazan, una stazione di pompaggio della compagnia petrolifera saudita Aramco a est di Yanbu, il principale porto di esportazione del greggio sul Mar Rosso, e l'aeroporto internazionale di Abha, nella provincia di Asir. Saree dice che è una risposta ai raid aerei della coalizione a guida saudita contro impianti petroliferi controllati dagli Houthi.\n\nIl centro degli Houthi per il coordinamento delle operazioni umanitarie ha chiesto di evacuare subito sette porti sauditi: Jeddah, King Abdullah, Yanbu (due scali), Rabigh, Jazan e Neom. Le compagnie di navigazione sono invitate ad annullare i viaggi, e chi non lo fa potrebbe essere colpito. Gli Houthi dicono di rispondere agli attacchi sauditi contro i porti yemeniti e contro navi civili nel porto di Ras Isa.\n\nMercoledì la protezione civile saudita ha diffuso un breve allarme per un «pericolo potenziale» nella regione di Jazan, poi revocato dopo pochi minuti senza dire quale fosse la minaccia. Il servizio britannico di sicurezza marittima UKMTO ha riferito che un proiettile non identificato ha colpito una petroliera alla raffineria Aramco di Jazan, che lavora 400.000 barili di greggio al giorno. L'equipaggio è salvo e non ci sono danni ambientali. Non è chiaro se l'episodio sia legato all'allarme né se lo abbiano compiuto gli Houthi.\n\nLa coalizione a guida saudita dice che i suoi caccia hanno distrutto officine che assemblavano componenti di missili e droni e fabbriche di materiali chimici usati dagli Houthi. Il portavoce Turki al-Maliki dice che la coalizione prende tutte le misure per evitare obiettivi civili. La coalizione riferisce anche di raid su posizioni degli Houthi vicino a Taiz.\n\nI combattimenti si sono intensificati da settembre, quando gli Houthi hanno preso zone strategiche della costa yemenita sul Mar Rosso e sono avanzati verso lo stretto di Bab el-Mandeb. La guerra civile yemenita è ripresa a luglio e da allora gli Houthi lanciano missili e droni contro obiettivi sauditi, nell'onda lunga della guerra tra Stati Uniti e Israele e l'Iran. Il Mar Rosso è per i produttori del Golfo l'alternativa allo stretto di Hormuz, colpito dalla guerra.",
+ "facts": [
+  {"text": "Gli Houthi rivendicano quattro operazioni contro depositi a Najran e Jazan, una stazione di pompaggio Aramco vicino a Yanbu e l'aeroporto di Abha.", "who": ["Yahya Saree"]},
+  {"text": "Gli Houthi chiedono di evacuare sette porti sauditi sul Mar Rosso e di annullare i viaggi delle navi.", "who": ["Centro houthi per il coordinamento delle operazioni umanitarie"]},
+  {"text": "Una petroliera è stata colpita da un proiettile non identificato alla raffineria Aramco di Jazan; l'equipaggio è salvo.", "who": ["UKMTO"]},
+  {"text": "L'Arabia Saudita non ha confermato le rivendicazioni; la coalizione dice di aver distrutto officine di missili e droni degli Houthi.", "who": ["Turki al-Maliki"]},
+  {"text": "I combattimenti sono aumentati da settembre, dopo la presa di zone costiere yemenite da parte degli Houthi.", "who": ["Ricostruzione delle fonti"]}
+ ],
+ "view": "L'avviso ai porti, più dei colpi rivendicati, è il passo che cambia il rischio: Jeddah, Yanbu e Rabigh sono l'uscita del petrolio saudita quando Hormuz è in difficoltà. Finché Riad non conferma i danni, la distanza tra minaccia e effetti resta non verificabile. È un'interpretazione di GERICO.",
+ "open": [
+  "Quali impianti sono stati davvero colpiti, e con quali danni?",
+  "Chi ha colpito la petroliera a Jazan?",
+  "Le compagnie di navigazione sospenderanno i viaggi verso i porti sauditi?",
+  "Come risponderà l'Arabia Saudita?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
+   "angle": "L'allarme a Jazan, il rapporto UKMTO sulla petroliera, l'elenco dei sette porti e il contesto della guerra nello Yemen.",
+   "at": "2026-12-30T05:25:00+01:00"
+  },
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "angle": "Le rivendicazioni di Saree, la risposta della coalizione e i raid vicino a Taiz.",
+   "date": "2026-12-30"
+  }
+ ],
+ "firstSeen": "2026-12-30T07:22:14+01:00",
+ "updated": "2026-12-30T07:22:14+01:00",
+ "change": "",
+ "tags": ["Houthi", "Arabia Saudita", "Yemen", "Mar Rosso"],
+ "themes": ["iran-usa"],
+ "places": ["YE", "SA"],
+ "city": {"name": "Jazan", "lat": 16.89, "lon": 42.55},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-30T07:22:14+01:00", "text": "Prima notizia: gli Houthi dicono di aver colpito impianti energetici sauditi e chiedono di evacuare sette porti."}
+ ]
+}

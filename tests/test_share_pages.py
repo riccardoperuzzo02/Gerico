@@ -864,3 +864,21 @@ def test_le_pagine_inglesi_usano_le_virgolette_inglesi(sito):
     share_pages.main(str(sito))
     assert "“No talks”" in leggi(sito / "en" / "s" / "2026-12-07-ua-cremlino.html")
     assert "“a lie”" in leggi(vecchia) and "«" not in leggi(vecchia)
+
+
+def test_chi_legge_in_inglese_ha_il_suo_feed(sito):
+    """dalle pagine in inglese il lettore di notizie (Feedly e simili) trovava solo il feed in italiano"""
+    (sito / "en" / "s").mkdir(parents=True)
+    vecchia = sito / "en" / "s" / "2026-11-01-vecchia.html"  # uscita dall'edizione: si corregge, non si rifà
+    vecchia.write_text('<head><link rel="alternate" type="application/rss+xml" title="GERICO" href="/feed.xml">\n</head><body></body>', encoding="utf-8")
+    share_pages.main(str(sito))
+    inglese = leggi(sito / "en" / "feed.xml")
+    assert "<language>en</language>" in inglese and f'<atom:link href="{BASE}/en/feed.xml" rel="self"' in inglese
+    assert re.findall(r"<item><title>(.*?)</title><link>(.*?)</link>", inglese) == [
+        (EN[TITOLO_LUNGO], f"{BASE}/en/s/2026-12-07-ua-cremlino"), (EN[TITOLO_CORTO], f"{BASE}/en/s/2026-12-07-borse-inflazione")]
+    assert "<category>World</category>" in inglese and EN[SOMMARIO_A].replace("'", "&#x27;") in inglese
+    for p in (sito / "en" / "s" / "2026-12-07-ua-cremlino.html", vecchia, sito / "en" / "archivio.html"):
+        assert 'type="application/rss+xml" title="GERICO in English" href="/en/feed.xml"' in leggi(p) and 'href="/feed.xml"' not in leggi(p), p
+    # in italiano resta com'era, con anche la storia non ancora tradotta
+    assert leggi(sito / "feed.xml").count("<item>") == 3 and 'href="/feed.xml"' in leggi(sito / "s" / "2026-12-07-ua-cremlino.html")
+    assert f"{BASE}/en/feed.xml" in leggi(sito / "llms.txt")

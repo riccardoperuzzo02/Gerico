@@ -21,7 +21,7 @@ Scrive anche:
   storie che ne hanno almeno tre. Quelli che contano hanno un'introduzione (redazione/temi/<nome>.md); quelli con poche
   storie o troppo larghi restano fuori da Google (noindex) e dalla sitemap;
 - site/sitemap.xml, con tutte le storie, l'archivio, i temi e i campi di Google News per le storie delle ultime 48 ore;
-- site/feed.xml, il feed RSS delle ultime storie;
+- site/feed.xml e site/en/feed.xml, i feed RSS delle ultime storie, in italiano e in inglese;
 - in index.html, tra i segni <!--storie--> e <!--/storie-->, l'elenco dei titoli di oggi per chi non esegue lo script;
 - la riga Sitemap di robots.txt;
 - site/en/s/<id>.html, la stessa storia in inglese, quando data/tr/en.json (scripts/traduci.py) ha già il titolo, il
@@ -87,6 +87,9 @@ SOGLIA_VICINE = 5  # quanto devono avere in comune due storie per stare sotto «
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$")
 E = html.escape
 
+FEED_IT = '<link rel="alternate" type="application/rss+xml" title="GERICO" href="/feed.xml">'
+FEED_EN = '<link rel="alternate" type="application/rss+xml" title="GERICO in English" href="/en/feed.xml">'
+
 # la pagina di una storia, in italiano (/s/<id>) o in inglese (/en/s/<id>): i testi fissi stanno in TESTI
 PAGINA = """<!doctype html>
 <html lang="{lang}" class="nuova">
@@ -113,7 +116,7 @@ PAGINA = """<!doctype html>
 <meta name="theme-color" content="#0A1428" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="alternate" type="application/rss+xml" title="GERICO" href="/feed.xml">
+{feed}
 <link rel="stylesheet" href="/assets/css/gerico.css{v}">
 <script type="application/ld+json">{jsonld}</script>
 </head>
@@ -662,7 +665,7 @@ def pagina(s, base, v, altre, temi=None, gloss=None, og=None, indice=None, lingu
     passi = [("GERICO", base + "/")] + ([passo] if passo else []) + [(titolo, url)]
     bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(passi)]}
     jsonld = {"@context": "https://schema.org", "@graph": [ld, bc]}
-    return PAGINA.format(lang=lingua, locale=L["locale"], title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), title_full=titolo_intero(titolo),
+    return PAGINA.format(feed=FEED_EN if lingua == "en" else FEED_IT, lang=lingua, locale=L["locale"], title_tag=E(titolo_pagina(titolo)), title=E(short(titolo, 120)), title_full=titolo_intero(titolo),
                          desc=E(descrizione(s.get("summary"))), og_desc=E(short(s.get("summary"))), summary=E(" ".join(str(s.get("summary") or "").split())),
                          url=url, alternative=alternative(base, sid) if traduzione else "", id=sid, image=E(immagine),
                          image_wh=f'\n<meta property="og:image:width" content="{larga}">\n<meta property="og:image:height" content="{alta}">',
@@ -1045,7 +1048,7 @@ def pagina_archivio_en(site, base, v):
     # la pagina delle liste è in italiano: lingua, menu, ricerca (solo in italiano) e piede in inglese
     t = re.sub(r'<form class="arch-cerca".*?</form>\n', "", t, flags=re.S)
     t = t.replace('<html lang="it"', '<html lang="en"', 1).replace('content="it_IT"', 'content="en_GB"', 1).replace('"inLanguage": "it"', '"inLanguage": "en"', 1)
-    t = t.replace(menu_statico("it"), menu_statico("en"), 1).replace(TESTI["it"]["piede"], TESTI["en"]["piede"], 1)
+    t = t.replace(FEED_IT, FEED_EN).replace(menu_statico("it"), menu_statico("en"), 1).replace(TESTI["it"]["piede"], TESTI["en"]["piede"], 1)
     t = t.replace('aria-label="Dove sei"', 'aria-label="Where you are"', 1).replace('aria-label="GERICO, prima pagina"', 'aria-label="GERICO, front page"', 1)
     t = re.sub(r'"itemListElement": \[.*?\]\}', lambda m: m.group(0).replace(f"{base}/s/", f"{base}/en/s/"), t, count=1, flags=re.S)
     scrivi_se_cambia(os.path.join(site, "en", "archivio.html"), t)
@@ -1139,6 +1142,7 @@ def ripara_foto(site, in_edizione, v="", en_fatte=None, indice=None, temi=None, 
         if lingua == "it":
             t2 = aggiorna_vecchia(t2, (indice or {}).get(f[:-5]), temi, base)
         else:
+            t2 = t2.replace(FEED_IT, FEED_EN)
             t2 = ripara_descrizione(t2)  # le storie in inglese: metà di quello che Google mostra di GERICO
             t2 = t2.replace('<a href="/archivio">Archive (in Italian)</a>', '<a href="/en/archivio">Archive</a>')
             if not re.search(r'<p class="foot-line">.*?href="/en/archivio"', t2, re.S):
@@ -1198,6 +1202,7 @@ def llms(site, base, ed, prime, inglesi, temi, n_storie):
     if os.path.exists(os.path.join(site, "pensiero.html")):
         pagine.append(("Il pensiero del giorno", "/pensiero", "l'opinione di GERICO, dichiarata come tale"))
     pagine += [("Terminal", "/terminal", "i mercati: indici, titoli, valute, materie prime e agenda"), ("Feed RSS", "/feed.xml", "le ultime 30 storie"),
+              ("RSS feed in English", "/en/feed.xml", "the latest stories in English"),
                ("Le storie di oggi per intero", "/llms-full.txt", "il testo completo delle storie in prima pagina")]
     righe = ["# GERICO", "", "> " + LLMS_IT, "", LLMS_EN, "", "## Il sito", ""]
     righe += [f"- [{n}]({base}{p}): {c}" for n, p, c in pagine]
@@ -1378,22 +1383,26 @@ def main(site):
     lines.append("</urlset>")
     scrivi_se_cambia(os.path.join(site, "sitemap.xml"), "\n".join(lines) + "\n")
 
-    # ---------- feed RSS: le ultime 30 storie, dalla più recente ----------
+    # ---------- feed RSS: le ultime 30 storie, dalla più recente, in italiano e in inglese ----------
     def tempo(s):
         try:
             return datetime.fromisoformat(str(s.get("updated") or s.get("firstSeen") or "").replace("Z", "+00:00"))
         except ValueError:
             return datetime(2000, 1, 1, tzinfo=timezone.utc)
     voci = sorted([s for s in buone if s.get("scope") != "paese"], key=tempo, reverse=True)[:30]
-    feed = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
-            "<title>GERICO</title>", f"<link>{E(base)}/</link>", f'<atom:link href="{E(base)}/feed.xml" rel="self" type="application/rss+xml"/>',
-            "<description>Le notizie del giorno, scritte su tutte le fonti</description>", "<language>it</language>"]
-    for s in voci:
-        feed.append(f"<item><title>{E(' '.join(str(s['title']).split()))}</title><link>{E(base)}/s/{s['id']}</link><guid isPermaLink=\"true\">{E(base)}/s/{s['id']}</guid>"
-                    f"<pubDate>{format_datetime(tempo(s))}</pubDate><category>{E(SEZIONI.get(s.get('section'), 'Notizie'))}</category>"
-                    f"<description>{E(' '.join(str(s.get('summary') or '').split()))}</description></item>")
-    feed.append("</channel></rss>")
-    scrivi_se_cambia(os.path.join(site, "feed.xml"), "\n".join(feed) + "\n")
+    for lingua, file, elenco, titolo, sotto in (("it", "feed.xml", voci, "GERICO", "Le notizie del giorno, scritte su tutte le fonti"),
+                                                ("en", "en/feed.xml", [inglesi[s["id"]] for s in voci if s["id"] in inglesi], "GERICO in English", "The day's news, written from all the sources")):
+        L = TESTI[lingua]
+        feed = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>',
+                f"<title>{titolo}</title>", f"<link>{E(base + L['home'])}</link>", f'<atom:link href="{E(base)}/{file}" rel="self" type="application/rss+xml"/>',
+                f"<description>{E(sotto)}</description>", f"<language>{lingua}</language>"]
+        for s in elenco:
+            link = E(base + L["dir"] + s["id"])
+            feed.append(f"<item><title>{E(' '.join(str(s['title']).split()))}</title><link>{link}</link><guid isPermaLink=\"true\">{link}</guid>"
+                        f"<pubDate>{format_datetime(tempo(s))}</pubDate><category>{E(L['sezioni'].get(s.get('section'), L['notizie']))}</category>"
+                        f"<description>{E(' '.join(str(s.get('summary') or '').split()))}</description></item>")
+        feed.append("</channel></rss>")
+        scrivi_se_cambia(os.path.join(site, file), "\n".join(feed) + "\n")
 
     # ---------- per gli assistenti (ChatGPT, Perplexity, Claude): llms.txt e il testo intero delle storie di oggi ----------
     # agli assistenti gli stessi temi che stanno nella sitemap: non quelli generici o con poche storie

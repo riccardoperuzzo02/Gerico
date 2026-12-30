@@ -9,17 +9,16 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   prima pagina. Il 23 dicembre le storie provate del 15, del 16 e del 18 erano indicizzate, quella del 20 era «Discovered, currently
   not indexed» e quelle del 21, del 22 e del 23 «unknown to Google». Dal 23 dicembre la prima pagina porta di nuovo a `/s/<id>`
   anche dopo lo script (`G.storyLink`). Se le storie nate dal 24 dicembre in poi entrano nell'indice, il link era la causa o una
-  parte; se dopo due settimane non entrano, non lo era: guarda «Azioni manuali» e «Statistiche di scansione» con Riccardo.
+  parte; se dopo due settimane non entrano, non lo era: guarda «Azioni manuali» e «Statistiche di scansione» con Riccardo. Il 30 dicembre: sei storie
+  provate, dal 24 al 29, tutte «unknown to Google»; la prima pagina era stata letta il 27. La prova finisce il 6 gennaio.
 - **Preferiti di Google.** Il 21 dicembre GERICO non compariva nello strumento dei preferiti
   (https://www.google.com/preferences/favorites). Serve un account Google, quindi il controllo lo fa
   Riccardo: ricordaglielo nel messaggio solo una volta al mese. Quando compare, nel piede delle pagine va il
   link `https://www.google.com/preferences/favorites?q=gericonews.com` con il testo «Aggiungi a preferiti su
   Google»: solo il link, senza lo script di news.google.com (niente script di terzi).
-- **Titoli e pareri nuovi, dal 22 dicembre.** Le storie nate dopo le 11 del 22 dicembre hanno titoli di al massimo
-  65 caratteri e un parere che dice una cosa sola che l'articolo non dice (IL PARERE in `redazione/stile.md`). Al
-  primo giro (23 dicembre: 13 titoli su 13 a posto) conta quante rispettano le due regole, leggi dieci pareri e controlla che i fatti del passato citati
-  stiano nelle fonti o nelle storie del database. Se i pareri hanno preso un'altra formula fissa, o un titolo corto ha
-  perso un'attribuzione, scrivilo a Riccardo con due esempi. Togli questa voce quando è a posto.
+- **Pareri con la stessa chiusa.** Dal 22 dicembre tutti i titoli nuovi stanno in 65 caratteri e i pareri dicono una cosa sola (letti
+  dieci il 30 dicembre). Quattordici pareri su 75 però finiscono con «È un'interpretazione di GERICO», che la pagina dice già. Se la quota
+  sale, proponi a Riccardo di toglierla in `redazione/stile.md`.
 - **Meno storie e più forti, dal 22 dicembre.** Fino al 21 dicembre uscivano in media 18 storie al giorno: 10 della
   redazione principale e 8 dei paesi. Dal giro delle 13:18 del 22 dicembre sono al massimo 5 nuove alle 7:18, 2 alle 13:18 e
   2 per paese. Per una storia bastano 2 o 3 fonti (deciso da Riccardo il 22 dicembre). Il taglio cade sulle notizie di
@@ -53,6 +52,43 @@ Il registro dell'analisi del mercoledì. Ogni giro aggiunge una sezione con la d
   titoli dei feed, perché le loro testate non si aprivano. Ora la redazione parte da ITV News, LBC, ZDFheute, taz, t-online,
   elDiario.es e Infobae España. Leggi `paesiRun.esito` in `redazione/db/meta/status.json`: se una non si apre per tre giorni
   di fila, proponi a Riccardo di toglierla da `redazione/paesi.md` e cercarne un'altra.
+- **Feed in inglese, dal 30 dicembre.** `/en/feed.xml` deve avere le storie di oggi e nessuna pagina in `/en/s/` deve più indicare
+  `/feed.xml`. Chi lo legge non si vede: guarda solo che funzioni.
+- **Giri in coda.** Dal 30 dicembre «Redazione» e «Dati del Terminal» scaricano `main` com'è quando partono. Se un'edizione torna
+  indietro ancora, cerca altrove: `git_push` di `scripts/redazione.py` fa vincere i file del giro quando c'è un conflitto.
+
+## 30 dicembre 2026
+
+**Salute.** Quasi 600 run in sette giorni, una fallita (Dati del Terminal, il 29) e una Redazione annullata. Edizioni complete: il 24 e il 25 dicembre
+le Borse europee erano chiuse. La run fallita aveva una causa vera: il 29 un giro «pubblica» rimasto in coda è partito dai file di quando era
+stato avviato e per tre minuti ha rimesso in prima pagina l'edizione di prima, con cinque immagini già tolte. Corretto e provato. Una prova era
+rossa perché «7 porti» restava in italiano nella pagina inglese: corretto. Le prove sono tutte verdi, `check_site.py` è senza avvisi e le build sono
+riuscite. Le pagine pubbliche non si sono potute aprire neanche stavolta (permesso di lettura non concesso).
+
+**Ricerca.** Apparizioni ancora quasi a zero, stabili dal 18 dicembre, in italiano e in inglese, storie e temi insieme. Una storia inglese che a
+metà mese si vedeva è ora «letta ma non indicizzata». Sitemap letta il 27 dicembre, senza errori; robots e canonici a posto. Google non
+conosce le sei storie provate, nate tra il 24 e il 29 dicembre. Quella di Nexi era in prima pagina quando Google l'ha letta, il 27: il link
+corretto il 23 non è bastato. Cercando su un altro
+motore Nexi, il voto segreto in Germania, i droni nel Regno Unito, Cuba e Ucraina, GERICO non compare: al suo posto ci sono Euronews, Fanpage,
+Rsi, Sky TG24, Open e, per i titoli dall'estero, Itv e Lbc.
+
+**Temi.** Aggiornati Ucraina, Spagna, Francia, Manovra, Cina, Nvidia, Wall Street, Medio Oriente, Israele, Yemen, Petrolio, Stati Uniti,
+Russia, Germania, Immigrazione, Regno Unito e Intelligenza artificiale. Nuove introduzioni: AfD e Cybersicurezza.
+
+**Correzioni.** Il governatore di Zaporizhzhia è Mykhailo Semikin: la storia del 30 dicembre nominava ancora Ivan Fedorov, che ha lasciato a
+settembre. È la terza volta. Il Partito popolare spagnolo ha 132 deputati, non 133. Il messaggio di Trump sui chip è del 27 dicembre,
+non del 28. Le altre cariche con due nomi sono a posto.
+
+**Cambiato.** C'è il feed RSS in inglese. Chi aggiungeva GERICO a un lettore di notizie da una pagina inglese riceveva le storie in italiano.
+Con Google fermo serve una strada che non passi da lì.
+
+**La prossima ipotesi.** In `index.html` l'elenco dei titoli sta dentro `<noscript>`, e gli altri link alle storie li scrive lo script: se Google
+legge la pagina senza eseguirlo non trova nessuna storia. Se il 6 gennaio le storie sono ancora sconosciute, prova a mettere i link nell'HTML
+fuori da `<noscript>`.
+
+**Da misurare.** Le stesse storie del 24-29 dicembre con `inspect_url` il 6 gennaio. Le storie nate a metà giornata sono state 3 in una settimana, al
+limite. Nell'agenda i risultati usciti sono stati 3 su 15 (alto e medio impatto): serve ancora una seconda fonte. ITV non si apre da quattro
+giorni e Independent da cinque: proposto a Riccardo di sostituirle.
 
 ## 29 dicembre 2026 (controllo chiesto da Riccardo)
 

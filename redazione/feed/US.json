@@ -1,34 +1,97 @@
 {
  "code": "US",
- "asOf": "2026-12-30T19:17:41+00:00",
+ "asOf": "2026-12-30T21:17:40+00:00",
  "items": [
   {
-   "source": "CNBC",
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "desc": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "at": "2026-12-30T19:13:20+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Treasury yields inch lower as investors assess Fed minutes",
-   "desc": "Investors assessed the minutes from the Federal Reserve's December meeting.",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "at": "2026-12-30T19:04:02+00:00"
-  },
-  {
    "source": "New York Times",
-   "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
-   "desc": "Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.",
-   "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
-   "at": "2026-12-30T18:52:20+00:00"
+   "title": "Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate",
+   "desc": "A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html",
+   "at": "2026-12-30T21:04:44+00:00"
   },
   {
    "source": "CNBC",
    "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
    "desc": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
    "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "at": "2026-12-30T18:32:33+00:00"
+   "at": "2026-12-30T21:02:40+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "desc": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "at": "2026-12-30T21:01:56+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
+   "desc": "President Trump signed a bill designating the site of one of the worst episodes of racial terror in U.S. history as a national monument.",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html",
+   "at": "2026-12-30T20:59:28+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+   "desc": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+   "at": "2026-12-30T20:58:41+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Judge Orders Release of Nurse Ann Lawani From ICE Detention",
+   "desc": "Ann Lawani is expected to return home and resume teaching at the California university where she oversaw more than 200 nursing students.",
+   "url": "https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html",
+   "at": "2026-12-30T20:33:05+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "California will ring in the New Year with heavy rain and snow",
+   "desc": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+   "at": "2026-12-30T19:57:31+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "desc": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "at": "2026-12-30T19:47:49+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "desc": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "at": "2026-12-30T19:43:41+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "at": "2026-12-30T19:43:26+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Nvidia staff \"paid off\" in smuggling scheme, investor lawsuit says",
+   "desc": "Super Micro Computer, a California server maker and major Nvidia customer, has been accused in the lawsuit of misleading investors and violating securities laws.",
+   "url": "https://www.cbsnews.com/news/smugglers-nvidia-scheme-china-chips-lawsuit/",
+   "at": "2026-12-30T19:42:39+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
+   "desc": "Lawyers argued over whether to set more courtroom limits — including whether to allow pink clothing — in the case of the Massachusetts woman who killed her three young children.",
+   "url": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
+   "at": "2026-12-30T19:30:45+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
+   "desc": "Settlement with 38 states requires Snapchat's parent company to blur nudity for teen users, implement daily time limits and make other changes.",
+   "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
+   "at": "2026-12-30T19:20:41+00:00"
   },
   {
    "source": "New York Times",
@@ -59,13 +122,6 @@
    "at": "2026-12-30T17:43:47+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-   "desc": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
-   "at": "2026-12-30T17:40:50+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "Restaurant bankruptcies hit record high in 2026",
    "desc": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
@@ -94,25 +150,11 @@
    "at": "2026-12-30T17:16:54+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Hospitals Expect ‘Chaos and Confusion’ With New Medicaid Mandate",
-   "desc": "A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls.",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html",
-   "at": "2026-12-30T17:11:32+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
    "desc": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
    "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
    "at": "2026-12-30T16:55:31+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
-   "desc": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
-   "at": "2026-12-30T16:43:50+00:00"
   },
   {
    "source": "CNBC",
@@ -134,13 +176,6 @@
    "desc": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
    "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
    "at": "2026-12-30T16:35:48+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
-   "desc": "Settlement with 38 states requires Snapchat's parent company to blur nudity for teen users, implement daily time limits and make other changes.",
-   "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
-   "at": "2026-12-30T16:20:06+00:00"
   },
   {
    "source": "CBS News",
@@ -189,7 +224,7 @@
    "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
    "desc": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
    "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-   "at": "2026-12-30T13:54:41+00:00"
+   "at": "2026-12-30T13:54:42+00:00"
   },
   {
    "source": "CNBC",
@@ -287,13 +322,6 @@
    "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
    "desc": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
    "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
-   "at": "2026-12-30T10:00:00+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
-   "desc": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
-   "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
    "at": "2026-12-30T10:00:00+00:00"
   },
   {
@@ -484,55 +512,6 @@
    "desc": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior settlement over claims that its talc products can cause cancer.",
    "url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
    "at": "2026-12-29T21:23:01+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Hyundai and Kia to pay $80 million in engine fire settlement",
-   "desc": "Affected vehicles could burst into flames while parked and while driving, posing a danger to drivers, passengers and others on the road, state prosecutors alleged",
-   "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/",
-   "at": "2026-12-29T21:16:49+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "desc": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "at": "2026-12-29T21:08:46+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Why Trump Ordered Strikes on Cuba",
-   "desc": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administration carried out the strikes anyway.",
-   "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
-   "at": "2026-12-29T21:08:17+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
-   "desc": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.",
-   "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
-   "at": "2026-12-29T20:28:26+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
-   "desc": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
-   "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
-   "at": "2026-12-29T20:23:58+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Inside a new defense startup as U.S. engages in its own arms race",
-   "desc": "At Mach Industries, employees are working nights and weekends to develop weapons that could fundamentally change how the U.S. wages war.",
-   "url": "https://www.cbsnews.com/news/new-defense-startup-us-weapons-stockpile-questions/",
-   "at": "2026-12-29T19:41:23+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "How high could the Federal Reserve push interest rates in 2027?",
-   "desc": "Some economists question whether higher interest rates can actually tame inflation, while others warn of harm to the job market.",
-   "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
-   "at": "2026-12-29T19:29:14+00:00"
   }
  ]
 }

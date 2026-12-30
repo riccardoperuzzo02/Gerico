@@ -1,20 +1,118 @@
 {
  "code": "US",
- "asOf": "2026-12-30T09:17:40+00:00",
+ "asOf": "2026-12-30T11:17:38+00:00",
  "items": [
   {
+   "source": "NPR",
+   "title": "Five moments that defined the U.S.-Cuba relationship",
+   "desc": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+   "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+   "at": "2026-12-30T10:45:00+00:00"
+  },
+  {
    "source": "CNBC",
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "desc": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "at": "2026-12-30T07:50:23+00:00"
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "desc": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "at": "2026-12-30T10:31:09+00:00"
   },
   {
    "source": "CNBC",
    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
    "desc": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
    "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "at": "2026-12-30T07:49:43+00:00"
+   "at": "2026-12-30T10:15:02+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "desc": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "at": "2026-12-30T10:13:40+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+   "desc": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+   "at": "2026-12-30T10:03:19+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
+   "desc": "The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
+   "at": "2026-12-30T10:01:53+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "What Just Happened? Wrapping Up a Pivotal Election Year.",
+   "desc": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
+   "url": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
+   "at": "2026-12-30T10:01:07+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Work Requirements Are Coming for Medicaid. Are Families Ready?",
+   "desc": "A wave of states will begin enforcing new work rules on Friday. Hospitals and nonprofits are scrambling to help recipients stay on the rolls, but they expect “chaos.”",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html",
+   "at": "2026-12-30T10:00:47+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+   "desc": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+   "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+   "at": "2026-12-30T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+   "desc": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+   "at": "2026-12-30T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "How the social safety net has shrunk under Trump",
+   "desc": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+   "at": "2026-12-30T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+   "desc": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+   "at": "2026-12-30T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+   "desc": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+   "at": "2026-12-30T10:00:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "desc": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "at": "2026-12-30T09:57:05+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "Morning news brief",
+   "desc": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
+   "at": "2026-12-30T09:43:23+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "desc": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "at": "2026-12-30T07:50:23+00:00"
   },
   {
    "source": "CNBC",
@@ -38,25 +136,11 @@
    "at": "2026-12-30T06:23:11+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "desc": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "at": "2026-12-30T06:07:04+00:00"
-  },
-  {
    "source": "NPR",
-   "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-   "desc": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter.",
+   "title": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+   "desc": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
    "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
    "at": "2026-12-30T06:06:05+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "desc": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-   "at": "2026-12-30T06:00:01+00:00"
   },
   {
    "source": "CNBC",
@@ -64,13 +148,6 @@
    "desc": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
    "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
    "at": "2026-12-30T04:51:27+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "desc": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "at": "2026-12-30T04:37:33+00:00"
   },
   {
    "source": "New York Times",
@@ -199,6 +276,13 @@
    "at": "2026-12-29T22:49:36+00:00"
   },
   {
+   "source": "CNBC",
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "desc": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "at": "2026-12-29T22:24:58+00:00"
+  },
+  {
    "source": "New York Times",
    "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
    "desc": "The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.",
@@ -241,27 +325,6 @@
    "at": "2026-12-29T21:53:43+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Texas Landowners push back against the Trump administration's border wall plans",
-   "desc": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-   "at": "2026-12-29T21:46:38+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "The last working day for Link, the hospital dog",
-   "desc": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
-   "at": "2026-12-29T21:46:35+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Life goes on in Havana the day after",
-   "desc": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
-   "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-   "at": "2026-12-29T21:41:24+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "J&J moves forward with $5.5 billion talc settlement",
    "desc": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior settlement over claims that its talc products can cause cancer.",
@@ -297,13 +360,6 @@
    "at": "2026-12-29T21:08:17+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Spacewalk to replace faulty pump on ISS successful",
-   "desc": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
-   "at": "2026-12-29T20:40:14+00:00"
-  },
-  {
    "source": "New York Times",
    "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
    "desc": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.",
@@ -316,13 +372,6 @@
    "desc": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
    "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
    "at": "2026-12-29T20:23:58+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-   "desc": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-   "at": "2026-12-29T20:01:21+00:00"
   },
   {
    "source": "CBS News",
@@ -381,13 +430,6 @@
    "at": "2026-12-29T17:56:37+00:00"
   },
   {
-   "source": "NPR",
-   "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-   "desc": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-   "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-   "at": "2026-12-29T17:36:55+00:00"
-  },
-  {
    "source": "CNBC",
    "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
    "desc": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
@@ -423,25 +465,11 @@
    "at": "2026-12-29T16:03:52+00:00"
   },
   {
-   "source": "NPR",
-   "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-   "desc": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-   "at": "2026-12-29T15:52:49+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "Rape suspect impersonated brother before family killed in crash, DA says",
    "desc": "The brother of a man wrongfully accused of rape was found to be the actual suspect in the crime, but both men and their parents were killed in a car crash before he was set to surrender.",
    "url": "https://www.cbsnews.com/news/wrongfully-accused-man-brother-suspect-rape-case-family-killed-car-crash/",
    "at": "2026-12-29T15:02:58+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-   "desc": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
-   "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-   "at": "2026-12-29T14:51:07+00:00"
   },
   {
    "source": "CBS News",
@@ -487,17 +515,10 @@
   },
   {
    "source": "CNBC",
-   "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-   "desc": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "at": "2026-12-29T13:11:50+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-   "desc": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-   "at": "2026-12-29T13:00:11+00:00"
+   "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+   "desc": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+   "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "at": "2026-12-29T12:03:33+00:00"
   },
   {
    "source": "CNBC",
@@ -505,20 +526,6 @@
    "desc": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
    "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
    "at": "2026-12-29T11:19:30+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-   "desc": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-   "at": "2026-12-29T10:23:53+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
-   "desc": "From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.",
-   "url": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
-   "at": "2026-12-29T10:00:28+00:00"
   }
  ]
 }

@@ -1,12 +1,14 @@
 {
  "date": "2026-12-30",
- "asOf": "2026-12-30T12:12:00+01:00",
+ "asOf": "2026-12-30T13:21:00+01:00",
  "items": [
-  {"time": "09:00", "country": "Spagna", "currency": "EUR", "event": "Inflazione preliminare, su base annua", "expected": "3,7%", "previous": "4,1%", "actual": "3,5%", "impact": "basso"},
+  {"time": "09:00", "country": "Spagna", "currency": "EUR", "event": "Inflazione preliminare, su base annua", "expected": "3,7%", "previous": "4%", "actual": "3,5%", "impact": "basso"},
+  {"time": "10:00", "country": "Italia", "currency": "EUR", "event": "Fiducia dei consumatori, dicembre", "expected": "", "previous": "91,3", "actual": "89,8", "impact": "medio"},
+  {"time": "10:00", "country": "Italia", "currency": "EUR", "event": "Fiducia delle imprese, dicembre", "expected": "", "previous": "93,9", "actual": "95", "impact": "medio"},
   {"time": "10:00", "country": "Area euro", "currency": "EUR", "event": "Offerta di moneta M3, su base annua", "expected": "3,5%", "previous": "3,6%", "actual": "2,9%", "impact": "basso"},
   {"time": "10:00", "country": "Area euro", "currency": "EUR", "event": "Prestiti ai privati, su base annua", "expected": "3,1%", "previous": "3,1%", "actual": "", "impact": "basso"},
-  {"time": "15:45", "country": "Stati Uniti", "currency": "USD", "event": "Indice Pmi di Chicago", "expected": "56,2", "previous": "57,4", "actual": "", "impact": "basso"},
-  {"time": "16:30", "country": "Stati Uniti", "currency": "USD", "event": "Scorte di petrolio del dipartimento dell'Energia", "expected": "0,5 mln", "previous": "0,8 mln", "actual": "", "impact": "medio"},
+  {"time": "15:45", "country": "Stati Uniti", "currency": "USD", "event": "Indice Pmi di Chicago", "expected": "56,6", "previous": "57,4", "actual": "", "impact": "basso"},
+  {"time": "16:30", "country": "Stati Uniti", "currency": "USD", "event": "Scorte di petrolio del dipartimento dell'Energia", "expected": "-2,1 mln", "previous": "0,8 mln", "actual": "", "impact": "medio"},
   {"time": "20:00", "country": "Stati Uniti", "currency": "USD", "event": "Verbali della riunione della Fed", "expected": "", "previous": "", "actual": "", "impact": "alto"},
   {"time": "23:01", "country": "Ucraina", "currency": "EUR", "event": "Inizio della tregua di Capodanno tra Ucraina e Russia", "expected": "", "previous": "", "actual": "", "impact": "medio"}
  ],

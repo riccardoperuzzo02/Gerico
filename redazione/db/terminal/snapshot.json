@@ -1,16 +1,52 @@
 {
- "asOf": "2026-12-30T07:22:14+01:00",
- "label": "Chiusure di ieri",
+ "asOf": "2026-12-30T18:46:50+01:00",
+ "label": "Chiusura delle Borse europee",
  "indices": [
-  {"code": "USA", "name": "S&P 500", "chg": -0.3, "time": "chiusura"},
-  {"code": "ITA", "name": "Ftse Mib", "chg": 0.36, "time": "chiusura"},
-  {"code": "DEU", "name": "Dax", "chg": 0.2, "time": "chiusura"},
-  {"code": "FRA", "name": "Cac 40", "chg": 0, "time": "chiusura"},
-  {"code": "NLD", "name": "AEX", "chg": 0.1, "time": "chiusura"}
+  {
+   "code": "USA",
+   "name": "S&P 500",
+   "chg": -0.3,
+   "time": "chiusura"
+  },
+  {
+   "code": "ITA",
+   "name": "Ftse Mib",
+   "chg": 0.19,
+   "time": "chiusura"
+  },
+  {
+   "code": "DEU",
+   "name": "Dax",
+   "chg": 0.35,
+   "time": "chiusura"
+  },
+  {
+   "code": "FRA",
+   "name": "Cac 40",
+   "chg": 0.11,
+   "time": "chiusura"
+  },
+  {
+   "code": "GBR",
+   "name": "Ftse 100",
+   "chg": 0.03,
+   "time": "chiusura"
+  },
+  {
+   "code": "NLD",
+   "name": "AEX",
+   "chg": 0.1,
+   "time": "chiusura"
+  }
  ],
  "sources": [
-  {"name": "ANSA, Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36% (29 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_f3826523-4cd9-4a0e-980f-d3b4763df486.html"},
-  {"name": "ANSA, Borsa: l'Europa conclude cauta, Francoforte +0,2% (29 dicembre)", "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-conclude-cauta-francoforte-02_4414cc31-2dc4-4e48-bd50-a16003ee6901.html"},
-  {"name": "AP, How major US stock indexes fared Tuesday (29 dicembre)", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12292026-nid29122026/"}
+  {
+   "name": "ANSA, Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce (30 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-chiude-a-019-con-inwit-e-saipem-in-luce_99d2dead-30a2-47c1-acb0-dcbca6e7c2fe.html"
+  },
+  {
+   "name": "ANSA, Borsa: l'Europa chiude positiva, Francoforte +0,35% (30 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-chiude-positiva-francoforte-035_93988af7-050b-4a00-83b9-e9e3a41592bc.html"
+  }
  ]
 }

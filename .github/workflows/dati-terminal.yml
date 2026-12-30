@@ -30,6 +30,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
+          ref: main   # come nella redazione: chi aspetta in coda legge l'edizione di adesso
           fetch-depth: 1
       - uses: actions/setup-python@v6
         with:

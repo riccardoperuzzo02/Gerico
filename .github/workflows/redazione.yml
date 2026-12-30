@@ -52,7 +52,9 @@ jobs:
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v5
+        id: codice
         with:
+          ref: main   # un giro rimasto in coda parte dal sito di adesso, non da quello di quando è stato avviato
           fetch-depth: 1
           persist-credentials: false
 
@@ -169,7 +171,7 @@ jobs:
         continue-on-error: true
         timeout-minutes: 6
         env:
-          INIZIO: ${{ github.sha }}
+          INIZIO: ${{ steps.codice.outputs.commit }}
         run: python3 scripts/indexnow.py site "$INIZIO"
 
       - name: Dati del Terminal e audio del riepilogo

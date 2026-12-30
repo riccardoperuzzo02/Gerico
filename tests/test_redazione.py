@@ -261,3 +261,15 @@ def test_pubblica_senza_novita_non_fa_un_commit(tmp_path, monkeypatch):
     (giro / "site/index.html").write_text("<p>una pagina nuova</p>\n", encoding="utf-8")
     assert redazione.cmd_pubblica("pubblica") == 0
     assert "Pagine del" in _git(giro, "log", "-1", "--format=%s") and _git(giro, "status", "--short") == ""
+
+
+def test_un_giro_in_coda_parte_dal_main_di_adesso():
+    """il 29 dicembre un giro «pubblica» rimasto in coda è partito dai file di quando era stato avviato e ha rimesso in prima
+    pagina l'edizione di prima: senza «ref: main» il checkout prende il commit dell'avvio, non quello del momento"""
+    for nome in ("redazione", "dati-terminal"):
+        with open(os.path.join(QUI, "..", ".github", "workflows", nome + ".yml"), encoding="utf-8") as f:
+            testo = f.read()
+        passo = testo.split("actions/checkout@", 1)[1].split("- name:", 1)[0].split("- uses:", 1)[0]
+        assert "ref: main" in passo, nome
+        # il commit di partenza per i motori di ricerca è quello scaricato davvero (nella copia corta l'altro non c'è)
+        assert "github.sha" not in testo, nome

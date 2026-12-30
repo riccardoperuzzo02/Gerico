@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-30-us-ia-amministratori-delegati-audizione-9-febbraio",
+  "title": "Stati Uniti: la Camera convoca i capi dell'IA il 9 febbraio",
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "photo": {"wiki": "en", "title": "Rayburn House Office Building", "alt": ""},
+  "city": {"name": "Washington", "lat": 38.8899, "lon": -77.0091},
+  "rank": 104,
+  "summary": "La commissione Energia e Commercio della Camera dei rappresentanti ha convocato i capi delle principali aziende di intelligenza artificiale. Sarà il democratico Frank Pallone a presiederla dal nuovo anno.",
+  "article": "La commissione Energia e Commercio della Camera dei rappresentanti ha annunciato martedì 29 dicembre che a febbraio i capi delle principali aziende di intelligenza artificiale testimonieranno davanti ai deputati. Tra i convocati ci sono Elon Musk, Dario Amodei di Anthropic, Sam Altman di OpenAI e Mark Zuckerberg di Meta. Secondo l'annuncio l'audizione si terrà il 9 febbraio.\n\nL'annuncio è del democratico Frank Pallone, del New Jersey, che presiederà la commissione dal nuovo anno, quando i democratici avranno la guida della Camera. Una delle fonti consultate parla di cinque convocati e include Sundar Pichai di Google; l'altra ne cita quattro, e l'elenco definitivo non è stato pubblicato.\n\nPallone dice che gli americani vogliono che il Congresso fissi «regole della strada» per l'intelligenza artificiale, e che il Congresso ha la responsabilità di stabilire come governarla. Spera che le aziende partecipino in modo costruttivo. Le posizioni dei repubblicani sull'audizione non sono state riportate.\n\nLa convocazione arriva mentre cresce la pressione sul Congresso perché intervenga sul settore. A settembre alcuni dirigenti del settore hanno chiesto al governo di gestire i rischi limitando la velocità di sviluppo. Il presidente Donald Trump ha invece sostenuto che gli Stati Uniti devono vincere la corsa all'intelligenza artificiale contro la Cina.",
+  "facts": [
+    {"text": "La commissione Energia e Commercio della Camera ha convocato i capi delle principali aziende di IA per febbraio.", "who": ["commissione Energia e Commercio della Camera", "Frank Pallone"]},
+    {"text": "Secondo l'annuncio l'audizione si terrà il 9 febbraio.", "who": ["commissione Energia e Commercio della Camera"]},
+    {"text": "Tra i convocati ci sono Musk, Amodei, Altman e Zuckerberg; una fonte aggiunge Pichai.", "who": ["commissione Energia e Commercio della Camera"]},
+    {"text": "Pallone presiederà la commissione dal nuovo anno.", "who": ["Frank Pallone"]}
+  ],
+  "view": "Un'audizione da sola non produce una legge, ma sposta il confronto sul Congresso, dove Trump ha detto di non voler frenare lo sviluppo dell'IA. Chi viene convocato rischia più domande pubbliche che regole vincolanti.",
+  "open": [
+    "Chi sono con certezza i convocati e accetteranno di presentarsi?",
+    "Che cosa propongono i repubblicani sulle regole per l'IA?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/", "angle": "Cinque convocati, la data del 9 febbraio, le parole di Pallone e il contesto.", "at": "2026-12-29T16:40:19+00:00"},
+    {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html", "angle": "Pallone, futuro presidente della commissione, convoca Musk, Amodei, Altman e Zuckerberg.", "at": "2026-12-29T21:53:43+00:00"}
+  ],
+  "firstSeen": "2026-12-30T09:50:30+01:00",
+  "updated": "2026-12-30T09:50:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-30T09:50:30+01:00", "text": "Prima notizia: la Camera convoca i capi dell'IA per il 9 febbraio."}
+  ],
+  "tags": ["Stati Uniti", "Congresso", "Intelligenza artificiale"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

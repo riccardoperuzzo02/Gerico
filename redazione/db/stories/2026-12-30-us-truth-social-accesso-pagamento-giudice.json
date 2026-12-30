@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-30-us-truth-social-accesso-pagamento-giudice",
+  "title": "Stati Uniti: post di Trump a pagamento, giudice vede violazione",
+  "figure": {"value": "100.000 dollari", "label": "al mese, il prezzo massimo dell'accesso anticipato ai post"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "New York", "lat": 40.7128, "lon": -74.0060},
+  "rank": 103,
+  "summary": "Un giudice federale di Manhattan ritiene che Trump violi probabilmente la Costituzione vendendo a società di Wall Street i suoi post in anticipo. Non ha ancora emesso un ordine e la Casa Bianca annuncia ricorso.",
+  "article": "Martedì 29 dicembre il giudice federale J. Paul Oetken, del tribunale di Manhattan, ha scritto che il presidente Donald Trump probabilmente viola la Costituzione americana consentendo a società finanziarie di ricevere in anticipo i suoi post su Truth Social. Il giudice non ha ancora emesso nessun ordine.\n\nIl servizio si chiama Truth API ed è stato annunciato a luglio 2026. Secondo gli atti della causa, le società pagavano fino a 100.000 dollari al mese per ricevere i post pochi millisecondi prima del pubblico. Sono messaggi che possono muovere i mercati, e quelli sugli annunci del governo hanno carattere ufficiale.\n\nLa causa è stata presentata ad agosto dalla testata The Intercept e dalla Freedom of the Press Foundation, un'organizzazione per la libertà di stampa, contro Trump, due collaboratori della Casa Bianca e gli uffici della presidenza. Oetken ha respinto la richiesta di archiviare il caso e la tesi secondo cui il danno sarebbe trascurabile. Ha citato una decisione di una corte d'appello di quarant'anni fa contro i monopoli governativi sulla diffusione di informazioni pubbliche. Ha anche escluso un blocco totale dei post di Trump: un eventuale ordine riguarderebbe solo gli annunci del governo.\n\nLa Casa Bianca ha definito la decisione un'intrusione scandalosa di un giudice «attivista» nominato da Barack Obama e ha annunciato che farà appello. Trump Media, la società che gestisce Truth Social e che non è parte della causa, ha presentato una memoria in cui definisce le accuse infondate e dice che gli attivisti usano i tribunali per censurare il presidente. Seth Stern, della Freedom of the Press Foundation, sostiene che il Primo emendamento non possa tollerare uno schema «apertamente corrotto», e ricorda che la sentenza è arrivata il giorno dopo l'annuncio dei bombardamenti a Cuba dato da Trump su Truth Social.\n\nLe parti devono presentare altri argomenti entro il 15 gennaio 2027. Fino ad allora il giudice non emetterà ordini.",
+  "facts": [
+    {"text": "Il 29 dicembre il giudice Oetken ha scritto che Trump probabilmente viola la Costituzione con l'accesso anticipato a pagamento ai suoi post.", "who": ["J. Paul Oetken", "tribunale federale di Manhattan"]},
+    {"text": "Le società finanziarie pagavano fino a 100.000 dollari al mese per ricevere i post prima del pubblico.", "who": ["atti della causa"]},
+    {"text": "Il giudice non ha emesso nessun ordine e le parti devono presentare altri argomenti entro il 15 gennaio 2027.", "who": ["J. Paul Oetken"]},
+    {"text": "La Casa Bianca ha annunciato che farà appello.", "who": ["Casa Bianca"]}
+  ],
+  "view": "La sentenza arriva dopo mesi in cui il giudice, in una fase precedente della causa, si era mostrato scettico sul danno di un vantaggio di pochi millisecondi. Ora ha respinto proprio quell'argomento, ma un'ordinanza che tocchi solo gli annunci del governo lascerebbe fuori quasi tutti gli altri post.",
+  "open": [
+    "Il giudice emetterà un'ingiunzione dopo il 15 gennaio?",
+    "Quali società hanno pagato per il servizio e per quali importi?",
+    "Che cosa dirà la corte d'appello se la Casa Bianca ricorre?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/", "angle": "La decisione di Oetken, le cifre del servizio, le reazioni della Casa Bianca e di Trump Media, la data del 15 gennaio.", "at": "2026-12-30T01:01:42+00:00"},
+    {"name": "The Intercept", "kind": "quotidiano online", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/", "angle": "Conferma la decisione del 29 dicembre. La testata è una delle due parti che hanno fatto causa.", "at": "2026-12-29T12:00:00+00:00"}
+  ],
+  "firstSeen": "2026-12-30T09:50:30+01:00",
+  "updated": "2026-12-30T09:50:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-30T09:50:30+01:00", "text": "Prima notizia: un giudice federale ritiene incostituzionale l'accesso anticipato a pagamento ai post di Trump."}
+  ],
+  "tags": ["Stati Uniti", "Giustizia", "Mercati"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

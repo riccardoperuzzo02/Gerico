@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-30-es-feijoo-investitura-12-13-gennaio",
+  "title": "Spagna: investitura di Feijóo il 12 e 13 gennaio",
+  "figure": {"value": "12-13 gennaio", "label": "il dibattito di investitura di Feijóo al Congresso"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.4168, "lon": -3.7038},
+  "rank": 501,
+  "summary": "Il dibattito di investitura di Alberto Núñez Feijóo al Congresso dei deputati si terrà il 12 e 13 gennaio. L'accordo di governo con Vox non c'è ancora.",
+  "article": "Il Congresso dei deputati spagnolo ha fissato per il 12 e il 13 gennaio il dibattito di investitura di Alberto Núñez Feijóo, il leader del Partito popolare (Pp), come candidato alla presidenza del governo. La data è stata indicata da Cayetana Álvarez de Toledo, la presidente del Congresso.\n\nIl re Felipe VI ha chiuso martedì il giro di consultazioni con Feijóo, con Santiago Abascal, il leader di Vox, e con Francina Armengol per il Psoe. Frente Amplio, Pnv e Compromís gli hanno detto di respingere un governo Pp-Vox.\n\nFeijóo vuole governare insieme a Vox e spinge perché il partito di Abascal entri nel consiglio dei ministri. Abascal dice che Vox lo sosterrà «in qualsiasi circostanza» nel dibattito, ma che tutti gli scenari restano aperti e non esclude un appoggio «legge per legge». L'accordo sul programma non è chiuso e Abascal dice che non è imminente.\n\nI gruppi minori dicono che Pp e Vox vogliono tagliare i contributi ai piccoli gruppi parlamentari, e la definiscono una misura economica pesante. L'ufficio di presidenza del Congresso ne dovrebbe discutere il 7 gennaio.\n\nResta da chiarire se l'intesa tra Pp e Vox arriverà prima del voto.",
+  "facts": [
+    {"text": "Il dibattito di investitura di Feijóo è fissato per il 12 e 13 gennaio.", "who": ["Cayetana Álvarez de Toledo"]},
+    {"text": "Abascal dice che Vox sosterrà Feijóo nel dibattito ma non esclude un appoggio legge per legge.", "who": ["Santiago Abascal"]},
+    {"text": "Feijóo spinge per un governo con Vox nel consiglio dei ministri; l'accordo programmatico non è chiuso.", "who": ["Alberto Núñez Feijóo", "Santiago Abascal"]},
+    {"text": "Frente Amplio, Pnv e Compromís hanno detto al re di respingere un governo Pp-Vox.", "who": ["Frente Amplio", "Pnv", "Compromís"]}
+  ],
+  "view": "Con una data fissata a due settimane, Vox ha meno margine per rimandare la trattativa: il dibattito costringe Abascal a dire se vuole ministri o un appoggio esterno.",
+  "open": [
+    "Vox entrerà nel consiglio dei ministri o darà un appoggio legge per legge?",
+    "Il voto sarà al primo tentativo, con la maggioranza assoluta?",
+    "La Mesa del Congresso approverà il taglio ai fondi dei gruppi il 7 gennaio?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/acuerdo-pp-vox-entra-terreno-incierto-feijoo-empuja-para-gobernar-juntos-pero-abascal-no-descarta-un-apoyo-ley-ley_7078831_0.html", "angle": "L'accordo Pp-Vox non è chiuso e Abascal non esclude un appoggio legge per legge.", "at": "2026-12-30T06:02:33+00:00"},
+    {"name": "El Mundo", "kind": "quotidiano", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html", "angle": "Investitura il 12 e 13 gennaio, Feijóo vuole Vox nel consiglio dei ministri.", "at": "2026-12-29T21:47:37+00:00"}
+  ],
+  "prev": "2026-12-29-es-re-feijoo-candidato-investidura-vox",
+  "firstSeen": "2026-12-30T09:50:30+01:00",
+  "updated": "2026-12-30T09:50:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-30T09:50:30+01:00", "text": "Prima notizia: fissato il dibattito di investitura di Feijóo, il 12 e 13 gennaio."}
+  ],
+  "tags": ["Spagna", "Governo", "Parlamento"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

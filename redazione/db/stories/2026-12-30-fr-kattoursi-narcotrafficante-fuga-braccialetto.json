@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-30-fr-kattoursi-narcotrafficante-fuga-braccialetto",
+  "title": "Francia: narcotrafficante scarcerato per un errore è in fuga",
+  "figure": {"value": "12 anni", "label": "la condanna di luglio per traffico di droga in recidiva"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Aubervilliers", "lat": 48.9146, "lon": 2.3829},
+  "rank": 302,
+  "summary": "Mouez Kattoursi, 47 anni, condannato a 12 anni per traffico di droga, è irreperibile dal 24 dicembre. Era ai domiciliari con il braccialetto perché i giudici avevano deciso oltre il termine.",
+  "article": "Mouez Kattoursi, 47 anni, considerato uno dei principali narcotrafficanti francesi, è irreperibile dal 24 dicembre. Era stato scarcerato pochi giorni prima, con l'obbligo del braccialetto elettronico, dopo un errore dei magistrati. Contro di lui c'è un mandato d'arresto.\n\nL'uomo era stato condannato all'inizio di luglio a 12 anni di carcere per traffico di stupefacenti in recidiva. Ha fatto appello ed è rimasto in custodia cautelare nel carcere di massima sicurezza di Condé-sur-Sarthe, nel dipartimento dell'Orne. L'8 ottobre ha chiesto la scarcerazione e la giustizia aveva due mesi per decidere.\n\nL'udienza si è tenuta il 3 dicembre. La camera d'appello ha rinviato la decisione al 10 dicembre, due giorni oltre il termine, e per questo Kattoursi è stato liberato e messo ai domiciliari con il braccialetto. Il dispositivo ha smesso di funzionare la sera del 24 dicembre. Convocato nel commissariato di Aubervilliers, nella periferia nord di Parigi, l'uomo non si è presentato e non risponde più alle chiamate.\n\nAlcuni poliziotti dicono che la fuga era prevedibile. Un agente esperto di narcotraffico osserva che le risorse economiche della famiglia sono enormi. Un alto ufficiale spiega che sorvegliare una persona come lui di continuo richiederebbe un quadro giuridico specifico e mezzi che, anche per il terrorismo, si impiegano di rado per 24 ore su 24.\n\nLe fonti non riportano commenti del ministro né dettagli sulle ricerche in corso.",
+  "facts": [
+    {"text": "Kattoursi, 47 anni, è irreperibile dal 24 dicembre e c'è un mandato d'arresto.", "who": ["magistratura francese"]},
+    {"text": "Condannato a 12 anni a luglio per traffico di droga in recidiva, ha fatto appello.", "who": ["magistratura francese"]},
+    {"text": "È stato liberato perché la camera d'appello ha deciso il 10 dicembre, due giorni oltre il termine di due mesi.", "who": ["camera d'appello"]},
+    {"text": "Il braccialetto elettronico ha smesso di funzionare la sera del 24 dicembre.", "who": ["magistratura francese"]}
+  ],
+  "view": "Il caso mostra quanto pesi un termine di procedura: due giorni di ritardo hanno annullato una custodia decisa dopo una condanna a 12 anni. Un braccialetto, inoltre, segnala solo quando smette di funzionare, non impedisce di allontanarsi.",
+  "open": [
+    "Dove si trova Kattoursi e chi lo cerca?",
+    "Perché il braccialetto ha smesso di funzionare?",
+    "Ci saranno conseguenze per i magistrati che hanno deciso in ritardo?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/societe/drogue/c-etait-inevitable-pourquoi-ces-policiers-redoutaient-la-cavale-du-narcotrafiquant-mouez-kattoursi_8349506.html", "angle": "Condanna, termini dell'udienza, braccialetto e reazioni dei poliziotti.", "at": "2026-12-30T07:01:30+00:00"},
+    {"name": "Le Monde", "kind": "quotidiano", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html", "angle": "Conferma la scarcerazione per errore di procedura e il mandato d'arresto.", "at": "2026-12-29T14:59:18+00:00"}
+  ],
+  "firstSeen": "2026-12-30T09:50:30+01:00",
+  "updated": "2026-12-30T09:50:30+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-30T09:50:30+01:00", "text": "Prima notizia: Kattoursi, scarcerato per un errore, è in fuga dal 24 dicembre."}
+  ],
+  "tags": ["Francia", "Giustizia", "Narcotraffico"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

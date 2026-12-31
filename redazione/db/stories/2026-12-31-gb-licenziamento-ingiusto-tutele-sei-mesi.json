@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-31-gb-licenziamento-ingiusto-tutele-sei-mesi",
+  "title": "Regno Unito: licenziamento ingiusto, tutele dopo sei mesi",
+  "figure": {"value": "6,3 milioni", "label": "i dipendenti con 6 mesi-2 anni di anzianità, secondo il governo"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5074, "lon": -0.1278},
+  "rank": 201,
+  "summary": "Dal 1° gennaio chi lavora da sei mesi, e non più da due anni, può fare causa per licenziamento ingiusto. Il governo prevede anche di abolire il tetto ai risarcimenti.",
+  "article": "Dal 1° gennaio i dipendenti britannici potranno contestare un licenziamento ingiusto dopo sei mesi di lavoro invece di due anni. La modifica fa parte dell'Employment Rights Act 2025, la legge britannica sui diritti dei lavoratori.\n\nIl governo stima che 6,3 milioni di dipendenti, il 22% degli occupati sopra i 16 anni, abbiano tra sei mesi e due anni di anzianità e finora avessero tutele molto limitate. Una stima della stampa britannica parla di quasi 6 milioni di lavoratori in Gran Bretagna. Le due cifre non coincidono: la prima riguarda il Regno Unito, la seconda la sola Gran Bretagna.\n\nSecondo il governo, chi il 1° gennaio ha già sei mesi di servizio è protetto subito; gli altri lo saranno quando li avranno raggiunti. Lo stesso limite di sei mesi vale per il diritto di chiedere per iscritto i motivi del licenziamento. Nessun periodo minimo serve invece per i licenziamenti legati a condanne ormai cancellate dal casellario.\n\nIl governo prevede inoltre di eliminare il tetto ai risarcimenti per licenziamento ingiusto. Oggi, dal 6 aprile 2026, il tetto è il minore tra 123.543 sterline e 52 settimane di stipendio lordo.\n\nLe fonti lette non riportano commenti dei sindacati o delle associazioni delle imprese.",
+  "facts": [
+    {"text": "Il periodo minimo per contestare un licenziamento ingiusto passa da due anni a sei mesi dal 1° gennaio.", "who": ["governo britannico"]},
+    {"text": "Circa 6,3 milioni di dipendenti, il 22% degli occupati sopra i 16 anni, hanno tra sei mesi e due anni di anzianità.", "who": ["governo britannico"]},
+    {"text": "Chi ha già sei mesi di servizio il 1° gennaio è protetto subito.", "who": ["governo britannico"]},
+    {"text": "Il tetto ai risarcimenti, oggi 123.543 sterline o 52 settimane di paga, sarà abolito.", "who": ["governo britannico"]}
+  ],
+  "view": "Il cambiamento è più pesante di quanto dica il solo calo da due anni a sei mesi: senza il tetto ai risarcimenti, una causa vinta può costare molto più di oggi alle imprese.",
+  "open": [
+    "Come reagiranno le imprese e come cambieranno i periodi di prova?",
+    "Quando sarà abolito il tetto ai risarcimenti?",
+    "Quante cause in più sono attese nei tribunali del lavoro?"
+  ],
+  "sources": [
+    {"name": "GOV.UK", "kind": "istituzione", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.gov.uk/government/publications/employment-rights-bill-factsheets/unfair-dismissal", "angle": "Scheda del governo: periodo minimo, data di avvio, tetto ai risarcimenti e numero di lavoratori coinvolti.", "date": "2026-12-31"},
+    {"name": "The Guardian", "kind": "quotidiano", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday", "angle": "Quasi 6 milioni di lavoratori in Gran Bretagna con tutele più forti da venerdì.", "at": "2026-12-31T00:01:34+00:00"}
+  ],
+  "firstSeen": "2026-12-31T09:51:00+01:00",
+  "updated": "2026-12-31T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-31T09:51:00+01:00", "text": "Prima notizia: dal 1° gennaio tutele contro il licenziamento ingiusto dopo sei mesi."}
+  ],
+  "tags": ["Regno Unito", "Lavoro", "Diritti dei lavoratori"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-31-fr-budget-2027-consiglio-costituzionale-promulgato",
+  "title": "Francia: il Consiglio costituzionale valida il budget 2027",
+  "figure": {"value": "11", "label": "i ricorsi sui due bilanci, un record"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "photo": {"wiki": "fr", "title": "Conseil constitutionnel (France)", "alt": "Palais-Royal"},
+  "city": {"name": "Parigi", "lat": 48.8638, "lon": 2.3367},
+  "rank": 303,
+  "summary": "Il Consiglio costituzionale ha convalidato quasi tutto il bilancio dello Stato e della Sicurezza sociale per il 2027 e ha censurato la «taxe lapin». I testi sono stati pubblicati il 31 dicembre.",
+  "article": "Il Consiglio costituzionale, l'organo che controlla la conformità delle leggi alla Costituzione, ha convalidato mercoledì 30 dicembre quasi tutto il bilancio dello Stato e quello della Sicurezza sociale per il 2027. I due testi sono stati promulgati e pubblicati sulla Gazzetta ufficiale, il Journal officiel, il 31 dicembre.\n\nLa Francia avrà dunque un bilancio in vigore dal 1° gennaio per la prima volta dallo scioglimento dell'Assemblea nazionale del 2024. Nel 2024 e nel 2025, senza un bilancio votato in tempo, il parlamento aveva dovuto approvare a fine anno una legge speciale, e le leggi di bilancio erano state promulgate solo a febbraio.\n\nI ricorsi al Consiglio sono stati 11, un record: sette sulla legge di bilancio e quattro su quella della Sicurezza sociale. Sono arrivati da sinistra, destra, macronisti, estrema destra e dal governo stesso. Il Consiglio ha confermato la tassa più pesante su indennità di licenziamento e rotture consensuali, con un'esenzione fissata a 48.060 euro, che dovrebbe fruttare 800 milioni di euro nel 2027 pur essendo retroattiva. Ha confermato anche la risoluzione anticipata dei contratti ventennali di acquisto garantito dell'elettricità solare, l'attesa di un anno per gli stranieri extra-Ue residenti prima di avere la maggior parte delle prestazioni familiari e degli aiuti per la casa, e un forfait ospedaliero per le cure ambulatoriali.\n\nHa censurato invece la «taxe lapin», la penale per i pazienti che saltano un appuntamento medico. Secondo il Consiglio la legge non definiva con chiarezza la natura della penale, chi la incassa, come i pazienti sono informati e i termini ragionevoli di disdetta. Il principio non è stato respinto, quindi una versione scritta meglio potrebbe tornare.\n\nSébastien Lecornu, il primo ministro, aveva chiesto lui stesso il controllo sulla tassa sulle indennità, per avere certezza giuridica, e ha scritto su X di essere soddisfatto che la Francia abbia i due bilanci il 1° gennaio. Gabriel Attal, a capo del gruppo macronista, aveva cofirmato il 21 dicembre un ricorso di 83 deputati contro la retroattività. La sinistra critica l'attesa per gli stranieri come una concessione all'estrema destra. Il sindacato delle energie rinnovabili si è detto «sbalordito» per la fine anticipata dei contratti solari.",
+  "facts": [
+    {"text": "Il Consiglio costituzionale ha convalidato quasi tutto il bilancio dello Stato e della Sicurezza sociale per il 2027.", "who": ["Consiglio costituzionale"]},
+    {"text": "I testi sono stati promulgati il 31 dicembre: è il primo bilancio in vigore al 1° gennaio dal 2024.", "who": ["Journal officiel", "governo francese"]},
+    {"text": "Confermata la tassa sulle indennità di licenziamento, stimata in 800 milioni di euro nel 2027.", "who": ["Consiglio costituzionale"]},
+    {"text": "Censurata la «taxe lapin» per gli appuntamenti medici saltati.", "who": ["Consiglio costituzionale"]}
+  ],
+  "view": "La censura della «taxe lapin» riguarda la scrittura della norma e non il principio: il Consiglio ha elencato che cosa mancava, cioè chi incassa la penale, come si informano i pazienti e quali termini di disdetta valgono. Per questo la misura può tornare in un altro testo, senza passare da un nuovo bilancio.",
+  "open": [
+    "Una nuova versione della «taxe lapin» sarà presentata e in quale testo?",
+    "Quanti produttori solari faranno ricorso contro la fine anticipata dei contratti?",
+    "Come sarà applicata l'attesa di un anno per gli stranieri?"
+  ],
+  "sources": [
+    {"name": "France 24", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel", "angle": "Decisione del Consiglio: misure convalidate e censurate, ricorsi, reazioni di Lecornu e Attal.", "at": "2026-12-30T19:00:00+00:00"},
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/economie/budget/les-textes-budgetaires-pour-2027-promulgues-au-journal-officiel-la-france-sera-dotee-d-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-la-dissolution-de-2024_8350952.html", "angle": "Promulgazione sul Journal officiel e confronto con i due anni precedenti.", "at": "2026-12-31T06:39:13+00:00"},
+    {"name": "Le Monde", "kind": "quotidiano", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html", "angle": "Conferma la pubblicazione del bilancio 2027 sul Journal officiel.", "at": "2026-12-31T06:31:01+00:00"}
+  ],
+  "firstSeen": "2026-12-31T09:51:00+01:00",
+  "updated": "2026-12-31T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-31T09:51:00+01:00", "text": "Prima notizia: il Consiglio costituzionale convalida il bilancio 2027, pubblicato il 31 dicembre."}
+  ],
+  "tags": ["Francia", "Conti pubblici", "Consiglio costituzionale"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-31-us-snap-accordo-procuratori-500-milioni",
+  "title": "Stati Uniti: Snap pagherà fino a 500 milioni agli stati",
+  "figure": {"value": "350 milioni di dollari", "label": "la quota per gli stati, in otto rate annuali"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Santa Monica", "lat": 34.0195, "lon": -118.4912},
+  "rank": 105,
+  "summary": "Snap chiude la causa dei procuratori generali di 38 stati sull'uso di Snapchat da parte dei minori. Per i 13-17 anni arrivano limiti di tempo, controlli dei genitori e sfocatura delle nudità.",
+  "article": "Snap, la società che possiede l'app Snapchat, ha accettato di pagare fino a 500 milioni di dollari per chiudere la causa di una coalizione di procuratori generali di 38 stati. L'accusa era di aver progettato l'app per creare dipendenza nei giovani. L'accordo è stato reso noto mercoledì 30 dicembre.\n\nCirca 350 milioni vanno agli stati, in otto rate annuali, ciascuna soggetta all'approvazione di un tribunale. La cifra può salire a 500 milioni se altri stati aderiscono. I fondi possono finanziare servizi per la salute mentale dei giovani e il benessere digitale. L'intesa deve avere il via libera dei giudici ed entra in vigore il 1° febbraio 2027.\n\nPer gli utenti tra i 13 e i 17 anni Snap introduce un sistema di verifica dell'età, limiti giornalieri di utilizzo impostati in automatico, meno notifiche durante l'orario scolastico e un limite per l'uso notturno. Utenti e genitori potranno disattivare le funzioni che premiano l'uso continuo, come le Snapstreak. Le foto con possibili nudità inviate o ricevute dai minorenni saranno sfocate in modo predefinito. Le chat degli adolescenti saranno conservate per sette giorni, mentre oggi sono cancellate dopo 24 ore. I controlli dei genitori si estendono a tempo d'uso, elenco di amici e chat e contenuti consigliati.\n\nZachary Briers, il responsabile legale di Snap, dice che l'accordo «introduce protezioni più forti per gli adolescenti e più controllo per i genitori». Kelly Ayotte, la governatrice del New Hampshire, sostiene che Snapchat «ha preso di mira i nostri ragazzi mentendo al pubblico sui pericoli intrinseci della sua piattaforma».\n\nIn agosto Meta, la società di Facebook e Instagram, ha accettato di pagare 16,7 miliardi di dollari per chiudere una causa simile promossa da un'altra coalizione di procuratori generali.",
+  "facts": [
+    {"text": "Snap pagherà fino a 500 milioni di dollari; 350 milioni vanno agli stati in otto rate annuali.", "who": ["Snap", "procuratori generali degli stati"]},
+    {"text": "L'accordo entra in vigore il 1° febbraio 2027 e ha bisogno dell'approvazione dei tribunali.", "who": ["Snap"]},
+    {"text": "Per i 13-17 anni arrivano verifica dell'età, limiti di tempo, meno notifiche a scuola e sfocatura delle nudità.", "who": ["Snap", "procuratori generali degli stati"]},
+    {"text": "In agosto Meta aveva accettato di pagare 16,7 miliardi di dollari in una causa analoga.", "who": ["Meta", "procuratori generali degli stati"]}
+  ],
+  "view": "Il collegamento con Meta lo indica Rob Bonta, il procuratore generale della California: l'intesa con Snap avvicina gli stati alla soglia che farebbe scattare pagamenti aggiuntivi e condizioni più severe nell'accordo con Meta. Le cifre restano lontane, 350 milioni contro 16,7 miliardi, ma il modello è lo stesso: soldi agli stati e regole di progettazione dell'app.",
+  "open": [
+    "Quali altri stati aderiranno e porteranno la cifra a 500 milioni?",
+    "I tribunali approveranno ogni rata?",
+    "Come funzionerà in pratica la verifica dell'età?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/", "angle": "Importo, elenco dei cambiamenti per i 13-17 anni, dichiarazioni di Snap e della governatrice Ayotte.", "at": "2026-12-30T19:20:41+00:00"},
+    {"name": "CNBC", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html", "angle": "Rate annuali, conservazione delle chat, confronto con l'accordo di Meta e parole di Bonta.", "at": "2026-12-30T22:21:39+00:00"}
+  ],
+  "firstSeen": "2026-12-31T09:51:00+01:00",
+  "updated": "2026-12-31T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2026-12-31T09:51:00+01:00", "text": "Prima notizia: Snap accetta di pagare fino a 500 milioni per chiudere la causa degli stati."}
+  ],
+  "tags": ["Stati Uniti", "Social network", "Minori"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

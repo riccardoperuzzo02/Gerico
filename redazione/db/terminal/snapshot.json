@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-30T18:46:50+01:00",
- "label": "Chiusura delle Borse europee",
+ "asOf": "2026-12-31T07:25:42+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
  "indices": [
   {
    "code": "USA",
    "name": "S&P 500",
-   "chg": -0.3,
+   "chg": -0.8,
    "time": "chiusura"
   },
   {
@@ -31,22 +31,20 @@
    "name": "Ftse 100",
    "chg": 0.03,
    "time": "chiusura"
-  },
-  {
-   "code": "NLD",
-   "name": "AEX",
-   "chg": 0.1,
-   "time": "chiusura"
   }
  ],
  "sources": [
   {
-   "name": "ANSA, Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce (30 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-chiude-a-019-con-inwit-e-saipem-in-luce_99d2dead-30a2-47c1-acb0-dcbca6e7c2fe.html"
+   "name": "CNBC, Stock market today (30-31 dicembre)",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
   },
   {
    "name": "ANSA, Borsa: l'Europa chiude positiva, Francoforte +0,35% (30 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-chiude-positiva-francoforte-035_93988af7-050b-4a00-83b9-e9e3a41592bc.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce (30 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-chiude-a-019-con-inwit-e-saipem-in-luce_99d2dead-30a2-47c1-acb0-dcbca6e7c2fe.html"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-30T18:46:50+01:00",
- "label": "Chiusura delle Borse europee",
- "summary": "Le Borse europee hanno chiuso mercoledì 30 dicembre in lieve rialzo: Milano +0,19% a 51.683 punti, Francoforte +0,35%, Parigi +0,11%, Londra +0,03%. Lo spread Btp-Bund chiude sopra i 107 punti base e il gas europeo scende a circa 64 euro al megawattora.",
+ "asOf": "2026-12-31T07:25:42+01:00",
+ "label": "Chiusure di ieri e Asia stamattina",
+ "summary": "Mercoledì 30 dicembre Wall Street ha chiuso in calo tra lo 0,8% e quasi l'1%, con la tecnologia in difficoltà e i timori per altri rialzi della Fed dopo i verbali. Le Borse europee avevano chiuso in lieve rialzo, Milano +0,19% a 51.683 punti. Stamattina Hong Kong è in lieve rialzo (+0,22%) ma chiude l'anno in calo di oltre l'11%.",
  "classes": [
   {
    "key": "indici",
@@ -11,7 +11,7 @@
      "name": "Ftse Mib",
      "chg": 0.19,
      "value": "51.683",
-     "note": "Milano, chiusura",
+     "note": "Milano, chiusura di mercoledì 30 dicembre",
      "why": "Ultima seduta dell'anno in lieve rialzo, con Inwit e Saipem tra i migliori.",
      "story": ""
     },
@@ -19,7 +19,7 @@
      "name": "Dax",
      "chg": 0.35,
      "value": "26.585",
-     "note": "Francoforte, chiusura",
+     "note": "Francoforte, chiusura di mercoledì 30 dicembre",
      "why": "L'Europa chiude in lieve rialzo.",
      "story": ""
     },
@@ -27,7 +27,7 @@
      "name": "Cac 40",
      "chg": 0.11,
      "value": "8.405",
-     "note": "Parigi, chiusura",
+     "note": "Parigi, chiusura di mercoledì 30 dicembre",
      "why": "",
      "story": ""
     },
@@ -35,50 +35,67 @@
      "name": "Ftse 100",
      "chg": 0.03,
      "value": "10.948",
-     "note": "Londra, chiusura",
-     "why": "",
-     "story": ""
-    },
-    {
-     "name": "Amsterdam",
-     "chg": 0.1,
-     "value": "n.d.",
-     "note": "Chiusura di martedì 29 dicembre",
+     "note": "Londra, chiusura di mercoledì 30 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "S&P 500",
-     "chg": -0.3,
-     "value": "7.393",
-     "note": "New York, chiusura di martedì 29 dicembre",
-     "why": "Pesano i grandi titoli tecnologici.",
-     "story": "2026-12-30-tw-cn-trump-taiwan-legge-chip-pechino"
+     "chg": -0.8,
+     "value": "n.d.",
+     "note": "New York, chiusura di mercoledì 30 dicembre",
+     "why": "Pesano i titoli tecnologici e i timori per altri rialzi dei tassi della Fed.",
+     "story": "2026-12-31-us-fed-verbali-altri-rialzi-2027"
     },
     {
      "name": "Dow Jones",
-     "chg": -0.1,
-     "value": "50.456",
-     "note": "New York, chiusura di martedì 29 dicembre",
+     "chg": -0.9,
+     "value": "n.d.",
+     "note": "New York, chiusura di mercoledì 30 dicembre (calo di quasi l'1%)",
      "why": "",
      "story": ""
     },
     {
      "name": "Nasdaq Composite",
-     "chg": -0.6,
-     "value": "24.936",
-     "note": "New York, chiusura di martedì 29 dicembre",
-     "why": "Vendite sui grandi titoli tecnologici, mentre altrove ci sono rialzi.",
-     "story": "2026-12-30-tw-cn-trump-taiwan-legge-chip-pechino"
+     "chg": -0.8,
+     "value": "n.d.",
+     "note": "New York, chiusura di mercoledì 30 dicembre",
+     "why": "Nvidia e Meta perdono più del 2%.",
+     "story": ""
+    },
+    {
+     "name": "Hang Seng",
+     "chg": 0.22,
+     "value": "22.773,48",
+     "note": "Hong Kong, chiusura di giovedì 31 dicembre",
+     "why": "Lieve rialzo nell'ultima seduta, ma da inizio anno il calo è di oltre l'11%.",
+     "story": ""
+    },
+    {
+     "name": "S&P/ASX 200",
+     "chg": -0.9,
+     "value": "8.994,5",
+     "note": "Sydney, chiusura di giovedì 31 dicembre",
+     "why": "",
+     "story": ""
     }
    ],
-   "note": "Nessun dato verificato di Tokyo e Hong Kong in questo aggiornamento."
+   "note": ""
   },
   {
    "key": "azioni",
    "label": "Azioni",
-   "items": [],
-   "note": "Nessun dato verificato in questo aggiornamento"
+   "items": [
+    {
+     "name": "Kering",
+     "chg": -2,
+     "value": "n.d.",
+     "note": "Parigi, chiusura di mercoledì 30 dicembre",
+     "why": "Resta sui minimi da dieci anni.",
+     "story": ""
+    }
+   ],
+   "note": ""
   },
   {
    "key": "obbligazioni",
@@ -87,7 +104,7 @@
     {
      "name": "Spread Btp-Bund",
      "value": "107 punti",
-     "note": "Chiusura, sopra i 107 punti base",
+     "note": "Chiusura di mercoledì 30 dicembre, sopra i 107 punti base",
      "why": "",
      "story": ""
     },
@@ -114,12 +131,19 @@
     {
      "name": "Gas Ttf",
      "value": "63,91 €/MWh",
-     "note": "Amsterdam, in calo alle 18:44",
+     "note": "Amsterdam, in calo alle 18:44 di mercoledì 30 dicembre",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Wti",
+     "value": "sotto 77 $",
+     "note": "Prezzo in calo di mercoledì 30 dicembre",
      "why": "",
      "story": ""
     }
    ],
-   "note": "Nessun prezzo verificato per Brent, Wti e oro."
+   "note": "Nessun prezzo verificato per Brent e oro."
   },
   {
    "key": "cripto",
@@ -130,12 +154,20 @@
  ],
  "sources": [
   {
-   "name": "ANSA, Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce (30 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-chiude-a-019-con-inwit-e-saipem-in-luce_99d2dead-30a2-47c1-acb0-dcbca6e7c2fe.html"
+   "name": "CNBC, Stock market today (30-31 dicembre)",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+  },
+  {
+   "name": "ANSA, Borsa: Hong Kong in lieve rialzo, ma chiude l'anno in calo di oltre l'11% (31 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-hong-kong-in-lieve-rialzo-ma-chiude-lanno-in-calo-di-oltre-l11_72503dab-c46f-478d-9d41-bef25c857a8f.html"
   },
   {
    "name": "ANSA, Borsa: l'Europa chiude positiva, Francoforte +0,35% (30 dicembre)",
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-leuropa-chiude-positiva-francoforte-035_93988af7-050b-4a00-83b9-e9e3a41592bc.html"
+  },
+  {
+   "name": "ANSA, Borsa: Milano chiude a +0,19% con Inwit e Saipem in luce (30 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/borsa-milano-chiude-a-019-con-inwit-e-saipem-in-luce_99d2dead-30a2-47c1-acb0-dcbca6e7c2fe.html"
   },
   {
    "name": "ANSA, Lo spread tra Btp e Bund chiude sopra i 107 punti (30 dicembre)",
@@ -146,24 +178,12 @@
    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/il-prezzo-del-gas-e-in-calo-a-6391-euro-al-megawattora_5576a834-f542-4788-8344-b9b2a1c6e9be.html"
   },
   {
-   "name": "ANSA, Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36% (29 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_f3826523-4cd9-4a0e-980f-d3b4763df486.html"
+   "name": "ANSA, Il petrolio cala ancora, il Wti è sotto i 77 dollari (30 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/il-petrolio-cala-ancora-il-wti-e-sotto-i-77-dollari_d759196e-27bf-4ed2-9058-bf37a1b649e3.html"
   },
   {
-   "name": "ANSA, Borsa: l'Europa conclude cauta, Francoforte +0,2% (29 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/borsa-leuropa-conclude-cauta-francoforte-02_4414cc31-2dc4-4e48-bd50-a16003ee6901.html"
-  },
-  {
-   "name": "ANSA, Lo spread tra Btp e Bund chiude a 107 punti base (29 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/lo-spread-tra-btp-e-bund-chiude-in-marginale-crescita-a-107-punti-base_a10a470c-18d9-4c1d-8e4e-2eea6d892174.html"
-  },
-  {
-   "name": "ANSA, Il gas in calo (-4%) a 64 euro al megawattora (29 dicembre)",
-   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/il-gas-in-calo-4-a-64-euro-al-megawattora_7b632ed8-4527-473e-b8a2-978275248074.html"
-  },
-  {
-   "name": "AP, How major US stock indexes fared Tuesday (29 dicembre)",
-   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12292026-nid29122026/"
+   "name": "ANSA, Kering chiude in Borsa a -2%, resta su minimi 10 anni (30 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/kering-chiude-in-borsa-a-2-resta-su-minimi-10-anni_a2533993-18d9-4dfd-b4ad-177b5ffe5628.html"
   }
  ]
 }

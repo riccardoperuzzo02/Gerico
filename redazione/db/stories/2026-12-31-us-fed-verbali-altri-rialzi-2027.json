@@ -1,0 +1,53 @@
+{
+ "title": "Fed, i verbali: quasi tutti vedono altri rialzi dei tassi",
+ "section": "economia",
+ "rank": 4,
+ "status": "live",
+ "summary": "Dai verbali della riunione dell'8 e 9 dicembre risulta che quasi tutti i membri della banca centrale americana ritengono probabili nuovi aumenti. Alcuni avevano preso in considerazione un rialzo da mezzo punto.",
+ "article": "La Federal Reserve americana ritiene probabile un nuovo aumento dei tassi di interesse. Nei verbali della riunione dell'8 e 9 dicembre, pubblicati mercoledì, si legge che «quasi tutti i partecipanti» giudicano appropriati altri rialzi dell'intervallo obiettivo dei fondi federali.\n\nIl 9 dicembre la banca centrale ha alzato i tassi di 25 punti base, al 4-4,25%, con voto unanime. Secondo i verbali, un paio di partecipanti hanno valutato un rialzo di 50 punti base, ma hanno poi sostenuto quello da 25. Le proiezioni dei membri indicano mediamente due ulteriori rialzi da 25 punti nel 2027, mentre otto dei 19 si aspettano tre aumenti.\n\nLa Fed vede rischi per l'inflazione «elevati e sbilanciati verso l'alto»: resta sopra l'obiettivo del 2% da quasi sei anni e, secondo la maggioranza, i progressi si sono fermati. Tra le cause i verbali indicano la domanda legata alla costruzione di data center, i prezzi alti dell'energia e i costi dei dazi trasferiti sui prezzi. Il tasso neutro stimato è salito al 3,4%, 0,2 punti più di settembre.\n\nIl mercato del lavoro è più incerto: la disoccupazione è intorno al 4%, ma le assunzioni sono deboli, e alcuni partecipanti avvertono che una politica più restrittiva potrebbe indebolirlo ulteriormente. La crescita del Pil è stata forte a metà anno, mentre il quarto trimestre appare più lento.\n\nSecondo gli strumenti di mercato citati dalle fonti, gli operatori attribuiscono una probabilità alta a un altro rialzo da 25 punti alla riunione del 26 e 27 gennaio. Il presidente della Fed Kevin Warsh non ha parlato in pubblico dalla riunione di dicembre. La decisione è stata presa nonostante le pressioni del presidente americano Donald Trump.\n\nWall Street ha chiuso mercoledì in calo tra lo 0,8% e quasi l'1%, con il settore tecnologico in difficoltà: i timori per altri rialzi della Fed, insieme ai dubbi sulla tenuta dei titoli legati all'intelligenza artificiale, hanno pesato sui listini.",
+ "facts": [
+  {"text": "Quasi tutti i membri della Fed ritengono probabili altri rialzi dei tassi.", "who": ["Federal Reserve", "Verbali della riunione di dicembre"]},
+  {"text": "Il 9 dicembre i tassi sono saliti di 25 punti base, al 4-4,25%, con voto unanime.", "who": ["Federal Reserve"]},
+  {"text": "Le proiezioni indicano in media due ulteriori rialzi da 25 punti nel 2027; otto membri su 19 ne vedono tre.", "who": ["Federal Reserve"]},
+  {"text": "I rischi per l'inflazione sono giudicati elevati e sbilanciati verso l'alto.", "who": ["Federal Reserve"]},
+  {"text": "Gli operatori danno un'alta probabilità a un rialzo da 25 punti a gennaio.", "who": ["Strumenti di mercato"]}
+ ],
+ "view": "Nei verbali tra le cause dell'inflazione compaiono i data center, cioè la stessa domanda legata all'intelligenza artificiale su cui le Borse hanno costruito parte dell'anno. Lo stesso timore pesa ora sui listini tecnologici da due lati: costo del denaro più alto e dubbi sui ricavi. È un'interpretazione di GERICO, non un consiglio di investimento.",
+ "open": [
+  "La Fed alzerà i tassi di 25 punti anche il 26 e 27 gennaio?",
+  "Quanti partecipanti sosterranno un rialzo da 50 punti nelle prossime riunioni?",
+  "Il mercato del lavoro reggerà una politica più restrittiva?"
+ ],
+ "sources": [
+  {
+   "name": "CNBC",
+   "kind": "emittente",
+   "country": "Stati Uniti",
+   "area": "Stati Uniti",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "angle": "I numeri dei verbali, le proiezioni, le cause dell'inflazione e le attese del mercato.",
+   "date": "2026-12-30"
+  },
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_0eec98a3-425d-4cf7-bccc-6f57b1f7bd0a.html",
+   "angle": "La citazione dei verbali sui rialzi e sul rischio inflazione, il voto unanime di dicembre.",
+   "at": "2026-12-30T20:11:00+01:00"
+  }
+ ],
+ "firstSeen": "2026-12-31T07:23:00+01:00",
+ "updated": "2026-12-31T07:23:00+01:00",
+ "change": "",
+ "tags": ["Fed", "Tassi", "Stati Uniti", "Inflazione"],
+ "themes": ["borse-ia"],
+ "places": ["US"],
+ "figure": {"value": "4-4,25%", "label": "i tassi Fed dopo il rialzo di dicembre"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-31T07:23:00+01:00", "text": "Prima notizia: i verbali della Fed indicano altri rialzi dei tassi nel 2027."}
+ ]
+}

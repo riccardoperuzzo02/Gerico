@@ -1,0 +1,53 @@
+{
+ "title": "Terzo valico, accordo Fs-Webuild: lavori di nuovo dal 4 gennaio",
+ "section": "economia",
+ "rank": 10,
+ "status": "live",
+ "summary": "Ferrovie dello Stato e Webuild hanno raggiunto un'intesa dopo l'incontro del 30 dicembre: i lavori riprendono il 4 gennaio. La nota congiunta conferma gli scavi delle gallerie entro il 2027.",
+ "article": "Ferrovie dello Stato e Webuild hanno trovato un accordo sul Terzo valico dei Giovi, la linea ad alta velocità tra Genova e il Piemonte, e i lavori riprendono il 4 gennaio. L'intesa è arrivata dopo un incontro il 30 dicembre ed è comunicata in una nota congiunta con il commissario straordinario di governo, Calogero Mauceri.\n\nLa nota conferma l'obiettivo di concludere entro il 2027 gli scavi delle gallerie, che sono al 97%. Nel 2029 dovrebbero cominciare le verifiche tecniche, le prove di sicurezza e i collaudi necessari per mettere in esercizio la linea. Per il sestuplicamento del nodo di Genova sono in corso le attività amministrative, e la messa in servizio è prevista entro gennaio 2027. Non sono stati resi noti gli importi dell'accordo.\n\nIl cantiere si era fermato per una disputa sui pagamenti. Il 21 dicembre Webuild, capofila del consorzio Cociv che costruisce l'opera, aveva detto di condividere le preoccupazioni sui ritardi espresse da governo, Regione Liguria e Comune di Genova e di essere pronta a «fare la propria parte». Aveva però chiesto la copertura finanziaria dei lavori, perché le risorse del 2026 erano esaurite, il pagamento di quelli già eseguiti e l'esame delle varianti in corso. Secondo l'azienda, completare l'opera prima del 2030 è un obiettivo raggiungibile, con oltre il 96% degli scavi fatto.\n\nIl viceministro alle Infrastrutture, Edoardo Rixi, aveva definito l'opera strategica ma slittata al 2030 e aveva scritto una lettera aperta alla dirigenza di Fs, criticando il nuovo piano industriale presentato senza consultare l'azionista pubblico. Il presidente della Regione Liguria, Marco Bucci, aveva convocato un incontro per il 28 dicembre sulle azioni di recupero dei ritardi.",
+ "facts": [
+  {"text": "Fs e Webuild hanno raggiunto un accordo sul Terzo valico e i lavori riprendono il 4 gennaio.", "who": ["Fs", "Webuild", "Calogero Mauceri"]},
+  {"text": "Gli scavi delle gallerie, al 97%, devono finire entro il 2027.", "who": ["Fs", "Webuild", "Commissario straordinario"]},
+  {"text": "Collaudi e prove di sicurezza sono previsti dal 2029.", "who": ["Fs", "Webuild"]},
+  {"text": "Il 21 dicembre Webuild aveva chiesto copertura finanziaria, pagamento dei lavori eseguiti ed esame delle varianti.", "who": ["Webuild"]}
+ ],
+ "view": "La nota congiunta annuncia la ripresa dei lavori ma non dice come sono stati risolti i pagamenti, che erano il punto della disputa. Senza gli importi, resta da capire se la copertura del 2026 sia stata trovata o rinviata. È un'interpretazione di GERICO.",
+ "open": [
+  "Quanto vale l'accordo e da dove vengono i fondi per i pagamenti del 2026?",
+  "Le varianti chieste da Webuild sono state approvate?",
+  "La messa in servizio del nodo di Genova arriverà davvero entro gennaio 2027?"
+ ],
+ "sources": [
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/30/terzo-valico-accordo-tra-fs-e-webuild-ripresa-dei-lavori-dal-4-gennaio_e7aab704-2169-42bd-82e1-daf4b43bbd98.html",
+   "angle": "L'accordo, la nota congiunta, i tempi di scavi, collaudi e nodo di Genova.",
+   "at": "2026-12-30T19:57:00+01:00"
+  },
+  {
+   "name": "Teleborsa",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.teleborsa.it/News/2026/12/21/terzo-valico-webuild-pronti-a-collaborare-con-rfi-e-mit-per-recuperare-i-tempi-217.html",
+   "angle": "Le richieste di Webuild del 21 dicembre e le critiche del viceministro Rixi a Fs.",
+   "date": "2026-12-21"
+  }
+ ],
+ "firstSeen": "2026-12-31T07:23:00+01:00",
+ "updated": "2026-12-31T07:23:00+01:00",
+ "change": "",
+ "tags": ["Infrastrutture", "Ferrovie", "Webuild"],
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "Genova", "lat": 44.41, "lon": 8.93},
+ "figure": {"value": "97%", "label": "degli scavi delle gallerie già fatti"},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-31T07:23:00+01:00", "text": "Prima notizia: accordo tra Fs e Webuild, il cantiere riparte il 4 gennaio."}
+ ]
+}

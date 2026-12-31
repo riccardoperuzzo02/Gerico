@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-31T07:25:42+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
- "summary": "Mercoledì 30 dicembre Wall Street ha chiuso in calo tra lo 0,8% e quasi l'1%, con la tecnologia in difficoltà e i timori per altri rialzi della Fed dopo i verbali. Le Borse europee avevano chiuso in lieve rialzo, Milano +0,19% a 51.683 punti. Stamattina Hong Kong è in lieve rialzo (+0,22%) ma chiude l'anno in calo di oltre l'11%.",
+ "asOf": "2026-12-31T18:48:00+01:00",
+ "label": "Chiusura delle Borse europee",
+ "summary": "Ultima seduta dell'anno a orario ridotto, con Milano e Francoforte chiuse: Parigi ha perso lo 0,32%, Londra ha guadagnato lo 0,05% e Amsterdam è rimasta ferma (-0,01%). Il petrolio è salito di oltre il 5% e il gas di più del 4% per le nuove tensioni su Iran e Hormuz.",
  "classes": [
   {
    "key": "indici",
@@ -25,17 +25,25 @@
     },
     {
      "name": "Cac 40",
-     "chg": 0.11,
-     "value": "8.405",
-     "note": "Parigi, chiusura di mercoledì 30 dicembre",
+     "chg": -0.32,
+     "value": "8.377",
+     "note": "Parigi, chiusura di giovedì 31 dicembre (seduta ridotta)",
      "why": "",
      "story": ""
     },
     {
      "name": "Ftse 100",
-     "chg": 0.03,
-     "value": "10.948",
-     "note": "Londra, chiusura di mercoledì 30 dicembre",
+     "chg": 0.05,
+     "value": "10.954",
+     "note": "Londra, chiusura di giovedì 31 dicembre (seduta ridotta)",
+     "why": "",
+     "story": ""
+    },
+    {
+     "name": "Aex",
+     "chg": -0.01,
+     "value": "1.146",
+     "note": "Amsterdam, chiusura di giovedì 31 dicembre (seduta ridotta)",
      "why": "",
      "story": ""
     },
@@ -103,8 +111,8 @@
    "items": [
     {
      "name": "Spread Btp-Bund",
-     "value": "107 punti",
-     "note": "Chiusura di mercoledì 30 dicembre, sopra i 107 punti base",
+     "value": "107,6 punti",
+     "note": "Fermo come alla vigilia (15:23 di giovedì 31 dicembre): le piattaforme sui titoli di Stato sono chiuse",
      "why": "",
      "story": ""
     },
@@ -130,15 +138,16 @@
    "items": [
     {
      "name": "Gas Ttf",
-     "value": "63,91 €/MWh",
-     "note": "Amsterdam, in calo alle 18:44 di mercoledì 30 dicembre",
+     "value": "66,68 €/MWh",
+     "note": "Amsterdam, in rialzo del 4,32% alle 15:23 di giovedì 31 dicembre",
      "why": "",
      "story": ""
     },
     {
      "name": "Wti",
-     "value": "sotto 77 $",
-     "note": "Prezzo in calo di mercoledì 30 dicembre",
+     "value": "80,77 $",
+     "chg": 5.79,
+     "note": "In rialzo del 5,79% alle 15:23 di giovedì 31 dicembre, con le nuove tensioni su Iran e Hormuz",
      "why": "",
      "story": ""
     }
@@ -153,6 +162,14 @@
   }
  ],
  "sources": [
+  {
+   "name": "Teleborsa, Borse UE chiudono ultima seduta del 2026 in frazionale ribasso (31 dicembre)",
+   "url": "https://www.teleborsa.it/News/2026/12/31/borse-ue-chiudono-ultima-seduta-del-2026-in-frazionale-ribasso-71.html"
+  },
+  {
+   "name": "ANSA, Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05% (31 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html"
+  },
   {
    "name": "CNBC, Stock market today (30-31 dicembre)",
    "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"

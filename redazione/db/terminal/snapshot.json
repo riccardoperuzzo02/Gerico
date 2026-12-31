@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-31T07:25:42+01:00",
- "label": "Chiusure di ieri e Asia stamattina",
+ "asOf": "2026-12-31T18:48:00+01:00",
+ "label": "Chiusura delle Borse europee",
  "indices": [
   {
    "code": "USA",
@@ -23,17 +23,31 @@
   {
    "code": "FRA",
    "name": "Cac 40",
-   "chg": 0.11,
+   "chg": -0.32,
    "time": "chiusura"
   },
   {
    "code": "GBR",
    "name": "Ftse 100",
-   "chg": 0.03,
+   "chg": 0.05,
+   "time": "chiusura"
+  },
+  {
+   "code": "NLD",
+   "name": "Aex",
+   "chg": -0.01,
    "time": "chiusura"
   }
  ],
  "sources": [
+  {
+   "name": "Teleborsa, Borse UE chiudono ultima seduta del 2026 in frazionale ribasso (31 dicembre)",
+   "url": "https://www.teleborsa.it/News/2026/12/31/borse-ue-chiudono-ultima-seduta-del-2026-in-frazionale-ribasso-71.html"
+  },
+  {
+   "name": "ANSA, Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05% (31 dicembre)",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html"
+  },
   {
    "name": "CNBC, Stock market today (30-31 dicembre)",
    "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "asOf": "2026-12-31T15:42:00+01:00",
+ "asOf": "2026-12-31T18:48:00+01:00",
  "items": [
   {
    "time": "02:30",
@@ -39,7 +39,7 @@
    "event": "Scorte di gas naturale",
    "expected": "-92 mld",
    "previous": "-101 mld",
-   "actual": "",
+   "actual": "-79 mld",
    "impact": "basso"
   }
  ],

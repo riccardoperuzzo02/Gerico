@@ -1,13 +1,27 @@
 {
  "code": "US",
- "asOf": "2026-12-31T07:17:40+00:00",
+ "asOf": "2026-12-31T09:17:35+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+   "desc": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+   "at": "2026-12-31T08:59:05+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "desc": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "at": "2026-12-31T08:40:01+00:00"
+  },
   {
    "source": "New York Times",
    "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
    "desc": "The measure locks China, the world’s largest auto exporter, out of the U.S. market until at least 2042.",
    "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
-   "at": "2026-12-31T06:23:13+00:00"
+   "at": "2026-12-31T07:25:54+00:00"
   },
   {
    "source": "CNBC",
@@ -519,13 +533,6 @@
    "desc": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
    "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
    "at": "2026-12-30T10:00:00+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "desc": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "at": "2026-12-30T07:50:23+00:00"
   }
  ]
 }

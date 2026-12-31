@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "asOf": "2026-12-31T12:11:30+01:00",
+ "asOf": "2026-12-31T15:42:00+01:00",
  "items": [
   {
    "time": "02:30",
@@ -28,8 +28,8 @@
    "currency": "USD",
    "event": "Richieste di sussidi di disoccupazione",
    "expected": "185 mila",
-   "previous": "181 mila",
-   "actual": "",
+   "previous": "182 mila",
+   "actual": "188 mila",
    "impact": "medio"
   },
   {

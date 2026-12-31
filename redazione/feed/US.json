@@ -1,7 +1,70 @@
 {
  "code": "US",
- "asOf": "2026-12-31T19:17:35+00:00",
+ "asOf": "2026-12-31T21:17:35+00:00",
  "items": [
+  {
+   "source": "CBS News",
+   "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
+   "desc": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
+   "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
+   "at": "2026-12-31T20:37:35+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
+   "desc": "The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills",
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
+   "at": "2026-12-31T20:33:34+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "In a Washington Suburb, an End to a War Over Décor",
+   "desc": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
+   "url": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+   "at": "2026-12-31T20:21:55+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "desc": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "at": "2026-12-31T20:07:56+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Trump's 50% tariffs on Canadian cars, steel to take effect Jan. 1",
+   "desc": "The new tariffs, announced by President Trump in August, will double U.S. import duties on Canadian autos and car parts.",
+   "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+   "at": "2026-12-31T19:49:12+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
+   "desc": "It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.",
+   "url": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
+   "at": "2026-12-31T19:42:02+00:00"
+  },
+  {
+   "source": "CBS News",
+   "title": "Virginia is 5th state to declare emergency over cyberattacks",
+   "desc": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
+   "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+   "at": "2026-12-31T19:36:00+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+   "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+   "at": "2026-12-31T19:29:07+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "desc": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "at": "2026-12-31T19:21:31+00:00"
+  },
   {
    "source": "New York Times",
    "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
@@ -39,13 +102,6 @@
   },
   {
    "source": "CNBC",
-   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "desc": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "at": "2026-12-31T18:04:43+00:00"
-  },
-  {
-   "source": "CNBC",
    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
    "desc": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
    "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
@@ -64,13 +120,6 @@
    "desc": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
    "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
    "at": "2026-12-31T17:24:51+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
-   "desc": "The Supreme Court may hear an unusual case on protections for doctors who prescribe the pills",
-   "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
-   "at": "2026-12-31T17:10:42+00:00"
   },
   {
    "source": "CNBC",
@@ -106,13 +155,6 @@
    "desc": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
    "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
    "at": "2026-12-31T16:20:58+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-   "desc": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
-   "at": "2026-12-31T16:15:11+00:00"
   },
   {
    "source": "New York Times",
@@ -234,13 +276,6 @@
    "at": "2026-12-31T10:00:40+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "In a Washington Suburb, an End to a War Over Décor",
-   "desc": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-   "url": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-   "at": "2026-12-31T10:00:10+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "What's open and closed for New Year's Eve this year?",
    "desc": "Many major retailers and grocery chains will be open on New Year's Eve, but some are closing early. Here's what to know before you shop.",
@@ -309,13 +344,6 @@
    "desc": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
    "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
    "at": "2026-12-31T03:13:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
-   "desc": "It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.",
-   "url": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
-   "at": "2026-12-31T02:56:39+00:00"
   },
   {
    "source": "CNBC",
@@ -484,48 +512,6 @@
    "desc": "Investors weighed the minutes from the Federal Reserve's December meeting.",
    "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "at": "2026-12-30T21:17:47+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Macon's Ocmulgee Mounds becomes Georgia's 1st national park",
-   "desc": "After a decades-long effort by local and state officials, the Ocmulgee Mounds in Macon are now Georgia's first national park.",
-   "url": "https://www.cbsnews.com/news/macons-ocmulgee-mounds-becomes-georgias-1st-national-park-after-trump-signs-bill/",
-   "at": "2026-12-30T21:15:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
-   "desc": "President Trump signed a bill designating the site of one of the worst episodes of racial terror in U.S. history as a national monument.",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html",
-   "at": "2026-12-30T20:59:29+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-   "desc": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
-   "at": "2026-12-30T20:58:41+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "desc": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "at": "2026-12-30T19:47:49+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "desc": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "at": "2026-12-30T19:43:41+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
-   "desc": "Settlement with 38 states requires Snapchat's parent company to blur nudity for teen users, implement daily time limits and make other changes.",
-   "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
-   "at": "2026-12-30T19:20:41+00:00"
   }
  ]
 }

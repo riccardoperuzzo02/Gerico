@@ -1,0 +1,54 @@
+{
+ "title": "Kashmir indiano, valanga su un villaggio: circa 60 morti",
+ "figure": {"value": "~60", "label": "i morti stimati dal capo del governo locale"},
+ "section": "mondo",
+ "rank": 15,
+ "status": "live",
+ "summary": "Una valanga ha colpito giovedì il villaggio di GG Sheikh, nella valle di Gurez, in Kashmir. Il capo del governo locale dice che i morti saranno circa 60; recuperati almeno 28 corpi.",
+ "article": "Una valanga ha travolto giovedì 31 dicembre il villaggio di GG Sheikh, nella valle di Gurez, nel Kashmir amministrato dall'India. Omar Abdullah, il capo del governo del territorio di Jammu e Kashmir, ha scritto su X che il bilancio non è ancora accertato, ma che «tutti gli indizi» portano a circa 60 morti. Un funzionario locale, che ha chiesto l'anonimato, ha detto che sono stati recuperati almeno 28 corpi.\n\nIl villaggio si trova a circa 2.400 metri di quota, a una duecentina di chilometri da Srinagar, ed era isolato da circa una settimana per la neve. L'area è colpita dalle nevicate più intense da decenni, causate da due perturbazioni occidentali consecutive, che hanno lasciato migliaia di persone bloccate. Nella regione i morti legati al maltempo sono almeno 25, secondo i dati citati dai media.\n\nAbdullah dice che le squadre dell'agenzia nazionale per i disastri sono in mobilitazione. Il deputato Nazir Ahmad Khan afferma che forza di risposta ai disastri dello Stato, esercito e polizia cercano di raggiungere la zona, ma la neve abbondante rallenta i soccorsi. Secondo l'agenzia indiana Ani, che cita fonti della difesa, l'aeronautica indiana ha messo in piedi una task force. Mehbooba Mufti, ex capo del governo locale e presidente del partito Pdp, ha chiesto un «intervento immediato» e dice che gli abitanti stanno facendo i soccorsi da soli.\n\nLe cifre sono provvisorie: un'altra fonte parla di 28 morti e 63 dispersi, e non è chiaro quanti abitanti ci fossero nel villaggio al momento della valanga.",
+ "facts": [
+  {"text": "Una valanga ha colpito il villaggio di GG Sheikh, nella valle di Gurez, in Kashmir.", "who": ["Omar Abdullah", "Funzionario locale"]},
+  {"text": "Abdullah dice che i morti saranno circa 60.", "who": ["Omar Abdullah"]},
+  {"text": "Un funzionario locale dice che sono stati recuperati almeno 28 corpi.", "who": ["Funzionario locale"]},
+  {"text": "Il villaggio era isolato da circa una settimana per le nevicate più forti da decenni.", "who": ["Autorità locali"]},
+  {"text": "La neve rallenta i soccorsi di esercito, polizia e forze di risposta ai disastri.", "who": ["Nazir Ahmad Khan"]}
+ ],
+ "view": "Il numero di dispersi conta più di quello dei corpi già recuperati: finché non si sa quante persone vivevano nel villaggio isolato, la stima di 60 morti resta una proiezione delle autorità e non un conteggio. È un'interpretazione di GERICO.",
+ "open": [
+  "Quanti abitanti c'erano a GG Sheikh e quanti sono i dispersi?",
+  "Quando i soccorsi riusciranno a raggiungere il villaggio?",
+  "Quante persone sono morte nel resto della regione per il maltempo?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/dozens-feared-buried-under-avalanche-in-indian-kashmir-official-says",
+   "angle": "Il luogo, la stima di Abdullah, i corpi recuperati, i soccorsi e le critiche dell'opposizione.",
+   "at": "2026-12-31T10:36:00+01:00"
+  },
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/india-valanga-su-villaggio-nel-kashmir-60-persone-potrebbero-essere-morte_9350ab13-08b0-4a6f-9208-ab4ef8d8f402.html",
+   "angle": "La stima di Abdullah e il bilancio di 28 morti e 63 dispersi citato da fonti dell'agenzia indiana Pti.",
+   "at": "2026-12-31T09:35:00+01:00"
+  }
+ ],
+ "firstSeen": "2026-12-31T13:20:46+01:00",
+ "updated": "2026-12-31T13:20:46+01:00",
+ "change": "",
+ "tags": ["India", "Kashmir", "Maltempo"],
+ "themes": [],
+ "places": ["IN"],
+ "city": {"name": "Valle di Gurez", "lat": 34.63, "lon": 74.84},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2026-12-31T13:20:46+01:00", "text": "Prima notizia: valanga su un villaggio del Kashmir, circa 60 morti secondo il capo del governo locale."}
+ ]
+}

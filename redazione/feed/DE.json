@@ -1,18 +1,60 @@
 {
  "code": "DE",
- "asOf": "2026-12-31T21:17:35+00:00",
+ "asOf": "2027-01-01T05:17:35+00:00",
  "items": [
+  {
+   "source": "Tagesschau",
+   "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+   "desc": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+   "at": "2027-01-01T03:17:31+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
+   "desc": "Der US-Präsident erhebt im schwelenden Handelsstreit mit Kanada neue Zölle. Die Einfuhrabgaben für Autos fallen jedoch niedriger aus als zunächst angedroht.",
+   "url": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt",
+   "at": "2027-01-01T00:59:00+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Vereinte Nationen: Trump ernennt Lee Zeldin zum UN-Botschafter",
+   "desc": "Lee Zeldin wird die USA bei den Vereinten Nationen vertreten. Er kündigte an, die UN »für JEDEN letzten Cent an US-Steuergeldern zur Rechenschaft« zu ziehen.",
+   "url": "https://www.zeit.de/politik/ausland/2027-01/lee-zeldin-un-botschafter-usa-donald-trump-epa",
+   "at": "2027-01-01T00:51:31+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
+   "desc": "In der Waffenruhe um den Jahreswechsel meldet die Ukraine drei Tote. Neben harten Wintermonaten erwartet der ukrainische Militärchef für 2027 auch Erfolge. Das Liveblog",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "at": "2026-12-31T23:32:02+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Pakistan: Bewaffnete Kämpfer töten 18 Soldaten in Pakistan",
+   "desc": "Im Südwesten Pakistans ist ein Sicherheitsposten angegriffen worden. Bewaffnete Kämpfer töteten dabei 18 Soldaten.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/baluchistan-angriff-pakistan-soldaten-nushki",
+   "at": "2026-12-31T23:29:01+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Unifil-Mission im Libanon: UN-Mandat für Blauhelme im Südlibanon ist ausgelaufen",
+   "desc": "Das Mandat der UN-Friedenstruppe Unifil im Libanon endet nach 50 Jahren offiziell. Sie soll wegen der prekären Sicherheitslage weiterhin wichtige Ereignisse beobachten.",
+   "url": "https://www.zeit.de/politik/ausland/2026-12/unifil-libanon-mission-mandat-ende-uno",
+   "at": "2026-12-31T21:25:59+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "Nahost: Israel setzt Trumps »Friedensrat« Frist zur Entwaffnung der Hamas",
-   "desc": "Bis Mitte April will Israels neuer Verteidigungsminister dem Friedensrat Zeit geben, um die Hamas zu entwaffnen. Danach habe Israel »freie Hand«, sagte Avigdor Liberman.",
+   "desc": "Bis Mitte April will Israels neuer Verteidigungsminister dem Friedensrat Zeit geben, um die Hamas zu entwaffnen. Danach habe Israel »freie Hand«, sagte Avigdor Lieberman.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/israel-avigdor-liberman-gazastreifen-friedensrat-usa-hamas",
    "at": "2026-12-31T20:16:38+00:00"
   },
   {
    "source": "Die Zeit",
    "title": "Rüstungspolitik: Türkei fordert Zulassung für Auslieferung von US-Kampfjets",
-   "desc": "Weil die Türkei ein russisches S-400-Flugabwehrsystem besaß, erhielt es keine F-35-Kampfjets der USA. Nach der Abgabe des Systems fordert das Nato-Land eine Freigabe.",
+   "desc": "Weil die Türkei ein russisches S-400-Flugabwehrsystem besaß, erhielt sie keine F-35-Kampfjets der USA. Nach der Abgabe des Systems fordert das Nato-Land eine Freigabe.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/tuerkei-s-400-raketenabwehr-usa",
    "at": "2026-12-31T19:42:44+00:00"
   },
@@ -40,7 +82,7 @@
   {
    "source": "Die Zeit",
    "title": "Manuel Cuesta Morúa: Führender kubanischer Oppositioneller Cuesta wieder freigelassen",
-   "desc": "Nach Angaben seiner Organisation wurde Manuel Cuesta Morúa aus einer Zelle in den Hausarrest entlassen. Seine Festnahme folgte kurz auf den Angriff der USA auf Kuba.",
+   "desc": "Nach Angaben seiner Organisation wurde Manuel Cuesta Morúa aus einer Zelle in den Hausarrest entlassen. Seine Festnahme erfolgte kurz nach dem Angriff der USA auf Kuba.",
    "url": "https://www.zeit.de/politik/ausland/2026-12/manuel-cuesta-morua-kuba-opposition-hausarrest-gxe",
    "at": "2026-12-31T16:23:06+00:00"
   },
@@ -67,13 +109,6 @@
   },
   {
    "source": "Die Zeit",
-   "title": "Krieg gegen die Ukraine: Militärchef der Ukraine warnt vor »Terror« und beschwört Zuversicht",
-   "desc": "Der ukrainische Militärchef erwartet neben harten Wintermonaten auch Erfolge. Ukraine meldet getötetes Kind nach russischem Angriff während der Waffenruhe. Das Liveblog",
-   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-   "at": "2026-12-31T15:10:18+00:00"
-  },
-  {
-   "source": "Die Zeit",
    "title": "Parteispenden: Großspenden an Parteien gingen 2026 deutlich zurück",
    "desc": "Gegenüber dem Bundestags-Wahljahr 2025 sind die Großspenden an deutsche Parteien stark gesunken. Fast die Hälfte der gespendeten Gesamtsumme ging an die Union.",
    "url": "https://www.zeit.de/politik/deutschland/2026-12/parteispenden-grossspenden-cdu-bundestagswahl-unternehmen-gxe",
@@ -94,32 +129,11 @@
    "at": "2026-12-31T12:44:55+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Odd Arne Westad: »Meine Kinder nennen mich Doktor Doom«",
-   "desc": "Der Historiker Odd Arne Westad vergleicht die Gegenwart mit der Zeit vor 1914. Fühlt er sich Ende 2026 in seinen Thesen bestätigt? Und was erwartet er fürs kommende Jahr?",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/odd-arne-westad-historiker-buch-grossmaechte-krieg",
-   "at": "2026-12-31T11:49:13+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "USA und Iran: Trump erwägt neue Angriffe auf den Iran",
-   "desc": "US-Präsident Trump überlegt Medienberichten zufolge, den Iran erneut anzugreifen. Der Tankrabatt endet. Und: Mehr Menschen sind 2026 auf der Flucht nach Europa gestorben.",
-   "url": "https://www.zeit.de/politik/2026-12/usa-iran-donald-trump-nachrichtenpodcast",
-   "at": "2026-12-31T11:15:11+00:00"
-  },
-  {
    "source": "Der Spiegel",
    "title": "Spritpreise: Matthias Miersch sieht keinen Spielraum für neue Steuersenkung",
    "desc": "Ab Neujahr fällt der Tankrabatt weg – die Spritpreise werden damit wieder deutlich steigen. Von einer Neuauflage der Subvention will SPD-Fraktionschef Miersch aber nichts wissen. Er setzt auf ein anderes Mittel.",
    "url": "https://www.spiegel.de/politik/deutschland/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5",
    "at": "2026-12-31T11:09:00+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Kuba: US-Botschaft legt amerikanischen Staatsbürgern Ausreise aus Kuba nahe",
-   "desc": "Die Botschaft in Kuba hat US-Bürgerinnen und Bürgern geraten, sich in Sicherheit zu bringen. Die Lage sei komplex und könne sich schnell ändern.",
-   "url": "https://www.zeit.de/politik/ausland/2026-12/us-botschaft-kuba-sicherheitswarnung-us-buerger-ausreise-gxe",
-   "at": "2026-12-31T10:34:15+00:00"
   },
   {
    "source": "Tagesschau",
@@ -129,32 +143,11 @@
    "at": "2026-12-31T10:18:28+00:00"
   },
   {
-   "source": "Die Zeit",
-   "title": "Migration nach Europa: Mehr Migranten starben 2026 auf der Flucht nach Europa",
-   "desc": "In diesem Jahr sind mit 3.250 mehr Migranten auf dem Weg nach Europa gestorben oder verschwunden als im vorherigen Jahr. Die Mittelmeerroute bleibt besonders gefährlich.",
-   "url": "https://www.zeit.de/politik/2026-12/migration-europa-mittelmeer-iom-tote-migranten-gxe",
-   "at": "2026-12-31T09:43:49+00:00"
-  },
-  {
    "source": "Tagesschau",
    "title": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
    "desc": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
    "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
    "at": "2026-12-31T07:46:08+00:00"
-  },
-  {
-   "source": "Der Spiegel",
-   "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
-   "desc": "Kanzler Friedrich Merz bittet in seiner Neujahrsansprache um Verständnis für das schleppende Reformtempo. Laut vorab verbreitetem Redetext sagt er: »Seien wir geduldig, wenn die Demokratie Zeit braucht.«",
-   "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362",
-   "at": "2026-12-30T23:07:00+00:00"
-  },
-  {
-   "source": "Tagesschau",
-   "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-   "desc": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
-   "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "at": "2026-12-30T21:38:30+00:00"
   }
  ]
 }

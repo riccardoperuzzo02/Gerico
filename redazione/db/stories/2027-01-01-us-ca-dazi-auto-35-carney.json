@@ -1,0 +1,53 @@
+{
+ "title": "Dazi Usa al 35% su auto e ricambi dal Canada, Carney protesta",
+ "figure": {"value": "35%", "label": "il nuovo dazio Usa su auto e componenti canadesi"},
+ "section": "economia",
+ "rank": 2,
+ "status": "live",
+ "summary": "Gli Stati Uniti alzano dal 25% al 35% i dazi su veicoli e ricambi canadesi. Il premier Mark Carney parla di misure ingiustificate e dice che il Canada valuta come rispondere.",
+ "article": "Gli Stati Uniti hanno alzato dal 25% al 35% i dazi sui veicoli e sui ricambi auto importati dal Canada. La misura è contenuta in una proclamazione presidenziale pubblicata giovedì 31 dicembre sul sito della Casa Bianca. Il rincaro è inferiore al 50% che Donald Trump aveva minacciato ad agosto.\n\nIl settore è integrato tra Stati Uniti, Canada e Messico: secondo i dati riportati, l'industria automobilistica dei tre paesi vale circa 280 miliardi di dollari l'anno. Per i veicoli canadesi che rispettano l'accordo commerciale tra i tre paesi (Usmca, in Canada Cusma) il dazio si applica solo al valore delle parti non americane, secondo la scheda informativa della Casa Bianca. La misura entrerà in vigore entro una settimana dalla pubblicazione nel registro federale.\n\nTrump sostiene nel testo che il Canada «ci deruba da anni» e che i dazi hanno riportato le imprese americane in patria. L'amministrazione dice di voler ridurre il deficit commerciale, che nel 2025 con il Canada è stato di circa 48,3 miliardi di dollari, secondo l'ufficio del rappresentante per il Commercio.\n\nIl primo ministro canadese Mark Carney ha definito le misure «del tutto ingiustificate» in un lungo messaggio su X e ha detto che violano direttamente gli obblighi assunti dagli Stati Uniti nell'accordo. Secondo Carney i dazi, se applicati, danneggerebbero l'intero settore nordamericano, che dà lavoro direttamente a 125.000 persone in Canada, 800.000 in Messico e un milione negli Stati Uniti. Carney ha detto che il Canada valuta la risposta e che, se i dazi entreranno in vigore, agirà «senza esitazioni» per difendere lavoratori e imprese.\n\nAd agosto i negoziati commerciali erano crollati: Carney aveva ritirato temporaneamente i negoziatori per richieste che giudicava irragionevoli, tra cui i dazi sui ricambi auto. Il Canada aveva già risposto a precedenti dazi americani con contromisure su beni statunitensi per circa 20 miliardi di dollari. Le fonti non riportano una risposta di Washington alle parole di Carney né reazioni del Messico.",
+ "facts": [
+  {"text": "Gli Stati Uniti alzano dal 25% al 35% i dazi su auto e ricambi canadesi, con una proclamazione del 31 dicembre.", "who": ["Casa Bianca"]},
+  {"text": "Per i veicoli conformi all'Usmca il dazio colpisce solo il valore delle parti non americane.", "who": ["Casa Bianca"]},
+  {"text": "Carney definisce i dazi del tutto ingiustificati e una violazione dell'accordo tra Usa, Canada e Messico.", "who": ["Mark Carney"]},
+  {"text": "Il settore dà lavoro direttamente a 125.000 persone in Canada, 800.000 in Messico e un milione negli Stati Uniti.", "who": ["Mark Carney"]}
+ ],
+ "view": "Il 35% è una cifra più bassa della minaccia di agosto, ma vale per un settore in cui i pezzi attraversano il confine più volte prima di diventare un'auto: l'effetto reale dipende da quanto valore americano c'è nei ricambi, un dato che le fonti non danno. È un'interpretazione di GERICO.",
+ "open": [
+  "Quando entrerà in vigore esattamente il dazio?",
+  "Come risponderà il Canada, e con quali misure?",
+  "Quanto incide l'esenzione per il valore americano dei componenti?",
+  "Il Messico subirà misure analoghe?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+   "angle": "Il testo della proclamazione, le cifre del commercio, le posizioni di Trump e di Carney, il contesto dei negoziati.",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_20909eb0-5f8c-40e0-affb-326e234f3c9a.html",
+   "angle": "Il messaggio di Carney su X e i posti di lavoro a rischio.",
+   "at": "2027-01-01T00:28:00+01:00"
+  }
+ ],
+ "firstSeen": "2027-01-01T07:22:00+01:00",
+ "updated": "2027-01-01T07:22:00+01:00",
+ "change": "",
+ "tags": ["Dazi", "Canada", "Stati Uniti", "Auto"],
+ "themes": [],
+ "places": ["US", "CA", "MX"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2027-01-01T07:22:00+01:00", "text": "Prima notizia: gli Stati Uniti alzano i dazi su auto e ricambi canadesi al 35%."}
+ ]
+}

@@ -4,10 +4,10 @@
     "esito": "Trovato 1 risultato: sussidi di disoccupazione USA 188 mila (precedente rivisto a 182 mila), da Teleborsa. Scorte di gas (16:30) non ancora uscite."
   },
   "lastPublish": {
-    "at": "2026-12-31T18:47:26+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (244 parole); titoli.py: nessun titolo nel database."
+    "at": "2027-01-01T07:25:30+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 14 brevi copiate; riepilogo.py: riepilogo copiato (253 parole); titoli.py: nessun titolo nel database; cancellate 5 storie archiviate da più di 7 giorni."
   },
-  "lastRun": "2026-12-31T13:21:00+01:00",
+  "lastRun": "2027-01-01T07:24:00+01:00",
   "marketsRun": {
     "at": "2026-12-31T18:49:00+01:00",
     "esito": "Seduta ridotta, Milano e Francoforte chiuse (lasciate come erano). Aggiornate le chiusure di Cac 40 (-0,32% a 8.377), Ftse 100 (+0,05% a 10.954), Aex (-0,01% a 1.146), spread 107,6, gas TTF 66,68 e Wti 80,77 (valori delle 15:23). Smi, euro/dollaro e Brent non verificati. Agenda: scorte di gas USA -79 mld."
@@ -34,18 +34,18 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 14,
-    "at": "2026-12-31T13:21:00+01:00",
-    "factsChecked": 3,
-    "factsCorrected": 1,
-    "storiesArchived": 0,
-    "storiesNew": 1,
-    "storiesUpdated": 2
+    "articlesRead": 22,
+    "at": "2027-01-01T07:24:00+01:00",
+    "factsChecked": 5,
+    "factsCorrected": 0,
+    "storiesArchived": 5,
+    "storiesNew": 5,
+    "storiesUpdated": 0
   },
   "riscrittura": {
     "at": "2026-11-20T11:11:27+01:00",
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 15
+  "storiesLive": 20
 }

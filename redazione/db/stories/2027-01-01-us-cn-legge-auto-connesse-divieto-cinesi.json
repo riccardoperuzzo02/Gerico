@@ -1,0 +1,52 @@
+{
+ "title": "Usa, Trump firma la legge che chiude il mercato alle auto cinesi",
+ "figure": {"value": "15 anni", "label": "la durata iniziale del divieto alle auto cinesi negli Usa"},
+ "section": "economia",
+ "rank": 3,
+ "status": "live",
+ "summary": "Il Connected Vehicle Security Act vieta la vendita negli Stati Uniti di veicoli di aziende cinesi per almeno 15 anni. Pechino dice di respingere la legge con forza.",
+ "article": "Donald Trump ha firmato una legge che vieta in larga parte la vendita negli Stati Uniti di veicoli connessi di aziende cinesi. Il Connected Vehicle Security Act, firmato mercoledì 30 dicembre, prevede restrizioni di 15 anni, prorogabili se il segretario al Commercio, sentiti sicurezza nazionale e intelligence, ne conferma la necessità.\n\nLa legge riguarda Cina, Iran, Corea del Nord e Russia, ma il mercato che conta è quello cinese. Dovrebbe impedire l'accesso a BYD e Geely, che si stanno imponendo sui mercati internazionali con auto elettriche economiche. Non conta solo dove l'auto è assemblata: un veicolo prodotto fuori dalla Cina può essere bloccato se software o hardware vengono da un paese considerato avversario.\n\nIl divieto colpisce le aziende con più del 25% di capitale cinese fino al 2029, soglia che scende al 20% dal 2030. Le proposte iniziali prevedevano il 20% e il 15%: le soglie sono state alzate per evitare effetti su marchi come Mercedes-Benz e Volvo, e il senatore repubblicano Rand Paul aveva bloccato brevemente il testo per questo motivo. Il Senato lo ha approvato per consenso unanime il 16 dicembre; la Camera dei rappresentanti ha dato il via libera finale il giorno dopo con 405 voti favorevoli e 7 contrari.\n\nSecondo gli autori della legge, i veicoli connessi a internet raccolgono grandi quantità di dati sensibili, come la posizione, e i rischi includono spionaggio, attacchi informatici e sabotaggio di infrastrutture critiche. La norma codifica ed estende le misure dell'amministrazione Biden, che nel settembre 2024 impose dazi del 100% sulle auto elettriche cinesi: il mercato americano era già di fatto chiuso per questi veicoli.\n\nIl ministero degli Esteri cinese ha condannato la legge, accusando Washington di violare le regole dell'economia di mercato, di allargare il concetto di sicurezza nazionale e di politicizzare il commercio. La portavoce Mao Ning ha detto che «la Cina la deplora fortemente e la respinge con fermezza» e che le misure protezionistiche danneggiano consumatori e industria americani e le catene di fornitura globali. Secondo una ricostruzione, Pechino ha minacciato ritorsioni e la misura rischia di riaccendere la guerra commerciale, mentre le due potenze avevano esteso la tregua fino a luglio 2027.",
+ "facts": [
+  {"text": "Trump ha firmato il Connected Vehicle Security Act il 30 dicembre: restrizioni di 15 anni, prorogabili dal segretario al Commercio.", "who": ["Casa Bianca", "Donald Trump"]},
+  {"text": "Il divieto vale per aziende con oltre il 25% di capitale cinese fino al 2029 e oltre il 20% dal 2030.", "who": ["Congresso degli Stati Uniti"]},
+  {"text": "Il Senato ha approvato il testo il 16 dicembre per consenso unanime, la Camera il 17 con 405 voti contro 7.", "who": ["Congresso degli Stati Uniti"]},
+  {"text": "Il ministero degli Esteri cinese condanna la legge come una politicizzazione del commercio.", "who": ["Mao Ning", "Ministero degli Esteri cinese"]}
+ ],
+ "view": "Le soglie alzate per risparmiare Mercedes-Benz e Volvo mostrano che la legge è scritta per colpire la proprietà cinese più che la provenienza delle auto. Un veicolo europeo con un azionista cinese importante resta il punto più delicato. È un'interpretazione di GERICO.",
+ "open": [
+  "Come risponderà Pechino, e con quali misure?",
+  "Come verrà calcolata la quota di capitale cinese nei gruppi con azionisti misti?",
+  "Quali aziende dovranno ritirarsi o cambiare software negli Stati Uniti?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+   "angle": "Il contenuto della legge, le soglie, l'iter in Congresso, la condanna di Pechino.",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/31/stati-uniti-divieto-importazione-auto-cina/",
+   "angle": "La durata del divieto, la quota delle case americane in Cina e il rischio per la tregua commerciale.",
+   "date": "2026-12-31"
+  }
+ ],
+ "firstSeen": "2027-01-01T07:23:00+01:00",
+ "updated": "2027-01-01T07:23:00+01:00",
+ "change": "",
+ "tags": ["Dazi", "Cina", "Stati Uniti", "Auto"],
+ "themes": [],
+ "places": ["US", "CN"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2027-01-01T07:23:00+01:00", "text": "Prima notizia: Trump firma la legge che vieta i veicoli connessi cinesi negli Stati Uniti."}
+ ]
+}

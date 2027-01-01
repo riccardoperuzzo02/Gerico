@@ -1,0 +1,53 @@
+{
+ "title": "Libano, scaduto il mandato Unifil: i caschi blu partono nel 2027",
+ "figure": {"value": "7.485", "label": "i caschi blu di Unifil ancora in Libano"},
+ "section": "mondo",
+ "rank": 4,
+ "status": "live",
+ "summary": "Il 31 dicembre il mandato della missione Onu in Libano è scaduto senza rinnovo, dopo 48 anni. Il ritiro dovrà finire entro il 31 dicembre 2027.",
+ "article": "Il mandato della missione Onu in Libano, Unifil, è scaduto il 31 dicembre 2026 senza essere rinnovato. I caschi blu, 7.485 secondo i dati più recenti, si ritireranno gradualmente e dovranno lasciare il paese entro il 31 dicembre 2027. L'Italia è il paese che ne ha inviati di più, 761.\n\nLa decisione è della risoluzione 2844, adottata il 18 dicembre dal Consiglio di sicurezza con 13 voti a favore, nessun contrario e le astensioni di Russia e Cina. Il testo non estende il mandato e lo limita a un ritiro ordinato. Finora i tentativi di sostituire la missione con un'altra presenza internazionale non hanno avuto successo.\n\nUnifil era nata nel 1978, dopo l'invasione israeliana del Libano durante la guerra civile. Doveva sorvegliare la linea di demarcazione tracciata dall'Onu, che Israele e Libano non hanno mai accettato formalmente, e aiutare l'esercito libanese a schierarsi nel sud. Quella zona è rimasta di fatto sotto il controllo di Hezbollah o dell'esercito israeliano.\n\nJean-Pierre Lacroix, capo delle operazioni di pace dell'Onu, ha detto il 21 dicembre che la transizione riuscirà solo se eviterà un «vuoto di sicurezza» nel sud e se l'esercito libanese non resterà senza il sostegno necessario. Secondo Lacroix il Libano avrà bisogno di aiuto internazionale, anche dell'Onu, «per un periodo non breve». Ha chiesto a tutte le parti, Israele e Hezbollah compresi, «impegno in buona fede».\n\nIl primo ministro libanese Nawaf Salam ha accolto con favore la risoluzione, dicendo che aiuterà a prevenire quel vuoto. Tra gli Stati membri, compresi Francia e Italia, sono in corso colloqui su una possibile forza multinazionale, non ancora conclusi. Il Consiglio di sicurezza ha tempo fino al 31 marzo 2027 per decidere sul sostegno futuro al Libano.",
+ "facts": [
+  {"text": "Il mandato di Unifil è scaduto il 31 dicembre 2026 senza rinnovo; il ritiro finisce entro il 31 dicembre 2027.", "who": ["Consiglio di sicurezza dell'Onu"]},
+  {"text": "La risoluzione 2844 è passata con 13 voti a favore e le astensioni di Russia e Cina.", "who": ["Consiglio di sicurezza dell'Onu"]},
+  {"text": "La missione conta 7.485 soldati, 761 dei quali italiani.", "who": ["Onu"]},
+  {"text": "Lacroix avverte del rischio di un vuoto di sicurezza nel sud del Libano.", "who": ["Jean-Pierre Lacroix"]}
+ ],
+ "view": "Il nodo è chi occuperà il sud dopo l'addio dei caschi blu: la risoluzione fissa una data, ma le fonti non indicano un sostituto. Le discussioni tra Francia e Italia su una forza multinazionale avranno una scadenza concreta il 31 marzo. È un'interpretazione di GERICO.",
+ "open": [
+  "Nascerà una forza multinazionale e con quali paesi?",
+  "Chi controllerà il sud del Libano durante e dopo il ritiro?",
+  "Quanti soldati italiani resteranno e fino a quando?"
+ ],
+ "sources": [
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2026/12/31/scade-mandato-unifil-libano-ritiro/",
+   "angle": "La storia della missione, i numeri dei soldati, il confine mai accettato.",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "Arab News",
+   "kind": "quotidiano",
+   "country": "Arabia Saudita",
+   "area": "Medio Oriente",
+   "url": "https://www.arabnews.com/middle-east/un-official-says-lebanon-needs-international-support-as-unifil-mandate-set-to-end-3017324",
+   "angle": "Le parole di Lacroix e di Salam, il voto in Consiglio di sicurezza, le trattative per una forza multinazionale.",
+   "date": "2026-12-21"
+  }
+ ],
+ "firstSeen": "2027-01-01T07:23:00+01:00",
+ "updated": "2027-01-01T07:23:00+01:00",
+ "change": "",
+ "tags": ["Libano", "Medio Oriente", "Onu"],
+ "themes": [],
+ "places": ["LB", "IL"],
+ "city": {"name": "Naqura", "lat": 33.12, "lon": 35.14},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2027-01-01T07:23:00+01:00", "text": "Prima notizia: scaduto il mandato Unifil, il ritiro dei caschi blu entro il 31 dicembre 2027."}
+ ]
+}

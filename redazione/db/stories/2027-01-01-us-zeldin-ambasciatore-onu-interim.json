@@ -1,0 +1,39 @@
+{
+  "id": "2027-01-01-us-zeldin-ambasciatore-onu-interim",
+  "title": "Stati Uniti: Zeldin ambasciatore all'Onu, resta all'Epa",
+  "figure": {"value": "210 giorni", "label": "durata massima dell'incarico ad interim senza conferma del Senato"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "New York", "lat": 40.7489, "lon": -73.968},
+  "rank": 102,
+  "summary": "Il presidente Trump ha nominato Lee Zeldin, capo dell'Agenzia per la protezione ambientale, ambasciatore ad interim all'Onu. Prende il posto di Mike Waltz e può restare 210 giorni senza conferma del Senato.",
+  "article": "Il presidente Donald Trump ha annunciato giovedì 31 dicembre che Lee Zeldin, amministratore dell'Agenzia per la protezione ambientale (Epa), diventa ambasciatore ad interim degli Stati Uniti alle Nazioni Unite, con effetto immediato. Zeldin continuerà a dirigere anche l'Epa.\n\nSostituisce Mike Waltz, che diventa portavoce della Casa Bianca e inizia l'incarico venerdì. Anche il posto di vice ambasciatore è vacante, dopo il licenziamento di Tammy Bruce, che era la vice di Waltz. Trump ha scritto sul suo social che Zeldin garantirà «pace attraverso la forza».\n\nUn incaricato ad interim può restare in carica al massimo 210 giorni, a meno che Trump non lo proponga formalmente e il Senato lo confermi. Dal 3 gennaio la maggioranza del Senato passa ai Democratici, che hanno promesso un esame più severo dei candidati del presidente.\n\nZeldin, ex deputato e veterano dell'esercito, ha detto che difenderà la sovranità americana e che chiederà conto alle Nazioni Unite «per ogni singolo centesimo» dei soldi dei contribuenti. Waltz aveva guidato un ampio piano di riforma che ha tagliato quasi ogni settore dell'Onu, mentre l'amministrazione ha ridotto i finanziamenti all'organizzazione. L'Onu non ha ancora un consenso sul nuovo segretario generale.\n\nZeldin si aggiunge ai funzionari con più incarichi: il segretario di Stato Marco Rubio è anche consigliere per la sicurezza nazionale.",
+  "facts": [
+    {"text": "Zeldin è ambasciatore ad interim all'Onu dal 31 dicembre e resta capo dell'Epa.", "who": ["Donald Trump"]},
+    {"text": "Subentra a Mike Waltz, che diventa portavoce della Casa Bianca.", "who": ["Donald Trump"]},
+    {"text": "L'incarico ad interim dura al massimo 210 giorni, salvo proposta formale e conferma del Senato.", "who": ["Casa Bianca"]},
+    {"text": "Dal 3 gennaio il Senato ha una maggioranza democratica.", "who": ["Senato americano"]}
+  ],
+  "view": "La scelta dell'interim rimanda il voto del Senato: una nomina formale arriverebbe davanti a una maggioranza democratica. I 210 giorni fissano il tempo entro cui Trump dovrà decidere.",
+  "open": [
+    "Trump proporrà formalmente Zeldin al Senato prima dei 210 giorni?",
+    "Chi sarà il nuovo vice ambasciatore?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/", "angle": "Dettagli dell'incarico, Waltz portavoce, limite dei 210 giorni.", "at": "2026-12-31T23:36:45+00:00"},
+    {"name": "New York Times", "kind": "quotidiano", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html", "angle": "Trump conferma l'incarico immediato; Zeldin resta all'Epa.", "at": "2027-01-01T03:51:20+00:00"}
+  ],
+  "firstSeen": "2027-01-01T09:50:00+01:00",
+  "updated": "2027-01-01T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2027-01-01T09:50:00+01:00", "text": "Prima notizia: Zeldin ambasciatore ad interim all'Onu."}
+  ],
+  "tags": ["Stati Uniti", "Governo", "Onu"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

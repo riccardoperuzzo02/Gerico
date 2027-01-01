@@ -1,0 +1,41 @@
+{
+  "id": "2027-01-01-fr-attacchi-informatici-interno-siti-chiusi",
+  "title": "Francia: attacco informatico, chiusi i siti dell'Interno",
+  "figure": {"value": "3 giorni", "label": "chiusura dei siti pubblici del ministero dell'Interno"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Parigi", "lat": 48.8566, "lon": 2.3522},
+  "rank": 301,
+  "summary": "Il ministro dell'Interno Laurent Nuñez ha chiuso per tre giorni tutti i siti pubblici del ministero dopo il furto di dati a France Titres. Il primo ministro Lecornu presiede lunedì una cellula di crisi.",
+  "article": "Il ministro dell'Interno francese, Laurent Nuñez, ha annunciato giovedì 31 dicembre che tutti i siti pubblici del ministero resteranno chiusi per tre giorni «per effettuare le verifiche necessarie». Sono coinvolti i siti dell'Ants, l'agenzia dei titoli sicuri (targhe, patenti, carte d'identità, passaporti), e quello dell'Antai, che gestisce il pagamento delle multe.\n\nLa chiusura segue l'attacco a France Titres, il sito per le pratiche sui documenti. Il ministero ha confermato che dati personali sono stati sottratti. Nuñez aveva parlato al mattino di un'intrusione senza furto di dati; il suo entourage ha poi precisato che la compromissione è stata accertata a fine mattinata. Un hacker che si firma «OxRuby» sostiene di avere circa 5 milioni di domande di patente, dati anagrafici di 5,4 milioni di persone e copie di 70.000 documenti d'identità: sono dichiarazioni dell'hacker, non verificate.\n\nLa procura di Parigi ha riunito in un solo procedimento quattro attacchi: quelli all'Assemblea nazionale, al catasto, all'Ants e a Parcoursup, la piattaforma per l'iscrizione all'università. L'inchiesta è affidata all'ufficio anticybercriminalità della polizia. Dall'inizio di dicembre sono stati registrati 449 incidenti di sicurezza informatica. Venerdì mattina alcuni hacker hanno anche violato il sito del comune di Bourges, con un messaggio rivolto a Nuñez.\n\nIl primo ministro Sébastien Lecornu presiederà lunedì, in tarda mattinata, una cellula interministeriale di crisi. Ha promesso di «fare trasparenza» e ha chiesto all'Anssi, l'agenzia nazionale per la sicurezza informatica, di rivedere presto la sua valutazione sul voto elettronico in vista delle presidenziali e delle legislative. Il sistema riguarda circa 1,5 milioni di elettori in una sessantina di comuni e i francesi all'estero.",
+  "facts": [
+    {"text": "I siti pubblici del ministero dell'Interno restano chiusi per tre giorni dopo il furto di dati a France Titres.", "who": ["Laurent Nuñez"]},
+    {"text": "Un hacker dice di avere dati di 5,4 milioni di persone e 70.000 documenti d'identità: non è verificato.", "who": ["Hacker «OxRuby»"]},
+    {"text": "La procura di Parigi ha riunito quattro attacchi in un procedimento; dall'inizio di dicembre gli incidenti sono 449.", "who": ["Procura di Parigi"]},
+    {"text": "Lunedì Lecornu presiede una cellula di crisi e ha chiesto all'Anssi di rivalutare il voto elettronico.", "who": ["Sébastien Lecornu"]}
+  ],
+  "view": "Il dato sul voto elettronico lega gli attacchi alle elezioni del 2027: l'Anssi, non il ministero, dovrà dire se il sistema regge. Le cifre dell'hacker vanno trattate come rivendicazioni finché non le conferma un'indagine.",
+  "open": [
+    "Quanti dati sono stati davvero sottratti a France Titres?",
+    "Chi è dietro gli attacchi e c'è un legame tra i quattro episodi?",
+    "I siti riapriranno dopo i tre giorni?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html", "angle": "Chiusura dei siti, furto di dati, rivendicazione e inchiesta della procura.", "at": "2027-01-01T06:37:36+00:00"},
+    {"name": "Le Monde", "kind": "quotidiano", "country": "Francia", "area": "Francia", "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html", "angle": "Il sito del comune di Bourges violato con un messaggio a Nuñez.", "at": "2027-01-01T06:45:06+00:00"}
+  ],
+  "prev": "2026-12-29-fr-cadastre-intrusion-dgfip-vol-donnees",
+  "firstSeen": "2027-01-01T09:50:00+01:00",
+  "updated": "2027-01-01T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2027-01-01T09:50:00+01:00", "text": "Prima notizia: chiusi per tre giorni i siti del ministero dell'Interno dopo il furto di dati a France Titres."}
+  ],
+  "tags": ["Francia", "Cybersicurezza", "Governo"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

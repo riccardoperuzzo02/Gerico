@@ -1,0 +1,39 @@
+{
+  "id": "2027-01-01-us-newsom-pena-morte-corte-suprema-californiana",
+  "title": "Stati Uniti: la corte californiana respinge le grazie di Newsom",
+  "photo": {"wiki": "it", "title": "Prigione di stato di San Quentin", "alt": "San Quentin State Prison"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Sacramento", "lat": 38.5816, "lon": -121.4944},
+  "rank": 101,
+  "summary": "La Corte suprema della California ha respinto con tre voti contro due la richiesta del governatore Gavin Newsom di commutare le condanne a morte di centinaia di detenuti. Il suo ufficio dice che circa 382 commutazioni richiedevano il via libera dei giudici.",
+  "article": "La Corte suprema della California ha respinto giovedì 31 dicembre la richiesta del governatore democratico Gavin Newsom di commutare le condanne a morte di centinaia di detenuti. Secondo la lettera con cui la Corte ha risposto a Newsom, i giudici si sono divisi tre a due. Il governatore voleva concedere la clemenza a tutti i 548 detenuti nel braccio della morte dello stato, prima di lasciare l'incarico a gennaio dopo otto anni.\n\nLa Costituzione californiana prevede che per chi ha due condanne per reati gravi la commutazione possa arrivare solo con la raccomandazione di quattro giudici su sette. Uno dei seggi era vacante, in attesa della conferma di Darrell Steinberg, ex sindaco di Sacramento, arrivata lunedì. Una giudice che aveva lavorato sulle questioni di clemenza per Newsom si è astenuta. Secondo l'ufficio del governatore la Corte avrebbe dovuto approvare 382 commutazioni; in base a questo conto, circa il 70% dei detenuti resta condannato a morte.\n\nNewsom ha definito nel suo comunicato la decisione una mancanza di equità e di imparzialità da parte della Corte. Ha anche detto che le commutazioni «non sono grazie» e «non sono perdono», ma un atto morale. Le sue dichiarazioni parlano di 167 commutazioni che farà subito e di una richiesta per altre 166; le cifre riportate dalle fonti non coincidono del tutto e non è chiaro su quali detenuti riguardino.\n\nMolti procuratori distrettuali sostengono che un governatore non possa concedere una commutazione generalizzata. Ricordano che gli elettori californiani hanno confermato la pena di morte con due referendum, nel 2012 e nel 2016. Anche il presidente Donald Trump ha criticato l'iniziativa.\n\nNewsom lascia l'incarico a gennaio. Il suo successore, il democratico Xavier Becerra, ha dichiarato che estenderà la moratoria sulle esecuzioni, ferme in California dal 2006.",
+  "facts": [
+    {"text": "La Corte suprema della California ha respinto tre a due la richiesta di commutare le condanne a morte.", "who": ["Corte suprema della California"]},
+    {"text": "Nel braccio della morte californiano ci sono 548 detenuti; Newsom voleva concedere la clemenza a tutti.", "who": ["Gavin Newsom"]},
+    {"text": "Secondo l'ufficio del governatore la Corte avrebbe dovuto approvare 382 commutazioni.", "who": ["Ufficio del governatore"]},
+    {"text": "Xavier Becerra, successore di Newsom a gennaio, ha detto che estenderà la moratoria sulle esecuzioni, ferme dal 2006.", "who": ["Xavier Becerra"]}
+  ],
+  "view": "La decisione non cambia la moratoria, che resta in vigore, ma sposta il conflitto sul potere del governatore di concedere clemenza in blocco. Quel limite potrà essere contestato da chi lo userà dopo Newsom.",
+  "open": [
+    "Quante commutazioni concederà Newsom senza il parere della Corte, e per quali detenuti?",
+    "Le commutazioni decise dal governatore saranno impugnate dai procuratori?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/", "angle": "Voto 3 a 2, motivazioni, numeri e reazioni di Newsom e dei procuratori.", "at": "2027-01-01T03:50:41+00:00"},
+    {"name": "New York Times", "kind": "quotidiano", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html", "angle": "Circa il 70% dei detenuti resta condannato a morte.", "at": "2027-01-01T03:58:20+00:00"}
+  ],
+  "firstSeen": "2027-01-01T09:50:00+01:00",
+  "updated": "2027-01-01T09:50:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2027-01-01T09:50:00+01:00", "text": "Prima notizia: la Corte suprema della California respinge la richiesta di Newsom sulle condanne a morte."}
+  ],
+  "tags": ["Stati Uniti", "Giustizia", "Pena di morte"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2027-01-01-es-feijoo-incontri-psoe-si-erc-bng-no",
+  "title": "Spagna: il Psoe va agli incontri di Feijóo, Erc e Bng no",
+  "figure": {"value": "12-13 gennaio", "label": "il dibattito di investitura di Feijóo al Congresso"},
+  "section": "mondo",
+  "status": "live",
+  "country": "ES",
+  "scope": "paese",
+  "city": {"name": "Madrid", "lat": 40.4168, "lon": -3.7038},
+  "rank": 501,
+  "summary": "Prima del dibattito di investitura del 12 e 13 gennaio, Alberto Núñez Feijóo ha convocato i gruppi parlamentari. Il Psoe ci sarà e chiede di sapere che cosa tratta con Vox; Erc, Bng e Compromís non vanno.",
+  "article": "Il Partito socialista (Psoe) ha confermato che parteciperà agli incontri con i gruppi parlamentari che Alberto Núñez Feijóo, il leader del Partito popolare (Pp), ha convocato prima del suo dibattito di investitura, fissato al Congresso dei deputati per il 12 e il 13 gennaio.\n\nArcadi España, del Psoe, ha definito «incredibile» che Feijóo si presenti all'investitura senza rendere pubblico il suo accordo con Vox, il partito di Santiago Abascal. Erc, il Bng e Compromís hanno fatto sapere che non andranno agli incontri. Frente Amplio deciderà nella sua prossima riunione.\n\nFeijóo vuole governare con Vox e spinge perché entri nel consiglio dei ministri. Abascal dice che Vox lo sosterrà «in qualsiasi circostanza» nel dibattito, ma non esclude un appoggio «legge per legge». L'accordo sul programma non è chiuso.\n\nIl re Felipe VI ha chiuso il giro di consultazioni martedì. Frente Amplio, Pnv e Compromís gli hanno detto di respingere un governo Pp-Vox. L'ufficio di presidenza del Congresso dovrebbe discutere il 7 gennaio il taglio ai contributi dei piccoli gruppi, proposto da Pp e Vox.",
+  "facts": [
+    {"text": "Il Psoe ha confermato che andrà agli incontri convocati da Feijóo prima dell'investitura.", "who": ["Psoe"]},
+    {"text": "Erc, Bng e Compromís hanno detto che non parteciperanno; Frente Amplio deciderà alla prossima riunione.", "who": ["Erc", "Bng", "Compromís", "Frente Amplio"]},
+    {"text": "Il dibattito di investitura è fissato per il 12 e 13 gennaio.", "who": ["Congresso dei deputati"]},
+    {"text": "Abascal non esclude un appoggio legge per legge; l'accordo Pp-Vox non è chiuso.", "who": ["Santiago Abascal"]}
+  ],
+  "view": "Il Psoe va agli incontri per chiedere pubblicamente i dettagli dell'intesa con Vox: è un modo di spostare la pressione su Feijóo prima del voto, senza impegnarsi a sostenerlo.",
+  "open": [
+    "Frente Amplio andrà agli incontri?",
+    "Vox entrerà nel consiglio dei ministri o darà un appoggio legge per legge?",
+    "La Mesa del Congresso approverà il taglio ai fondi dei gruppi il 7 gennaio?"
+  ],
+  "sources": [
+    {"name": "20minutos", "kind": "quotidiano online", "country": "Spagna", "area": "Spagna", "url": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html", "angle": "Il Psoe conferma la presenza e chiede di conoscere la trattativa con Vox.", "at": "2026-12-31T12:23:34+00:00"},
+    {"name": "El Mundo", "kind": "quotidiano", "country": "Spagna", "area": "Spagna", "url": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html", "angle": "Compromís e Bng rifiutano di incontrare il leader del Pp.", "at": "2026-12-31T14:18:36+00:00"}
+  ],
+  "prev": "2026-12-30-es-feijoo-investitura-12-13-gennaio",
+  "firstSeen": "2027-01-01T09:51:00+01:00",
+  "updated": "2027-01-01T09:51:00+01:00",
+  "change": "",
+  "history": [
+    {"at": "2027-01-01T09:51:00+01:00", "text": "Prima notizia: il Psoe va agli incontri di Feijóo, Erc, Bng e Compromís no."}
+  ],
+  "tags": ["Spagna", "Governo", "Parlamento"],
+  "themes": [],
+  "places": ["ES"],
+  "divergences": [],
+  "notCovered": []
+}

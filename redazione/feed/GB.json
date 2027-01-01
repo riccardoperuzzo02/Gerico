@@ -1,7 +1,56 @@
 {
  "code": "GB",
- "asOf": "2027-01-01T07:17:39+00:00",
+ "asOf": "2027-01-01T09:17:35+00:00",
  "items": [
+  {
+   "source": "BBC",
+   "title": "Energy bills are soaring - four things you can do that could help",
+   "desc": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+   "at": "2027-01-01T09:15:44+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+   "desc": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+   "at": "2027-01-01T09:03:55+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+   "desc": "Court disclosures made as part of long-running dispute between vet brand and payment processing startup it had acquired A subsidiary of the UK’s largest veterinary group, which is reportedly considering a multibillion-pound London stock market flotation, “unlawfully” collected direct debits from thousands of pet owners, legal filings set out. Independent Vetcare Limited (IVL), which is part owned by the Swiss conglomerate Nestlé and operates about 900 UK practices employing about 8,000 vets and veterinary nurses, is locked in a long-running dispute with Clifford and Jacqueline Lay, a husband and wife team who set up a payment processing startup acquired by the vet group in 2020. Continue reading...",
+   "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+   "at": "2027-01-01T09:00:15+00:00"
+  },
+  {
+   "source": "BBC",
+   "title": "It's now easier to end a subscription - here's how to do it",
+   "desc": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+   "at": "2027-01-01T08:59:50+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+   "desc": "Snow expected in parts of Wales, Midlands and southern England, with ice warnings covering much of Scotland Weather warnings are in place across parts of the UK as Storm Eric is forecast to bring heavy rain, strong winds and snow on New Year’s Day. The Met Office said a low-pressure system meant snow was expected in parts of Wales, the southern Midlands and central southern England early on Friday. Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+   "at": "2027-01-01T08:45:36+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+   "desc": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap rises by 26% to the equivalent of £2,166 for a typical household’s annual use of gas and electricity. Many have been left worrying about how they are going to afford to heat and light their homes, while others have fixed their tariff to try to reduce the hit. Here are responses from some of those who got in touch via an online callout asking about preparations for the impending rise. Continue reading...",
+   "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+   "at": "2027-01-01T08:00:14+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+   "desc": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate. However, some experts have warned that developing countries could be placed at a disadvantage by the UK’s new system of green tariffs and say it should be adjusted. Continue reading...",
+   "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+   "at": "2027-01-01T08:00:13+00:00"
+  },
   {
    "source": "BBC",
    "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
@@ -15,13 +64,6 @@
    "desc": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it was “bracing” for an increase in inquiries from those on prepayment meters after Friday’s 26% rise in prices . More than 100,000 people sought help from the charity for arrears on energy bills, a 15.7% increase year on year and 11% higher than in 2024, the previous record year. Continue reading...",
    "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
    "at": "2027-01-01T07:00:14+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
-   "desc": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
-   "at": "2027-01-01T06:56:01+00:00"
   },
   {
    "source": "BBC",
@@ -60,7 +102,7 @@
   },
   {
    "source": "Sky News",
-   "title": "Murder investigation launched after triple stabbing in Slough",
+   "title": "Murder investigation launched after triple stabbing",
    "desc": "Cornwall Avenue, Slough",
    "url": "https://news.sky.com/story/murder-investigation-launched-after-triple-stabbing-in-slough-13629016",
    "at": "2027-01-01T05:34:00+00:00"
@@ -137,24 +179,10 @@
   },
   {
    "source": "BBC",
-   "title": "Four things to consider as energy prices soar",
-   "desc": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-   "at": "2027-01-01T01:34:37+00:00"
-  },
-  {
-   "source": "BBC",
    "title": "Stop young people being 'left behind', archbishop to say in new year speech",
    "desc": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
    "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo",
    "at": "2027-01-01T00:23:20+00:00"
-  },
-  {
-   "source": "BBC",
-   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-   "desc": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
-   "at": "2027-01-01T00:15:13+00:00"
   },
   {
    "source": "BBC",
@@ -178,25 +206,11 @@
    "at": "2027-01-01T00:01:04+00:00"
   },
   {
-   "source": "The Guardian",
-   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-   "desc": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year message as prime minister, Burnham pointed to a £100 payment towards the energy bills of 20m households, but made no mention of the 26% rise in the energy price cap taking effect on New Year’s Day. Continue reading...",
-   "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-   "at": "2026-12-31T23:30:03+00:00"
-  },
-  {
    "source": "BBC",
    "title": "Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?",
    "desc": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
    "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko",
    "at": "2026-12-31T23:01:49+00:00"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-   "desc": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest female killer, was 11 when she was found guilty in December 1968 of the manslaughter of Martin Brown, four, and Brian Howe , three, in Newcastle upon Tyne. Continue reading...",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-   "at": "2026-12-31T22:14:26+00:00"
   },
   {
    "source": "BBC",
@@ -228,17 +242,17 @@
   },
   {
    "source": "The Guardian",
-   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-   "desc": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-   "at": "2026-12-31T18:09:38+00:00"
-  },
-  {
-   "source": "The Guardian",
    "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
    "desc": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services. Storm Eric will bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office. Continue reading...",
    "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
    "at": "2026-12-31T17:03:58+00:00"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
+   "desc": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities Shabana Mahmood is putting police officers’ lives at risk and undermining efforts to protect black and Asian communities by lending credibility to claims of “two-tier policing”, a former Metropolitan police assistant commissioner has said. Neil Basu, once the Met police’s most senior minority ethnic officer, accused Andy Burnham’s government of sacrificing Labour’s commitment to tackling institutional racism. Police chiefs, he said, had a “blank cheque to do nothing” about discrimination. Continue reading...",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
+   "at": "2026-12-31T17:00:01+00:00"
   },
   {
    "source": "The Guardian",
@@ -274,13 +288,6 @@
    "desc": "It is possible to move to a better tariff and save money despite the 26% price rise in January Millions of UK households face ‘intolerable’ rise in energy bills Energy price cap expected to fall by just 1% in April due to cost of grid upgrades The energy price cap in Great Britain is going up by 26% to the equivalent of £2,166 a year. However, your bills might not have to rise by the same amount. If you are paying a tariff that matches the price cap you could save money by switching to a cheaper fixed deal. And if you do it now, the savings could be substantial. Continue reading...",
    "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
    "at": "2026-12-31T15:08:33+00:00"
-  },
-  {
-   "source": "Sky News",
-   "title": "Longest winning streak for FTSE 100 since 1989 - but can it last?",
-   "desc": "Trump 2.0 served up fresh doses of chaos for global financial markets to navigate in 2026 but the turmoil has actually helped the FTSE 100 record another strong year in the black.",
-   "url": "https://news.sky.com/story/longest-winning-streak-for-ftse-100-since-1989-but-can-it-last-13628935",
-   "at": "2026-12-31T14:17:00+00:00"
   },
   {
    "source": "The Guardian",
@@ -323,20 +330,6 @@
    "desc": "Mary Bell was 10 when she strangled her first victim. Pic: PA",
    "url": "https://news.sky.com/story/child-killer-mary-bell-dies-13628851",
    "at": "2026-12-31T09:44:00+00:00"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-   "desc": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and Moth are flying off the shelves Making cocktails was once an expensive faff involving ebottles of spirits, syrups and fruit juices – but this New Year’s Eve, you are just as likely to hear the sound of cans popping as the rattle of a shaker. Sales of spirits such as vodka, gin and rum are falling, but canned cocktails and other premixed drinks are flying off supermarket shelves. Continue reading...",
-   "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
-   "at": "2026-12-31T09:00:47+00:00"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Scientists taking ingenious steps in search for aliens",
-   "desc": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Another year without a hint of alien contact. Yet a leading expert has said the search for life beyond Earth remains high on the agenda for space agencies. Prof Andrew Siemion, an astrophysicist and the director of the Breakthrough Listen programme at the University of Oxford, said that while humans have been gazing up at the sky for thousands of years, only a small fraction of the universe has been searched for signatures of extraterrestrial life. Continue reading...",
-   "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
-   "at": "2026-12-31T08:00:45+00:00"
   }
  ]
 }

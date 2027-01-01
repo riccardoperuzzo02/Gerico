@@ -1,20 +1,41 @@
 {
  "code": "DE",
- "asOf": "2027-01-01T17:17:35+00:00",
+ "asOf": "2027-01-01T19:17:35+00:00",
  "items": [
+  {
+   "source": "Die Zeit",
+   "title": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
+   "desc": "US-Geheimdiensten zufolge haben Russland und China Kuba beim Ausbau seiner Drohnenkapazitäten unterstützt. Eine unmittelbare Bedrohung für die USA wird nicht erwähnt.",
+   "url": "https://www.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste",
+   "at": "2027-01-01T19:14:06+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+   "desc": "Ein schwerer Sturm hat Frankreich getroffen, 400.000 Haushalte waren zeitweise ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+   "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+   "at": "2027-01-01T19:00:49+00:00"
+  },
+  {
+   "source": "Die Zeit",
+   "title": "Angriffe im Gazastreifen: Mindestens 20 Tote durch israelische Angriffe im Gazastreifen",
+   "desc": "Bei Angriffen in Gazastreifen sind palästinensischen Angaben zufolge mindestens 20 Menschen getötet worden. Israels Militär spricht von zwei Angriffen auf »Terroristen«.",
+   "url": "https://www.zeit.de/politik/ausland/2027-01/israel-angriffe-gazastreifen-gadi-eisenkot-hamas-gxe",
+   "at": "2027-01-01T18:14:41+00:00"
+  },
+  {
+   "source": "Tagesschau",
+   "title": "Debatte über Böllerverbot auch zu Neujahr",
+   "desc": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben.",
+   "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
+   "at": "2027-01-01T17:38:20+00:00"
+  },
   {
    "source": "Die Zeit",
    "title": "Unifil-Mission im Libanon: Blauhelm-Mission beginnt »geordneten Rückzug« aus dem Libanon",
    "desc": "Die 1978 gestartete Unifil-Mission im Libanon ist zum Jahreswechsel ausgelaufen. Während des Rückzugs sollen die Baluhelme weiter bei der Minenräumung helfen.",
    "url": "https://www.zeit.de/politik/ausland/2027-01/unifil-mission-libanon-abzug-mandat-uno",
    "at": "2027-01-01T16:25:10+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "Angriffe im Gazastreifen: Mindestens 18 Tote durch israelische Angriffe im Gazastreifen",
-   "desc": "Bei Angriffen in Gazastreifen sind palästinensischen Angaben zufolge mindestens 18 Menschen getötet worden. Israels Militär spricht von zwei Angriffen auf »Terroristen«.",
-   "url": "https://www.zeit.de/politik/ausland/2027-01/israel-angriffe-gazastreifen-gadi-eisenkot-hamas-gxe",
-   "at": "2027-01-01T15:39:29+00:00"
   },
   {
    "source": "Der Spiegel",
@@ -36,6 +57,13 @@
    "desc": "Die Gewerkschaft ver.di fordert örtliche Verbote von Privatfeuerwerk. Nordrhein-Westfalens Innenminister Reul verurteilte Angriffe von »Silvester-Heckenschützen«.",
    "url": "https://www.zeit.de/politik/deutschland/2027-01/angriffe-einsatzkraefte-silvesternacht-nordrhein-westfalen-verdi-gxe",
    "at": "2027-01-01T14:56:16+00:00"
+  },
+  {
+   "source": "Der Spiegel",
+   "title": "CDU: Mitgliedernetz nach mutmaßlichem Hackerangriff abgeschaltet",
+   "desc": "Unbekannte haben auf einer internen Plattform der CDU Posts veröffentlicht, die Bundeskanzler Friedrich Merz kritisieren. Die Partei geht von einem Hackerangriff aus und schaltete die Seite ab.",
+   "url": "https://www.spiegel.de/politik/deutschland/cdu-mitgliedernetz-nach-mutmasslichem-hackerangriff-abgeschaltet-a-6def5df6-e042-423f-91aa-0c1ca1596b47",
+   "at": "2027-01-01T14:17:00+00:00"
   },
   {
    "source": "Die Zeit",
@@ -120,13 +148,6 @@
    "desc": "Donald Trump will ein Gesetz aus der Zeit des Kalten Kriegs nutzen, um Kubas Sympathisanten in den USA zu verfolgen. Kritiker fürchten um die Meinungsfreiheit.",
    "url": "https://www.zeit.de/politik/ausland/2027-01/communist-control-act-usa-donald-trump-kuba-democratic-socialists-of-america",
    "at": "2027-01-01T05:13:05+00:00"
-  },
-  {
-   "source": "Die Zeit",
-   "title": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
-   "desc": "Der US-Präsident erhebt im schwelenden Handelsstreit mit Kanada neue Zölle. Die Einfuhrabgaben für Autos fallen jedoch niedriger aus als zunächst angedroht.",
-   "url": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt",
-   "at": "2027-01-01T00:59:00+00:00"
   }
  ]
 }

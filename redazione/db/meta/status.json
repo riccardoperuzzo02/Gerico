@@ -4,10 +4,10 @@
     "esito": "Nessun risultato: Capodanno, nel calendario di oggi ci sono solo festività e l'agenda non ha eventi."
   },
   "lastPublish": {
-    "at": "2027-01-01T19:32:18+01:00",
-    "esito": "Giro chiusure su GitHub; check_dump.py: 0 correzioni; brevi.py: 15 brevi copiate; riepilogo.py: riepilogo copiato (253 parole); titoli.py: nessun titolo nel database."
+    "at": "2027-01-02T07:24:53+01:00",
+    "esito": "Giro notizie su GitHub; check_dump.py: 0 correzioni; brevi.py: 13 brevi copiate; riepilogo.py: riepilogo copiato (231 parole); titoli.py: nessun titolo nel database; cancellate 4 storie archiviate da più di 7 giorni; controlla: 3 cose da sistemare."
   },
-  "lastRun": "2027-01-01T13:20:00+01:00",
+  "lastRun": "2027-01-02T07:24:30+01:00",
   "marketsRun": {
     "at": "2027-01-01T19:32:00+01:00",
     "esito": "Nessun aggiornamento: il 1° gennaio (Capodanno) le Borse europee sono chiuse, quindi non c'è una chiusura di oggi. Snapshot di mercati e terminal lasciati com'erano (chiusura del 31 dicembre); agenda senza eventi."
@@ -26,7 +26,8 @@
     "Punto Informatico",
     "Il Fatto Quotidiano",
     "Quotidiano Nazionale",
-    "Il Sole 24 Ore"
+    "Il Sole 24 Ore",
+    "Quotidiano Nazionale"
   ],
   "paesiRun": {
     "at": "2027-01-01T09:51:00+01:00",
@@ -34,12 +35,12 @@
   },
   "quality": {
     "articlesDiscarded": 0,
-    "articlesRead": 4,
-    "at": "2027-01-01T13:20:00+01:00",
-    "factsChecked": 2,
+    "articlesRead": 24,
+    "at": "2027-01-02T07:24:30+01:00",
+    "factsChecked": 6,
     "factsCorrected": 0,
-    "storiesArchived": 1,
-    "storiesNew": 1,
+    "storiesArchived": 6,
+    "storiesNew": 6,
     "storiesUpdated": 0
   },
   "riscrittura": {
@@ -47,5 +48,5 @@
     "storie": 29
   },
   "runningSince": null,
-  "storiesLive": 20
+  "storiesLive": 26
 }

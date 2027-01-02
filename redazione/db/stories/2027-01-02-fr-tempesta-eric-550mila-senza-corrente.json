@@ -1,0 +1,53 @@
+{
+ "title": "Francia, la tempesta Eric lascia 550mila case senza corrente",
+ "section": "mondo",
+ "rank": 13,
+ "status": "live",
+ "summary": "Vento oltre i 100 km/h, pioggia e neve hanno colpito due terzi della Francia, con l'allerta rossa in Gironda e Landes. Ci sono almeno tre feriti, treni sospesi e fino a 60 centimetri di neve attesi sulle Alpi.",
+ "article": "Il primo ministro francese Sébastien Lecornu ha detto che circa 550mila famiglie sono senza elettricità per la tempesta Eric, e ha invitato alla massima prudenza nelle zone colpite. Il gestore della rete, Enedis, indica il nord, l'est e il nord-ovest come le aree con più guasti.\n\nÈ una delle tempeste più estese di questo inverno: Météo-France, il servizio meteorologico nazionale, ha emesso allerte per circa due terzi del paese, in gran parte di livello arancione, il secondo più alto. Raffiche oltre i 100 km/h sono attese in 25 aree in allerta arancione.\n\nIn Gironda e nelle Landes, nel sud-ovest, l'allerta è rossa per pioggia e alluvioni fino a sabato mattina. Le autorità della Gironda parlano di piogge, vento e allagamenti costieri «senza precedenti»: circa 40 strade sono allagate, chiuse o con restrizioni e a Bordeaux è stato aperto un centro di emergenza per residenti e persone fragili. Nella Manica, nel nord, i vigili del fuoco hanno fatto 282 interventi, 132 dei quali per tetti danneggiati, linee elettriche abbattute e oggetti caduti sulle strade.\n\nLe persone ferite sono almeno tre, due delle quali in modo grave, secondo i resoconti delle autorità locali. Un uomo di 55 anni è caduto da un tetto nella Manica e un albero è caduto su una roulotte in Gironda. Sulla rete ferroviaria i treni regionali sono sospesi nel nord e nel nord-ovest e quelli ad alta velocità hanno ritardi e cancellazioni; il ministro dei Trasporti Philippe Tabarot e la società ferroviaria SNCF confermano limitazioni di velocità e soppressioni in tutto il paese.\n\nMétéo-France dice che la tempesta si sposta verso est e consiglia di non mettersi alla guida fino a domenica. Sulle Alpi, nella zona dell'Oisans, sono attesi 50-60 centimetri di neve entro sabato sera.",
+ "facts": [
+  {"text": "Circa 550mila famiglie francesi sono senza elettricità per la tempesta Eric.", "who": ["Sébastien Lecornu"]},
+  {"text": "Météo-France ha emesso allerte per due terzi del paese, con l'allerta rossa in Gironda e Landes fino a sabato mattina.", "who": ["Météo-France"]},
+  {"text": "I feriti sono almeno tre, due gravi.", "who": ["Autorità locali"]},
+  {"text": "Nella Manica i vigili del fuoco hanno fatto 282 interventi.", "who": ["Autorità della Manica"]},
+  {"text": "Sulle Alpi sono attesi 50-60 centimetri di neve entro sabato sera.", "who": ["Météo-France"]}
+ ],
+ "view": "Il numero di famiglie senza corrente conta come fotografia di venerdì sera e può cambiare in ore: Enedis ripristina la rete mentre la tempesta si sposta verso est, dove il vento può creare nuovi guasti. Per questo il bilancio finale dei danni si saprà solo domenica. È un'interpretazione di GERICO.",
+ "open": [
+  "Quante famiglie restano senza elettricità nelle prossime ore?",
+  "Quanto durerà l'allerta rossa in Gironda e nelle Landes?",
+  "Ci sono altre persone ferite o disperse oltre alle tre segnalate?"
+ ],
+ "sources": [
+  {
+   "name": "Al Jazeera",
+   "kind": "emittente",
+   "country": "Qatar",
+   "area": "Medio Oriente",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
+   "angle": "Le regioni colpite, le parole di Lecornu, gli interventi nella Manica e le previsioni di Météo-France.",
+   "date": "2027-01-02"
+  },
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2027/01/01/tempesta-francia-case-senza-corrente-2/",
+   "angle": "Le allerte su due terzi del paese, i treni regionali sospesi e il numero dei feriti.",
+   "at": "2027-01-01T20:35:00+01:00"
+  }
+ ],
+ "firstSeen": "2027-01-02T07:21:00+01:00",
+ "updated": "2027-01-02T07:21:00+01:00",
+ "change": "",
+ "tags": ["Francia", "Maltempo"],
+ "themes": [],
+ "places": ["FR"],
+ "city": {"name": "Bordeaux", "lat": 44.84, "lon": -0.58},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2027-01-02T07:21:00+01:00", "text": "Prima notizia: la tempesta Eric lascia 550mila famiglie senza corrente in Francia."}
+ ]
+}

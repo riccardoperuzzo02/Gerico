@@ -1,0 +1,52 @@
+{
+ "title": "Rame, dal 1 gennaio dazio Usa del 15% sul metallo raffinato",
+ "figure": {"value": "+19%", "label": "il rialzo massimo del rame Usa giovedì"},
+ "section": "economia",
+ "rank": 14,
+ "status": "live",
+ "summary": "Donald Trump ha imposto un dazio del 15% sul rame raffinato importato negli Stati Uniti dal 1 gennaio 2027, che salirà al 30% dal 2028. Il rame americano è salito fino al 19% giovedì, quello di Shanghai del 9%.",
+ "article": "Donald Trump ha imposto un dazio del 15% sulle importazioni di rame raffinato negli Stati Uniti dal 1 gennaio 2027. L'aliquota salirà al 30% dal 1 gennaio 2028. L'annuncio della Casa Bianca è arrivato mercoledì sera, nell'ultimo giorno di contrattazioni dell'anno.\n\nLa misura riguarda un metallo che gli Stati Uniti importano in gran parte. Il Cile fornisce il 46% del rame raffinato importato, seguito da Canada, Repubblica Democratica del Congo, Perù e Messico. Le scorte americane sono circa 1,7 milioni di tonnellate, pari a un anno di consumo interno, e gli Stati Uniti detengono circa il 95% delle scorte globali monitorate dalle borse.\n\nIl dazio nasce dall'indagine per la sicurezza nazionale aperta nel febbraio 2025. Nella proclamazione del 30 luglio 2025, che aveva imposto il 50% sui semilavorati di rame e sui prodotti derivati lasciando fuori catodi e concentrati, il Dipartimento del Commercio aveva proposto un dazio graduale sul raffinato, al 15% dal 2027 e al 30% dal 2028, da valutare dopo un aggiornamento sul mercato interno entro il 30 giugno 2026. Secondo Trump, il segretario al Commercio Howard Lutnick ha consigliato questa misura. L'obiettivo dichiarato è ridurre la dipendenza dall'estero e rafforzare la raffinazione americana.\n\nSul mercato il rame americano è salito fino al 19% giovedì e quello di Shanghai ha toccato il limite giornaliero di rialzo del 9%. Il prezzo sul London Metal Exchange resta di diverse centinaia di dollari sotto il record di settembre, 14.875 dollari la tonnellata.\n\nGli analisti citati dalle fonti leggono la misura in modi diversi. Craig Lang, di CRU, dice che il dazio dovrebbe continuare ad attirare rame verso gli Stati Uniti nel 2027 con pressioni al rialzo sui prezzi nel resto del mondo e che il Cile e altri fornitori dovrebbero chiedere esenzioni. Ewa Manthey, di ING, dice che l'effetto sui prezzi colpirà soprattutto i settori che usano molto rame. Tim Waterer, di KCM Trade, vede nella misura un bersaglio chiaro nel dominio cinese della raffinazione.",
+ "facts": [
+  {"text": "Gli Stati Uniti applicano un dazio del 15% sul rame raffinato dal 1 gennaio 2027, al 30% dal 2028.", "who": ["Casa Bianca"]},
+  {"text": "Il rame americano è salito fino al 19% giovedì, quello di Shanghai del 9%.", "who": ["Dati di mercato"]},
+  {"text": "Il Cile fornisce il 46% del rame raffinato importato dagli Stati Uniti.", "who": ["Dati sulle importazioni"]},
+  {"text": "Le scorte americane di rame raffinato sono circa 1,7 milioni di tonnellate.", "who": ["Dati di mercato"]},
+  {"text": "Il dazio era previsto come ipotesi nella proclamazione del luglio 2025.", "who": ["Proclamazione presidenziale del 30 luglio 2025"]}
+ ],
+ "view": "Il dazio era scritto da luglio 2025 come ipotesi graduale, e il mercato lo prezzava già: il rialzo del 19% in una seduta dice che la decisione finale è comunque stata una sorpresa sui tempi, non sui numeri. È un'interpretazione di GERICO.",
+ "open": [
+  "Quali paesi, a partire dal Cile, otterranno esenzioni?",
+  "Quanto aumenterà il prezzo del rame per i produttori americani?"
+ ],
+ "sources": [
+  {
+   "name": "Reuters",
+   "kind": "agenzia",
+   "country": "Regno Unito",
+   "area": "Europa",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/31/trump-imposes-15-import-duty-on-refined-copper-from-january-1",
+   "angle": "Le aliquote, i prezzi sul mercato, le quote di importazione e i commenti degli analisti.",
+   "at": "2026-12-31T10:55:00+01:00"
+  },
+  {
+   "name": "Casa Bianca, proclamazione 10962",
+   "kind": "istituzione",
+   "country": "Stati Uniti",
+   "area": "Stati Uniti",
+   "url": "https://www.federalregister.gov/documents/2025/08/05/2025-14893/adjusting-imports-of-copper-into-the-united-states",
+   "angle": "Il testo del luglio 2025 con il dazio del 50% sui semilavorati e il piano graduale 15% e 30% sul rame raffinato.",
+   "date": "2025-07-30"
+  }
+ ],
+ "firstSeen": "2027-01-02T07:23:00+01:00",
+ "updated": "2027-01-02T07:23:00+01:00",
+ "change": "",
+ "tags": ["Dazi", "Materie prime", "Stati Uniti"],
+ "themes": [],
+ "places": ["US", "CL"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2027-01-02T07:23:00+01:00", "text": "Prima notizia: Trump impone il dazio del 15% sul rame raffinato dal 1 gennaio."}
+ ]
+}

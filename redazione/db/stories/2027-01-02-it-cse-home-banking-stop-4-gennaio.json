@@ -1,0 +1,54 @@
+{
+ "title": "Banche, home banking sospeso fino al 4 gennaio dopo gli hacker",
+ "figure": {"value": "223", "label": "le banche collegate al consorzio Cse"},
+ "section": "italia",
+ "rank": 12,
+ "status": "live",
+ "summary": "I clienti di una dozzina di banche che usano i sistemi del consorzio Cse non accedono a home banking e app dalle 18 del 31 dicembre alle 7 del 4 gennaio. Il consorzio dice che è una misura di prevenzione dopo gli attacchi informatici di Natale.",
+ "article": "I clienti di una dozzina di banche italiane non possono usare l'home banking e le app dalle 18 del 31 dicembre alle 7 di lunedì 4 gennaio. La sospensione riguarda gli istituti che si appoggiano al Consorzio servizi bancari (Cse), tra cui Banca Generali, Banca Popolare del Lazio, Banca Popolare Pugliese, La Cassa di Ravenna, Banca di Imola e Banca Finnat. Per chi ha un conto in queste banche sono fermi bonifici e operazioni online.\n\nIl consorzio, con sede a San Lazzaro di Savena, vicino a Bologna, collega 223 banche e 1.600 filiali. Secondo il comunicato del consorzio, lo stop serve a fare una manutenzione straordinaria dopo numerosi attacchi informatici nei giorni di Natale, e gli attacchi sarebbero aumentati di dieci volte rispetto all'anno scorso, con circa cento violazioni.\n\nIl consorzio aveva già fermato app e home banking dal 24 dicembre. L'amministratore delegato Vittorio Lombardi ha detto il 28 dicembre che l'attacco, partito da siti di Singapore e di altri paesi asiatici con l'uso di agenti di intelligenza artificiale, è stato individuato dal servizio di monitoraggio e che la chiusura è una precauzione. Lombardi sostiene che non sono stati sottratti dati dei clienti né denaro; non c'è una verifica indipendente di queste dichiarazioni e nessun gruppo ha rivendicato l'attacco.\n\nIl governo ha diffuso una nota dopo una riunione a Palazzo Chigi con i servizi di informazione e l'Agenzia per la cybersicurezza nazionale, che insieme tengono sotto controllo la minaccia. Dalla nota non emergono il nome dei responsabili né la tecnica usata.\n\nIl ripristino dei servizi è previsto lunedì mattina alle 7. Le domande sul numero di clienti colpiti restano senza risposta: Cse parla di 5 milioni di utenti online tra tutte le banche collegate, ma non dice quanti siano stati davvero bloccati.",
+ "facts": [
+  {"text": "L'home banking delle banche del consorzio Cse è sospeso dalle 18 del 31 dicembre alle 7 del 4 gennaio.", "who": ["Consorzio Cse"]},
+  {"text": "Cse collega 223 banche, con 1.600 filiali e 5 milioni di utenti online.", "who": ["Consorzio Cse"]},
+  {"text": "Gli attacchi sarebbero aumentati di dieci volte rispetto all'anno scorso, con circa cento violazioni a Natale.", "who": ["Comunicato del consorzio"]},
+  {"text": "L'amministratore delegato dice che non sono stati sottratti dati né denaro.", "who": ["Vittorio Lombardi"]},
+  {"text": "Il governo ha diffuso una nota dopo una riunione a Palazzo Chigi con servizi e Agenzia per la cybersicurezza.", "who": ["Governo"]}
+ ],
+ "view": "Le dichiarazioni sull'origine dell'attacco e sull'assenza di furti vengono solo dal consorzio, cioè dalla parte colpita: finché l'Agenzia per la cybersicurezza non pubblica una ricostruzione, restano la sua versione. È un'interpretazione di GERICO.",
+ "open": [
+  "Quanti clienti hanno perso davvero l'accesso ai conti?",
+  "Come sono entrati gli aggressori e chi sono?",
+  "I servizi riprenderanno lunedì alle 7 per tutte le banche?"
+ ],
+ "sources": [
+  {
+   "name": "ANSA",
+   "kind": "agenzia",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html",
+   "angle": "L'elenco delle banche, gli orari dello stop e la nota del governo dopo la riunione a Palazzo Chigi.",
+   "date": "2026-12-31"
+  },
+  {
+   "name": "Quotidiano Nazionale",
+   "kind": "quotidiano",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g",
+   "angle": "L'intervista all'amministratore delegato di Cse, le dimensioni del consorzio e l'origine dell'attacco secondo il consorzio.",
+   "at": "2026-12-29T00:00:00+01:00"
+  }
+ ],
+ "firstSeen": "2027-01-02T07:21:00+01:00",
+ "updated": "2027-01-02T07:21:00+01:00",
+ "change": "",
+ "tags": ["Cybersicurezza", "Banche"],
+ "themes": [],
+ "places": ["IT"],
+ "city": {"name": "San Lazzaro di Savena", "lat": 44.47, "lon": 11.41},
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2027-01-02T07:21:00+01:00", "text": "Prima notizia: stop all'home banking delle banche Cse fino a lunedì 4 gennaio."}
+ ]
+}

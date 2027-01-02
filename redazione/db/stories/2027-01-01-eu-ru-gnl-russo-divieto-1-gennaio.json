@@ -1,0 +1,53 @@
+{
+ "title": "Ue, dal 1 gennaio vietato il gas liquefatto russo",
+ "figure": {"value": "15%", "label": "la quota di Gnl russo sulle importazioni Ue di Gnl nel 2026"},
+ "section": "economia",
+ "rank": 11,
+ "status": "live",
+ "summary": "Da venerdì l'Unione europea non importa più gas naturale liquefatto dalla Russia, secondo il regolamento approvato dai governi a gennaio 2026. Il gas dei gasdotti resta consentito fino a fine settembre 2027 per tre paesi.",
+ "article": "Dal 1 gennaio 2027 l'Unione europea non importa più gas naturale liquefatto (Gnl) dalla Russia. Il divieto è contenuto nel regolamento che il Consiglio, cioè i governi dei paesi membri, ha approvato definitivamente il 26 gennaio 2026 ed è in vigore dal 3 febbraio.\n\nSecondo una stima dell'agenzia europea dei regolatori dell'energia (Acer), nel 2026 il Gnl russo ha pesato circa il 15% sulle importazioni totali di Gnl dell'Unione. Il primo fornitore è stato gli Stati Uniti, con il 63%. Il divieto vale per il Gnl dei contratti di lungo periodo, l'ultima parte dello stop graduale: i contratti a breve termine e le vendite immediate erano già vietati nel corso del 2026.\n\nIl gas che arriva dai gasdotti segue un calendario diverso. Secondo il regolamento, lo stop per i contratti di lungo periodo scatta dal 30 settembre 2027, e fino al 1 novembre se i paesi non stanno raggiungendo gli obiettivi di riempimento degli stoccaggi. Ungheria, Slovacchia e Grecia possono continuare a importarlo fino al 30 settembre 2027, e Ungheria e Slovacchia continuano a ricevere petrolio russo dall'oleodotto Druzhba.\n\nIl regolamento prevede una clausola di sospensione: in caso di emergenza dichiarata e di grave minaccia alla sicurezza degli approvvigionamenti in uno o più paesi, la Commissione può sospendere il divieto per un massimo di quattro settimane.\n\nIl divieto entra in vigore nel pieno dell'inverno, quando la domanda di gas è più alta, e dopo un forte aumento dei prezzi per la guerra in Medio Oriente e il blocco dello stretto di Hormuz. Il prezzo del gas Ttf ad Amsterdam è salito di oltre il 4% il 31 dicembre, a circa 67 euro al megawattora.",
+ "facts": [
+  {"text": "Dal 1 gennaio 2027 l'Ue non importa più Gnl dalla Russia.", "who": ["Consiglio dell'Unione europea", "Il Post"]},
+  {"text": "Nel 2026 il Gnl russo è stato circa il 15% delle importazioni Ue di Gnl, secondo una stima dell'Acer.", "who": ["Acer"]},
+  {"text": "Gli Stati Uniti sono il primo fornitore di Gnl dell'Ue, con il 63%.", "who": ["Acer"]},
+  {"text": "Ungheria, Slovacchia e Grecia possono importare gas da gasdotto fino al 30 settembre 2027.", "who": ["Regolamento Ue"]},
+  {"text": "La Commissione può sospendere il divieto fino a quattro settimane in caso di emergenza.", "who": ["Regolamento Ue"]}
+ ],
+ "view": "Il divieto parte con il prezzo del gas in rialzo per le tensioni sull'Iran: se le petroliere e le metaniere del Golfo restano ferme, il margine per dire no al Gnl russo dipende dalle forniture americane. È una delle condizioni in cui la clausola di sospensione, finora solo sulla carta, verrebbe discussa. È un'interpretazione di GERICO.",
+ "open": [
+  "La Commissione userà la clausola di sospensione se i prezzi salgono ancora?",
+  "Quali paesi hanno ancora contratti di Gnl russo di lungo periodo da sostituire?",
+  "Come reagiranno Mosca, Budapest e Bratislava?"
+ ],
+ "sources": [
+  {
+   "name": "Il Post",
+   "kind": "quotidiano online",
+   "country": "Italia",
+   "area": "Italia",
+   "url": "https://www.ilpost.it/2027/01/01/unione-europea-blocco-gas-russo-2027/",
+   "angle": "La quota del Gnl russo secondo l'Acer, il ruolo degli Stati Uniti e le eccezioni di Ungheria, Slovacchia e Grecia.",
+   "date": "2027-01-01"
+  },
+  {
+   "name": "Consiglio dell'Unione europea",
+   "kind": "istituzione",
+   "country": "Unione europea",
+   "area": "Europa",
+   "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+   "angle": "Il testo dell'approvazione finale del divieto graduale e le scadenze per Gnl e gasdotti.",
+   "date": "2026-01-26"
+  }
+ ],
+ "firstSeen": "2027-01-02T07:21:00+01:00",
+ "updated": "2027-01-02T07:21:00+01:00",
+ "change": "",
+ "tags": ["Energia", "Gas", "Unione europea", "Russia"],
+ "themes": [],
+ "places": ["EU", "RU"],
+ "divergences": [],
+ "notCovered": [],
+ "history": [
+  {"at": "2027-01-02T07:21:00+01:00", "text": "Prima notizia: scatta il divieto europeo di importare Gnl russo."}
+ ]
+}

@@ -1,20 +1,76 @@
 {
  "code": "US",
- "asOf": "2027-01-02T09:17:36+00:00",
+ "asOf": "2027-01-02T11:17:35+00:00",
  "items": [
+  {
+   "source": "CBS News",
+   "title": "Storm batters California with flash floods, tornadoes and a blizzard",
+   "desc": "Extreme weather including tornadoes slammed California on New Year's Day, leading officials to cancel the Rose Bowl Game.",
+   "url": "https://www.cbsnews.com/news/california-weather-storm-west-coast-rose-bowl/",
+   "at": "2027-01-02T10:51:47+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
    "desc": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
    "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
-   "at": "2027-01-02T08:56:20+00:00"
+   "at": "2027-01-02T10:42:00+00:00"
   },
   {
    "source": "CNBC",
    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "desc": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "at": "2027-01-02T08:16:55+00:00"
+   "at": "2027-01-02T10:35:50+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "desc": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+   "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "at": "2027-01-02T10:28:23+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+   "desc": "About 35 million voters returned an absentee ballot in the 2026 midterm elections. That was on pace with the totals from 2022.",
+   "url": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+   "at": "2027-01-02T10:01:30+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+   "desc": "Millions of Trump accounts remain unclaimed, even though they already contain funds.",
+   "url": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+   "at": "2027-01-02T10:01:20+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More",
+   "desc": "Long-serving lawmakers and a few newer faces will lead Democrats’ efforts to push through major policy changes and drive investigations of the Trump administration.",
+   "url": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html",
+   "at": "2027-01-02T10:01:01+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "Among ICE’s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting",
+   "desc": "A New York Times analysis identified 44 officers with troubling backgrounds. One was Jason Delgado, the agent who shot an immigrant in New York in October.",
+   "url": "https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html",
+   "at": "2027-01-02T10:00:50+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+   "desc": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+   "at": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "source": "NPR",
+   "title": "What to do if you're having trouble getting your estrogen patch",
+   "desc": "Do call your pharmacist and doctor — but don't just cut the patch in half. (Image credit: Suzanne Kreiter)",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+   "at": "2027-01-02T10:00:00+00:00"
   },
   {
    "source": "New York Times",
@@ -29,6 +85,13 @@
    "desc": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
    "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
    "at": "2027-01-02T05:03:33+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "desc": "AI startups are hiring for industry know-how, not just engineering skills.",
+   "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+   "at": "2027-01-02T05:01:01+00:00"
   },
   {
    "source": "New York Times",
@@ -113,13 +176,6 @@
    "desc": "U.S., Israel launch new strikes on Iran; JetBlue flight's emergency landing in Florida.",
    "url": "https://www.cbsnews.com/video/010127-cbs-evening-news/",
    "at": "2027-01-01T23:30:00+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-   "desc": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. Gov. Gavin Newsom filed a new request on Friday.",
-   "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-   "at": "2027-01-01T23:13:55+00:00"
   },
   {
    "source": "New York Times",
@@ -227,13 +283,6 @@
    "at": "2027-01-01T16:33:26+00:00"
   },
   {
-   "source": "New York Times",
-   "title": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86",
-   "desc": "John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.",
-   "url": "https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html",
-   "at": "2027-01-01T15:05:17+00:00"
-  },
-  {
    "source": "CBS News",
    "title": "New laws in 2027: Minimum wage hikes, social media rules and more",
    "desc": "More than 1,500 new state laws​ are kicking in as 2027 begins. Here's what to expect in the new year.",
@@ -274,34 +323,6 @@
    "desc": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
    "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
    "at": "2027-01-01T11:50:49+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-   "desc": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
-   "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
-   "at": "2027-01-01T10:01:33+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "One Suspect, 4 Sets of Bones and ‘Absolutely No Justice’",
-   "desc": "Public records reveal a pattern of alarming behavior by a deceased Michigan man who investigators believe killed at least four women who vanished about a decade ago.",
-   "url": "https://www.nytimes.com/2027/01/01/us/one-suspect-4-sets-of-bones-and-absolutely-no-justice.html",
-   "at": "2027-01-01T10:00:29+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "What's open and closed on New Year's Day 2027?",
-   "desc": "Most retailers will keep their doors open, but banks and post offices are closed. Here's what to know.",
-   "url": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
-   "at": "2027-01-01T10:00:19+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-   "desc": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-   "at": "2027-01-01T09:17:40+00:00"
   }
  ]
 }

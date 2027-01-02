@@ -1,13 +1,27 @@
 {
  "code": "US",
- "asOf": "2027-01-02T07:17:54+00:00",
+ "asOf": "2027-01-02T09:17:36+00:00",
  "items": [
+  {
+   "source": "CNBC",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "desc": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+   "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "at": "2027-01-02T08:56:20+00:00"
+  },
   {
    "source": "CNBC",
    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "desc": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "at": "2027-01-02T07:11:40+00:00"
+   "at": "2027-01-02T08:16:55+00:00"
+  },
+  {
+   "source": "New York Times",
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "desc": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+   "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "at": "2027-01-02T07:31:33+00:00"
   },
   {
    "source": "New York Times",
@@ -29,13 +43,6 @@
    "desc": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
    "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
    "at": "2027-01-02T03:38:24+00:00"
-  },
-  {
-   "source": "New York Times",
-   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-   "desc": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
-   "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "at": "2027-01-02T03:13:26+00:00"
   },
   {
    "source": "New York Times",
@@ -295,27 +302,6 @@
    "desc": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
    "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
    "at": "2027-01-01T09:17:40+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "New year, new chapter",
-   "desc": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-   "at": "2027-01-01T09:17:05+00:00"
-  },
-  {
-   "source": "NPR",
-   "title": "Morning news brief",
-   "desc": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-   "at": "2027-01-01T09:03:42+00:00"
-  },
-  {
-   "source": "CBS News",
-   "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
-   "desc": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security.",
-   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-   "at": "2027-01-01T08:22:17+00:00"
   }
  ]
 }

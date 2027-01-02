@@ -1,0 +1,40 @@
+{
+  "id": "2027-01-02-gb-price-cap-energia-26-per-cento",
+  "title": "Regno Unito: dal 1 gennaio bollette più care, price cap a +26%",
+  "figure": {"value": "2.166 sterline", "label": "la bolletta annua tipica con il nuovo price cap"},
+  "section": "mondo",
+  "status": "live",
+  "country": "GB",
+  "scope": "paese",
+  "city": {"name": "Londra", "lat": 51.5074, "lon": -0.1278},
+  "rank": 201,
+  "summary": "Il tetto alle tariffe di luce e gas sale del 26% per il trimestre gennaio-marzo: la bolletta tipica arriva a 2.166 sterline l'anno. Circa 20 milioni di famiglie riceveranno 100 sterline dal governo.",
+  "article": "Dal 1 gennaio il tetto alle tariffe di luce e gas in Gran Bretagna, il price cap fissato dal regolatore Ofgem, è più alto del 26%. Per una famiglia tipica che paga con addebito diretto la bolletta annuale passa da 1.723 a 2.166 sterline, se i consumi restano gli stessi per dodici mesi. L'aumento vale per il trimestre che finisce il 31 marzo.\n\nIl rincaro riguarda circa 20 milioni di famiglie con tariffe standard variabili. Restano fuori circa 10 milioni di famiglie con contratti a prezzo fisso, finché il contratto non scade. Secondo i dati citati dalle fonti, l'aumento è di 443 sterline l'anno, cioè quasi 37 sterline al mese, e porta la bolletta tipica al livello più alto dal secondo trimestre del 2023.\n\nL'Ofgem attribuisce il rialzo ai prezzi internazionali del gas, spinti dal conflitto in Medio Oriente. «Il conflitto in Medio Oriente continua a far salire i costi dell'energia», ha detto Neil Kenward, il direttore per i mercati dell'Ofgem, che invita chi ha difficoltà a pagare a rivolgersi al proprio fornitore. I prezzi all'ingrosso sono scesi nelle ultime settimane, ma non in tempo per incidere su questo trimestre.\n\nIl governo ha annunciato che circa 20 milioni di famiglie riceveranno 100 sterline da gennaio. La ministra dell'Energia, Miatta Fahnbulleh, ha detto che l'esecutivo «sta intervenendo» per dare respiro alle famiglie, ma che c'è «altro da fare» per ridurre le bollette in modo stabile. Simon Francis, coordinatore della End Fuel Poverty Coalition, ha parlato di famiglie costrette a scegliere tra il riscaldamento e altre spese.\n\nIl tetto viene aggiornato ogni tre mesi. Secondo le previsioni della società di analisi Cornwall Insight, ad aprile il price cap dovrebbe calare dell'1%, a 2.151 sterline l'anno, e stabilizzarsi intorno alle 2.000 sterline nella seconda metà del 2027.",
+  "facts": [
+    {"text": "Il price cap sale del 26% dal 1 gennaio al 31 marzo 2027: la bolletta tipica passa da 1.723 a 2.166 sterline l'anno.", "who": ["Ofgem"]},
+    {"text": "Circa 20 milioni di famiglie sono interessate; circa 10 milioni con tariffe fisse no, finché il contratto è in vigore.", "who": ["Ofgem"]},
+    {"text": "Circa 20 milioni di famiglie riceveranno 100 sterline da gennaio.", "who": ["Governo britannico"]},
+    {"text": "Cornwall Insight prevede per aprile un calo dell'1%, a 2.151 sterline l'anno.", "who": ["Cornwall Insight"]}
+  ],
+  "view": "Il tetto limita il prezzo di ogni unità di energia, non la spesa totale: chi consuma di più in un inverno freddo pagherà più della cifra tipica di 2.166 sterline, e i 100 sterline coprono meno di tre mesi dell'aumento mensile di quasi 37.",
+  "open": [
+    "Quante famiglie riceveranno davvero i 100 sterline e con quali criteri, nelle tre nazioni del Regno Unito?",
+    "Il calo dell'1% previsto per aprile si confermerà quando l'Ofgem pubblicherà il nuovo tetto?"
+  ],
+  "sources": [
+    {"name": "Ofgem", "kind": "istituzione", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027", "angle": "Comunicato del regolatore: aumento del 26%, importo tipico, cause, platea.", "at": "2026-11-25T00:00:00+00:00"},
+    {"name": "The Irish News", "kind": "quotidiano", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.irishnews.com/news/uk/misery-for-households-as-energy-bills-to-jump-26-in-january-IYNRLVAZYZNY7J4LRIE4NTRI4M/", "angle": "Aumento in sterline, pagamento di 100 sterline, reazioni di governo e associazioni, previsioni di aprile.", "at": "2026-11-25T00:00:00+00:00"},
+    {"name": "BBC", "kind": "emittente", "country": "Regno Unito", "area": "Regno Unito", "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo", "angle": "Conferma l'aumento del 26% dal 1 gennaio e il pagamento di 100 sterline a 20 milioni di case.", "at": "2027-01-01T10:43:50+00:00"}
+  ],
+  "firstSeen": "2027-01-02T09:51:06+01:00",
+  "updated": "2027-01-02T09:51:06+01:00",
+  "change": "",
+  "history": [
+    {"at": "2027-01-02T09:51:06+01:00", "text": "Prima notizia: dal 1 gennaio il price cap britannico sale del 26%."}
+  ],
+  "tags": ["Regno Unito", "Energia", "Costo della vita"],
+  "themes": [],
+  "places": ["GB"],
+  "divergences": [],
+  "notCovered": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2027-01-02-de-attentato-incendiario-droni-baden-russia",
+  "title": "Germania: sventato un incendio a un'azienda di droni, pista russa",
+  "figure": {"value": "2", "label": "i lettoni arrestati il 20 dicembre vicino all'azienda"},
+  "section": "mondo",
+  "status": "live",
+  "country": "DE",
+  "scope": "paese",
+  "city": {"name": "Breisgau-Hochschwarzwald", "lat": 47.95, "lon": 7.85},
+  "rank": 401,
+  "summary": "La Procura federale ha preso l'inchiesta su due lettoni arrestati il 20 dicembre vicino a un fornitore di componenti per droni nel Baden meridionale. Gli inquirenti sospettano un incarico di enti statali russi; il governo valuta misure diplomatiche.",
+  "article": "La Procura federale tedesca, la Bundesanwaltschaft, ha assunto le indagini su un presunto piano di incendio contro un'azienda di componenti per droni nel Baden meridionale, nel circondario di Breisgau-Hochschwarzwald. Due cittadini lettoni di 26 e 34 anni sono stati arrestati il 20 dicembre vicino allo stabilimento.\n\nL'azienda, secondo gli inquirenti, fornisce parti per sistemi di intercettazione dei droni usati dalla Bundeswehr, da altri paesi Nato e dall'esercito ucraino. La Procura federale ha preso il caso dalla Procura generale di Stoccarda per la sua particolare rilevanza. Le indagini di polizia restano al Landeskriminalamt del Baden-Württemberg, la polizia criminale del Land.\n\nAi due si contestano la preparazione di un reato di terrorismo e attività di spionaggio a fini di sabotaggio. Vicino all'azienda gli investigatori hanno trovato granate fumogene e materiale per bottiglie incendiarie: bottiglie di vetro, taniche di benzina piene, parti in polistirolo e trucioli di metallo.\n\nSecondo la Procura federale i due avrebbero ricevuto l'incarico tramite un intermediario per conto di enti statali russi. Non c'è una verifica indipendente di questa ipotesi e i due sono presunti innocenti. Il Verfassungsschutz del Baden-Württemberg, il servizio interno di sicurezza del Land, segnala un forte aumento dei sabotaggi russi contro l'industria della difesa in Germania.\n\nMartin Giese, portavoce del ministero degli Esteri, ha detto che il governo valuta misure diplomatiche contro i mandanti, ma vuole prima attendere l'esito delle indagini. L'azienda non ha voluto commentare. La notizia del passaggio del caso alla Procura federale è del 30 dicembre.",
+  "facts": [
+    {"text": "Due lettoni di 26 e 34 anni sono stati arrestati il 20 dicembre vicino a un'azienda di componenti per droni.", "who": ["Procura federale"]},
+    {"text": "Si indaga per preparazione di un reato di terrorismo e spionaggio a fini di sabotaggio.", "who": ["Procura federale"]},
+    {"text": "I due avrebbero ricevuto l'incarico per conto di enti statali russi, ipotesi non verificata in modo indipendente.", "who": ["Procura federale"]},
+    {"text": "Il governo valuta misure diplomatiche contro i mandanti dopo l'esito delle indagini.", "who": ["Martin Giese, portavoce del ministero degli Esteri"]}
+  ],
+  "view": "Il caso rientra nel quadro che il servizio di sicurezza interno del Baden-Württemberg descrive da tempo: sabotaggi contro l'industria della difesa affidati a persone reclutate per un singolo incarico. Il nome dell'azienda e la prova del legame con Mosca sono i due elementi che mancano.",
+  "open": [
+    "Quali prove legano i due arrestati a enti statali russi?",
+    "Quali misure diplomatiche adotterà il governo tedesco e quando?",
+    "Quale azienda era l'obiettivo e quali danni avrebbe subito la produzione?"
+  ],
+  "sources": [
+    {"name": "ZDFheute", "kind": "emittente", "country": "Germania", "area": "Germania", "url": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html", "angle": "Arresti del 20 dicembre, reati contestati, materiale trovato, ipotesi russa, Verfassungsschutz.", "at": "2026-12-30T00:00:00+00:00"},
+    {"name": "taz", "kind": "quotidiano", "country": "Germania", "area": "Germania", "url": "https://www.taz.de/!6242255", "angle": "Aggiunge la posizione del governo: misure diplomatiche dopo l'esito delle indagini.", "at": "2026-12-30T00:00:00+00:00"}
+  ],
+  "firstSeen": "2027-01-02T09:51:06+01:00",
+  "updated": "2027-01-02T09:51:06+01:00",
+  "change": "",
+  "history": [
+    {"at": "2027-01-02T09:51:06+01:00", "text": "Prima notizia: la Procura federale indaga su un piano di incendio contro un'azienda di droni, pista russa."}
+  ],
+  "tags": ["Germania", "Sicurezza", "Russia"],
+  "themes": [],
+  "places": ["DE", "RU", "LV"],
+  "divergences": [],
+  "notCovered": []
+}

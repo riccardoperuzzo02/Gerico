@@ -1,0 +1,40 @@
+{
+  "id": "2027-01-02-fr-menconi-omicidio-cannes-sospettato",
+  "title": "Francia: ucciso a Cannes Joseph Menconi, un sospettato fermato",
+  "figure": {"value": "57 anni", "label": "l'età del sospettato in garde à vue"},
+  "section": "mondo",
+  "status": "live",
+  "country": "FR",
+  "scope": "paese",
+  "city": {"name": "Cannes", "lat": 43.5528, "lon": 7.0174},
+  "rank": 302,
+  "summary": "Joseph Menconi, figura del grande banditismo corso, è stato colpito a morte il 29 dicembre nella sua auto. Il sospettato, un imprenditore di 57 anni, non parla in garde à vue; si indaga su una lite d'affari.",
+  "article": "Joseph Menconi, figura del grande banditismo corso, è stato ucciso a colpi d'arma da fuoco martedì 29 dicembre, poco prima delle 17, mentre era al volante della sua auto nel centro di Cannes, non lontano dalla Croisette. Lo ha detto il procuratore di Grasse, Éric Camous. Un passeggero, anche lui noto nel grande banditismo, è stato ferito.\n\nLa polizia ha fermato sul posto il presunto tiratore. Secondo più fonti vicine all'inchiesta è un imprenditore di 57 anni già noto alla giustizia, gerente o ex gerente di cinque società nell'edilizia, nell'immobiliare e nella ristorazione tra Cannes e Ajaccio. Il suo fascicolo riguarda abuso di fiducia e falsi e non contiene precedenti per violenza o armi. Una fonte vicina al caso, citata da un'altra ricostruzione, dice che anche lui appartiene al grande banditismo: le due descrizioni non coincidono. L'uomo è ferito a una coscia e, secondo questa fonte, è stato portato in ospedale sotto scorta. Resta in garde à vue, il fermo di polizia, e non ha parlato.\n\nL'indagine è stata affidata alla juridiction interrégionale spécialisée di Marsiglia, il polo giudiziario per la criminalità organizzata. I reati contestati comprendono assassinio e tentato assassinio in banda organizzata, associazione a delinquere finalizzata a un crimine e detenzione di armi. Più fonti parlano di una possibile disputa commerciale, legata a un affare immobiliare o alla vendita di una barca, con un incontro teso tra il sospettato e le due vittime poco prima degli spari.\n\nIl passeggero è stato sentito in ospedale dagli inquirenti ma non ha detto nulla sulle circostanze. Secondo le stesse fonti aveva il divieto di contattare Menconi in un altro procedimento. Il sospettato è presunto innocente fino a una sentenza definitiva.",
+  "facts": [
+    {"text": "Joseph Menconi è stato ucciso martedì 29 dicembre nella sua auto, nel centro di Cannes.", "who": ["Éric Camous, procuratore di Grasse"]},
+    {"text": "Un passeggero è stato ferito; è stato sentito in ospedale e non ha parlato delle circostanze.", "who": ["Fonti vicine all'inchiesta"]},
+    {"text": "Un imprenditore di 57 anni è in garde à vue e non ha parlato; le descrizioni del suo profilo divergono.", "who": ["Fonti vicine all'inchiesta"]},
+    {"text": "L'indagine è della juridiction interrégionale spécialisée di Marsiglia; si segue la pista di una disputa commerciale.", "who": ["Fonti vicine all'inchiesta"]}
+  ],
+  "view": "Le fonti descrivono in modo diverso il sospettato: imprenditore con precedenti finanziari per una, membro del grande banditismo per l'altra. Finché la procura non precisa il suo profilo, la pista della lite d'affari e quella del regolamento di conti nel milieu corso restano distinte.",
+  "open": [
+    "Quale profilo ha davvero il sospettato, e quali sono i suoi rapporti con Menconi?",
+    "La pista della disputa commerciale sarà confermata dalla procura?",
+    "Quando finirà la garde à vue e il sospettato sarà presentato a un giudice?"
+  ],
+  "sources": [
+    {"name": "franceinfo", "kind": "emittente", "country": "Francia", "area": "Francia", "url": "https://www.franceinfo.fr/societe/justice/le-suspect-interpelle-apres-l-assassinat-de-joseph-menconi-reste-silencieux-en-garde-a-vue_8352728.html", "angle": "Profilo del sospettato, garde à vue, reati contestati, pista della disputa commerciale.", "at": "2027-01-01T17:23:22+00:00"},
+    {"name": "La Libre", "kind": "quotidiano", "country": "Belgio", "area": "Europa", "url": "https://www.lalibre.be/dernieres-depeches/2026/12/29/joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes-LALJXMGPQNHW3CV2BEL6QDV244/", "angle": "Dinamica del 29 dicembre, dichiarazioni del procuratore di Grasse, sospettato ferito alla coscia.", "at": "2026-12-29T00:00:00+00:00"}
+  ],
+  "firstSeen": "2027-01-02T09:51:06+01:00",
+  "updated": "2027-01-02T09:51:06+01:00",
+  "change": "",
+  "history": [
+    {"at": "2027-01-02T09:51:06+01:00", "text": "Prima notizia: ucciso a Cannes Joseph Menconi, un sospettato in garde à vue."}
+  ],
+  "tags": ["Francia", "Giustizia", "Criminalità organizzata"],
+  "themes": [],
+  "places": ["FR"],
+  "divergences": [],
+  "notCovered": []
+}

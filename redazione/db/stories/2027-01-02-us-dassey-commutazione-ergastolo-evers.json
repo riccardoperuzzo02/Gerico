@@ -1,0 +1,39 @@
+{
+  "id": "2027-01-02-us-dassey-commutazione-ergastolo-evers",
+  "title": "Stati Uniti: Evers commuta l'ergastolo di Brendan Dassey",
+  "figure": {"value": "2036", "label": "l'anno da cui può chiedere la libertà condizionale, invece del 2048"},
+  "section": "mondo",
+  "status": "live",
+  "country": "US",
+  "scope": "paese",
+  "city": {"name": "Madison", "lat": 43.0731, "lon": -89.4012},
+  "rank": 103,
+  "summary": "Il governatore del Wisconsin ha ridotto la pena dell'uomo del caso «Making a Murderer»: potrà chiedere la libertà condizionale dal 2036 e non più dal 2048. Gli avvocati parlano di un primo passo, la famiglia della vittima si era opposta.",
+  "article": "Tony Evers, il governatore democratico del Wisconsin, ha commutato venerdì 1 gennaio l'ergastolo di Brendan Dassey, condannato per lo stupro e l'omicidio della fotografa Teresa Halbach nel 2005. Dassey ha oggi 37 anni ed è il protagonista della serie Netflix «Making a Murderer».\n\nCon la commutazione Dassey potrà chiedere la libertà condizionale dal 2036 invece che dal 2048. Non è una grazia: la grazia ripristinerebbe anche i diritti civili, la commutazione riduce soltanto la pena. Evers ha deciso pochi giorni prima di lasciare l'incarico, previsto per lunedì.\n\nDassey aveva 16 anni quando confessò di aver partecipato, insieme allo zio Steven Avery, allo stupro e all'omicidio e di aver poi bruciato il corpo. Al processo il video della confessione ebbe un ruolo centrale, mentre gli investigatori non avevano prove fisiche che lo collegassero al delitto. Dassey ha ritrattato, dicendo che la confessione era inventata. Nel 2018 la Corte suprema degli Stati Uniti ha rifiutato di esaminare il suo ricorso.\n\nGli avvocati di Dassey, Valerie Alexander, Laura Nirider e Steve Drizin, parlano di una luce «alla fine di un tunnel molto lungo». Precisano che la libertà è ancora lontana e che diversi giudici ed esperti considerano la confessione inaffidabile. Alcuni familiari di Halbach si erano opposti a una pena ridotta nell'udienza dell'11 dicembre: la cugina Jennifer Camp ha detto che questa possibilità la turba profondamente. L'ufficio del governatore ha ricordato gli studi e il volontariato di Dassey in carcere e le offerte di aiuto di familiari e amici dopo un'eventuale scarcerazione.\n\nDassey resta in carcere. Le fonti lette non dicono quando presenterà la richiesta di libertà condizionale.",
+  "facts": [
+    {"text": "Il governatore Tony Evers ha commutato l'ergastolo di Brendan Dassey, 37 anni, venerdì 1 gennaio.", "who": ["Tony Evers"]},
+    {"text": "Dassey potrà chiedere la libertà condizionale dal 2036 e non più dal 2048.", "who": ["Ufficio del governatore del Wisconsin"]},
+    {"text": "Dassey aveva 16 anni quando confessò; ha poi ritrattato e la sua difesa considera la confessione inaffidabile.", "who": ["Avvocati di Dassey"]},
+    {"text": "Alcuni familiari di Teresa Halbach si erano opposti a una pena ridotta nell'udienza dell'11 dicembre.", "who": ["Jennifer Camp"]}
+  ],
+  "view": "La commutazione cambia solo la data da cui Dassey può chiedere la libertà condizionale. La questione su cui insistono i suoi avvocati, cioè l'affidabilità della confessione, non viene decisa da questo atto.",
+  "open": [
+    "Quando presenterà Dassey la richiesta di libertà condizionale?",
+    "Quale sarà la posizione dei procuratori e della famiglia Halbach su una futura scarcerazione?"
+  ],
+  "sources": [
+    {"name": "CBS News", "kind": "emittente", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.cbsnews.com/news/making-a-murderer-brendan-dassey-life-prison-sentence-commuted/", "angle": "Decisione di Evers, libertà condizionale dal 2036, reazioni di avvocati e famiglia della vittima.", "at": "2027-01-01T19:42:03+00:00"},
+    {"name": "New York Times", "kind": "quotidiano", "country": "Stati Uniti", "area": "Stati Uniti", "url": "https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html", "angle": "Conferma la commutazione e la pena che sarebbe durata fino al 2048 senza libertà condizionale.", "at": "2027-01-01T21:32:59+00:00"}
+  ],
+  "firstSeen": "2027-01-02T09:51:06+01:00",
+  "updated": "2027-01-02T09:51:06+01:00",
+  "change": "",
+  "history": [
+    {"at": "2027-01-02T09:51:06+01:00", "text": "Prima notizia: il governatore del Wisconsin commuta l'ergastolo di Brendan Dassey."}
+  ],
+  "tags": ["Stati Uniti", "Giustizia", "Clemenza"],
+  "themes": [],
+  "places": ["US"],
+  "divergences": [],
+  "notCovered": []
+}
